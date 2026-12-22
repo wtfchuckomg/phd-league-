@@ -74,10 +74,12 @@ CSS = """<style>
 @media(max-width:720px){.hx{padding:0 8px;margin:10px auto}.hx-h1{font-size:20px}.gms{grid-template-columns:1fr}.ch .hide{display:none}.champ .nm{font-size:19px}}
 </style>"""
 
-def page(title, url, body):
+exec(open(os.path.join(HERE, "bracket.py")).read())   # bracket_ok(), bracket()
+
+def page(title, url, body, css=""):
     p = top.replace("<title>Bluestem Classic</title>", f"<title>{e(title)} · Bluestem Classic</title>")
     p = p.replace('content="https://chaneymedia.org/bluestem-classic/"', f'content="https://chaneymedia.org/bluestem-classic/{url}"')
-    return p.replace("</head>", CSS + "\n</head>", 1) + body + tail
+    return p.replace("</head>", CSS + css + "\n</head>", 1) + body + tail
 
 def game(g, label):
     if g.get("cancelled"):
@@ -114,10 +116,18 @@ for i, Y in enumerate(years):
         cards.append(round_card(r["name"], [game(g, "") for g in r["games"]]))
     prev = f'<a href="/bluestem-classic/history/{years[i-1]["year"]}/">‹ {years[i-1]["year"]}</a>' if i else "<span></span>"
     nxt = f'<a href="/bluestem-classic/history/{years[i+1]["year"]}/">{years[i+1]["year"]} ›</a>' if i + 1 < len(years) else "<span></span>"
-    body = (f'<div class="hx"><p class="hx-k">{ordinal(Y["edition"])} Annual</p><h1 class="hx-h1">{y} Bluestem Classic</h1>'
-            f'{head}{"".join(cards)}<div class="yrs">{prev}<a href="/bluestem-classic/history/">All Years</a>{nxt}</div></div>\n')
+    yrs = f'<div class="yrs">{prev}<a href="/bluestem-classic/history/">All Years</a>{nxt}</div>'
+    if bracket_ok(Y):
+        bcss, bhtml = bracket(Y, logo, e, ordinal)
+        extra = (f'<div class="mvp"><b>MVP</b>{mv}</div>' if mv else "") + "".join(f'<div class="note">{e(n)}</div>' for n in Y["notes"])
+        body = bhtml + f'<div class="bk">' + (f'<div class="card pad xtra">{extra}</div>' if extra else "") + f'{yrs}</div>\n'
+        css = bcss + "<style>.xtra{padding:2px 0}.xtra .mvp:first-child,.xtra .note:first-child{border-top:0}</style>"
+    else:
+        body = (f'<div class="hx"><p class="hx-k">{ordinal(Y["edition"])} Annual</p><h1 class="hx-h1">{y} Bluestem Classic</h1>'
+                f'{head}{"".join(cards)}{yrs}</div>\n')
+        css = ""
     d = os.path.join(HERE, "history", str(y)); os.makedirs(d, exist_ok=True)
-    open(os.path.join(d, "index.html"), "w").write(page(f"{y} Results", f"history/{y}/", body))
+    open(os.path.join(d, "index.html"), "w").write(page(f"{y} Results", f"history/{y}/", body, css))
 
 rows = []
 for Y in reversed(years):

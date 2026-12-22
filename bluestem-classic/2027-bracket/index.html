@@ -18,6 +18,21 @@
 :root{--page:#EDEEF0;--card:#FFFFFF;--ink:#121212;--muted:#6C6D6F;--line:#DCDDDF;--red:#D6301E;--frank:'Libre Franklin',-apple-system,system-ui,Arial,sans-serif;--sans:-apple-system,system-ui,Roboto,Arial,"Helvetica Neue",Helvetica,sans-serif}
 *{box-sizing:border-box}
 body{margin:0;background:var(--page);color:var(--ink);font-family:var(--sans)}
+.pastbar{background:#fff;border-bottom:1px solid var(--line)}.pastbar[hidden]{display:none}
+.pb-in{max-width:1280px;margin:0 auto;display:flex}
+.pb-wk{flex:none;display:flex;align-items:center;padding:10px 14px 10px 16px;border-right:1px solid var(--line)}
+.pb-wk span{border:1px solid var(--line);border-radius:20px;padding:8px 14px;font:600 12px/1 var(--sans);color:#2B2C2D}
+.pb-list{display:flex;overflow-x:auto;scrollbar-width:none;min-width:0}.pb-list::-webkit-scrollbar{display:none}
+.pb-game{flex:none;width:168px;padding:8px 14px 9px;border-right:1px solid var(--line)}
+.pb-st{margin-bottom:5px;white-space:nowrap;font:700 12px/1.2 var(--sans);color:#2B2C2D}
+.pb-row{display:flex;align-items:center;gap:8px;height:24px;font:700 14px/1 var(--sans);color:#2B2C2D}
+.pb-row img{width:20px;height:20px;object-fit:contain;flex:none}
+.pb-row.lose{color:var(--muted);font-weight:500}
+.pb-ab{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pb-pts{font-variant-numeric:tabular-nums;min-width:22px;text-align:right}
+.pb-win{flex:none;width:0;height:0;border-style:solid;border-width:5px 6px 5px 0;border-color:transparent #2B2C2D transparent transparent;visibility:hidden}
+.pb-row.won .pb-win{visibility:visible}
+@media(max-width:720px){.pb-wk{padding:10px 10px 10px 10px}}
 .nav{background:#272829;height:46px;display:flex;align-items:stretch;padding-left:max(16px,calc((100% - 1272px)/2));position:relative;z-index:20}
 .mark{background:var(--red);color:#fff;display:flex;align-items:center;padding:0 26px 0 18px;margin-left:-14px;clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 100%,0 100%);font:italic 900 19px var(--frank);letter-spacing:.02em;text-transform:uppercase;white-space:nowrap;text-decoration:none;box-shadow:inset -10px 0 0 #A82517}
 .burger{display:none;background:var(--red);border:0;color:#fff;width:52px;padding:0;cursor:pointer;align-items:center;justify-content:center}
@@ -74,7 +89,9 @@ body{margin:0;background:var(--page);color:var(--ink);font-family:var(--sans)}
 </style>
 </head><body>
 <iframe id="scores" src="https://bball.kansasmediarankings.com/?strip=bluestem" title="Bluestem Classic scores" style="display:block;width:100%;height:0;border:0;background:#fff" loading="eager"></iframe>
-<script>addEventListener('message',function(e){if(e.origin!=='https://bball.kansasmediarankings.com'||!e.data||!('bluestemStrip' in e.data))return;var f=document.getElementById('scores');f.style.height=(+e.data.bluestemStrip||0)+'px';f.style.borderBottom=e.data.bluestemStrip?'1px solid #DCDDDF':'0'})</script>
+<script>addEventListener('message',function(e){if(e.origin!=='https://bball.kansasmediarankings.com'||!e.data||!('bluestemStrip' in e.data))return;var h=+e.data.bluestemStrip||0,f=document.getElementById('scores');f.style.height=h+'px';f.style.borderBottom=h?'1px solid #DCDDDF':'0';document.getElementById('pastbar').hidden=h>0})</script>
+<section class="pastbar" id="pastbar" aria-label="2026 medal round"><div class="pb-in"><div class="pb-wk"><span>2026</span></div><div class="pb-list"><div class="pb-game"><div class="pb-st">Championship · Final</div><div class="pb-row won"><img src="/bluestem-classic/logos/kapaun-mt-carmel.png" alt="" width="20" height="20"><span class="pb-ab">KMC</span><span class="pb-pts">79</span><i class="pb-win"></i></div><div class="pb-row lose"><img src="/bluestem-classic/logos/wichita-collegiate.png" alt="" width="20" height="20"><span class="pb-ab">WCS</span><span class="pb-pts">55</span><i class="pb-win"></i></div></div><div class="pb-game"><div class="pb-st">3rd Place · Final</div><div class="pb-row won"><img src="/bluestem-classic/logos/emporia.png" alt="" width="20" height="20"><span class="pb-ab">EMP</span><span class="pb-pts">58</span><i class="pb-win"></i></div><div class="pb-row lose"><img src="/bluestem-classic/logos/manhattan-chief.png" alt="" width="20" height="20"><span class="pb-ab">CHIEF</span><span class="pb-pts">47</span><i class="pb-win"></i></div></div><div class="pb-game"><div class="pb-st">5th Place · Final</div><div class="pb-row won"><img src="/bluestem-classic/logos/wichita-trinity.png" alt="" width="20" height="20"><span class="pb-ab">WT</span><span class="pb-pts">55</span><i class="pb-win"></i></div><div class="pb-row lose"><img src="/bluestem-classic/logos/el-dorado.png" alt="" width="20" height="20"><span class="pb-ab">ELDO</span><span class="pb-pts">42</span><i class="pb-win"></i></div></div><div class="pb-game"><div class="pb-st">7th Place · Cancelled</div><div class="pb-row"><img src="/bluestem-classic/logos/goddard.png" alt="" width="20" height="20"><span class="pb-ab">GOD</span><span class="pb-pts"></span><i class="pb-win"></i></div><div class="pb-row"><img src="/bluestem-classic/logos/arkansas-city.png" alt="" width="20" height="20"><span class="pb-ab">ARK</span><span class="pb-pts"></span><i class="pb-win"></i></div></div></div></div></section>
+
 <header class="nav" id="nav">
   <button class="burger" aria-label="Menu" aria-expanded="false" onclick="var n=document.getElementById('nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)"><i></i></button>
   <a class="mark" href="/bluestem-classic/">Bluestem Classic</a>

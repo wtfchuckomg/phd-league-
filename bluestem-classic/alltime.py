@@ -28,12 +28,15 @@ ACSS = """<style>
 .ch td.n,.ch th.n{text-align:right;width:56px;font-variant-numeric:tabular-nums}
 .ch td.yl{color:var(--muted);line-height:1.5}.ch td.yl a{color:var(--ink);text-decoration:none}.ch td.yl a:hover{text-decoration:underline}
 .ch td.rk{color:var(--muted);width:24px}
+.ch th.so{cursor:pointer;user-select:none;white-space:nowrap}.ch th.so:hover,.ch th.so.on{color:var(--ink)}.ch th.so.on::after{content:'';display:inline-block;margin-left:4px;border:4px solid transparent;border-top:5px solid currentColor;vertical-align:-1px}.ch th.so.on[data-d=asc]::after{border-top:0;border-bottom:5px solid currentColor;vertical-align:2px}
 .ch tbody tr{cursor:default}.ch tbody tr:hover td{background:none}
 @media(max-width:720px){.at{padding:0 8px}.ch td.yl{font-size:12px}.ch td.n,.ch th.n{width:40px}}
 </style>"""
+SORTJS = "<script>(function(){var t=document.querySelector('.ch');if(!t)return;var hs=t.querySelectorAll('th.so'),b=t.tBodies[0];\nhs.forEach(function(h){h.addEventListener('click',function(){var c=+h.dataset.c,d=h.classList.contains('on')&&h.dataset.d!=='asc'?'asc':'desc';\nhs.forEach(function(x){x.classList.remove('on');delete x.dataset.d});h.classList.add('on');h.dataset.d=d;\nvar r=[].slice.call(b.rows);r.sort(function(a,z){var va=+a.cells[c].dataset.v,vz=+z.cells[c].dataset.v;if(va!==vz)return d==='desc'?vz-va:va-vz;\nvar w=z.cells[2].dataset.v-a.cells[2].dataset.v;return w||a.dataset.n.localeCompare(z.dataset.n)});\nr.forEach(function(x,i){x.cells[0].textContent=i+1;b.appendChild(x)})})})})()</script>\n"
 def at_page(slug, title, head, rows):
     body = (f'<div class="at"><h1 class="hx-h1">{e(title)}</h1><div class="card"><table class="ch"><thead><tr>{head}</tr></thead>'
             f'<tbody>{"".join(rows)}</tbody></table></div></div>\n')
+    if 'class="n so' in head: body += SORTJS
     p = page(title, f"all-time/{slug}/", body, ACSS)
     p = p.replace('<li class="has-drop"><button class="on"', '<li class="has-drop"><button', 1)
     p = p.replace('<li class="has-drop" id="m-at"><button', '<li class="has-drop" id="m-at"><button class="on"', 1)
@@ -50,7 +53,26 @@ at_page("appearances", "All-Time Appearances", '<th></th><th>Team</th><th class=
          for i, t in enumerate(order, 1)])
 def pct(w, l): return "—" if not w + l else ("1.000" if w and not l else f"{w / (w + l):.3f}"[1:])
 order = sorted(APPS, key=lambda t: (-WL[t][0], -(WL[t][0] / max(1, sum(WL[t]))), t))
-at_page("win-loss", "All-Time Win-Loss", '<th></th><th>Team</th><th class="n">W</th><th class="n">L</th><th class="n">PCT</th><th class="n hide">Apps</th><th class="n hide">Titles</th>',
-        [f'<tr><td class="rk">{i}</td><td>{tm(t)}</td><td class="n"><b>{WL[t][0]}</b></td><td class="n">{WL[t][1]}</td><td class="n">{pct(*WL[t])}</td>'
+at_page("win-loss", "All-Time Win-Loss", '<th></th><th>Team</th><th class="n so on" data-c="2">W</th><th class="n so" data-c="3">L</th><th class="n so" data-c="4">PCT</th><th class="n hide">Apps</th><th class="n hide">Titles</th>',
+        [f'<tr data-n="{e(t)}"><td class="rk">{i}</td><td>{tm(t)}</td><td class="n" data-v="{WL[t][0]}"><b>{WL[t][0]}</b></td><td class="n" data-v="{WL[t][1]}">{WL[t][1]}</td><td class="n" data-v="{WL[t][0] / max(1, sum(WL[t])):.6f}">{pct(*WL[t])}</td>'
          f'<td class="n hide">{len(APPS[t])}</td><td class="n hide">{len(TITLES.get(t, []))}</td></tr>' for i, t in enumerate(order, 1)])
+OTG = []; OTWL = defaultdict(lambda: [0, 0])
+PL = {1: "Championship", 3: "3rd Place", 5: "5th Place", 7: "7th Place"}
+for Y in years:
+    for lab, g in [(r["name"], g) for r in Y["rounds"] for g in r["games"]] + [(PL.get(g["place"], f'{g["place"]}th Place'), g) for g in Y["medal"]]:
+        if g.get("ot"):
+            OTG.append((Y["year"], lab, g)); OTWL[g["w"]][0] += 1; OTWL[g["l"]][1] += 1
+games_rows = [f'<tr><td class="y">{ylink(y)}</td><td class="hide">{e(lab)}</td><td>{tm(g["w"])}</td><td class="sc">{g["ws"]}-{g["ls"]} <span class="ot">{g["ot"]}</span></td><td>{tm(g["l"])}</td></tr>'
+              for y, lab, g in sorted(OTG, key=lambda x: -x[0])]
+ot_order = sorted(OTWL, key=lambda t: (-OTWL[t][0], OTWL[t][1], t))
+rec_rows = [f'<tr><td class="rk">{i}</td><td>{tm(t)}</td><td class="n"><b>{OTWL[t][0]}</b></td><td class="n">{OTWL[t][1]}</td><td class="n">{pct(*OTWL[t])}</td></tr>' for i, t in enumerate(ot_order, 1)]
+body = ('<div class="at"><h1 class="hx-h1">Overtime</h1>'
+        '<div class="card"><div class="hd">Overtime Games</div><table class="ch"><thead><tr><th>Year</th><th class="hide">Round</th><th>Winner</th><th>Score</th><th>Loser</th></tr></thead>'
+        f'<tbody>{"".join(games_rows)}</tbody></table></div>'
+        '<div class="card" style="margin-top:14px"><div class="hd">Records in Overtime Games</div><table class="ch"><thead><tr><th></th><th>Team</th><th class="n">W</th><th class="n">L</th><th class="n">PCT</th></tr></thead>'
+        f'<tbody>{"".join(rec_rows)}</tbody></table></div></div>\n')
+p_ = page("Overtime", "all-time/overtime/", body, ACSS + "<style>.ch td.sc .ot{color:var(--muted);font-size:11px;font-weight:600}.at .card .hd{margin:0 12px}</style>")
+p_ = p_.replace('<li class="has-drop"><button class="on"', '<li class="has-drop"><button', 1).replace('<li class="has-drop" id="m-at"><button', '<li class="has-drop" id="m-at"><button class="on"', 1)
+os.makedirs(os.path.join(HERE, "all-time", "overtime"), exist_ok=True); open(os.path.join(HERE, "all-time", "overtime", "index.html"), "w").write(p_)
+print("overtime games:", len(OTG), [(y, g["w"], g["ws"], g["l"], g["ls"], g["ot"]) for y, _, g in OTG])
 print("all-time:", len(TITLES), "champions,", len(APPS), "teams,", sum(w for w, l in WL.values()), "games counted")

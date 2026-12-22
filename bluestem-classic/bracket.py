@@ -6,7 +6,8 @@ import os, sys, json, html
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 # From the printed 2026 bracket (Chuck, 2026-12-22). Top team = home.
-SHEET = {2026: {   # weather moved games: dates only, no times (Chuck, 2026-12-22); 7th place was cancelled
+SHEET = {1969: {"sf": ["Jan. 24", "Jan. 24"], "co": ["Jan. 24", "Jan. 24"], 1: "Jan. 25", 3: "Jan. 25", 5: "Jan. 25", 7: "Jan. 25"},   # Chuck, 2026-12-22
+         2026: {   # weather moved games: dates only, no times (Chuck, 2026-12-22); 7th place was cancelled
     "dates": "Jan. 22 - Feb. 16",
     "seeds": {"Wichita Collegiate": 1, "Kapaun Mt. Carmel": 2, "Emporia": 3, "Manhattan CHIEF": 4,
               "Wichita Trinity": 5, "Arkansas City": 6, "El Dorado": 7, "Goddard": 8},

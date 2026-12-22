@@ -1,3 +1,4 @@
+import re
 #!/usr/bin/env python3
 """History pages: history/index.html (every champion) and history/<year>/index.html (every game that year).
 Data: data/results.json, parsed by ~/Desktop/phd league/bluestem-data/parse.py from Chuck's text (results-raw.txt).
@@ -106,8 +107,12 @@ BOXES = []
 for f in sorted(os.listdir(os.path.join(HERE, "data", "box"))):
     if not f.endswith(".json"): continue
     B = json.load(open(os.path.join(HERE, "data", "box", f)))
-    Y = next(y for y in R if y["year"] == B["year"]); place, slug = SLUG[B["game"]]
-    g = next(g for g in Y["medal"] if g["place"] == place)
+    Y = next(y for y in R if y["year"] == B["year"]); TN = {t["name"] for t in B["teams"]}
+    if B["game"] in SLUG:
+        place, slug = SLUG[B["game"]]; g = next(g for g in Y["medal"] if g["place"] == place)
+    else:   # a round game: find it by its two teams; slug like semifinals-augusta-wichita-south
+        g = next(g for r in Y["rounds"] if r["name"] == B["game"] for g in r["games"] if {g["w"], g["l"]} == TN)
+        slug = "-".join([B["game"].lower().replace(" ", "-")] + [re.sub(r"[^a-z0-9]+", "-", n.lower()).strip("-") for n in (g["w"], g["l"])])
     assert {g["w"], g["l"]} == {t["name"] for t in B["teams"]}, f
     g["box"] = f"/bluestem-classic/history/{B['year']}/{slug}/"; BOXES.append((B, g, Y))
 years = sorted(R, key=lambda Y: Y["year"])

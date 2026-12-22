@@ -1,0 +1,11 @@
+{"year": 1969, "game": "5th Place", "source": "newspaper clipping Chuck sent 2026-12-22",
+ "teams": [
+  {"name": "Derby", "pts": 53, "quarters": [15, 15, 14, 9], "fouls": 17, "fouled_out": ["Brown"],
+   "players": [["Mitchell",2,0,2,4],["Klein",7,7,8,21],["Landes",4,1,1,9],["Horner",0,1,2,1],["Hoesch",0,0,0,0],
+               ["Guy",0,1,4,1],["Williams",0,1,3,1],["Swalwell",0,0,2,0],["Udden",0,0,0,0],["Brown",7,2,3,16]],
+   "totals": [20,13,25,53]},
+  {"name": "El Dorado", "pts": 40, "quarters": [11, 15, 3, 11], "fouls": 20, "fouled_out": ["Maddux"],
+   "players": [["Maddux",1,0,0,2],["Stiffler",0,0,0,0],["Shipman",0,0,0,0],["Murray",3,1,3,7],["Palmer",5,7,8,17],
+               ["Frazier",4,1,5,9],["Cloud",0,3,5,3],["McCracken",0,2,2,2]],
+   "totals": [13,14,23,40]}],
+ "columns": ["name","fg","ftm","fta","pts"]}

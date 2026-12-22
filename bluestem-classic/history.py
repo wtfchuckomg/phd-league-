@@ -195,7 +195,7 @@ for B, g, Y in BOXES:
         rows += f'<tr class="tot"><td>Totals</td><td class="n">{fg}</td><td class="n">{fm}-{fa}</td><td class="n">{pts}</td></tr>'
         return (f'<div class="card pl"><div class="hd">{logo(t["name"], 20)}{e(t["name"])}</div>'
                 f'<table class="pt"><thead><tr><th>Player</th><th class="n">FG</th><th class="n">FT</th><th class="n">PTS</th></tr></thead><tbody>{rows}</tbody></table>'
-                f'<div class="tf">Team fouls: {t["fouls"]}</div></div>')
+                f'<div class="tf">Team fouls: {t["fouls"]}' + (f'<br>Fouled out: {e(", ".join(t["fouled_out"]))}' if t.get("fouled_out") else "") + '</div></div>')
     back = f'<a href="/bluestem-classic/history/{y}/">‹ {y}</a>'
     title = f'<div class="bk-nav"><span class="pv">{back}</span><div><p class="hx-k">{y} Bluestem Classic · {e(B["game"])}</p><h1 class="hx-h1">{e(A["name"])} {A["pts"]}, {e(H["name"])} {H["pts"]}</h1></div><span class="nx"></span></div>'
     body = f'<div class="bxs">{title}{sb}<div class="tms">{team_table(A)}{team_table(H)}</div></div>\n'

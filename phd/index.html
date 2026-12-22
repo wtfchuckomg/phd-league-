@@ -246,7 +246,139 @@ body.ro .adm{display:none!important}
 #cloudBtn{margin-left:auto;flex:0 0 auto;font:600 13px/1 inherit;font-family:inherit;padding:7px 12px;border-radius:6px;border:1px solid rgba(255,255,255,.35);background:transparent;color:inherit;cursor:pointer;white-space:nowrap}
 #cloudBtn.ok{border-color:#3fb950}#cloudBtn.bad{border-color:#f85149}
 </style>
-</head>
+<style id=retro>/* Retro 16-bit football skin v2 (preview). Matches his references: near-black navy, thin white grid lines,
+   starred titles, pink section rules, gold team names, white bar titles, pixelated logos. */
+@import url("https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap");
+:root{--bg:#07071d;--ink:#07071d;--card:transparent;--text:#FCFCFC;--muted:#BCBCBC;--line:#FCFCFC;
+  --red:#F83800;--gold:#F0B828;--pink:#F878B8;--blue:#3C64F8;--green:#58D854;
+  --font:"Press Start 2P","Courier New",monospace}
+html,body{background:var(--bg)!important}
+body{font-size:10px;line-height:1.9;-webkit-font-smoothing:none;text-transform:uppercase;color:var(--text)}
+input,select,textarea,button{font-family:var(--font)!important;text-transform:uppercase}
+img{image-rendering:pixelated}
+/* top bar */
+.top{background:var(--bg);border-bottom:2px solid var(--pink)}
+.top-in{height:56px}
+.brand{font-size:14px;font-weight:400;letter-spacing:0;color:#FCFCFC}
+.brand b{color:var(--gold)}
+.top nav button{font-weight:400;font-size:10px;letter-spacing:0;color:#9c9c9c;border-bottom:0!important;position:relative;padding:0 14px 0 22px}
+.top nav button:hover{color:#FCFCFC}
+.top nav button.on{color:#FCFCFC}
+.top nav button.on::before{content:"";position:absolute;left:6px;top:50%;margin-top:-6px;border:6px solid transparent;border-left:9px solid #FCFCFC;animation:rb 1s steps(1) infinite}
+@keyframes rb{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+/* boxes: no fill, thin white frame, white grid lines */
+.game,.hm-g,.hm-card,.hm-t,.tbl,.thead,.tl-wrap,.handles,.edit{background:transparent!important;border:2px solid #FCFCFC!important;border-radius:0!important;box-shadow:none!important}
+.row + .row,td,.hm-now .nx,.hm-g .gh,.game .gh,.hm-h{border-color:#FCFCFC!important}
+.game .gh,.hm-g .gh{background:transparent;color:#FCFCFC!important;font-weight:400;border-bottom:2px solid #FCFCFC!important}
+.hm-g .gh .u{color:var(--gold)!important}
+/* starred titles */
+h2,.hm-h h3{font-weight:400;letter-spacing:0;color:#FCFCFC}
+h2{font-size:14px;line-height:1.5}
+h2 small{color:var(--muted)}
+h2::before,.hm-h h3::before{content:"\2605\2605\2605";margin-right:.8em;background:linear-gradient(90deg,var(--red) 0 33%,var(--blue) 33% 66%,var(--red) 66%);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2::after,.hm-h h3::after{content:"\2605\2605\2605";margin-left:.8em;background:linear-gradient(90deg,var(--blue) 0 33%,var(--red) 33% 66%,var(--blue) 66%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hm-h{flex-wrap:wrap;gap:4px 10px;background:transparent}
+.hm-h h3{font-size:11px;flex:1 1 auto}
+.hm-h .more{color:var(--muted)!important;font-weight:400;font-size:8px}
+/* the week title: white bar, dark letters */
+.hm-wk h2{background:#FCFCFC;color:#07071d;border-radius:10px;padding:6px 14px;text-align:center;flex:1}
+.hm-wk h2::before,.hm-wk h2::after{content:none}
+.hm-wk .ar{background:transparent!important;border:2px solid #FCFCFC!important;border-radius:0!important;color:#FCFCFC}
+.hm-wk .now{background:transparent!important;border:2px solid var(--gold);color:var(--gold)!important;border-radius:0;font-weight:400}
+/* pink section rules, like the roster line */
+.hm-sub,.div-title{display:flex;align-items:center;gap:8px;color:#FCFCFC!important;font-weight:400;letter-spacing:0;font-size:10px}
+.hm-sub::before,.div-title::before{content:"";width:16px;height:2px;background:var(--pink);flex:none}
+.hm-sub::after,.div-title::after{content:"";flex:1;height:2px;background:var(--pink)}
+/* names gold, numbers white */
+.nm b,.hm-t b,.hm-g .nm b,.hm-pr td b{font-size:11px;font-weight:400;color:var(--gold)}
+.nm small,.hm-t small,.hm-pr small,.hm-g .ov small{color:var(--muted)!important;font-size:8px}
+.hm-g .ov,.sc{font-size:14px;font-weight:400;color:#FCFCFC}
+.tag{background:none;border:2px solid var(--gold);border-radius:0;color:var(--gold)!important}
+.hm-bye span{background:transparent!important;border:2px solid #FCFCFC!important;border-radius:0!important;font-size:9px;color:var(--gold)}
+.hm-pr .rk{color:#FCFCFC!important;font-weight:400}
+.hm-t .r,.hm-t .r b{color:var(--muted)!important;font-weight:400;font-size:9px}
+.hm-t small,.hm-t .r{white-space:normal}
+.hm-t:hover,.hm-g:hover{border-color:var(--gold)!important}
+.hm-now .st{font-weight:400;font-size:11px;color:var(--gold)}
+.hm-now .tm,.hm-now .nx{color:var(--muted)!important}
+.hm-now .nx b{color:#FCFCFC}
+.logo.ph{background:transparent}
+.logo.img,.logo{border-radius:0!important;background:transparent!important}
+/* week strip */
+.strip{background:var(--bg);border-bottom:2px solid var(--pink)}
+.strip button small{color:var(--muted);font-size:8px}
+.strip button b{color:#FCFCFC;font-size:12px;font-weight:400}
+.strip button.on{border-color:#FCFCFC}
+.strip button.on small{color:var(--gold);font-weight:400}
+/* tables: standings grid */
+table{border-collapse:collapse}
+thead th,th{background:transparent!important;color:#FCFCFC!important;font-weight:400;font-size:9px;letter-spacing:0;border:2px solid #FCFCFC}
+td{color:#FCFCFC;border:2px solid #FCFCFC!important;background-color:transparent}
+td.team{font-weight:400;color:var(--gold)}
+tr.full td{background:transparent!important;color:#6c6c6c!important}
+.sec td{background:transparent!important;color:var(--gold)!important;font-weight:400;font-size:10px}
+.W,.pos{color:var(--green)!important}
+td.pk{font-weight:400;font-size:9px}
+.res{font-weight:400}
+/* boxes and buttons */
+select,input,textarea,.ed,.cb-in,.os-start,input.rt,input.bowl{background:var(--bg)!important;color:#FCFCFC!important;border:2px solid #FCFCFC!important;border-radius:0!important;font-size:10px!important}
+#dText,#osText{background:var(--bg)!important;color:#FCFCFC!important;border:2px solid #FCFCFC!important;border-radius:0!important;text-transform:none}
+.btn{background:transparent!important;color:#FCFCFC!important;border:2px solid #FCFCFC!important;border-radius:0!important;font-size:10px}
+.btn:hover{color:var(--gold)!important;border-color:var(--gold)!important}
+.btn.primary{background:var(--red)!important}
+.locbtn{border-radius:0;font-weight:400}
+.lockbtn.on{background:transparent;border-color:var(--gold)}
+.cb-list{background:var(--bg)!important;border:2px solid #FCFCFC!important;border-radius:0!important}
+.cb-o{font-size:10px}
+.cb-o.on{background:#1c1c48!important}
+.cb-g{color:var(--gold)!important;font-weight:400}
+.toolbar label,.hnote,.tl-hint,.thead .rec,.rtxt{color:var(--muted)!important}
+/* offseason timeline */
+.tl-range,.os-name,.os-hrs{font-weight:400;font-size:11px}
+.tl-day{border-color:#FCFCFC}
+.tl-day span,.tl-tick span,.tl-off{color:var(--muted)}
+.tl-tick{border-color:#2c2c58}
+.tl-block{border-radius:0;border:2px solid #FCFCFC}
+.tl-block b{font-size:9px;font-weight:400}
+.os-sw,.hm-now .sw{border-radius:0}
+/* Discord preview keeps its own look */
+.dprev{text-transform:none;font-family:"gg sans","Noto Sans",Helvetica,Arial,sans-serif!important;border-radius:0;border:2px solid #FCFCFC}
+.toast{background:var(--bg);border:2px solid #FCFCFC;border-radius:0;color:var(--gold)}
+body.ro :is(#off,#sched,#teams) :is(input,select,textarea,.cb-in):disabled{border-color:transparent!important;background:transparent!important}
+body.ro .cb-in{border-color:transparent!important;background:transparent!important}
+h2::before,h2::after,.hm-h h3::before,.hm-h h3::after{font-family:Arial,sans-serif;font-size:1.3em;vertical-align:-.1em}
+/* schedule poster */
+#sched.section.on{display:grid;grid-template-columns:320px minmax(0,1fr);gap:28px;align-items:start;background:var(--tc,#1c3c8c);padding:28px;margin:-20px -16px 0;min-height:80vh}
+#sched>h2:first-child{display:none}
+#sched .thead{flex-direction:column;align-items:center;text-align:center;border:0!important;background:transparent!important;position:sticky;top:16px;gap:18px;padding:0}
+#sched .thead .logo{width:200px!important;height:200px!important}
+#sched .thead h2{font-size:22px;line-height:1.5;color:#FCFCFC}
+#sched .thead h2::before{content:none}
+#sched .thead h2::after{content:"SCHEDULE";display:block;margin:0;background:none;color:#FCFCFC;-webkit-text-fill-color:#FCFCFC;font-family:var(--font);font-size:1em;vertical-align:0}
+#sched .thead .rec,#sched .thead label{color:#FCFCFC!important}
+#sched .thead .rin{justify-content:center}
+#sched .tbl{border:0!important;background:transparent!important}
+#sched .tbl tr:first-child{display:none}
+#sched td{border:0!important;padding:12px 10px;font-size:11px}
+#sched td.l{color:#FCFCFC;width:110px}
+#sched td.team{color:#FCFCFC;gap:14px}
+#sched td.team .logo,#sched td.team img{width:34px!important;height:34px!important}
+#sched .locbtn{background:none!important;color:#FCFCFC!important;padding:0;min-width:0;margin-right:-12px}
+#sched .locbtn.home{visibility:hidden;width:0;margin-right:-14px}
+#sched .cstar{color:var(--pink);font-family:Arial,sans-serif;font-size:16px}
+#sched .bye{color:#FCFCFC;padding-left:48px}
+#sched tr.sec td{color:var(--gold)!important;padding-top:24px}
+#sched .ratSpan,#sched .rtxt{color:rgba(255,255,255,.75)!important}
+@media(max-width:760px){#sched.section.on{grid-template-columns:1fr;padding:18px}#sched .thead{position:static}#sched .thead .logo{width:120px!important;height:120px!important}#sched td.l{width:80px}}
+#sched .thead img,#sched .thead .logo img{filter:drop-shadow(3px 0 0 #FCFCFC) drop-shadow(-3px 0 0 #FCFCFC) drop-shadow(0 3px 0 #FCFCFC) drop-shadow(0 -3px 0 #FCFCFC)}
+#sched td.team img{filter:drop-shadow(1px 0 0 #FCFCFC) drop-shadow(-1px 0 0 #FCFCFC) drop-shadow(0 1px 0 #FCFCFC) drop-shadow(0 -1px 0 #FCFCFC)}
+#sched .locbtn.away{margin:0 -14px 0 0;order:0}
+#sched .locbtn.home{display:none}
+@media(max-width:760px){#sched .rtxt{display:none}#sched td.l{width:70px;font-size:9px}}
+.hm img,.hm-g img,.hm-pr img,.hm-t img,.hm-bye img,#teams td img{filter:drop-shadow(1px 0 0 #FCFCFC) drop-shadow(-1px 0 0 #FCFCFC) drop-shadow(0 1px 0 #FCFCFC) drop-shadow(0 -1px 0 #FCFCFC)}
+.dprev h1::before,.dprev h1::after,.dprev h2::before,.dprev h2::after,.dprev h3::before,.dprev h3::after{content:none!important}
+</style></head>
 <body>
 
 <div class="top"><div class="top-in">
@@ -1406,5 +1538,59 @@ async function cloudAuth(){
   if(location.protocol.startsWith("http")) cloudAuth();
 })();
 </script>
-</body>
+<script>/* Pixelate every team logo: shrink to a small grid, then let CSS blow it back up with hard pixels. */
+(function(){
+  const done=new WeakSet();
+  function px(img){
+    if(done.has(img)||!img.src)return; done.add(img);
+    const w=img.getBoundingClientRect().width||parseInt(getComputedStyle(img).width)||32;
+    const n=Math.max(12,Math.min(40,Math.round(w/2.6)));
+    const src=new Image(); src.crossOrigin='anonymous';
+    src.onload=()=>{try{
+      const c=document.createElement('canvas'); c.width=c.height=n; const x=c.getContext('2d');
+      x.imageSmoothingEnabled=true; x.imageSmoothingQuality='high';
+      const r=Math.min(n/src.width,n/src.height), dw=src.width*r, dh=src.height*r;
+      x.drawImage(src,(n-dw)/2,(n-dh)/2,dw,dh);
+      const d=x.getImageData(0,0,n,n), p=d.data;
+      for(let i=0;i<p.length;i+=4){ p[i+3]=p[i+3]>110?255:0; for(let k=0;k<3;k++) p[i+k]=Math.round(p[i+k]/32)*32>255?255:Math.round(p[i+k]/32)*32; }
+      x.putImageData(d,0,0); img.dataset.orig=img.src; img.src=c.toDataURL(); img.style.imageRendering='pixelated';
+    }catch(e){}};
+    src.src=img.src;
+  }
+  const scan=()=>document.querySelectorAll('img').forEach(i=>{ if(/espncdn|teamlogos|logos\/|^data:image/.test(i.src)&&!i.closest('.dprev')) (i.complete?px(i):i.addEventListener('load',()=>px(i),{once:true})); });
+  new MutationObserver(scan).observe(document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:['src']});
+  document.addEventListener('DOMContentLoaded',scan); scan();
+})();
+/* Schedule page, like a retro team schedule poster: team-color background, conference stars, BYE weeks. */
+(function(){
+  function teamColor(img,cb){
+    const i=new Image(); i.crossOrigin='anonymous';
+    i.onload=()=>{try{const c=document.createElement('canvas');c.width=c.height=24;const x=c.getContext('2d');x.drawImage(i,0,0,24,24);
+      const p=x.getImageData(0,0,24,24).data, b={};
+      for(let k=0;k<p.length;k+=4){ if(p[k+3]<200)continue; const r=p[k],g=p[k+1],bl=p[k+2],mx=Math.max(r,g,bl),mn=Math.min(r,g,bl); if(mx-mn<40)continue;
+        const key=(r>>5)+','+(g>>5)+','+(bl>>5); (b[key]=b[key]||[0,0,0,0]); b[key][0]+=r;b[key][1]+=g;b[key][2]+=bl;b[key][3]++; }
+      const best=Object.values(b).sort((a,c)=>c[3]-a[3])[0]; if(!best)return cb('#1c3c8c');
+      let [r,g,bl]=best.slice(0,3).map(v=>v/best[3]); const L=(0.2126*r+0.7152*g+0.0722*bl)/255; const f=L>0.42?0.42/L:1;
+      cb(`rgb(${Math.round(r*f)},${Math.round(g*f)},${Math.round(bl*f)})`);}catch(e){cb('#1c3c8c')}};
+    i.src=img.dataset.orig||img.src;
+  }
+  function dress(){
+    const s=document.getElementById('sched'); if(!s||s.dataset.dressed===String(window.curFbs))return; s.dataset.dressed=String(window.curFbs);
+    try{
+      s.querySelectorAll('.tbl tr').forEach(tr=>{
+        const wkc=tr.querySelector('td.l'); if(!wkc)return; const w=wkc.textContent.trim(); if(!/^\d+$/.test(w))return;
+        wkc.textContent='WEEK '+w;
+        const e=entry(curFbs,+w), tm=tr.querySelector('td.team'); if(!tm)return;
+        const lb=tm.querySelector('.locbtn'); if(lb&&/vs/i.test(lb.textContent)) lb.classList.add('home'); else if(lb){ const lg=tm.querySelector('img,.logo'); if(lg) lg.after(lb); lb.classList.add('away'); }
+        if(e&&sameConf(curFbs,e.opp)) tm.insertAdjacentHTML('beforeend','<span class="cstar">\u2605</span>');
+        if(!e&&document.body.classList.contains('ro')){ tm.innerHTML='<span class="bye">BYE</span>'; }
+        const fb=tm.querySelector('.fullbox'); if(fb){ tm.innerHTML='<span class="bye">BYE</span>'; }
+      });
+      const im=s.querySelector('.thead img'); if(im) teamColor(im,c=>s.style.setProperty('--tc',c));
+    }catch(err){}
+  }
+  new MutationObserver(()=>{ const s=document.getElementById('sched'); if(s&&!s.querySelector('.cstar,.bye')) s.dataset.dressed=''; dress(); })
+    .observe(document.documentElement,{childList:true,subtree:true});
+})();
+</script></body>
 </html>

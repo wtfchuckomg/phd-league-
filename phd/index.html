@@ -349,7 +349,7 @@ body.ro :is(#off,#sched,#teams) :is(input,select,textarea,.cb-in):disabled{borde
 body.ro .cb-in{border-color:transparent!important;background:transparent!important}
 h2::before,h2::after,.hm-h h3::before,.hm-h h3::after{font-family:Arial,sans-serif;font-size:1.3em;vertical-align:-.1em}
 /* schedule poster */
-#sched.section.on{display:grid;grid-template-columns:320px minmax(0,1fr);gap:28px;align-items:start;background:var(--tc,#1c3c8c);padding:28px;margin:-20px -16px 0;min-height:80vh}
+#sched.section.on{display:grid;grid-template-columns:320px minmax(0,1fr);gap:28px;align-items:start;padding:8px 0 0}
 #sched>h2:first-child{display:none}
 #sched .thead{flex-direction:column;align-items:center;text-align:center;border:0!important;background:transparent!important;position:sticky;top:16px;gap:18px;padding:0}
 #sched .thead .logo{width:200px!important;height:200px!important}
@@ -360,15 +360,15 @@ h2::before,h2::after,.hm-h h3::before,.hm-h h3::after{font-family:Arial,sans-ser
 #sched .thead .rin{justify-content:center}
 #sched .tbl{border:0!important;background:transparent!important}
 #sched .tbl tr:first-child{display:none}
-#sched td{border:0!important;padding:12px 10px;font-size:11px}
+#sched td{border:0!important;padding:4px 10px;font-size:11px;line-height:1.5}
 #sched td.l{color:#FCFCFC;width:110px}
 #sched td.team{color:#FCFCFC;gap:14px}
-#sched td.team .logo,#sched td.team img{width:34px!important;height:34px!important}
+#sched td.team .logo,#sched td.team img{width:26px!important;height:26px!important}
 #sched .locbtn{background:none!important;color:#FCFCFC!important;padding:0;min-width:0;margin-right:-12px}
 #sched .locbtn.home{visibility:hidden;width:0;margin-right:-14px}
 #sched .cstar{color:var(--pink);font-family:Arial,sans-serif;font-size:16px}
 #sched .bye{color:#FCFCFC;padding-left:48px}
-#sched tr.sec td{color:var(--gold)!important;padding-top:24px}
+#sched tr.sec td{color:var(--gold)!important;padding-top:14px}
 #sched .ratSpan,#sched .rtxt{color:rgba(255,255,255,.75)!important}
 @media(max-width:760px){#sched.section.on{grid-template-columns:1fr;padding:18px}#sched .thead{position:static}#sched .thead .logo{width:120px!important;height:120px!important}#sched td.l{width:80px}}
 #sched .thead img,#sched .thead .logo img{filter:drop-shadow(3px 0 0 #FCFCFC) drop-shadow(-3px 0 0 #FCFCFC) drop-shadow(0 3px 0 #FCFCFC) drop-shadow(0 -3px 0 #FCFCFC)}
@@ -378,6 +378,7 @@ h2::before,h2::after,.hm-h h3::before,.hm-h h3::after{font-family:Arial,sans-ser
 @media(max-width:760px){#sched .rtxt{display:none}#sched td.l{width:70px;font-size:9px}}
 .hm img,.hm-g img,.hm-pr img,.hm-t img,.hm-bye img,#teams td img{filter:drop-shadow(1px 0 0 #FCFCFC) drop-shadow(-1px 0 0 #FCFCFC) drop-shadow(0 1px 0 #FCFCFC) drop-shadow(0 -1px 0 #FCFCFC)}
 .dprev h1::before,.dprev h1::after,.dprev h2::before,.dprev h2::after,.dprev h3::before,.dprev h3::after{content:none!important}
+#sched .bye{padding-left:40px}#sched .tbl tr{height:34px}
 </style></head>
 <body>
 
@@ -1586,7 +1587,7 @@ async function cloudAuth(){
         if(!e&&document.body.classList.contains('ro')){ tm.innerHTML='<span class="bye">BYE</span>'; }
         const fb=tm.querySelector('.fullbox'); if(fb){ tm.innerHTML='<span class="bye">BYE</span>'; }
       });
-      const im=s.querySelector('.thead img'); if(im) teamColor(im,c=>s.style.setProperty('--tc',c));
+      
     }catch(err){}
   }
   new MutationObserver(()=>{ const s=document.getElementById('sched'); if(s&&!s.querySelector('.cstar,.bye')) s.dataset.dressed=''; dress(); })

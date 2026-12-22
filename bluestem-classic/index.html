@@ -58,6 +58,8 @@ body{margin:0;background:var(--page);color:var(--ink);font-family:var(--sans)}
 @media(max-width:720px){.wrap{grid-template-columns:1fr;padding:0 8px;gap:10px}.left{display:contents}.logo{order:-2}main.col{order:-1}.hero h1{font-size:22px}}
 </style>
 </head><body>
+<iframe id="scores" src="https://bball.kansasmediarankings.com/?strip=bluestem" title="Bluestem Classic scores" style="display:block;width:100%;height:0;border:0;background:#fff" loading="eager"></iframe>
+<script>addEventListener('message',function(e){if(e.origin!=='https://bball.kansasmediarankings.com'||!e.data||!('bluestemStrip' in e.data))return;var f=document.getElementById('scores');f.style.height=(+e.data.bluestemStrip||0)+'px';f.style.borderBottom=e.data.bluestemStrip?'1px solid #DCDDDF':'0'})</script>
 <header class="nav" id="nav">
   <button class="burger" aria-label="Menu" aria-expanded="false" onclick="var n=document.getElementById('nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)"><i></i></button>
   <a class="mark" href="/bluestem-classic/">Bluestem Classic</a>

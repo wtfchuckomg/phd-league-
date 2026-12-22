@@ -29,7 +29,10 @@ button{font:inherit;cursor:pointer}
 .top-in{max-width:1200px;margin:0 auto;padding:0 16px;display:flex;align-items:center;gap:28px;height:48px}
 .brand{font-weight:800;font-size:20px;letter-spacing:-.3px;white-space:nowrap}
 .brand b{color:var(--red)}
-.top nav{display:flex;gap:2px;height:100%;overflow-x:auto}
+.top nav{display:flex;gap:2px;height:100%;overflow-x:auto;min-width:0;flex:1;scrollbar-width:none}
+.top nav::-webkit-scrollbar{display:none}
+@media(max-width:700px){.top-in{gap:12px}.brand{font-size:16px}.brand b{display:none}.top nav button{padding:0 10px}}
+@media(max-width:560px){.hm-teams{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .top nav button{background:none;border:0;color:#bbb;font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.5px;
   padding:0 14px;height:100%;border-bottom:3px solid transparent;white-space:nowrap}
 .top nav button:hover{color:#fff}
@@ -191,9 +194,56 @@ body.ro :is(.lockbtn,#addTeam,button[data-rm],#osAll,#osReset,#osNow,.tl-hint,de
 body.ro #sched :is(th.lk,td.lk){visibility:hidden}
 body.ro .locbtn:disabled{opacity:1;cursor:default}
 body.ro #timeline{cursor:default}
+
+/* home page */
+.hm{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:20px;align-items:start}
+@media(max-width:960px){.hm{grid-template-columns:minmax(0,1fr)}}
+.hm-card{background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-bottom:20px}
+.hm-h{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.hm-h h3{font-size:16px;font-weight:800;flex:1;min-width:0}
+.hm-h .more{background:none;border:0;color:#06c;font-weight:700;font-size:13px}
+.hm-wk{display:flex;align-items:center;gap:8px;margin-bottom:14px}
+.hm-wk h2{margin:0;flex:1;min-width:0}
+.hm-wk .ar{width:34px;height:34px;border:1px solid var(--line);border-radius:50%;background:#fff;font-size:16px;font-weight:800;line-height:1}
+.hm-wk .ar:disabled{opacity:.35;cursor:default}
+.hm-wk .now{font-size:11px;font-weight:800;color:#fff;background:var(--red);border-radius:3px;padding:2px 6px;letter-spacing:.4px;vertical-align:middle;margin-left:8px}
+.hm-games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:20px}
+@media(max-width:620px){.hm-games{grid-template-columns:1fr}}
+.hm-g{background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.hm-g .gh{display:flex;justify-content:space-between;gap:8px;padding:8px 14px;border-bottom:1px solid var(--line);font-size:11px;color:var(--muted);font-weight:800;text-transform:uppercase;letter-spacing:.5px}
+.hm-g .gh .u{color:var(--red)}
+.hm-g .row{padding:9px 14px}
+.hm-g .logo{width:38px;height:38px}
+.hm-g .nm b{font-size:15px}
+.hm-g .ov{font-size:20px;font-weight:800;min-width:34px;text-align:right}
+.hm-g .ov small{display:block;font-size:10px;color:var(--muted);font-weight:700;letter-spacing:.4px}
+.hm-sub{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.6px;color:var(--muted);margin:4px 0 10px}
+.hm-bye{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.hm-bye span{display:flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:4px 10px 4px 4px;font-weight:700;font-size:13px}
+.hm-bye .logo{width:22px;height:22px}
+.hm-empty{padding:18px 16px;color:var(--muted)}
+.hm-pr{width:100%}.hm-pr td{padding:8px 10px}.hm-pr .ugt .logo{width:24px;height:24px}.hm-pr .ugt{min-width:0}.hm-pr .ugt>div{min-width:0;overflow:hidden;text-overflow:ellipsis}
+.hm-pr .rk{color:var(--muted);font-weight:800;width:26px}
+.hm-pr small{display:block;color:var(--muted);font-weight:500;font-size:12px}
+.hm-pr tr{cursor:pointer}.hm-pr tr:hover td{background:#fafafa}
+.hm-now{padding:14px 16px}
+.hm-now .st{display:flex;align-items:center;gap:10px;font-weight:800;font-size:16px}
+.hm-now .sw{width:10px;height:28px;border-radius:3px;flex:0 0 auto}
+.hm-now .tm{color:var(--muted);font-size:13px;margin:4px 0 0 20px}
+.hm-now .nx{border-top:1px solid #f0f0f0;margin-top:12px;padding-top:10px;font-size:13px;color:var(--muted)}
+.hm-now .nx b{color:var(--text)}
+.hm-teams{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.hm-t{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px;text-align:center;cursor:pointer}
+.hm-t:hover{border-color:#999}
+.hm-t .logo{width:56px;height:56px;margin:0 auto 8px}
+.hm-t b{display:block;font-size:14px}
+.hm-t small{display:block;color:var(--muted);font-size:12px;margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hm-t .r{margin-top:8px;font-size:12px;font-weight:800;color:var(--muted)}
+.hm-t .r b{display:inline;font-size:12px;color:var(--text)}
+body.ro .adm{display:none!important}
 </style>
 <style>
-#cloudBtn{margin-left:auto;font:600 13px/1 inherit;font-family:inherit;padding:7px 12px;border-radius:6px;border:1px solid rgba(255,255,255,.35);background:transparent;color:inherit;cursor:pointer;white-space:nowrap}
+#cloudBtn{margin-left:auto;flex:0 0 auto;font:600 13px/1 inherit;font-family:inherit;padding:7px 12px;border-radius:6px;border:1px solid rgba(255,255,255,.35);background:transparent;color:inherit;cursor:pointer;white-space:nowrap}
 #cloudBtn.ok{border-color:#3fb950}#cloudBtn.bad{border-color:#f85149}
 </style>
 </head>
@@ -202,7 +252,8 @@ body.ro #timeline{cursor:default}
 <div class="top"><div class="top-in">
   <div class="brand" id="brand"></div>
   <nav id="tabs">
-    <button data-tab="off" class="on">Offseason Planner</button>
+    <button data-tab="home" class="on">Home</button>
+    <button data-tab="off">Offseason Planner</button>
     <button data-tab="sched">Schedule</button>
     <button data-tab="teams">Teams</button>
     <button data-tab="disc">Discord Post</button>
@@ -211,6 +262,7 @@ body.ro #timeline{cursor:default}
 </div></div>
 
 <div class="wrap">
+  <section id="home" class="section"></section>
   <section id="sched" class="section"></section>
   <section id="teams" class="section"></section>
   <section id="disc" class="section">
@@ -395,10 +447,10 @@ $('#brand').innerHTML = `${LEAGUE.first}<b>${LEAGUE.second}</b>`;
 document.title = LEAGUE.name;
 
 // week strip
-let curTeam = 0, tab='off';
+let curTeam = 0, tab='home';
 let curFbs = null;
 // remember the open tab and schedule team across refreshes
-try{ const v=JSON.parse(localStorage.getItem('league-view-v1')||'{}'); if(['off','sched','teams','disc'].includes(v.tab)) tab=v.tab; if(v.team) curFbs=v.team; }catch(e){}
+try{ const v=JSON.parse(localStorage.getItem('league-view-v1')||'{}'); const nav=(performance.getEntriesByType&&performance.getEntriesByType('navigation')[0]||{}).type; if(nav==='reload'&&['home','off','sched','teams','disc'].includes(v.tab)) tab=v.tab; if(v.team) curFbs=v.team; }catch(e){}
 const saveView=()=>{ try{localStorage.setItem('league-view-v1',JSON.stringify({tab,team:curFbs}));}catch(e){} };
 const fbsOptions=(sel,used,blank)=>{
   const confs=[...new Set(FBS.map(f=>f[1]))].sort();
@@ -650,6 +702,81 @@ function comboize(sel){
 const comboAll=root=>root.querySelectorAll('select.opp, select.ed[data-ed="n"]').forEach(comboize);
 new MutationObserver(()=>comboAll(document)).observe(document.body,{childList:true,subtree:true});
 
+/* ---------- Home: this week's games, ratings, offseason, every team ---------- */
+const WEEK_KEY="league-week-v1";
+const HOME_WEEKS=[...Array.from({length:16},(_,i)=>i),...POST.map(p=>p[0])];
+let curWeek=null; try{ const v=JSON.parse(localStorage.getItem(WEEK_KEY)||'null'); if(HOME_WEEKS.includes(v)) curWeek=v; }catch(e){}
+let homeWeek=null;
+const weekName=w=>typeof w==='number'?(w===15?'Week 15 · Army-Navy':'Week '+w):slotName(w);
+function homeGames(w){
+  const user=[], cpu=[], busy=new Set(), seen=new Set();
+  if(w===15){
+    const A=userOf('Army'), N=userOf('Navy');
+    if(A||N){ const g={away:'Army',home:'Navy',neutral:true,note:'Army-Navy'}; (A&&N?user:cpu).push(g); [A,N].forEach(t=>t&&busy.add(t.id)); }
+  } else T.forEach(t=>{
+    const e=entry(t.name,w); if(!e) return; busy.add(t.id);
+    const ou=userOf(e.opp); if(ou) busy.add(ou.id);
+    const key=[t.name,e.opp].sort().join('|'); if(seen.has(key)) return; seen.add(key);
+    const g=e.loc==='A'?{away:t.name,home:e.opp}:{away:e.opp,home:t.name};
+    g.neutral=e.loc==='N'; g.note=/^(BOWL|QF$|SF$|NC$)/.test(w)&&e.note?e.note:'';
+    (ou?user:cpu).push(g);
+  });
+  const bye=(typeof w==='number'&&w!==15)?T.filter(t=>!busy.has(t.id)).sort((a,b)=>a.name.localeCompare(b.name)):[];
+  return {user,cpu,bye};
+}
+const hmLogo=n=>FBS_BY[n]?logoImg(n):`<div class="logo ph"></div>`;
+function hmRow(n){
+  const u=userOf(n), h=u&&HANDLES[u.short], q=RATINGS[n]||{};
+  return `<div class="row">${hmLogo(n)}<div class="nm"><b>${esc(n)}</b><small>${h?esc(h):'CPU'}</small></div>${q.o!=null?`<div class="ov">${q.o}<small>OVR</small></div>`:''}</div>`;
+}
+function hmGame(g,isUser){
+  const where=g.note||(g.neutral?'Neutral site':'');
+  return `<div class="hm-g"><div class="gh"><span class="${isUser?'u':''}">${isUser?'User game':'CPU game'}</span><span>${esc(where)}</span></div>${hmRow(g.away)}${hmRow(g.home)}</div>`;
+}
+function hmNow(){
+  const ts=osTimes().filter(Boolean); if(!ts.length) return '';
+  const now=Date.now(), i=ts.findIndex(r=>now>=r.s&&now<r.e), nx=i>=0?ts[i+1]:ts.find(r=>r.s>now);
+  if(i<0&&!nx) return '';
+  const f=t=>new Date(t).toLocaleString('en-US',{weekday:'short',month:'numeric',day:'numeric',hour:'numeric',minute:'2-digit'});
+  const cur=i>=0?ts[i]:null;
+  return `<div class="hm-card"><div class="hm-h"><h3>Offseason</h3><button class="more" data-go="off">Full schedule ›</button></div><div class="hm-now">
+    ${cur?`<div class="st"><span class="sw" style="background:${STAGE_COLORS[cur.i]}"></span>${esc(cur.name)}</div><div class="tm">Ends ${esc(f(cur.e))}</div>`:''}
+    ${nx?`<div class="${cur?'nx':''}">${cur?'Next: ':''}<b>${esc(nx.name)}</b> · starts ${esc(f(nx.s))}</div>`:''}</div></div>`;
+}
+function drawHome(){
+  if(curWeek===null){ const g=HOME_WEEKS.find(w=>{ const x=homeGames(w); return x.user.length||x.cpu.length; }); curWeek=g===undefined?0:g; }   // no week set yet: the first week with games
+  if(homeWeek===null) homeWeek=curWeek;
+  const wi=HOME_WEEKS.indexOf(homeWeek), G=homeGames(homeWeek);
+  const teams=[...T].filter(t=>FBS_BY[t.name]);
+  const ranked=[...teams].sort((a,b)=>((RATINGS[b.name]||{}).o??-1)-((RATINGS[a.name]||{}).o??-1)||a.name.localeCompare(b.name));
+  const games=(G.user.length?`<div class="hm-sub">User games</div><div class="hm-games">${G.user.map(g=>hmGame(g,true)).join('')}</div>`:'')
+    +(G.cpu.length?`<div class="hm-sub">CPU games</div><div class="hm-games">${G.cpu.map(g=>hmGame(g,false)).join('')}</div>`:'')
+    +(G.bye.length?`<div class="hm-sub">Bye</div><div class="hm-bye">${G.bye.map(t=>`<span>${logo(t)}${esc(t.name)}</span>`).join('')}</div>`:'');
+  $('#home').innerHTML=`<div class="hm"><div>
+    <div class="hm-wk"><button class="ar" data-step="-1" ${wi<=0?'disabled':''} aria-label="Earlier week">‹</button>
+      <h2>${esc(weekName(homeWeek))}${homeWeek===curWeek?'<span class="now">THIS WEEK</span>':''}</h2>
+      <button class="btn adm" id="hmSetWk" ${homeWeek===curWeek?'hidden':''}>Make this the current week</button>
+      <button class="btn" id="hmToday" ${homeWeek===curWeek?'hidden':''}>This week</button>
+      <button class="ar" data-step="1" ${wi>=HOME_WEEKS.length-1?'disabled':''} aria-label="Later week">›</button></div>
+    ${games||`<div class="hm-card"><div class="hm-empty">No games scheduled.</div></div>`}
+    <div class="hm-sub" style="margin-top:6px">Teams</div>
+    <div class="hm-teams">${[...teams].sort((a,b)=>a.name.localeCompare(b.name)).map(t=>{ const q=RATINGS[t.name]||{}, h=HANDLES[t.short];
+      return `<div class="hm-t" data-team="${esc(t.name)}">${logo(t)}<b>${esc(t.name)}</b><small>${esc(h||'')}</small>${q.o!=null?`<div class="r">OVR <b>${q.o}</b> · OFF <b>${q.f??'–'}</b> · DEF <b>${q.d??'–'}</b></div>`:''}</div>`; }).join('')}</div>
+  </div><div>
+    ${hmNow()}
+    <div class="hm-card"><div class="hm-h"><h3>Power Rankings</h3><button class="more" data-go="teams">All teams ›</button></div>
+      <table class="hm-pr">${ranked.map((t,i)=>{ const q=RATINGS[t.name]||{}, h=HANDLES[t.short];
+        return `<tr data-team="${esc(t.name)}"><td class="rk">${i+1}</td><td class="l"><div class="ugt">${logo(t)}<div>${esc(t.name)}<small>${esc(h||'')}</small></div></div></td><td><b>${q.o??'–'}</b></td></tr>`; }).join('')}</table></div>
+  </div></div>`;
+}
+$('#home').addEventListener('click',e=>{
+  const st=e.target.closest('[data-step]'); if(st){ const i=HOME_WEEKS.indexOf(homeWeek)+(+st.dataset.step); if(HOME_WEEKS[i]!==undefined){ homeWeek=HOME_WEEKS[i]; drawHome(); } return; }
+  if(e.target.closest('#hmToday')){ homeWeek=curWeek; drawHome(); return; }
+  if(e.target.closest('#hmSetWk')){ if(RO) return; curWeek=homeWeek; try{localStorage.setItem(WEEK_KEY,JSON.stringify(curWeek));}catch(e){} drawHome(); toast(`${weekName(curWeek)} is now the current week`); return; }
+  const go=e.target.closest('[data-go]'); if(go){ tab=go.dataset.go; render(); scrollTo(0,0); return; }
+  const tm=e.target.closest('[data-team]'); if(tm){ curFbs=tm.dataset.team; tab='sched'; render(); scrollTo(0,0); }
+});
+
 /* ---------- view-only: on the web, only the signed-in admin can change anything ---------- */
 let RO=!!window.CLOUD_RO;
 const RO_OK='#teamSel,#tlPrev,#tlNext,#tlToday,#osText,#osHeading,#osStamps,#osEveryone,#osCopy,#rCopy,#rSchool,input[name=osMode]';
@@ -668,7 +795,7 @@ function render(){
   document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.tab==tab)); saveView();
   if(tab=='disc'){ renderDiscord(); drawSchedGrid(); tcFill(); }
   if(tab=='off') renderOffseason();
-  ({sched:drawSched,teams:drawTeams,disc:()=>{},off:()=>{}})[tab]();
+  ({home:drawHome,sched:drawSched,teams:drawTeams,disc:()=>{},off:()=>{}})[tab]();
 }
 document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{tab=b.dataset.tab;render()});
 
@@ -1242,7 +1369,7 @@ const CLOUD_SEED = {"league-offseason-planner-v1": "{\"start\":1794747600000,\"d
 /* ---------- web version: league data lives in Firebase (doc phd/league) ---------- */
 const CLOUD = {
   keys: ["league-schedules-v1","league-ratings-v1","league-discord-handles-v1","league-team-names-v1",
-         "league-team-list-v1","league-ug-late-v1","league-offseason-planner-v1"],
+         "league-team-list-v1","league-ug-late-v1","league-offseason-planner-v1","league-week-v1"],
   cfg: { apiKey:"AIzaSyAfYnk-0OZi4RaktXnGGytHBgIsaOlWboA", authDomain:"phd-league.firebaseapp.com",
          projectId:"phd-league", storageBucket:"phd-league.firebasestorage.app",
          messagingSenderId:"994426836514", appId:"1:994426836514:web:af6e255d0d20c39b6b9c7b" },

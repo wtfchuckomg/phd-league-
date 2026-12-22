@@ -161,33 +161,34 @@ BCSS2 = """<style>
 .sb .tm .nm{font:700 18px/1.15 var(--sans)}.sb .tm .sc{font:800 34px var(--sans);font-variant-numeric:tabular-nums;margin:0 6px}
 .sb .tm.l .nm,.sb .tm.l .sc{color:var(--muted);font-weight:500}
 .sb .mid{font:700 12px var(--sans);text-align:center;color:var(--ink);padding:0 18px}
-.ls{width:auto;margin:0 auto 14px;border-collapse:collapse;font:400 13px var(--sans)}
-.ls th{font:600 11px var(--sans);color:var(--muted);padding:6px 12px;border-bottom:1px solid var(--line);text-align:center}
-.ls td{padding:7px 12px;text-align:center;font-variant-numeric:tabular-nums;border-bottom:1px solid var(--line)}
+.fin{font:700 12px var(--sans);margin-bottom:6px}
+.ls{width:auto;margin:0 auto;border-collapse:collapse;font:400 13px var(--sans)}
+.ls th{font:600 11px var(--sans);color:var(--muted);padding:4px 10px;border-bottom:1px solid var(--line);text-align:center}
+.ls td{padding:5px 10px;text-align:center;font-variant-numeric:tabular-nums;border-bottom:1px solid var(--line)}
 .ls tr:last-child td{border-bottom:0}.ls td:first-child,.ls th:first-child{text-align:left}.ls td.t{font-weight:700}
 .ls .tmn{display:flex;align-items:center;gap:8px;font-weight:600}.ls .tmn img,.ls .tmn .nologo{width:20px;height:20px}
-.pl{margin-top:14px}
+.tms{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px;align-items:start}.pl{margin-top:0}
 .pl .hd{display:flex;align-items:center;gap:8px}.pl .hd img,.pl .hd .nologo{width:20px;height:20px}
 .pt{width:100%;border-collapse:collapse;font:400 13px var(--sans)}
 .pt th{font:600 11px var(--sans);color:var(--muted);text-align:right;padding:9px 12px;border-bottom:1px solid var(--line);text-transform:uppercase}
 .pt th:first-child{text-align:left}
-.pt td{padding:7px 12px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pt td{padding:5px 12px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .bxs .sb+.card{margin-top:12px}
 .pt td:first-child{text-align:left;font-weight:600}
 .pt tr.tot td{font-weight:700;border-bottom:0}
-.pt th.n,.pt td.n{width:64px}
+.pt th.n,.pt td.n{width:46px}
 .tf{padding:8px 12px 12px;font:400 12px var(--sans);color:var(--muted)}
-@media(max-width:720px){.bxs{padding:0 8px}.sb{padding:14px 10px}.sb .tm{gap:8px}.sb .tm img,.sb .tm .nologo{width:36px;height:36px}.sb .tm .nm{font-size:14px}.sb .tm .sc{font-size:26px}.sb .mid{padding:0 8px}.pt th.n,.pt td.n{width:48px}}
+@media(max-width:720px){.tms{grid-template-columns:1fr}.bxs{padding:0 8px}.sb{padding:14px 10px}.sb .tm{gap:8px}.sb .tm img,.sb .tm .nologo{width:36px;height:36px}.sb .tm .nm{font-size:14px}.sb .tm .sc{font-size:26px}.sb{grid-template-columns:1fr 1fr;row-gap:12px}.sb .mid{grid-column:1/-1;order:3;padding:0}.pt th.n,.pt td.n{width:48px}}
 </style>"""
 for B, g, Y in BOXES:
     y = B["year"]; T = {t["name"]: t for t in B["teams"]}
     A, H = T[g["w"]], T[g["l"]]                 # winner on the left
     nq = len(A["quarters"])
     def side(t, cls): return f'<div class="tm {cls}">{logo(t["name"], 56)}<div class="nm">{e(t["name"])}</div><div class="sc">{t["pts"]}</div></div>'
-    sb = f'<div class="card sb">{side(A, "")}<div class="mid">Final{"/" + g["ot"] if g["ot"] else ""}</div>{side(H, "h l")}</div>'
     qh = "".join(f"<th>{i}</th>" for i in range(1, nq + 1))
     ls = "".join(f'<tr><td><span class="tmn">{logo(t["name"], 20)}{e(t["name"])}</span></td>' + "".join(f"<td>{q}</td>" for q in t["quarters"]) + f'<td class="t">{t["pts"]}</td></tr>' for t in (A, H))
-    lsc = f'<div class="card" style="padding:12px 12px 0"><table class="ls"><thead><tr><th></th>{qh}<th>T</th></tr></thead><tbody>{ls}</tbody></table></div>'
+    sb = (f'<div class="card sb">{side(A, "")}<div class="mid"><div class="fin">Final{"/" + g["ot"] if g["ot"] else ""}</div>'
+          f'<table class="ls"><thead><tr><th></th>{qh}<th>T</th></tr></thead><tbody>{ls}</tbody></table></div>{side(H, "h l")}</div>')
     def team_table(t):
         rows = "".join(f'<tr><td>{e(p[0])}</td><td class="n">{p[1]}</td><td class="n">{p[2]}-{p[3]}</td><td class="n">{p[4]}</td></tr>' for p in t["players"])
         fg, fm, fa, pts = t["totals"]
@@ -197,7 +198,7 @@ for B, g, Y in BOXES:
                 f'<div class="tf">Team fouls: {t["fouls"]}</div></div>')
     back = f'<a href="/bluestem-classic/history/{y}/">‹ {y}</a>'
     title = f'<div class="bk-nav"><span class="pv">{back}</span><div><p class="hx-k">{y} Bluestem Classic · {e(B["game"])}</p><h1 class="hx-h1">{e(A["name"])} {A["pts"]}, {e(H["name"])} {H["pts"]}</h1></div><span class="nx"></span></div>'
-    body = f'<div class="bxs">{title}{sb}{lsc}{team_table(A)}{team_table(H)}</div>\n'
+    body = f'<div class="bxs">{title}{sb}<div class="tms">{team_table(A)}{team_table(H)}</div></div>\n'
     d = os.path.join(HERE, g["box"].replace("/bluestem-classic/", "", 1)); os.makedirs(d, exist_ok=True)
     open(os.path.join(d, "index.html"), "w").write(page(f'{y} {B["game"]} Box Score', g["box"].replace("/bluestem-classic/", "", 1), body, BCSS2))
 

@@ -1,0 +1,6739 @@
+{
+ "years": [
+  {
+   "year": 1969,
+   "edition": 1,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Augusta",
+       "ws": 73,
+       "l": "Eureka",
+       "ls": 53,
+       "ot": ""
+      },
+      {
+       "w": "Wichita South",
+       "ws": 76,
+       "l": "Derby",
+       "ls": 36,
+       "ot": ""
+      },
+      {
+       "w": "Newton",
+       "ws": 51,
+       "l": "Chase County",
+       "ls": 45,
+       "ot": ""
+      },
+      {
+       "w": "Chanute",
+       "ws": 69,
+       "l": "El Dorado",
+       "ls": 68,
+       "ot": "OT"
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Augusta",
+       "ws": 56,
+       "l": "Wichita South",
+       "ls": 50,
+       "ot": ""
+      },
+      {
+       "w": "Newton",
+       "ws": 54,
+       "l": "Chanute",
+       "ls": 52,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Derby",
+       "ws": 65,
+       "l": "Eureka",
+       "ls": 36,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 70,
+       "l": "Chase County",
+       "ls": 56,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Augusta",
+     "ws": 59,
+     "l": "Newton",
+     "ls": 45,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Wichita South",
+     "ws": 81,
+     "l": "Chanute",
+     "ls": 47,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Derby",
+     "ws": 53,
+     "l": "El Dorado",
+     "ls": 40,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Chase County",
+     "ws": 68,
+     "l": "Eureka",
+     "ls": 53,
+     "ot": ""
+    }
+   ],
+   "mvp": [],
+   "notes": []
+  },
+  {
+   "year": 1970,
+   "edition": 2,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Wichita South",
+       "ws": 65,
+       "l": "Chanute",
+       "ls": 54,
+       "ot": ""
+      },
+      {
+       "w": "Augusta",
+       "ws": 59,
+       "l": "Wellington",
+       "ls": 47,
+       "ot": ""
+      },
+      {
+       "w": "Derby",
+       "ws": 59,
+       "l": "Eureka",
+       "ls": 56,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 65,
+       "l": "Chase County",
+       "ls": 61,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Augusta",
+       "ws": 54,
+       "l": "Wichita South",
+       "ls": 49,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 52,
+       "l": "Derby",
+       "ls": 42,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Wellington",
+       "ws": 63,
+       "l": "Chanute",
+       "ls": 50,
+       "ot": ""
+      },
+      {
+       "w": "Chase County",
+       "ws": 62,
+       "l": "Eureka",
+       "ls": 36,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Augusta",
+     "ws": 57,
+     "l": "El Dorado",
+     "ls": 49,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Wichita South",
+     "ws": 45,
+     "l": "Derby",
+     "ls": 40,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Chase County",
+     "ws": 68,
+     "l": "Wellington",
+     "ls": 58,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Chanute",
+     "ws": 87,
+     "l": "Eureka",
+     "ls": 68,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "David Malone",
+     "school": "Augusta"
+    },
+    {
+     "name": "David Cooper",
+     "school": "Chase County"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 1971,
+   "edition": 3,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Derby",
+       "ws": 66,
+       "l": "Wichita South",
+       "ls": 62,
+       "ot": "2OT"
+      },
+      {
+       "w": "Chase County",
+       "ws": 51,
+       "l": "Augusta",
+       "ls": 45,
+       "ot": ""
+      },
+      {
+       "w": "Wellington",
+       "ws": 47,
+       "l": "Sedan",
+       "ls": 43,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 69,
+       "l": "Nickerson",
+       "ls": 61,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Chase County",
+       "ws": 58,
+       "l": "Derby",
+       "ls": 55,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 34,
+       "l": "Wellington",
+       "ls": 29,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Augusta",
+       "ws": 63,
+       "l": "Wichita South",
+       "ls": 58,
+       "ot": ""
+      },
+      {
+       "w": "Sedan",
+       "ws": 53,
+       "l": "Nickerson",
+       "ls": 46,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "El Dorado",
+     "ws": 84,
+     "l": "Chase County",
+     "ls": 66,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Wellington",
+     "ws": 58,
+     "l": "Derby",
+     "ls": 41,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Augusta",
+     "ws": 54,
+     "l": "Sedan",
+     "ls": 40,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Wichita South",
+     "ws": 68,
+     "l": "Nickerson",
+     "ls": 62,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Jim Jackson",
+     "school": "El Dorado"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 1972,
+   "edition": 4,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "El Dorado",
+       "ws": 83,
+       "l": "Nickerson",
+       "ls": 59,
+       "ot": ""
+      },
+      {
+       "w": "Sedan",
+       "ws": 76,
+       "l": "Pratt",
+       "ls": 60,
+       "ot": ""
+      },
+      {
+       "w": "Augusta",
+       "ws": 69,
+       "l": "Derby",
+       "ls": 56,
+       "ot": ""
+      },
+      {
+       "w": "Chase County",
+       "ws": 66,
+       "l": "Wichita South",
+       "ls": 54,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Augusta",
+       "ws": 65,
+       "l": "Chase County",
+       "ls": 60,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 84,
+       "l": "Sedan",
+       "ls": 60,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Wichita South",
+       "ws": 77,
+       "l": "Derby",
+       "ls": 61,
+       "ot": ""
+      },
+      {
+       "w": "Nickerson",
+       "ws": 61,
+       "l": "Pratt",
+       "ls": 60,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Augusta",
+     "ws": 63,
+     "l": "El Dorado",
+     "ls": 57,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Sedan",
+     "ws": 70,
+     "l": "Chase County",
+     "ls": 69,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Wichita South",
+     "ws": 74,
+     "l": "Nickerson",
+     "ls": 62,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Derby",
+     "ws": 76,
+     "l": "Pratt",
+     "ls": 66,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Steve Armagost",
+     "school": "Chase County"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 1973,
+   "edition": 5,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Wichita South",
+       "ws": 65,
+       "l": "Valley Center",
+       "ls": 55,
+       "ot": ""
+      },
+      {
+       "w": "Sedan",
+       "ws": 59,
+       "l": "Derby",
+       "ls": 47,
+       "ot": ""
+      },
+      {
+       "w": "Chase County",
+       "ws": 59,
+       "l": "Augusta",
+       "ls": 41,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 80,
+       "l": "Nickerson",
+       "ls": 46,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "El Dorado",
+       "ws": 68,
+       "l": "Chase County",
+       "ls": 52,
+       "ot": ""
+      },
+      {
+       "w": "Wichita South",
+       "ws": 86,
+       "l": "Sedan",
+       "ls": 48,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Derby",
+       "ws": 63,
+       "l": "Valley Center",
+       "ls": 56,
+       "ot": ""
+      },
+      {
+       "w": "Augusta",
+       "ws": 65,
+       "l": "Nickerson",
+       "ls": 55,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "El Dorado",
+     "ws": 61,
+     "l": "Wichita South",
+     "ls": 60,
+     "ot": "OT"
+    },
+    {
+     "place": 3,
+     "w": "Sedan",
+     "ws": 58,
+     "l": "Chase County",
+     "ls": 51,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Augusta",
+     "ws": 51,
+     "l": "Derby",
+     "ls": 47,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Valley Center",
+     "ws": 55,
+     "l": "Nickerson",
+     "ls": 28,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Steve Armagost",
+     "school": "Chase County"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 1974,
+   "edition": 6,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Valley Center",
+       "ws": 53,
+       "l": "Nickerson",
+       "ls": 51,
+       "ot": "OT"
+      },
+      {
+       "w": "El Dorado",
+       "ws": 90,
+       "l": "Chase County",
+       "ls": 48,
+       "ot": ""
+      },
+      {
+       "w": "Wichita West",
+       "ws": 95,
+       "l": "Augusta",
+       "ls": 71,
+       "ot": ""
+      },
+      {
+       "w": "Derby",
+       "ws": 85,
+       "l": "Sedan",
+       "ls": 57,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Wichita West",
+       "ws": 73,
+       "l": "Derby",
+       "ls": 56,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 67,
+       "l": "Valley Center",
+       "ls": 66,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Nickerson",
+       "ws": 65,
+       "l": "Chase County",
+       "ls": 40,
+       "ot": ""
+      },
+      {
+       "w": "Augusta",
+       "ws": 57,
+       "l": "Sedan",
+       "ls": 46,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Wichita West",
+     "ws": 78,
+     "l": "El Dorado",
+     "ls": 73,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Derby",
+     "ws": 54,
+     "l": "Valley Center",
+     "ls": 52,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Augusta",
+     "ws": 53,
+     "l": "Nickerson",
+     "ls": 43,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Sedan",
+     "ws": 53,
+     "l": "Chase County",
+     "ls": 42,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Mike Watts",
+     "school": "El Dorado"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 1975,
+   "edition": 7,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Augusta",
+       "ws": 54,
+       "l": "Iola",
+       "ls": 53,
+       "ot": ""
+      },
+      {
+       "w": "Chase County",
+       "ws": 81,
+       "l": "Derby",
+       "ls": 57,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 67,
+       "l": "Humboldt",
+       "ls": 47,
+       "ot": ""
+      },
+      {
+       "w": "Nickerson",
+       "ws": 72,
+       "l": "Remington",
+       "ls": 44,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Augusta",
+       "ws": 74,
+       "l": "Chase County",
+       "ls": 67,
+       "ot": ""
+      },
+      {
+       "w": "Nickerson",
+       "ws": 77,
+       "l": "El Dorado",
+       "ls": 61,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Iola",
+       "ws": 82,
+       "l": "Derby",
+       "ls": 63,
+       "ot": ""
+      },
+      {
+       "w": "Humboldt",
+       "ws": 47,
+       "l": "Remington",
+       "ls": 35,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Augusta",
+     "ws": 55,
+     "l": "Nickerson",
+     "ls": 53,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Chase County",
+     "ws": 83,
+     "l": "El Dorado",
+     "ls": 73,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Iola",
+     "ws": 62,
+     "l": "Humboldt",
+     "ls": 43,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Remington",
+     "ws": 64,
+     "l": "Derby",
+     "ls": 56,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Sonny Simon",
+     "school": "Augusta"
+    },
+    {
+     "name": "Randy Parker",
+     "school": "El Dorado"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 1976,
+   "edition": 8,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Chase County",
+       "ws": 67,
+       "l": "Humboldt",
+       "ls": 53,
+       "ot": ""
+      },
+      {
+       "w": "Iola",
+       "ws": 62,
+       "l": "Mulvane",
+       "ls": 43,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 67,
+       "l": "Nickerson",
+       "ls": 62,
+       "ot": ""
+      },
+      {
+       "w": "Augusta",
+       "ws": 46,
+       "l": "Remington",
+       "ls": 40,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "El Dorado",
+       "ws": 62,
+       "l": "Augusta",
+       "ls": 49,
+       "ot": ""
+      },
+      {
+       "w": "Iola",
+       "ws": 70,
+       "l": "Chase County",
+       "ls": 66,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Humboldt",
+       "ws": 61,
+       "l": "Mulvane",
+       "ls": 60,
+       "ot": ""
+      },
+      {
+       "w": "Nickerson",
+       "ws": 63,
+       "l": "Remington",
+       "ls": 56,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Iola",
+     "ws": 65,
+     "l": "El Dorado",
+     "ls": 57,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Augusta",
+     "ws": 51,
+     "l": "Chase County",
+     "ls": 50,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Nickerson",
+     "ws": 55,
+     "l": "Humboldt",
+     "ls": 46,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Mulvane",
+     "ws": 70,
+     "l": "Remington",
+     "ls": 56,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Toby McCammon",
+     "school": "Iola"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 1977,
+   "edition": 9,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Iola",
+       "ws": 79,
+       "l": "Chase County",
+       "ls": 48,
+       "ot": ""
+      },
+      {
+       "w": "Augusta",
+       "ws": 49,
+       "l": "Herington",
+       "ls": 47,
+       "ot": ""
+      },
+      {
+       "w": "Remington",
+       "ws": 49,
+       "l": "Humboldt",
+       "ls": 46,
+       "ot": "OT"
+      },
+      {
+       "w": "El Dorado",
+       "ws": 60,
+       "l": "Mulvane",
+       "ls": 41,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "El Dorado",
+       "ws": 74,
+       "l": "Remington",
+       "ls": 35,
+       "ot": ""
+      },
+      {
+       "w": "Iola",
+       "ws": 64,
+       "l": "Augusta",
+       "ls": 45,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Herington",
+       "ws": 45,
+       "l": "Chase County",
+       "ls": 43,
+       "ot": ""
+      },
+      {
+       "w": "Mulvane",
+       "ws": 64,
+       "l": "Humboldt",
+       "ls": 46,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "El Dorado",
+     "ws": 75,
+     "l": "Iola",
+     "ls": 56,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Augusta",
+     "ws": 45,
+     "l": "Remington",
+     "ls": 39,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Herington",
+     "ws": 53,
+     "l": "Mulvane",
+     "ls": 51,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Chase County",
+     "ws": 51,
+     "l": "Humboldt",
+     "ls": 49,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Marc Anderson",
+     "school": "El Dorado"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 1978,
+   "edition": 10,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "El Dorado",
+       "ws": 70,
+       "l": "Herington",
+       "ls": 43,
+       "ot": ""
+      },
+      {
+       "w": "Mulvane",
+       "ws": 66,
+       "l": "Chase County",
+       "ls": 43,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Second Round",
+     "games": [
+      {
+       "w": "El Dorado",
+       "ws": 65,
+       "l": "Remington",
+       "ls": 62,
+       "ot": ""
+      },
+      {
+       "w": "Goddard",
+       "ws": 66,
+       "l": "Mulvane",
+       "ls": 44,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Goddard",
+     "ws": 63,
+     "l": "El Dorado",
+     "ls": 49,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Mulvane",
+     "ws": 60,
+     "l": "Remington",
+     "ls": 56,
+     "ot": "OT"
+    },
+    {
+     "place": 5,
+     "w": "Chase County",
+     "ws": 61,
+     "l": "Herington",
+     "ls": 60,
+     "ot": "OT"
+    }
+   ],
+   "mvp": [],
+   "notes": []
+  },
+  {
+   "year": 1979,
+   "edition": 11,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Sedan",
+       "ws": 76,
+       "l": "Chase County",
+       "ls": 67,
+       "ot": ""
+      },
+      {
+       "w": "Columbus",
+       "ws": 69,
+       "l": "Mulvane",
+       "ls": 53,
+       "ot": ""
+      },
+      {
+       "w": "Remington",
+       "ws": 61,
+       "l": "Augusta",
+       "ls": 49,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 69,
+       "l": "Neodesha",
+       "ls": 47,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Remington",
+       "ws": 60,
+       "l": "El Dorado",
+       "ls": 57,
+       "ot": ""
+      },
+      {
+       "w": "Sedan",
+       "ws": 65,
+       "l": "Columbus",
+       "ls": 57,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Mulvane",
+       "ws": 82,
+       "l": "Chase County",
+       "ls": 52,
+       "ot": ""
+      },
+      {
+       "w": "Augusta",
+       "ws": 68,
+       "l": "Neodesha",
+       "ls": 56,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Sedan",
+     "ws": 60,
+     "l": "Remington",
+     "ls": 51,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "El Dorado",
+     "ws": 59,
+     "l": "Columbus",
+     "ls": 47,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Mulvane",
+     "ws": 84,
+     "l": "Augusta",
+     "ls": 52,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Neodesha",
+     "ws": 70,
+     "l": "Chase County",
+     "ls": 51,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Brad Dickens",
+     "school": "Sedan"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 1980,
+   "edition": 12,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Sedan",
+       "ws": 67,
+       "l": "West Elk",
+       "ls": 23,
+       "ot": ""
+      },
+      {
+       "w": "Campus",
+       "ws": 84,
+       "l": "Chase County",
+       "ls": 44,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 66,
+       "l": "Augusta",
+       "ls": 42,
+       "ot": ""
+      },
+      {
+       "w": "Nickerson",
+       "ws": 80,
+       "l": "Beloit",
+       "ls": 40,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Campus",
+       "ws": 78,
+       "l": "Sedan",
+       "ls": 70,
+       "ot": ""
+      },
+      {
+       "w": "Nickerson",
+       "ws": 52,
+       "l": "El Dorado",
+       "ls": 47,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Chase County",
+       "ws": 48,
+       "l": "West Elk",
+       "ls": 28,
+       "ot": ""
+      },
+      {
+       "w": "Augusta",
+       "ws": 54,
+       "l": "Beloit",
+       "ls": 45,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Campus",
+     "ws": 53,
+     "l": "Nickerson",
+     "ls": 50,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "El Dorado",
+     "ws": 47,
+     "l": "Sedan",
+     "ls": 43,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Augusta",
+     "ws": 55,
+     "l": "Chase County",
+     "ls": 48,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Beloit",
+     "ws": 48,
+     "l": "West Elk",
+     "ls": 33,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Todd Kirty",
+     "school": "Campus"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 1981,
+   "edition": 13,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Sedan",
+       "ws": 57,
+       "l": "Goddard",
+       "ls": 53,
+       "ot": ""
+      },
+      {
+       "w": "Rose Hill",
+       "ws": 63,
+       "l": "El Dorado",
+       "ls": 40,
+       "ot": ""
+      },
+      {
+       "w": "Winfield",
+       "ws": 82,
+       "l": "Chase County",
+       "ls": 46,
+       "ot": ""
+      },
+      {
+       "w": "Nickerson",
+       "ws": 68,
+       "l": "Augusta",
+       "ls": 55,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Rose Hill",
+       "ws": 64,
+       "l": "Sedan",
+       "ls": 43,
+       "ot": ""
+      },
+      {
+       "w": "Nickerson",
+       "ws": 64,
+       "l": "Winfield",
+       "ls": 59,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Goddard",
+       "ws": 75,
+       "l": "El Dorado",
+       "ls": 48,
+       "ot": ""
+      },
+      {
+       "w": "Augusta",
+       "ws": 48,
+       "l": "Chase County",
+       "ls": 40,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Rose Hill",
+     "ws": 61,
+     "l": "Nickerson",
+     "ls": 55,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Winfield",
+     "ws": 66,
+     "l": "Sedan",
+     "ls": 50,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Augusta",
+     "ws": 52,
+     "l": "Goddard",
+     "ls": 51,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "El Dorado",
+     "ws": 46,
+     "l": "Chase County",
+     "ls": 42,
+     "ot": ""
+    }
+   ],
+   "mvp": [],
+   "notes": []
+  },
+  {
+   "year": 1982,
+   "edition": 14,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Rose Hill",
+       "ws": 51,
+       "l": "El Dorado",
+       "ls": 47,
+       "ot": ""
+      },
+      {
+       "w": "Winfield",
+       "ws": 58,
+       "l": "Nickerson",
+       "ls": 40,
+       "ot": ""
+      },
+      {
+       "w": "Chase County",
+       "ws": 80,
+       "l": "Augusta",
+       "ls": 43,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Winfield",
+       "ws": 61,
+       "l": "Rose Hill",
+       "ls": 56,
+       "ot": "OT"
+      },
+      {
+       "w": "El Dorado",
+       "ws": 54,
+       "l": "Augusta",
+       "ls": 48,
+       "ot": ""
+      },
+      {
+       "w": "Nickerson",
+       "ws": 67,
+       "l": "Chase County",
+       "ls": 57,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Winfield",
+     "ws": 63,
+     "l": "Augusta",
+     "ls": 49,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Rose Hill",
+     "ws": 66,
+     "l": "Chase County",
+     "ls": 53,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Nickerson",
+     "ws": 57,
+     "l": "El Dorado",
+     "ls": 56,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Marcus Adler",
+     "school": "Winfield"
+    }
+   ],
+   "notes": [
+    "There were only six teams in the 1982 tournament field, thus the round robin."
+   ]
+  },
+  {
+   "year": 1983,
+   "edition": 15,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Chase County",
+       "ws": 53,
+       "l": "Winfield",
+       "ls": 48,
+       "ot": ""
+      },
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 56,
+       "l": "Augusta",
+       "ls": 43,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Northwest",
+       "ws": 65,
+       "l": "Rose Hill",
+       "ls": 50,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 60,
+       "l": "Bishop Carroll",
+       "ls": 51,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 62,
+       "l": "Chase County",
+       "ls": 54,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Northwest",
+       "ws": 70,
+       "l": "El Dorado",
+       "ls": 59,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Augusta",
+       "ws": 49,
+       "l": "Winfield",
+       "ls": 47,
+       "ot": ""
+      },
+      {
+       "w": "Bishop Carroll",
+       "ws": 53,
+       "l": "Rose Hill",
+       "ls": 38,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Kapaun Mt. Carmel",
+     "ws": 50,
+     "l": "Wichita Northwest",
+     "ls": 49,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "El Dorado",
+     "ws": 70,
+     "l": "Chase County",
+     "ls": 45,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Bishop Carroll",
+     "ws": 57,
+     "l": "Augusta",
+     "ls": 45,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Rose Hill",
+     "ws": 65,
+     "l": "Winfield",
+     "ls": 47,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Rich Lee",
+     "school": "El Dorado"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 1984,
+   "edition": 16,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Winfield",
+       "ws": 52,
+       "l": "Augusta",
+       "ls": 34,
+       "ot": ""
+      },
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 53,
+       "l": "El Dorado",
+       "ls": 50,
+       "ot": ""
+      },
+      {
+       "w": "Bishop Carroll",
+       "ws": 60,
+       "l": "Chase County",
+       "ls": 36,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Northwest",
+       "ws": 83,
+       "l": "Rose Hill",
+       "ls": 45,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 57,
+       "l": "Winfield",
+       "ls": 37,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Northwest",
+       "ws": 54,
+       "l": "Bishop Carroll",
+       "ls": 46,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "El Dorado",
+       "ws": 66,
+       "l": "Augusta",
+       "ls": 39,
+       "ot": ""
+      },
+      {
+       "w": "Chase County",
+       "ws": 56,
+       "l": "Rose Hill",
+       "ls": 50,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Wichita Northwest",
+     "ws": 42,
+     "l": "Kapaun Mt. Carmel",
+     "ls": 40,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Winfield",
+     "ws": 61,
+     "l": "Bishop Carroll",
+     "ls": 51,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "El Dorado",
+     "ws": 58,
+     "l": "Chase County",
+     "ls": 53,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Rose Hill",
+     "ws": 47,
+     "l": "Augusta",
+     "ls": 40,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Rich Lee",
+     "school": "El Dorado"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 1985,
+   "edition": 17,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Wichita Northwest",
+       "ws": 79,
+       "l": "Chase County",
+       "ls": 43,
+       "ot": ""
+      },
+      {
+       "w": "Circle",
+       "ws": 46,
+       "l": "Augusta",
+       "ls": 23,
+       "ot": ""
+      },
+      {
+       "w": "Bishop Carroll",
+       "ws": 59,
+       "l": "El Dorado",
+       "ls": 37,
+       "ot": ""
+      },
+      {
+       "w": "Winfield",
+       "ws": 49,
+       "l": "Rose Hill",
+       "ls": 41,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Wichita Northwest",
+       "ws": 54,
+       "l": "Circle",
+       "ls": 41,
+       "ot": ""
+      },
+      {
+       "w": "Bishop Carroll",
+       "ws": 50,
+       "l": "Winfield",
+       "ls": 49,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Augusta",
+       "ws": 70,
+       "l": "Chase County",
+       "ls": 46,
+       "ot": ""
+      },
+      {
+       "w": "Rose Hill",
+       "ws": 55,
+       "l": "El Dorado",
+       "ls": 43,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Bishop Carroll",
+     "ws": 41,
+     "l": "Wichita Northwest",
+     "ls": 39,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Winfield",
+     "ws": 65,
+     "l": "Circle",
+     "ls": 44,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Rose Hill",
+     "ws": 59,
+     "l": "Augusta",
+     "ls": 44,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "El Dorado",
+     "ws": 61,
+     "l": "Chase County",
+     "ls": 44,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Willie Cooper",
+     "school": "Wichita Northwest"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 1986,
+   "edition": 18,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Bishop Carroll",
+       "ws": 51,
+       "l": "Augusta",
+       "ls": 48,
+       "ot": ""
+      },
+      {
+       "w": "Hesston",
+       "ws": 71,
+       "l": "El Dorado",
+       "ls": 53,
+       "ot": ""
+      },
+      {
+       "w": "Winfield",
+       "ws": 78,
+       "l": "Circle",
+       "ls": 74,
+       "ot": ""
+      },
+      {
+       "w": "Rose Hill",
+       "ws": 74,
+       "l": "Chase County",
+       "ls": 31,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Bishop Carroll",
+       "ws": 63,
+       "l": "Hesston",
+       "ls": 49,
+       "ot": ""
+      },
+      {
+       "w": "Winfield",
+       "ws": 59,
+       "l": "Rose Hill",
+       "ls": 51,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Augusta",
+       "ws": 53,
+       "l": "El Dorado",
+       "ls": 43,
+       "ot": ""
+      },
+      {
+       "w": "Circle",
+       "ws": 60,
+       "l": "Chase County",
+       "ls": 47,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Bishop Carroll",
+     "ws": 62,
+     "l": "Winfield",
+     "ls": 57,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Hesston",
+     "ws": 57,
+     "l": "Rose Hill",
+     "ls": 50,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Augusta",
+     "ws": 62,
+     "l": "Circle",
+     "ls": 54,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "El Dorado",
+     "ws": 71,
+     "l": "Chase County",
+     "ls": 52,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Larry Sandifar",
+     "school": "Winfield"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 1987,
+   "edition": 19,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Chase County",
+       "ws": 51,
+       "l": "Hesston",
+       "ls": 50,
+       "ot": ""
+      },
+      {
+       "w": "Circle",
+       "ws": 55,
+       "l": "El Dorado",
+       "ls": 47,
+       "ot": ""
+      },
+      {
+       "w": "Bishop Carroll",
+       "ws": 72,
+       "l": "Rose Hill",
+       "ls": 49,
+       "ot": ""
+      },
+      {
+       "w": "Augusta",
+       "ws": 41,
+       "l": "Winfield",
+       "ls": 40,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Bishop Carroll",
+       "ws": 69,
+       "l": "Augusta",
+       "ls": 47,
+       "ot": ""
+      },
+      {
+       "w": "Circle",
+       "ws": 68,
+       "l": "Chase County",
+       "ls": 61,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "El Dorado",
+       "ws": 46,
+       "l": "Hesston",
+       "ls": 45,
+       "ot": ""
+      },
+      {
+       "w": "Winfield",
+       "ws": 69,
+       "l": "Rose Hill",
+       "ls": 46,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Bishop Carroll",
+     "ws": 81,
+     "l": "Circle",
+     "ls": 72,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Augusta",
+     "ws": 59,
+     "l": "Chase County",
+     "ls": 42,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Winfield",
+     "ws": 45,
+     "l": "El Dorado",
+     "ls": 35,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Hesston",
+     "ws": 79,
+     "l": "Rose Hill",
+     "ls": 66,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Jim Hollinger",
+     "school": "Circle"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 1988,
+   "edition": 20,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Circle",
+       "ws": 61,
+       "l": "Chase County",
+       "ls": 40,
+       "ot": ""
+      },
+      {
+       "w": "Rose Hill",
+       "ws": 60,
+       "l": "Winfield",
+       "ls": 50,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 48,
+       "l": "Labette County",
+       "ls": 45,
+       "ot": ""
+      },
+      {
+       "w": "Bishop Carroll",
+       "ws": 67,
+       "l": "Augusta",
+       "ls": 57,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "El Dorado",
+       "ws": 75,
+       "l": "Bishop Carroll",
+       "ls": 72,
+       "ot": "OT"
+      },
+      {
+       "w": "Circle",
+       "ws": 57,
+       "l": "Rose Hill",
+       "ls": 45,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Augusta",
+       "ws": 47,
+       "l": "Labette County",
+       "ls": 46,
+       "ot": ""
+      },
+      {
+       "w": "Winfield",
+       "ws": 48,
+       "l": "Chase County",
+       "ls": 47,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "El Dorado",
+     "ws": 54,
+     "l": "Circle",
+     "ls": 53,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Bishop Carroll",
+     "ws": 66,
+     "l": "Rose Hill",
+     "ls": 55,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Winfield",
+     "ws": 69,
+     "l": "Augusta",
+     "ls": 54,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Labette County",
+     "ws": 56,
+     "l": "Chase County",
+     "ls": 46,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Doug Chatman",
+     "school": "El Dorado"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 1989,
+   "edition": 21,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Bishop Carroll",
+       "ws": 50,
+       "l": "Labette County",
+       "ls": 47,
+       "ot": ""
+      },
+      {
+       "w": "Ottawa",
+       "ws": 65,
+       "l": "Circle",
+       "ls": 63,
+       "ot": ""
+      },
+      {
+       "w": "Rose Hill",
+       "ws": 68,
+       "l": "Winfield",
+       "ls": 53,
+       "ot": ""
+      },
+      {
+       "w": "Augusta",
+       "ws": 70,
+       "l": "El Dorado",
+       "ls": 38,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Ottawa",
+       "ws": 48,
+       "l": "Bishop Carroll",
+       "ls": 47,
+       "ot": ""
+      },
+      {
+       "w": "Augusta",
+       "ws": 76,
+       "l": "Rose Hill",
+       "ls": 54,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Winfield",
+       "ws": 67,
+       "l": "El Dorado",
+       "ls": 49,
+       "ot": ""
+      },
+      {
+       "w": "Labette County",
+       "ws": 55,
+       "l": "Circle",
+       "ls": 51,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Ottawa",
+     "ws": 54,
+     "l": "Augusta",
+     "ls": 51,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Bishop Carroll",
+     "ws": 63,
+     "l": "Rose Hill",
+     "ls": 51,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Labette County",
+     "ws": 62,
+     "l": "Winfield",
+     "ls": 44,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Circle",
+     "ws": 68,
+     "l": "El Dorado",
+     "ls": 56,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Chad McDaniel",
+     "school": "Augusta"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 1990,
+   "edition": 22,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Bishop Carroll",
+       "ws": 44,
+       "l": "Labette County",
+       "ls": 33,
+       "ot": ""
+      },
+      {
+       "w": "Winfield",
+       "ws": 66,
+       "l": "Augusta",
+       "ls": 48,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 84,
+       "l": "Rose Hill",
+       "ls": 47,
+       "ot": ""
+      },
+      {
+       "w": "Wellington",
+       "ws": 64,
+       "l": "Circle",
+       "ls": 53,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Bishop Carroll",
+       "ws": 54,
+       "l": "Winfield",
+       "ls": 51,
+       "ot": "OT"
+      },
+      {
+       "w": "El Dorado",
+       "ws": 51,
+       "l": "Wellington",
+       "ls": 48,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Augusta",
+       "ws": 70,
+       "l": "Labette County",
+       "ls": 57,
+       "ot": ""
+      },
+      {
+       "w": "Circle",
+       "ws": 89,
+       "l": "Rose Hill",
+       "ls": 65,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "El Dorado",
+     "ws": 68,
+     "l": "Bishop Carroll",
+     "ls": 61,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Winfield",
+     "ws": 41,
+     "l": "Wellington",
+     "ls": 40,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Augusta",
+     "ws": 75,
+     "l": "Circle",
+     "ls": 57,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Labette County",
+     "ws": 63,
+     "l": "Rose Hill",
+     "ls": 47,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Bengie West",
+     "school": "El Dorado"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 1991,
+   "edition": 23,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Bishop Carroll",
+       "ws": 54,
+       "l": "Augusta",
+       "ls": 46,
+       "ot": ""
+      },
+      {
+       "w": "Circle",
+       "ws": 59,
+       "l": "Winfield",
+       "ls": 46,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 75,
+       "l": "Wellington",
+       "ls": 55,
+       "ot": ""
+      },
+      {
+       "w": "Labette County",
+       "ws": 89,
+       "l": "Rose Hill",
+       "ls": 63,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Bishop Carroll",
+       "ws": 71,
+       "l": "Circle",
+       "ls": 44,
+       "ot": ""
+      },
+      {
+       "w": "Labette County",
+       "ws": 82,
+       "l": "El Dorado",
+       "ls": 73,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Augusta",
+       "ws": 58,
+       "l": "Winfield",
+       "ls": 51,
+       "ot": ""
+      },
+      {
+       "w": "Wellington",
+       "ws": 66,
+       "l": "Rose Hill",
+       "ls": 56,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Bishop Carroll",
+     "ws": 75,
+     "l": "Labette County",
+     "ls": 49,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "El Dorado",
+     "ws": 75,
+     "l": "Circle",
+     "ls": 60,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Augusta",
+     "ws": 75,
+     "l": "Wellington",
+     "ls": 50,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Winfield",
+     "ws": 64,
+     "l": "Rose Hill",
+     "ls": 58,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Mike Raschen",
+     "school": "Labette County"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 1992,
+   "edition": 24,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Winfield",
+       "ws": 61,
+       "l": "Kapaun Mt. Carmel",
+       "ls": 55,
+       "ot": ""
+      },
+      {
+       "w": "Bishop Carroll",
+       "ws": 66,
+       "l": "Circle",
+       "ls": 41,
+       "ot": ""
+      },
+      {
+       "w": "Labette County",
+       "ws": 56,
+       "l": "Augusta",
+       "ls": 51,
+       "ot": ""
+      },
+      {
+       "w": "Wellington",
+       "ws": 46,
+       "l": "El Dorado",
+       "ls": 45,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Bishop Carroll",
+       "ws": 67,
+       "l": "Winfield",
+       "ls": 40,
+       "ot": ""
+      },
+      {
+       "w": "Labette County",
+       "ws": 71,
+       "l": "Wellington",
+       "ls": 50,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "El Dorado",
+       "ws": 74,
+       "l": "Augusta",
+       "ls": 72,
+       "ot": ""
+      },
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 71,
+       "l": "Circle",
+       "ls": 55,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Bishop Carroll",
+     "ws": 60,
+     "l": "Labette County",
+     "ls": 55,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Wellington",
+     "ws": 55,
+     "l": "Winfield",
+     "ls": 44,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "El Dorado",
+     "ws": 65,
+     "l": "Kapaun Mt. Carmel",
+     "ls": 45,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Augusta",
+     "ws": 54,
+     "l": "Circle",
+     "ls": 51,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Jeremy Horsch",
+     "school": "Bishop Carroll"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 1993,
+   "edition": 25,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "El Dorado",
+       "ws": 57,
+       "l": "Augusta",
+       "ls": 43,
+       "ot": ""
+      },
+      {
+       "w": "Winfield",
+       "ws": 67,
+       "l": "Pittsburg",
+       "ls": 31,
+       "ot": ""
+      },
+      {
+       "w": "Wellington",
+       "ws": 62,
+       "l": "Kapaun Mt. Carmel",
+       "ls": 57,
+       "ot": ""
+      },
+      {
+       "w": "Maize",
+       "ws": 61,
+       "l": "Labette County",
+       "ls": 60,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "El Dorado",
+       "ws": 58,
+       "l": "Winfield",
+       "ls": 57,
+       "ot": ""
+      },
+      {
+       "w": "Wellington",
+       "ws": 64,
+       "l": "Maize",
+       "ls": 48,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Labette County",
+       "ws": 55,
+       "l": "Kapaun Mt. Carmel",
+       "ls": 41,
+       "ot": ""
+      },
+      {
+       "w": "Augusta",
+       "ws": 70,
+       "l": "Pittsburg",
+       "ls": 37,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "El Dorado",
+     "ws": 77,
+     "l": "Wellington",
+     "ls": 66,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Winfield",
+     "ws": 52,
+     "l": "Maize",
+     "ls": 47,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Labette County",
+     "ws": 53,
+     "l": "Augusta",
+     "ls": 52,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Kapaun Mt. Carmel",
+     "ws": 77,
+     "l": "Pittsburg",
+     "ls": 42,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Mike Reynolds",
+     "school": "El Dorado"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 1994,
+   "edition": 26,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Maize",
+       "ws": 46,
+       "l": "Wichita Collegiate",
+       "ls": 45,
+       "ot": ""
+      },
+      {
+       "w": "Winfield",
+       "ws": 57,
+       "l": "Chapman",
+       "ls": 53,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 72,
+       "l": "Wellington",
+       "ls": 60,
+       "ot": ""
+      },
+      {
+       "w": "Blue Valley",
+       "ws": 65,
+       "l": "Kapaun Mt. Carmel",
+       "ls": 63,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Winfield",
+       "ws": 59,
+       "l": "Maize",
+       "ls": 45,
+       "ot": ""
+      },
+      {
+       "w": "Blue Valley",
+       "ws": 66,
+       "l": "El Dorado",
+       "ls": 64,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 80,
+       "l": "Wellington",
+       "ls": 66,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Collegiate",
+       "ws": 60,
+       "l": "Chapman",
+       "ls": 41,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Blue Valley",
+     "ws": 53,
+     "l": "Winfield",
+     "ls": 50,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "El Dorado",
+     "ws": 59,
+     "l": "Maize",
+     "ls": 58,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Wichita Collegiate",
+     "ws": 68,
+     "l": "Kapaun Mt. Carmel",
+     "ls": 60,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Chapman",
+     "ws": 54,
+     "l": "Wellington",
+     "ls": 42,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Ty Rhodes",
+     "school": "Winfield"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 1995,
+   "edition": 27,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Wichita Collegiate",
+       "ws": 74,
+       "l": "Wellington",
+       "ls": 46,
+       "ot": ""
+      },
+      {
+       "w": "Maize",
+       "ws": 66,
+       "l": "Chapman",
+       "ls": 62,
+       "ot": ""
+      },
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 72,
+       "l": "El Dorado",
+       "ls": 62,
+       "ot": ""
+      },
+      {
+       "w": "Winfield",
+       "ws": 73,
+       "l": "Blue Valley Northwest",
+       "ls": 70,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Maize",
+       "ws": 58,
+       "l": "Winfield",
+       "ls": 53,
+       "ot": ""
+      },
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 64,
+       "l": "Wichita Collegiate",
+       "ls": 45,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "El Dorado",
+       "ws": 77,
+       "l": "Wellington",
+       "ls": 62,
+       "ot": ""
+      },
+      {
+       "w": "Blue Valley Northwest",
+       "ws": 74,
+       "l": "Chapman",
+       "ls": 55,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Maize",
+     "ws": 59,
+     "l": "Kapaun Mt. Carmel",
+     "ls": 56,
+     "ot": "OT"
+    },
+    {
+     "place": 3,
+     "w": "Winfield",
+     "ws": 58,
+     "l": "Wichita Collegiate",
+     "ls": 48,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Blue Valley Northwest",
+     "ws": 90,
+     "l": "El Dorado",
+     "ls": 59,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Wellington",
+     "ws": 58,
+     "l": "Chapman",
+     "ls": 36,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "John Rapp",
+     "school": "Kapaun Mt. Carmel"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 1996,
+   "edition": 28,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Wichita Collegiate",
+       "ws": 82,
+       "l": "El Dorado",
+       "ls": 66,
+       "ot": ""
+      },
+      {
+       "w": "Chapman",
+       "ws": 56,
+       "l": "Winfield",
+       "ls": 47,
+       "ot": "OT"
+      },
+      {
+       "w": "Circle",
+       "ws": 40,
+       "l": "Maize",
+       "ls": 39,
+       "ot": ""
+      },
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 54,
+       "l": "Wellington",
+       "ls": 51,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 50,
+       "l": "Circle",
+       "ls": 36,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Collegiate",
+       "ws": 63,
+       "l": "Chapman",
+       "ls": 53,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "El Dorado",
+       "ws": 57,
+       "l": "Winfield",
+       "ls": 46,
+       "ot": ""
+      },
+      {
+       "w": "Wellington",
+       "ws": 89,
+       "l": "Maize",
+       "ls": 69,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Wichita Collegiate",
+     "ws": 55,
+     "l": "Kapaun Mt. Carmel",
+     "ls": 52,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Chapman",
+     "ws": 69,
+     "l": "Circle",
+     "ls": 66,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "El Dorado",
+     "ws": 64,
+     "l": "Wellington",
+     "ls": 58,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Winfield",
+     "ws": 43,
+     "l": "Maize",
+     "ls": 40,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Maurice Evans",
+     "school": "Wichita Collegiate"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 1997,
+   "edition": 29,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 66,
+       "l": "El Dorado",
+       "ls": 45,
+       "ot": ""
+      },
+      {
+       "w": "Circle",
+       "ws": 62,
+       "l": "Chapman",
+       "ls": 43,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Collegiate",
+       "ws": 62,
+       "l": "Maize",
+       "ls": 42,
+       "ot": ""
+      },
+      {
+       "w": "Winfield",
+       "ws": 59,
+       "l": "Wellington",
+       "ls": 44,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 61,
+       "l": "Circle",
+       "ls": 54,
+       "ot": ""
+      },
+      {
+       "w": "Winfield",
+       "ws": 40,
+       "l": "Wichita Collegiate",
+       "ls": 39,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "El Dorado",
+       "ws": 62,
+       "l": "Chapman",
+       "ls": 53,
+       "ot": ""
+      },
+      {
+       "w": "Wellington",
+       "ws": 58,
+       "l": "Maize",
+       "ls": 49,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Kapaun Mt. Carmel",
+     "ws": 59,
+     "l": "Winfield",
+     "ls": 47,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Circle",
+     "ws": 63,
+     "l": "Wichita Collegiate",
+     "ls": 59,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "El Dorado",
+     "ws": 56,
+     "l": "Wellington",
+     "ls": 52,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Maize",
+     "ws": 57,
+     "l": "Chapman",
+     "ls": 47,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Andrew Vargas",
+     "school": "Winfield"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 1998,
+   "edition": 30,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 67,
+       "l": "Wichita Collegiate",
+       "ls": 48,
+       "ot": ""
+      },
+      {
+       "w": "Circle",
+       "ws": 58,
+       "l": "Winfield",
+       "ls": 49,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 79,
+       "l": "Chapman",
+       "ls": 34,
+       "ot": ""
+      },
+      {
+       "w": "Tulsa (OK) Memorial",
+       "ws": 80,
+       "l": "Kapaun JV",
+       "ls": 56,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Tulsa (OK) Memorial",
+       "ws": 79,
+       "l": "El Dorado",
+       "ls": 65,
+       "ot": ""
+      },
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 65,
+       "l": "Circle",
+       "ls": 62,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Winfield",
+       "ws": 65,
+       "l": "Wichita Collegiate",
+       "ls": 62,
+       "ot": ""
+      },
+      {
+       "w": "Kapaun JV",
+       "ws": 64,
+       "l": "Chapman",
+       "ls": 51,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Tulsa (OK) Memorial",
+     "ws": 58,
+     "l": "Kapaun Mt. Carmel",
+     "ls": 51,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Circle",
+     "ws": 71,
+     "l": "El Dorado",
+     "ls": 59,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Winfield",
+     "ws": 60,
+     "l": "Kapaun JV",
+     "ls": 45,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Wichita Collegiate",
+     "ws": 63,
+     "l": "Chapman",
+     "ls": 61,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Jason Parker",
+     "school": "Tulsa (OK) Memorial"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 1999,
+   "edition": 31,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 50,
+       "l": "Circle",
+       "ls": 48,
+       "ot": ""
+      },
+      {
+       "w": "Great Bend",
+       "ws": 70,
+       "l": "Winfield",
+       "ls": 52,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Collegiate",
+       "ws": 74,
+       "l": "Bluestem",
+       "ls": 46,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 62,
+       "l": "Chapman",
+       "ls": 49,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 66,
+       "l": "Great Bend",
+       "ls": 55,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 57,
+       "l": "Wichita Collegiate",
+       "ls": 37,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Circle",
+       "ws": 65,
+       "l": "Winfield",
+       "ls": 44,
+       "ot": ""
+      },
+      {
+       "w": "Chapman",
+       "ws": 64,
+       "l": "Bluestem",
+       "ls": 37,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "El Dorado",
+     "ws": 64,
+     "l": "Kapaun Mt. Carmel",
+     "ls": 56,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Wichita Collegiate",
+     "ws": 43,
+     "l": "Great Bend",
+     "ls": 38,
+     "ot": "OT"
+    },
+    {
+     "place": 5,
+     "w": "Circle",
+     "ws": 70,
+     "l": "Chapman",
+     "ls": 51,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Winfield",
+     "ws": 91,
+     "l": "Bluestem",
+     "ls": 51,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Nathan Hiebert",
+     "school": "El Dorado"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2000,
+   "edition": 32,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "El Dorado",
+       "ws": 65,
+       "l": "Bluestem",
+       "ls": 24,
+       "ot": ""
+      },
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 74,
+       "l": "Circle",
+       "ls": 68,
+       "ot": ""
+      },
+      {
+       "w": "Great Bend",
+       "ws": 85,
+       "l": "Winfield",
+       "ls": 54,
+       "ot": ""
+      },
+      {
+       "w": "Chapman",
+       "ws": 63,
+       "l": "Wellington",
+       "ls": 47,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 64,
+       "l": "El Dorado",
+       "ls": 61,
+       "ot": ""
+      },
+      {
+       "w": "Great Bend",
+       "ws": 75,
+       "l": "Chapman",
+       "ls": 50,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Circle",
+       "ws": 55,
+       "l": "Bluestem",
+       "ls": 41,
+       "ot": ""
+      },
+      {
+       "w": "Winfield",
+       "ws": 62,
+       "l": "Wellington",
+       "ls": 58,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Great Bend",
+     "ws": 77,
+     "l": "Kapaun Mt. Carmel",
+     "ls": 45,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Chapman",
+     "ws": 54,
+     "l": "El Dorado",
+     "ls": 51,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Circle",
+     "ws": 76,
+     "l": "Winfield",
+     "ls": 54,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Wellington",
+     "ws": 71,
+     "l": "Bluestem",
+     "ls": 50,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Clinton Snyder",
+     "school": "Great Bend"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2001,
+   "edition": 33,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 67,
+       "l": "Great Bend",
+       "ls": 65,
+       "ot": ""
+      },
+      {
+       "w": "Chapman",
+       "ws": 65,
+       "l": "Wellington",
+       "ls": 52,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 59,
+       "l": "Bluestem",
+       "ls": 46,
+       "ot": ""
+      },
+      {
+       "w": "Winfield",
+       "ws": 48,
+       "l": "Circle",
+       "ls": 47,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 76,
+       "l": "Winfield",
+       "ls": 58,
+       "ot": ""
+      },
+      {
+       "w": "Chapman",
+       "ws": 50,
+       "l": "El Dorado",
+       "ls": 41,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Great Bend",
+       "ws": 59,
+       "l": "Circle",
+       "ls": 57,
+       "ot": ""
+      },
+      {
+       "w": "Wellington",
+       "ws": 64,
+       "l": "Bluestem",
+       "ls": 51,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Kapaun Mt. Carmel",
+     "ws": 76,
+     "l": "Chapman",
+     "ls": 65,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Winfield",
+     "ws": 53,
+     "l": "El Dorado",
+     "ls": 47,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Great Bend",
+     "ws": 72,
+     "l": "Wellington",
+     "ls": 50,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Circle",
+     "ws": 70,
+     "l": "Bluestem",
+     "ls": 35,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Brett Begnoche",
+     "school": "Kapaun Mt. Carmel"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2002,
+   "edition": 34,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Great Bend",
+       "ws": 86,
+       "l": "Winfield",
+       "ls": 55,
+       "ot": ""
+      },
+      {
+       "w": "Chapman",
+       "ws": 73,
+       "l": "Kapaun Mt. Carmel",
+       "ls": 67,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 50,
+       "l": "Bluestem",
+       "ls": 37,
+       "ot": ""
+      },
+      {
+       "w": "Circle",
+       "ws": 62,
+       "l": "Wellington",
+       "ls": 45,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "El Dorado",
+       "ws": 46,
+       "l": "Circle",
+       "ls": 42,
+       "ot": ""
+      },
+      {
+       "w": "Great Bend",
+       "ws": 51,
+       "l": "Chapman",
+       "ls": 49,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 71,
+       "l": "Winfield",
+       "ls": 69,
+       "ot": ""
+      },
+      {
+       "w": "Wellington",
+       "ws": 79,
+       "l": "Bluestem",
+       "ls": 50,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Great Bend",
+     "ws": 53,
+     "l": "El Dorado",
+     "ls": 44,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Circle",
+     "ws": 60,
+     "l": "Chapman",
+     "ls": 58,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Kapaun Mt. Carmel",
+     "ws": 70,
+     "l": "Wellington",
+     "ls": 52,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Winfield",
+     "ws": 105,
+     "l": "Bluestem",
+     "ls": 56,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Jay Barnett",
+     "school": "Great Bend"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2003,
+   "edition": 35,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Great Bend",
+       "ws": 104,
+       "l": "Wellington",
+       "ls": 52,
+       "ot": ""
+      },
+      {
+       "w": "Chapman",
+       "ws": 70,
+       "l": "Circle",
+       "ls": 65,
+       "ot": ""
+      },
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 44,
+       "l": "El Dorado",
+       "ls": 43,
+       "ot": ""
+      },
+      {
+       "w": "Campus",
+       "ws": 93,
+       "l": "Bluestem",
+       "ls": 45,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Great Bend",
+       "ws": 69,
+       "l": "Chapman",
+       "ls": 51,
+       "ot": ""
+      },
+      {
+       "w": "Campus",
+       "ws": 73,
+       "l": "Kapaun Mt. Carmel",
+       "ls": 62,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "El Dorado",
+       "ws": 54,
+       "l": "Bluestem",
+       "ls": 36,
+       "ot": ""
+      },
+      {
+       "w": "Circle",
+       "ws": 85,
+       "l": "Wellington",
+       "ls": 67,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Great Bend",
+     "ws": 89,
+     "l": "Campus",
+     "ls": 67,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Chapman",
+     "ws": 52,
+     "l": "Kapaun Mt. Carmel",
+     "ls": 39,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "El Dorado",
+     "ws": 53,
+     "l": "Circle",
+     "ls": 40,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Wellington",
+     "ws": 67,
+     "l": "Bluestem",
+     "ls": 59,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Jay Barnett",
+     "school": "Great Bend"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2004,
+   "edition": 36,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 80,
+       "l": "Chapman",
+       "ls": 56,
+       "ot": ""
+      },
+      {
+       "w": "Great Bend",
+       "ws": 85,
+       "l": "Bluestem",
+       "ls": 39,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 46,
+       "l": "Circle",
+       "ls": 44,
+       "ot": ""
+      },
+      {
+       "w": "Campus",
+       "ws": 77,
+       "l": "Wellington",
+       "ls": 51,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "El Dorado",
+       "ws": 62,
+       "l": "Campus",
+       "ls": 61,
+       "ot": ""
+      },
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 58,
+       "l": "Great Bend",
+       "ls": 53,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Circle",
+       "ws": 69,
+       "l": "Wellington",
+       "ls": 37,
+       "ot": ""
+      },
+      {
+       "w": "Chapman",
+       "ws": 65,
+       "l": "Bluestem",
+       "ls": 45,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "El Dorado",
+     "ws": 71,
+     "l": "Kapaun Mt. Carmel",
+     "ls": 65,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Great Bend",
+     "ws": 67,
+     "l": "Campus",
+     "ls": 44,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Circle",
+     "ws": 49,
+     "l": "Chapman",
+     "ls": 35,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Wellington",
+     "ws": 67,
+     "l": "Bluestem",
+     "ls": 54,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Justin Speer",
+     "school": "Campus"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2005,
+   "edition": 37,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Chapman",
+       "ws": 53,
+       "l": "Wellington",
+       "ls": 30,
+       "ot": ""
+      },
+      {
+       "w": "Great Bend",
+       "ws": 109,
+       "l": "Bluestem",
+       "ls": 48,
+       "ot": ""
+      },
+      {
+       "w": "Circle",
+       "ws": 56,
+       "l": "El Dorado",
+       "ls": 30,
+       "ot": ""
+      },
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 89,
+       "l": "Campus",
+       "ls": 58,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Circle",
+       "ws": 61,
+       "l": "Kapaun Mt. Carmel",
+       "ls": 59,
+       "ot": ""
+      },
+      {
+       "w": "Great Bend",
+       "ws": 63,
+       "l": "Chapman",
+       "ls": 43,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "El Dorado",
+       "ws": 55,
+       "l": "Campus",
+       "ls": 48,
+       "ot": ""
+      },
+      {
+       "w": "Bluestem",
+       "ws": 55,
+       "l": "Wellington",
+       "ls": 53,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Great Bend",
+     "ws": 67,
+     "l": "Circle",
+     "ls": 59,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Kapaun Mt. Carmel",
+     "ws": 54,
+     "l": "Chapman",
+     "ls": 37,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "El Dorado",
+     "ws": 58,
+     "l": "Bluestem",
+     "ls": 51,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Campus",
+     "ws": 73,
+     "l": "Wellington",
+     "ls": 59,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Ryan Mills",
+     "school": "Circle"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2006,
+   "edition": 38,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Circle",
+       "ws": 57,
+       "l": "Campus",
+       "ls": 47,
+       "ot": ""
+      },
+      {
+       "w": "Great Bend",
+       "ws": 76,
+       "l": "Wichita Trinity",
+       "ls": 31,
+       "ot": ""
+      },
+      {
+       "w": "Chapman",
+       "ws": 53,
+       "l": "Wellington",
+       "ls": 48,
+       "ot": ""
+      },
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 58,
+       "l": "El Dorado",
+       "ls": 43,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 71,
+       "l": "Chapman",
+       "ls": 47,
+       "ot": ""
+      },
+      {
+       "w": "Great Bend",
+       "ws": 74,
+       "l": "Circle",
+       "ls": 57,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Wellington",
+       "ws": 51,
+       "l": "El Dorado",
+       "ls": 47,
+       "ot": ""
+      },
+      {
+       "w": "Campus",
+       "ws": 44,
+       "l": "Wichita Trinity",
+       "ls": 41,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Great Bend",
+     "ws": 52,
+     "l": "Kapaun Mt. Carmel",
+     "ls": 49,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Circle",
+     "ws": 65,
+     "l": "Chapman",
+     "ls": 52,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Wellington",
+     "ws": 53,
+     "l": "Campus",
+     "ls": 52,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "El Dorado",
+     "ws": 56,
+     "l": "Wichita Trinity",
+     "ls": 42,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Matt Simmons",
+     "school": "Great Bend"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2007,
+   "edition": 39,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Wichita Trinity",
+       "ws": 53,
+       "l": "Campus",
+       "ls": 51,
+       "ot": ""
+      },
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 73,
+       "l": "Ulysses",
+       "ls": 56,
+       "ot": ""
+      },
+      {
+       "w": "Great Bend",
+       "ws": 72,
+       "l": "El Dorado",
+       "ls": 41,
+       "ot": ""
+      },
+      {
+       "w": "Chapman",
+       "ws": 53,
+       "l": "Circle",
+       "ls": 38,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Great Bend",
+       "ws": 74,
+       "l": "Kapaun Mt. Carmel",
+       "ls": 58,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Trinity",
+       "ws": 47,
+       "l": "Chapman",
+       "ls": 42,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Ulysses",
+       "ws": 65,
+       "l": "El Dorado",
+       "ls": 42,
+       "ot": ""
+      },
+      {
+       "w": "Campus",
+       "ws": 65,
+       "l": "Circle",
+       "ls": 44,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Great Bend",
+     "ws": 61,
+     "l": "Wichita Trinity",
+     "ls": 51,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Kapaun Mt. Carmel",
+     "ws": 60,
+     "l": "Chapman",
+     "ls": 57,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Campus",
+     "ws": 60,
+     "l": "Ulysses",
+     "ls": 55,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "El Dorado",
+     "ws": 51,
+     "l": "Circle",
+     "ls": 33,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Cole Graddy",
+     "school": "Wichita Trinity"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2008,
+   "edition": 40,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 57,
+       "l": "Chapman",
+       "ls": 50,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Collegiate",
+       "ws": 45,
+       "l": "Campus",
+       "ls": 28,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Trinity",
+       "ws": 53,
+       "l": "El Dorado",
+       "ls": 47,
+       "ot": ""
+      },
+      {
+       "w": "Newton",
+       "ws": 44,
+       "l": "Great Bend",
+       "ls": 42,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 65,
+       "l": "Wichita Collegiate",
+       "ls": 61,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Trinity",
+       "ws": 59,
+       "l": "Newton",
+       "ls": 45,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Chapman",
+       "ws": 51,
+       "l": "Campus",
+       "ls": 44,
+       "ot": ""
+      },
+      {
+       "w": "Great Bend",
+       "ws": 57,
+       "l": "El Dorado",
+       "ls": 51,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Wichita Trinity",
+     "ws": 72,
+     "l": "Kapaun Mt. Carmel",
+     "ls": 53,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Wichita Collegiate",
+     "ws": 66,
+     "l": "Newton",
+     "ls": 62,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Great Bend",
+     "ws": 59,
+     "l": "Chapman",
+     "ls": 35,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "El Dorado",
+     "ws": 37,
+     "l": "Campus",
+     "ls": 28,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Cole Graddy",
+     "school": "Wichita Trinity"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2009,
+   "edition": 41,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Wichita North",
+       "ws": 70,
+       "l": "Gardner-Edgerton",
+       "ls": 65,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Collegiate",
+       "ws": 62,
+       "l": "Campus",
+       "ls": 54,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Trinity",
+       "ws": 47,
+       "l": "El Dorado",
+       "ls": 43,
+       "ot": ""
+      },
+      {
+       "w": "Great Bend",
+       "ws": 55,
+       "l": "Kapaun Mt. Carmel",
+       "ls": 42,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Wichita Collegiate",
+       "ws": 60,
+       "l": "Wichita North",
+       "ls": 56,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Trinity",
+       "ws": 56,
+       "l": "Great Bend",
+       "ls": 44,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 44,
+       "l": "El Dorado",
+       "ls": 42,
+       "ot": ""
+      },
+      {
+       "w": "Gardner-Edgerton",
+       "ws": 59,
+       "l": "Campus",
+       "ls": 46,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Wichita Collegiate",
+     "ws": 59,
+     "l": "Wichita Trinity",
+     "ls": 56,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Great Bend",
+     "ws": 49,
+     "l": "Wichita North",
+     "ls": 38,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Gardner-Edgerton",
+     "ws": 66,
+     "l": "Kapaun Mt. Carmel",
+     "ls": 51,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Campus",
+     "ws": 51,
+     "l": "El Dorado",
+     "ls": 45,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Blake Jablonski",
+     "school": "Wichita Collegiate"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2010,
+   "edition": 42,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "El Dorado",
+       "ws": 56,
+       "l": "Wichita Trinity",
+       "ls": 53,
+       "ot": ""
+      },
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 71,
+       "l": "Circle",
+       "ls": 39,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Collegiate",
+       "ws": 72,
+       "l": "Newton",
+       "ls": 36,
+       "ot": ""
+      },
+      {
+       "w": "Great Bend",
+       "ws": 57,
+       "l": "Campus",
+       "ls": 44,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Wichita Collegiate",
+       "ws": 70,
+       "l": "Kapaun Mt. Carmel",
+       "ls": 61,
+       "ot": ""
+      },
+      {
+       "w": "Great Bend",
+       "ws": 47,
+       "l": "El Dorado",
+       "ls": 32,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Newton",
+       "ws": 56,
+       "l": "Circle",
+       "ls": 54,
+       "ot": ""
+      },
+      {
+       "w": "Campus",
+       "ws": 53,
+       "l": "Wichita Trinity",
+       "ls": 46,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Great Bend",
+     "ws": 58,
+     "l": "Wichita Collegiate",
+     "ls": 53,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Kapaun Mt. Carmel",
+     "ws": 59,
+     "l": "El Dorado",
+     "ls": 50,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Campus",
+     "ws": 57,
+     "l": "Newton",
+     "ls": 31,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Wichita Trinity",
+     "ws": 48,
+     "l": "Circle",
+     "ls": 44,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Logan Marshall",
+     "school": "Great Bend"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2011,
+   "edition": 43,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Wichita Collegiate",
+       "ws": 63,
+       "l": "Campus",
+       "ls": 47,
+       "ot": ""
+      },
+      {
+       "w": "Gardner-Edgerton",
+       "ws": 61,
+       "l": "Great Bend",
+       "ls": 52,
+       "ot": ""
+      },
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 44,
+       "l": "Circle",
+       "ls": 32,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Trinity",
+       "ws": 45,
+       "l": "El Dorado",
+       "ls": 44,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 63,
+       "l": "Wichita Trinity",
+       "ls": 54,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Collegiate",
+       "ws": 68,
+       "l": "Gardner-Edgerton",
+       "ls": 62,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Circle",
+       "ws": 49,
+       "l": "El Dorado",
+       "ls": 28,
+       "ot": ""
+      },
+      {
+       "w": "Campus",
+       "ws": 41,
+       "l": "Great Bend",
+       "ls": 39,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Wichita Collegiate",
+     "ws": 57,
+     "l": "Kapaun Mt. Carmel",
+     "ls": 48,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Gardner-Edgerton",
+     "ws": 66,
+     "l": "Wichita Trinity",
+     "ls": 44,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Circle",
+     "ws": 58,
+     "l": "Campus",
+     "ls": 31,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Great Bend",
+     "ws": 41,
+     "l": "El Dorado",
+     "ls": 40,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Trace Clark",
+     "school": "Wichita Collegiate"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2012,
+   "edition": 44,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Circle",
+       "ws": 32,
+       "l": "Wichita Trinity",
+       "ls": 31,
+       "ot": ""
+      },
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 49,
+       "l": "Great Bend",
+       "ls": 42,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 57,
+       "l": "Campus",
+       "ls": 32,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Collegiate",
+       "ws": 57,
+       "l": "Newton",
+       "ls": 55,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 52,
+       "l": "Circle",
+       "ls": 42,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Collegiate",
+       "ws": 52,
+       "l": "El Dorado",
+       "ls": 42,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Newton",
+       "ws": 46,
+       "l": "Campus",
+       "ls": 42,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Trinity",
+       "ws": 50,
+       "l": "Great Bend",
+       "ls": 47,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Kapaun Mt. Carmel",
+     "ws": 54,
+     "l": "Wichita Collegiate",
+     "ls": 46,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "El Dorado",
+     "ws": 40,
+     "l": "Circle",
+     "ls": 32,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Newton",
+     "ws": 41,
+     "l": "Wichita Trinity",
+     "ls": 39,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Great Bend",
+     "ws": 45,
+     "l": "Campus",
+     "ls": 31,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Jeremy Lickteig",
+     "school": "Kapaun Mt. Carmel"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2013,
+   "edition": 45,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Wichita Collegiate",
+       "ws": 43,
+       "l": "Great Bend",
+       "ls": 34,
+       "ot": ""
+      },
+      {
+       "w": "Gardner-Edgerton",
+       "ws": 58,
+       "l": "Wichita Trinity",
+       "ls": 45,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 73,
+       "l": "Campus",
+       "ls": 55,
+       "ot": ""
+      },
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 77,
+       "l": "Circle",
+       "ls": 32,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 60,
+       "l": "Wichita Collegiate",
+       "ls": 50,
+       "ot": ""
+      },
+      {
+       "w": "Gardner-Edgerton",
+       "ws": 62,
+       "l": "El Dorado",
+       "ls": 46,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Great Bend",
+       "ws": 43,
+       "l": "Circle",
+       "ls": 32,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Trinity",
+       "ws": 62,
+       "l": "Campus",
+       "ls": 55,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Gardner-Edgerton",
+     "ws": 69,
+     "l": "Kapaun Mt. Carmel",
+     "ls": 62,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "El Dorado",
+     "ws": 74,
+     "l": "Wichita Collegiate",
+     "ls": 66,
+     "ot": "OT"
+    },
+    {
+     "place": 5,
+     "w": "Wichita Trinity",
+     "ws": 52,
+     "l": "Great Bend",
+     "ls": 39,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Campus",
+     "ws": 69,
+     "l": "Circle",
+     "ls": 62,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Travis House",
+     "school": "El Dorado"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2014,
+   "edition": 46,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 55,
+       "l": "Wichita Trinity",
+       "ls": 53,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Collegiate",
+       "ws": 60,
+       "l": "Newton",
+       "ls": 53,
+       "ot": ""
+      },
+      {
+       "w": "Circle",
+       "ws": 67,
+       "l": "Great Bend",
+       "ls": 59,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 68,
+       "l": "Campus",
+       "ls": 52,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Wichita Collegiate",
+       "ws": 72,
+       "l": "El Dorado",
+       "ls": 64,
+       "ot": ""
+      },
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 49,
+       "l": "Circle",
+       "ls": 45,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Newton",
+       "ws": 50,
+       "l": "Campus",
+       "ls": 37,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Trinity",
+       "ws": 66,
+       "l": "Great Bend",
+       "ls": 46,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Kapaun Mt. Carmel",
+     "ws": 62,
+     "l": "Wichita Collegiate",
+     "ls": 45,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "El Dorado",
+     "ws": 58,
+     "l": "Circle",
+     "ls": 44,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Newton",
+     "ws": 53,
+     "l": "Wichita Trinity",
+     "ls": 34,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Great Bend",
+     "ws": 51,
+     "l": "Campus",
+     "ls": 30,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Thomas O’Conner",
+     "school": "Kapaun Mt. Carmel"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2015,
+   "edition": 47,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Wichita Collegiate",
+       "ws": 69,
+       "l": "Campus",
+       "ls": 64,
+       "ot": ""
+      },
+      {
+       "w": "Circle",
+       "ws": 66,
+       "l": "Great Bend",
+       "ls": 46,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Trinity",
+       "ws": 56,
+       "l": "El Dorado",
+       "ls": 48,
+       "ot": ""
+      },
+      {
+       "w": "Gardner-Edgerton",
+       "ws": 56,
+       "l": "Kapaun Mt. Carmel",
+       "ls": 52,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Wichita Collegiate",
+       "ws": 64,
+       "l": "Circle",
+       "ls": 49,
+       "ot": ""
+      },
+      {
+       "w": "Gardner-Edgerton",
+       "ws": 69,
+       "l": "Wichita Trinity",
+       "ls": 54,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 50,
+       "l": "El Dorado",
+       "ls": 28,
+       "ot": ""
+      },
+      {
+       "w": "Campus",
+       "ws": 54,
+       "l": "Great Bend",
+       "ls": 49,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Gardner-Edgerton",
+     "ws": 59,
+     "l": "Wichita Collegiate",
+     "ls": 56,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Circle",
+     "ws": 74,
+     "l": "Wichita Trinity",
+     "ls": 69,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Kapaun Mt. Carmel",
+     "ws": 69,
+     "l": "Campus",
+     "ls": 33,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Great Bend",
+     "ws": 45,
+     "l": "El Dorado",
+     "ls": 42,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Cameron Christian",
+     "school": "Wichita Collegiate"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2016,
+   "edition": 48,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Wichita Trinity",
+       "ws": 59,
+       "l": "Newton",
+       "ls": 38,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 70,
+       "l": "Circle",
+       "ls": 60,
+       "ot": ""
+      },
+      {
+       "w": "Campus",
+       "ws": 48,
+       "l": "Wichita Collegiate",
+       "ls": 47,
+       "ot": ""
+      },
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 67,
+       "l": "Great Bend",
+       "ls": 61,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 55,
+       "l": "Campus",
+       "ls": 43,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 40,
+       "l": "Wichita Trinity",
+       "ls": 37,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Wichita Collegiate",
+       "ws": 51,
+       "l": "Great Bend",
+       "ls": 51,
+       "ot": ""
+      },
+      {
+       "w": "Newton",
+       "ws": 70,
+       "l": "Circle",
+       "ls": 50,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Kapaun Mt. Carmel",
+     "ws": 64,
+     "l": "El Dorado",
+     "ls": 49,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Wichita Trinity",
+     "ws": 45,
+     "l": "Campus",
+     "ls": 41,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Wichita Collegiate",
+     "ws": 73,
+     "l": "Newton",
+     "ls": 51,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Circle",
+     "ws": 75,
+     "l": "Great Bend",
+     "ls": 66,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Trevor Burnett",
+     "school": "El Dorado"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2017,
+   "edition": 49,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 58,
+       "l": "Campus",
+       "ls": 44,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Collegiate",
+       "ws": 59,
+       "l": "Great Bend",
+       "ls": 56,
+       "ot": ""
+      },
+      {
+       "w": "Gardner-Edgerton",
+       "ws": 59,
+       "l": "Circle",
+       "ls": 51,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Trinity",
+       "ws": 51,
+       "l": "El Dorado",
+       "ls": 46,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Wichita Trinity",
+       "ws": 63,
+       "l": "Kapaun Mt. Carmel",
+       "ls": 61,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Collegiate",
+       "ws": 62,
+       "l": "Gardner-Edgerton",
+       "ls": 54,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Campus",
+       "ws": 46,
+       "l": "El Dorado",
+       "ls": 42,
+       "ot": ""
+      },
+      {
+       "w": "Great Bend",
+       "ws": 59,
+       "l": "El Dorado",
+       "ls": 51,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Wichita Collegiate",
+     "ws": 69,
+     "l": "Wichita Trinity",
+     "ls": 51,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Gardner-Edgerton",
+     "ws": 57,
+     "l": "Kapaun Mt. Carmel",
+     "ls": 54,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Great Bend",
+     "ws": 56,
+     "l": "Campus",
+     "ls": 51,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "El Dorado",
+     "ws": 58,
+     "l": "Circle",
+     "ls": 48,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Luke Prohaska",
+     "school": "Wichita Trinity"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2018,
+   "edition": 50,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Campus",
+       "ws": 68,
+       "l": "Wichita Collegiate",
+       "ls": 59,
+       "ot": ""
+      },
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 47,
+       "l": "Newton",
+       "ls": 38,
+       "ot": ""
+      },
+      {
+       "w": "Circle",
+       "ws": 57,
+       "l": "El Dorado",
+       "ls": 48,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Trinity",
+       "ws": 60,
+       "l": "Great Bend",
+       "ls": 58,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Wichita Trinity",
+       "ws": 70,
+       "l": "Circle",
+       "ls": 37,
+       "ot": ""
+      },
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 40,
+       "l": "Campus",
+       "ls": 38,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Wichita Collegiate",
+       "ws": 81,
+       "l": "Newton",
+       "ls": 68,
+       "ot": ""
+      },
+      {
+       "w": "Great Bend",
+       "ws": 60,
+       "l": "El Dorado",
+       "ls": 46,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Kapaun Mt. Carmel",
+     "ws": 49,
+     "l": "Wichita Trinity",
+     "ls": 40,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Campus",
+     "ws": 59,
+     "l": "Circle",
+     "ls": 54,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Wichita Collegiate",
+     "ws": 78,
+     "l": "Great Bend",
+     "ls": 66,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Newton",
+     "ws": 64,
+     "l": "El Dorado",
+     "ls": 44,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Cody McNerny",
+     "school": "Wichita Collegiate"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2019,
+   "edition": 51,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "El Dorado",
+       "ws": 51,
+       "l": "Wichita Collegiate",
+       "ls": 43,
+       "ot": ""
+      },
+      {
+       "w": "Campus",
+       "ws": 72,
+       "l": "Gardner-Edgerton",
+       "ls": 70,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Trinity",
+       "ws": 57,
+       "l": "Great Bend",
+       "ls": 45,
+       "ot": ""
+      },
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 71,
+       "l": "Circle",
+       "ls": 34,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Campus",
+       "ws": 62,
+       "l": "El Dorado",
+       "ls": 36,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Trinity",
+       "ws": 68,
+       "l": "Kapaun Mt. Carmel",
+       "ls": 55,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Gardner-Edgerton",
+       "ws": 64,
+       "l": "Wichita Collegiate",
+       "ls": 45,
+       "ot": ""
+      },
+      {
+       "w": "Great Bend",
+       "ws": 53,
+       "l": "Circle",
+       "ls": 37,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Campus",
+     "ws": 57,
+     "l": "Wichita Trinity",
+     "ls": 39,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Kapaun Mt. Carmel",
+     "ws": 63,
+     "l": "El Dorado",
+     "ls": 50,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Gardner-Edgerton",
+     "ws": 74,
+     "l": "Great Bend",
+     "ls": 60,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Wichita Collegiate",
+     "ws": 64,
+     "l": "Circle",
+     "ls": 61,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Jarin Koehler",
+     "school": "El Dorado"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2020,
+   "edition": 52,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 73,
+       "l": "El Dorado",
+       "ls": 48,
+       "ot": ""
+      },
+      {
+       "w": "Great Bend",
+       "ws": 61,
+       "l": "Circle",
+       "ls": 40,
+       "ot": ""
+      },
+      {
+       "w": "Newton",
+       "ws": 92,
+       "l": "Manhattan CHIEF",
+       "ls": 81,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Collegiate",
+       "ws": 64,
+       "l": "Wichita Trinity",
+       "ls": 38,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Great Bend",
+       "ws": 60,
+       "l": "Kapaun Mt. Carmel",
+       "ls": 52,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Collegiate",
+       "ws": 76,
+       "l": "Newton",
+       "ls": 67,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "El Dorado",
+       "ws": 55,
+       "l": "Circle",
+       "ls": 45,
+       "ot": ""
+      },
+      {
+       "w": "Manhattan CHIEF",
+       "ws": 69,
+       "l": "Wichita Trinity",
+       "ls": 61,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Great Bend",
+     "ws": 60,
+     "l": "Wichita Collegiate",
+     "ls": 35,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Newton",
+     "ws": 83,
+     "l": "Kapaun Mt. Carmel",
+     "ls": 56,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "El Dorado",
+     "ws": 73,
+     "l": "Manhattan CHIEF",
+     "ls": 68,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Circle",
+     "ws": 68,
+     "l": "Wichita Trinity",
+     "ls": 57,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Alex Schremmer",
+     "school": "Great Bend"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2021,
+   "edition": 53,
+   "rounds": [
+    {
+     "name": "Monday Jan. 18",
+     "games": [
+      {
+       "w": "Goddard",
+       "ws": 45,
+       "l": "Great Bend",
+       "ls": 37,
+       "ot": ""
+      },
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 68,
+       "l": "Wichita Trinity",
+       "ls": 32,
+       "ot": ""
+      },
+      {
+       "w": "Wichita West",
+       "ws": 59,
+       "l": "El Dorado",
+       "ls": 57,
+       "ot": ""
+      },
+      {
+       "w": "Manhattan CHIEF",
+       "ws": 59,
+       "l": "Wichita Collegiate",
+       "ls": 57,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Thursday Jan. 21",
+     "games": [
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 66,
+       "l": "Great Bend",
+       "ls": 36,
+       "ot": ""
+      },
+      {
+       "w": "Circle",
+       "ws": 72,
+       "l": "Goddard",
+       "ls": 41,
+       "ot": ""
+      },
+      {
+       "w": "Manhattan CHIEF",
+       "ws": 59,
+       "l": "El Dorado",
+       "ls": 55,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Collegiate",
+       "ws": 65,
+       "l": "Wichita West",
+       "ls": 61,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Saturday Jan. 23",
+     "games": [
+      {
+       "w": "Circle",
+       "ws": 59,
+       "l": "Chaparral",
+       "ls": 49,
+       "ot": ""
+      },
+      {
+       "w": "Great Bend",
+       "ws": 42,
+       "l": "Wichita West",
+       "ls": 39,
+       "ot": ""
+      },
+      {
+       "w": "Manhattan CHIEF",
+       "ws": 63,
+       "l": "Goddard",
+       "ls": 61,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Collegiate",
+       "ws": 60,
+       "l": "El Dorado",
+       "ls": 40,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [],
+   "mvp": [],
+   "notes": [
+    "With Kapaun out due to COVID restrictions, Manhattan CHIEF was selected as the champion.",
+    "Due to COVID-19, tournaments had restrictions, preventing a traditional bracket style."
+   ]
+  },
+  {
+   "year": 2022,
+   "edition": 54,
+   "rounds": [
+    {
+     "name": "Jan. 19",
+     "games": [
+      {
+       "w": "El Dorado",
+       "ws": 63,
+       "l": "Wichita Collegiate",
+       "ls": 50,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Trinity",
+       "ws": 65,
+       "l": "Goddard",
+       "ls": 43,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Jan. 20",
+     "games": [
+      {
+       "w": "Great Bend",
+       "ws": 63,
+       "l": "El Dorado",
+       "ls": 52,
+       "ot": ""
+      },
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 57,
+       "l": "Goddard",
+       "ls": 48,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Jan. 21",
+     "games": [
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 68,
+       "l": "Wichita Trinity",
+       "ls": 32,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Collegiate",
+       "ws": 49,
+       "l": "Great Bend",
+       "ls": 40,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Kapaun Mt. Carmel",
+     "ws": 61,
+     "l": "Great Bend",
+     "ls": 32,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Wichita Trinity",
+     "ws": 58,
+     "l": "Wichita Collegiate",
+     "ls": 51,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "El Dorado",
+     "ws": 75,
+     "l": "Goddard",
+     "ls": 45,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Wesley Fair",
+     "school": "Wichita Collegiate"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2023,
+   "edition": 55,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Wichita Collegiate",
+       "ws": 58,
+       "l": "Goddard",
+       "ls": 43,
+       "ot": ""
+      },
+      {
+       "w": "Arkansas City",
+       "ws": 61,
+       "l": "Wichita Trinity",
+       "ls": 40,
+       "ot": ""
+      },
+      {
+       "w": "Great Bend",
+       "ws": 65,
+       "l": "Manhattan CHIEF",
+       "ls": 54,
+       "ot": ""
+      },
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 57,
+       "l": "El Dorado",
+       "ls": 25,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Great Bend",
+       "ws": 61,
+       "l": "Wichita Collegiate",
+       "ls": 55,
+       "ot": ""
+      },
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 79,
+       "l": "Arkansas City",
+       "ls": 57,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Wichita Trinity",
+       "ws": 64,
+       "l": "El Dorado",
+       "ls": 43,
+       "ot": ""
+      },
+      {
+       "w": "Manhattan CHIEF",
+       "ws": 64,
+       "l": "Goddard",
+       "ls": 56,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Kapaun Mt. Carmel",
+     "ws": 65,
+     "l": "Great Bend",
+     "ls": 50,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Wichita Collegiate",
+     "ws": 71,
+     "l": "Arkansas City",
+     "ls": 57,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Manhattan CHIEF",
+     "ws": 78,
+     "l": "Wichita Trinity",
+     "ls": 64,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Goddard",
+     "ws": 55,
+     "l": "El Dorado",
+     "ls": 53,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Will Anciaux",
+     "school": "Kapaun Mt. Carmel"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2024,
+   "edition": 56,
+   "rounds": [
+    {
+     "name": "Quarterfinals",
+     "games": [
+      {
+       "w": "Goddard",
+       "ws": 70,
+       "l": "Wichita Trinity",
+       "ls": 52,
+       "ot": ""
+      },
+      {
+       "w": "Emporia",
+       "ws": 43,
+       "l": "Wichita Collegiate",
+       "ls": 39,
+       "ot": ""
+      },
+      {
+       "w": "Manhattan CHIEF",
+       "ws": 55,
+       "l": "Arkansas City",
+       "ls": 42,
+       "ot": ""
+      },
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 81,
+       "l": "El Dorado",
+       "ls": 34,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Goddard",
+       "ws": 77,
+       "l": "Manhattan CHIEF",
+       "ls": 60,
+       "ot": ""
+      },
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 57,
+       "l": "Emporia",
+       "ls": 41,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Wichita Collegiate",
+       "ws": 63,
+       "l": "El Dorado",
+       "ls": 31,
+       "ot": ""
+      },
+      {
+       "w": "Arkansas City",
+       "ws": 52,
+       "l": "Wichita Trinity",
+       "ls": 42,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Kapaun Mt. Carmel",
+     "ws": 71,
+     "l": "Goddard",
+     "ls": 28,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Emporia",
+     "ws": 57,
+     "l": "Manhattan CHIEF",
+     "ls": 28,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Wichita Collegiate",
+     "ws": 53,
+     "l": "Arkansas City",
+     "ls": 52,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Wichita Trinity",
+     "ws": 74,
+     "l": "El Dorado",
+     "ls": 45,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Will Thengvall",
+     "school": "Kapaun Mt. Carmel"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2025,
+   "edition": 57,
+   "rounds": [
+    {
+     "name": "Quarterfinals",
+     "games": [
+      {
+       "w": "Goddard",
+       "ws": 46,
+       "l": "Manhattan CHIEF",
+       "ls": 39,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Collegiate",
+       "ws": 70,
+       "l": "Arkansas City",
+       "ls": 42,
+       "ot": ""
+      },
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 83,
+       "l": "El Dorado",
+       "ls": 14,
+       "ot": ""
+      },
+      {
+       "w": "Emporia",
+       "ws": 72,
+       "l": "Wichita Trinity",
+       "ls": 46,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 62,
+       "l": "Emporia",
+       "ls": 40,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Collegiate",
+       "ws": 59,
+       "l": "Goddard",
+       "ls": 43,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Wichita Trinity",
+       "ws": 45,
+       "l": "El Dorado",
+       "ls": 41,
+       "ot": ""
+      },
+      {
+       "w": "Manhattan CHIEF",
+       "ws": 58,
+       "l": "Arkansas City",
+       "ls": 45,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Kapaun Mt. Carmel",
+     "ws": 83,
+     "l": "Wichita Collegiate",
+     "ls": 50,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Emporia",
+     "ws": 84,
+     "l": "Goddard",
+     "ls": 49,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Wichita Trinity",
+     "ws": 60,
+     "l": "Manhattan CHIEF",
+     "ls": 38,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "El Dorado",
+     "ws": 49,
+     "l": "Arkansas City",
+     "ls": 47,
+     "ot": "OT"
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Corbin Johnson",
+     "school": "Kapaun Mt. Carmel"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2026,
+   "edition": 58,
+   "rounds": [
+    {
+     "name": "Quarterfinals",
+     "games": [
+      {
+       "w": "Manhattan CHIEF",
+       "ws": 68,
+       "l": "Wichita Trinity",
+       "ls": 48,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Collegiate",
+       "ws": 80,
+       "l": "Goddard",
+       "ls": 32,
+       "ot": ""
+      },
+      {
+       "w": "Emporia",
+       "ws": 66,
+       "l": "Arkansas City",
+       "ls": 47,
+       "ot": ""
+      },
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 72,
+       "l": "El Dorado",
+       "ls": 29,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 68,
+       "l": "Emporia",
+       "ls": 52,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Collegiate",
+       "ws": 78,
+       "l": "Manhattan CHIEF",
+       "ls": 57,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Wichita Trinity",
+       "ws": 58,
+       "l": "Goddard",
+       "ls": 45,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 52,
+       "l": "Arkansas City",
+       "ls": 50,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Kapaun Mt. Carmel",
+     "ws": 79,
+     "l": "Wichita Collegiate",
+     "ls": 55,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Emporia",
+     "ws": 58,
+     "l": "Manhattan CHIEF",
+     "ls": 47,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Wichita Trinity",
+     "ws": 55,
+     "l": "El Dorado",
+     "ls": 42,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "a": "Goddard",
+     "b": "Arkansas City",
+     "cancelled": true
+    }
+   ],
+   "mvp": [],
+   "notes": []
+  }
+ ]
+}

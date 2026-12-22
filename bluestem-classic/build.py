@@ -66,3 +66,4 @@ page = page.replace("</head>", css + "\n</head>", 1) + body + tail
 os.makedirs(os.path.join(HERE, "2027-bracket"), exist_ok=True)
 open(os.path.join(HERE, "2027-bracket", "index.html"), "w").write(page)
 print("\n".join(f"{n} {w}-{l}" for n, _, w, l in sorted(FIELD, key=order)))
+exec(open(os.path.join(HERE, "history.py")).read())

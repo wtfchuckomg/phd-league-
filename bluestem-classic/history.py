@@ -1,0 +1,135 @@
+#!/usr/bin/env python3
+"""History pages: history/index.html (every champion) and history/<year>/index.html (every game that year).
+Data: data/results.json, parsed by ~/Desktop/phd league/bluestem-data/parse.py from Chuck's text (results-raw.txt).
+Run by build.py; or alone: python3 history.py"""
+import os, json, html
+HERE = os.path.dirname(os.path.abspath(__file__))
+R = json.load(open(os.path.join(HERE, "data", "results.json")))["years"]
+LOGO = json.load(open(os.path.join(HERE, "data", "logos.json")))
+CHAMP = {2021: "Manhattan CHIEF"}   # no title game in 2021 (COVID); his note: CHIEF selected as champion
+ROUND_ORDER = ["Semifinals", "Second Round", "Consolation", "Quarterfinals", "First Round"]
+PLACE = {1: "Championship", 3: "3rd Place", 5: "5th Place", 7: "7th Place"}
+e = html.escape
+
+def ordinal(n):
+    return f"{n}{'th' if 10 <= n % 100 <= 20 else {1:'st',2:'nd',3:'rd'}.get(n % 10, 'th')}"
+
+def logo(t, size=24):
+    s = LOGO.get(t)
+    if s: return f'<img src="/bluestem-classic/logos/{s}.png" alt="" width="{size}" height="{size}">'
+    return f'<i class="nologo" style="width:{size}px;height:{size}px">{e(t[0])}</i>'
+
+def champ_of(Y):
+    if Y["year"] in CHAMP: return CHAMP[Y["year"]], None
+    g = next((g for g in Y["medal"] if g["place"] == 1), None)
+    return (g["w"], g) if g else (None, None)
+
+src = open(os.path.join(HERE, "index.html")).read()
+top = src[:src.index('<div class="wrap">')]
+tail = src[src.index("</body>"):]
+top = top.replace('<li><a href="/bluestem-classic/" class="on">Home</a></li>', '<li><a href="/bluestem-classic/">Home</a></li>')
+top = top.replace('<li class="has-drop"><button', '<li class="has-drop"><button class="on"', 1)
+top = top.replace('src="logo.jpg"', 'src="/bluestem-classic/logo.jpg"').replace('src="img/', 'src="/bluestem-classic/img/')
+
+CSS = """<style>
+.hx{max-width:1000px;margin:16px auto;padding:0 16px}
+.hx-k{font:700 12px var(--sans);color:var(--red);text-transform:uppercase;letter-spacing:.04em;margin:0}
+.hx-h1{font:800 24px/1.2 var(--sans);margin:2px 0 14px}
+.card.pad{padding:0 0 4px}
+.champ{display:flex;align-items:center;gap:16px;padding:16px}
+.champ img,.champ .nologo{width:64px;height:64px;flex:none}
+.champ .lab{font:700 11px var(--sans);color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.champ .nm{font:800 22px/1.15 var(--sans)}
+.champ .sc{font:500 13px var(--sans);color:var(--muted);margin-top:2px}
+.mvp{border-top:1px solid var(--line);margin:0 16px;padding:10px 0 12px;font:400 13px var(--sans)}
+.mvp b{font-weight:700;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.04em;margin-right:8px}
+.note{margin:0 16px;padding:10px 0;border-top:1px solid var(--line);font:400 13px/1.45 var(--sans);color:var(--ink)}
+.rd{margin-top:14px}
+.rd .hd{margin:0 12px}
+.gms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;padding:4px 12px 6px}
+.gm{padding:9px 0;border-bottom:1px solid var(--line)}
+.gm .st{display:flex;justify-content:space-between;font:600 11px var(--sans);color:var(--ink);margin-bottom:4px}
+.gm .st span{font-weight:400;color:var(--muted)}
+.gm .row{display:flex;align-items:center;gap:8px;height:24px;font:600 13px var(--sans)}
+.gm .row img,.gm .row .nologo{width:20px;height:20px;flex:none}
+.gm .row .t{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gm .row .p{font-weight:700;min-width:26px;text-align:right;font-variant-numeric:tabular-nums}
+.gm .row.l{font-weight:400;color:var(--muted)}.gm .row.l .p{font-weight:400}
+.gm .w{width:0;height:0;border:5px solid transparent;border-right:6px solid var(--ink);border-left:0;margin-left:4px}
+.gm .row.l .w{visibility:hidden}
+.nologo{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:#C9CACC;color:#fff;font:700 11px var(--sans);font-style:normal}
+.ch{width:100%;border-collapse:collapse;font:400 13px var(--sans)}
+.ch th{font:600 11px var(--sans);color:var(--muted);text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);text-transform:uppercase}
+.ch td{padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:middle}
+.ch tr:last-child td{border-bottom:0}
+.ch td.y a{font-weight:700;color:var(--ink);text-decoration:none}.ch td.y a:hover{text-decoration:underline}
+.ch td.ed{color:var(--muted);width:50px}
+.ch .tm{display:flex;align-items:center;gap:8px;font-weight:600}
+.ch .tm img,.ch .tm .nologo{width:22px;height:22px;flex:none}
+.ch td.sc{font-variant-numeric:tabular-nums;white-space:nowrap}
+.ch td.ru{color:var(--muted)}
+.ch tbody tr{cursor:pointer}.ch tbody tr:hover td{background:#F7F7F8}
+.yrs{display:flex;justify-content:space-between;margin:14px 0 4px;font:600 13px var(--sans)}
+.yrs a{color:var(--ink);text-decoration:none}.yrs a:hover{text-decoration:underline}
+@media(max-width:720px){.hx{padding:0 8px;margin:10px auto}.hx-h1{font-size:20px}.gms{grid-template-columns:1fr}.ch .hide{display:none}.champ .nm{font-size:19px}}
+</style>"""
+
+def page(title, url, body):
+    p = top.replace("<title>Bluestem Classic</title>", f"<title>{e(title)} · Bluestem Classic</title>")
+    p = p.replace('content="https://chaneymedia.org/bluestem-classic/"', f'content="https://chaneymedia.org/bluestem-classic/{url}"')
+    return p.replace("</head>", CSS + "\n</head>", 1) + body + tail
+
+def game(g, label):
+    if g.get("cancelled"):
+        rows = "".join(f'<div class="row l">{logo(t, 20)}<span class="t">{e(t)}</span><span class="p"></span><i class="w"></i></div>' for t in (g["a"], g["b"]))
+        return f'<div class="gm"><div class="st">Cancelled<span>{e(label)}</span></div>{rows}</div>'
+    tie = g["ws"] == g["ls"]
+    st = "Final" + (f"/{g['ot']}" if g["ot"] else "")
+    rows = (f'<div class="row{" l" if tie else ""}">{logo(g["w"], 20)}<span class="t">{e(g["w"])}</span><span class="p">{g["ws"]}</span><i class="w"></i></div>'
+            f'<div class="row l">{logo(g["l"], 20)}<span class="t">{e(g["l"])}</span><span class="p">{g["ls"]}</span><i class="w"></i></div>')
+    return f'<div class="gm"><div class="st">{st}<span>{e(label)}</span></div>{rows}</div>'
+
+def round_card(name, games):
+    return f'<div class="card rd"><div class="hd">{e(name)}</div><div class="gms">{"".join(games)}</div></div>'
+
+years = sorted(R, key=lambda Y: Y["year"])
+os.makedirs(os.path.join(HERE, "history"), exist_ok=True)
+for i, Y in enumerate(years):
+    y = Y["year"]; champ, cg = champ_of(Y)
+    sc = f'{cg["ws"]}-{cg["ls"]}{" " + cg["ot"] if cg["ot"] else ""} over {e(cg["l"])}' if cg else ""
+    mv = " / ".join(e(m["name"]) + (f', {e(m["school"])}' if m["school"] else "") for m in Y["mvp"])
+    head = f'<div class="card pad"><div class="champ">{logo(champ, 64)}<div><div class="lab">Champion</div><div class="nm">{e(champ)}</div>' + (f'<div class="sc">{sc}</div>' if sc else "") + '</div></div>'
+    head += (f'<div class="mvp"><b>MVP</b>{mv}</div>' if mv else "")
+    head += "".join(f'<div class="note">{e(n)}</div>' for n in Y["notes"]) + "</div>"
+    cards = []
+    if Y["medal"]:
+        cards.append(round_card("Medal Round", [game(g, PLACE.get(g["place"], ordinal(g["place"]) + " Place")) for g in sorted(Y["medal"], key=lambda g: g["place"])]))
+    rounds = Y["rounds"]
+    named = [r for r in rounds if r["name"] in ROUND_ORDER]
+    if len(named) == len(rounds):
+        rounds = sorted(rounds, key=lambda r: ROUND_ORDER.index(r["name"]))
+    else:
+        rounds = list(reversed(rounds))      # 2021/2022 rounds are dates: newest first, like the medal round
+    for r in rounds:
+        cards.append(round_card(r["name"], [game(g, "") for g in r["games"]]))
+    prev = f'<a href="/bluestem-classic/history/{years[i-1]["year"]}/">‹ {years[i-1]["year"]}</a>' if i else "<span></span>"
+    nxt = f'<a href="/bluestem-classic/history/{years[i+1]["year"]}/">{years[i+1]["year"]} ›</a>' if i + 1 < len(years) else "<span></span>"
+    body = (f'<div class="hx"><p class="hx-k">{ordinal(Y["edition"])} Annual</p><h1 class="hx-h1">{y} Bluestem Classic</h1>'
+            f'{head}{"".join(cards)}<div class="yrs">{prev}<a href="/bluestem-classic/history/">All Years</a>{nxt}</div></div>\n')
+    d = os.path.join(HERE, "history", str(y)); os.makedirs(d, exist_ok=True)
+    open(os.path.join(d, "index.html"), "w").write(page(f"{y} Results", f"history/{y}/", body))
+
+rows = []
+for Y in reversed(years):
+    y = Y["year"]; champ, cg = champ_of(Y)
+    sc = f'{cg["ws"]}-{cg["ls"]}{" " + cg["ot"] if cg["ot"] else ""}' if cg else ""
+    ru = e(cg["l"]) if cg else ""
+    mv = " / ".join(e(m["name"]) for m in Y["mvp"])
+    rows.append(f'<tr onclick="location.href=\'/bluestem-classic/history/{y}/\'"><td class="y"><a href="/bluestem-classic/history/{y}/">{y}</a></td>'
+                f'<td class="ed hide">{ordinal(Y["edition"])}</td><td><span class="tm">{logo(champ, 22)}{e(champ)}</span></td>'
+                f'<td class="sc">{sc}</td><td class="ru hide">{ru}</td><td class="hide">{mv}</td></tr>')
+body = ('<div class="hx"><h1 class="hx-h1">Bluestem Classic Champions</h1><div class="card">'
+        '<table class="ch"><thead><tr><th>Year</th><th class="hide">Annual</th><th>Champion</th><th>Score</th><th class="hide">Runner-Up</th><th class="hide">MVP</th></tr></thead>'
+        f'<tbody>{"".join(rows)}</tbody></table></div></div>\n')
+open(os.path.join(HERE, "history", "index.html"), "w").write(page("History", "history/", body))
+print("history pages:", len(years) + 1)

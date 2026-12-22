@@ -1,12 +1,189 @@
-{"year": 1969, "game": "3rd Place", "source": "newspaper clipping Chuck sent 2026-12-22",
- "fixes": ["South's points total prints as 48; 34 FG + 13 FT = 81, the final score"],
+{
+ "year": 1969,
+ "game": "3rd Place",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "fixes": [
+  "South's points total prints as 48; 34 FG + 13 FT = 81, the final score",
+  "Chanute FT total prints as 25-39; player lines add to 25-43, Chuck confirmed 43 (2026-12-22)",
+  "Chanute's second player: name cut off in the clipping, shown as 'Eger' until Chuck finds the full name"
+ ],
  "teams": [
-  {"name": "Wichita South", "pts": 81, "quarters": [17, 22, 25, 17], "fouls": 25, "fouled_out": ["Lassley"],
-   "players": [["Palmer",3,0,0,6],["DeGarmo",0,0,0,0],["Goodman",5,0,2,10],["Morrison",2,2,3,6],["Tinius",2,3,5,7],
-               ["Gutzmer",7,0,0,14],["Hoffman",1,2,2,4],["Ducheit",2,1,3,5],["Lassley",1,0,0,2],["Friedman",11,5,9,27]],
-   "totals": [34,13,24,81]},
-  {"name": "Chanute", "pts": 47, "quarters": [9, 17, 9, 12], "fouls": 17, "fouled_out": ["Kirkwood"],
-   "players": [["Holloway",1,3,6,5],["?eger",0,1,1,1],["Childers",4,2,8,10],["Mitchell",0,0,0,0],["Kirkwood",3,10,14,16],
-               ["Sandage",2,2,4,6],["Smith",0,2,3,2],["McNeekin",1,5,7,7]],
-   "totals": [11,25,39,47]}],
- "columns": ["name","fg","ftm","fta","pts"]}
+  {
+   "name": "Wichita South",
+   "pts": 81,
+   "quarters": [
+    17,
+    22,
+    25,
+    17
+   ],
+   "fouls": 25,
+   "fouled_out": [
+    "Lassley"
+   ],
+   "players": [
+    [
+     "Palmer",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "DeGarmo",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Goodman",
+     5,
+     0,
+     2,
+     10
+    ],
+    [
+     "Morrison",
+     2,
+     2,
+     3,
+     6
+    ],
+    [
+     "Tinius",
+     2,
+     3,
+     5,
+     7
+    ],
+    [
+     "Gutzmer",
+     7,
+     0,
+     0,
+     14
+    ],
+    [
+     "Hoffman",
+     1,
+     2,
+     2,
+     4
+    ],
+    [
+     "Ducheit",
+     2,
+     1,
+     3,
+     5
+    ],
+    [
+     "Lassley",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Friedman",
+     11,
+     5,
+     9,
+     27
+    ]
+   ],
+   "totals": [
+    34,
+    13,
+    24,
+    81
+   ]
+  },
+  {
+   "name": "Chanute",
+   "pts": 47,
+   "quarters": [
+    9,
+    17,
+    9,
+    12
+   ],
+   "fouls": 17,
+   "fouled_out": [
+    "Kirkwood"
+   ],
+   "players": [
+    [
+     "Holloway",
+     1,
+     3,
+     6,
+     5
+    ],
+    [
+     "Eger",
+     0,
+     1,
+     1,
+     1
+    ],
+    [
+     "Childers",
+     4,
+     2,
+     8,
+     10
+    ],
+    [
+     "Mitchell",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Kirkwood",
+     3,
+     10,
+     14,
+     16
+    ],
+    [
+     "Sandage",
+     2,
+     2,
+     4,
+     6
+    ],
+    [
+     "Smith",
+     0,
+     2,
+     3,
+     2
+    ],
+    [
+     "McNeekin",
+     1,
+     5,
+     7,
+     7
+    ]
+   ],
+   "totals": [
+    11,
+    25,
+    43,
+    47
+   ]
+  }
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ]
+}

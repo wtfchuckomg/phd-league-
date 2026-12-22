@@ -120,8 +120,12 @@ for i, Y in enumerate(years):
     if bracket_ok(Y):
         bcss, bhtml = bracket(Y, logo, e, ordinal)
         extra = (f'<div class="mvp"><b>MVP</b>{mv}</div>' if mv else "") + "".join(f'<div class="note">{e(n)}</div>' for n in Y["notes"])
-        body = bhtml + f'<div class="bk">' + (f'<div class="card pad xtra">{extra}</div>' if extra else "") + f'{yrs}</div>\n'
-        css = bcss + "<style>.xtra{padding:2px 0}.xtra .mvp:first-child,.xtra .note:first-child{border-top:0}</style>"
+        R2 = {r["name"]: r["games"] for r in Y["rounds"]}
+        first = "Quarterfinals" if "Quarterfinals" in R2 else "First Round"
+        res = [round_card(n, [game(g, "") for g in R2[n]]) for n in (first, "Consolation", "Semifinals")]
+        res.append(round_card("Medal Round", [game(g, PLACE.get(g["place"], ordinal(g["place"]) + " Place")) for g in sorted(Y["medal"], key=lambda g: g["place"])]))
+        body = bhtml + f'<div class="bk">' + (f'<div class="card pad xtra">{extra}</div>' if extra else "") + f'<div class="res">{"".join(res)}</div>{yrs}</div>\n'
+        css = bcss + "<style>.res .card{padding:0;overflow:visible}.res .rd:first-child{margin-top:14px}.xtra{padding:2px 0}.xtra .mvp:first-child,.xtra .note:first-child{border-top:0}</style>"
     else:
         body = (f'<div class="hx"><p class="hx-k">{ordinal(Y["edition"])} Annual</p><h1 class="hx-h1">{y} Bluestem Classic</h1>'
                 f'{head}{"".join(cards)}{yrs}</div>\n')

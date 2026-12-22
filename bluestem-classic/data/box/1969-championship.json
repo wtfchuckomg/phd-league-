@@ -1,11 +1,173 @@
-{"year": 1969, "game": "Championship", "source": "newspaper clipping Chuck sent 2026-12-22",
+{
+ "year": 1969,
+ "game": "Championship",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
  "teams": [
-  {"name": "Augusta", "pts": 59, "quarters": [16, 12, 12, 19], "fouls": 12,
-   "players": [["Colvin",5,2,2,12],["Buskirk",2,8,11,12],["Penney",2,1,1,5],["Ewart",7,1,1,15],["Stewart",5,4,6,14],
-               ["Knott",0,0,0,0],["Miller",0,0,0,0],["Bechtold",0,1,2,1],["Palmer",0,0,1,0],["Brandt",0,0,0,0]],
-   "totals": [21,17,24,59]},
-  {"name": "Newton", "pts": 45, "quarters": [10, 12, 12, 11], "fouls": 16,
-   "players": [["Koehn",1,2,2,4],["Schmidt",4,5,6,13],["Staley",1,0,1,2],["Gates",3,1,4,7],["Morton",6,1,2,13],
-               ["Sacks",0,0,0,0],["Penner",3,0,0,6]],
-   "totals": [18,9,15,45]}],
- "columns": ["name","fg","ftm","fta","pts"]}
+  {
+   "name": "Augusta",
+   "pts": 59,
+   "quarters": [
+    16,
+    12,
+    12,
+    19
+   ],
+   "fouls": 12,
+   "players": [
+    [
+     "Bob Colvin",
+     5,
+     2,
+     2,
+     12
+    ],
+    [
+     "Steve Buskirk",
+     2,
+     8,
+     11,
+     12
+    ],
+    [
+     "Mike Penney",
+     2,
+     1,
+     1,
+     5
+    ],
+    [
+     "Larry Ewart",
+     7,
+     1,
+     1,
+     15
+    ],
+    [
+     "Rick Stewart",
+     5,
+     4,
+     6,
+     14
+    ],
+    [
+     "Knott",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Miller",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Bechtold",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Palmer",
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     "Brandt",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    21,
+    17,
+    24,
+    59
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Newton",
+   "pts": 45,
+   "quarters": [
+    10,
+    12,
+    12,
+    11
+   ],
+   "fouls": 16,
+   "players": [
+    [
+     "Koehn",
+     1,
+     2,
+     2,
+     4
+    ],
+    [
+     "Schmidt",
+     4,
+     5,
+     6,
+     13
+    ],
+    [
+     "Staley",
+     1,
+     0,
+     1,
+     2
+    ],
+    [
+     "Gates",
+     3,
+     1,
+     4,
+     7
+    ],
+    [
+     "Morton",
+     6,
+     1,
+     2,
+     13
+    ],
+    [
+     "Sacks",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Penner",
+     3,
+     0,
+     0,
+     6
+    ]
+   ],
+   "totals": [
+    18,
+    9,
+    15,
+    45
+   ],
+   "fouled_out": []
+  }
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ]
+}

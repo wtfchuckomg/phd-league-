@@ -216,3 +216,4 @@ body = ('<div class="hx"><h1 class="hx-h1">Bluestem Classic Champions</h1><div c
         f'<tbody>{"".join(rows)}</tbody></table></div></div>\n')
 open(os.path.join(HERE, "history", "index.html"), "w").write(page("History", "history/", body))
 print("history pages:", len(years) + 1)
+exec(open(os.path.join(HERE, "alltime.py")).read())

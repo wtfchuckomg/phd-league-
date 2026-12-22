@@ -55,7 +55,8 @@ def bracket(Y, logo, e, ordinal):
             sd = f'<i class="sd">{seeds[t]}</i>' if t in seeds else ""
             rows += f'<div class="r{"" if win else " l"}">{sd}{logo(t, 18)}<span class="t">{e(t)}</span><span class="p">{pts}</span></div>'
         st = "Cancelled" if g.get("cancelled") else "Final" + (f"/{g['ot']}" if g["ot"] else "")
-        return f'<div class="bs">{st}<span>{e(when)}</span></div>{rows}'
+        if g.get("box"): st += ' · <a class="bxa" href="' + g["box"] + '">Box Score</a>'
+        return f'<div class="bs"><i class="s">{st}</i><span>{e(when)}</span></div>{rows}'
 
     # geometry (px): five columns, quarterfinals in the middle
     BW, BH, GAP = 210, 72, 30
@@ -110,6 +111,7 @@ def bracket(Y, logo, e, ordinal):
     .bx.medal{{border-color:#9FA0A2}}
     .bs{{display:flex;justify-content:space-between;font:600 10px var(--sans);color:var(--ink);margin-bottom:2px}}
     .bs span{{font-weight:400;color:var(--muted)}}
+.bs .s{{font-style:normal}}.bxa{{color:#06C;text-decoration:none;font-weight:600}}.bxa:hover{{text-decoration:underline}}
     .bx .r{{display:flex;align-items:center;gap:7px;height:22px;font:600 12.5px var(--sans)}}
     .bx .r img,.bx .r .nologo{{width:18px;height:18px;flex:none}}
     .bx .r .sd{{font:400 10px var(--sans);font-style:normal;color:var(--muted);width:8px;text-align:right;flex:none}}

@@ -57,6 +57,7 @@ CSS = """<style>
 .gm .row.l{font-weight:400;color:var(--muted)}.gm .row.l .p{font-weight:400}
 .gm .w{width:0;height:0;border:5px solid transparent;border-right:6px solid var(--ink);border-left:0;margin-left:4px}
 .gm .row.l .w{visibility:hidden}
+.bxl{display:inline-block;margin-top:5px;font:600 11px var(--sans);color:#06C;text-decoration:none}.bxl:hover{text-decoration:underline}
 .nologo{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:#C9CACC;color:#fff;font:700 11px var(--sans);font-style:normal}
 .ch{width:100%;border-collapse:collapse;font:400 13px var(--sans)}
 .ch th{font:600 11px var(--sans);color:var(--muted);text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);text-transform:uppercase}
@@ -94,11 +95,21 @@ def game(g, label):
     st = "Final" + (f"/{g['ot']}" if g["ot"] else "")
     rows = (f'<div class="row{" l" if tie else ""}">{logo(g["w"], 20)}<span class="t">{e(g["w"])}</span><span class="p">{g["ws"]}</span><i class="w"></i></div>'
             f'<div class="row l">{logo(g["l"], 20)}<span class="t">{e(g["l"])}</span><span class="p">{g["ls"]}</span><i class="w"></i></div>')
-    return f'<div class="gm"><div class="st">{st}<span>{e(label)}</span></div>{rows}</div>'
+    bl = f'<a class="bxl" href="{g["box"]}">Box Score</a>' if g.get("box") else ""
+    return f'<div class="gm"><div class="st">{st}<span>{e(label)}</span></div>{rows}{bl}</div>'
 
 def round_card(name, games):
     return f'<div class="card rd"><div class="hd">{e(name)}</div><div class="gms">{"".join(games)}</div></div>'
 
+SLUG = {"Championship": (1, "championship"), "3rd Place": (3, "3rd-place"), "5th Place": (5, "5th-place"), "7th Place": (7, "7th-place")}
+BOXES = []
+for f in sorted(os.listdir(os.path.join(HERE, "data", "box"))):
+    if not f.endswith(".json"): continue
+    B = json.load(open(os.path.join(HERE, "data", "box", f)))
+    Y = next(y for y in R if y["year"] == B["year"]); place, slug = SLUG[B["game"]]
+    g = next(g for g in Y["medal"] if g["place"] == place)
+    assert {g["w"], g["l"]} == {t["name"] for t in B["teams"]}, f
+    g["box"] = f"/bluestem-classic/history/{B['year']}/{slug}/"; BOXES.append((B, g, Y))
 years = sorted(R, key=lambda Y: Y["year"])
 os.makedirs(os.path.join(HERE, "history"), exist_ok=True)
 for i, Y in enumerate(years):
@@ -140,6 +151,55 @@ for i, Y in enumerate(years):
         css = ""
     d = os.path.join(HERE, "history", str(y)); os.makedirs(d, exist_ok=True)
     open(os.path.join(d, "index.html"), "w").write(page(f"{y} Results", f"history/{y}/", body, css))
+
+BCSS2 = """<style>
+.bxs{max-width:1000px;margin:16px auto;padding:0 16px}
+.bxs .bk-nav{margin-bottom:12px}
+.sb{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:18px 20px}
+.sb .tm{display:flex;align-items:center;gap:14px}.sb .tm.h{flex-direction:row-reverse;text-align:right}
+.sb .tm img,.sb .tm .nologo{width:56px;height:56px;flex:none}
+.sb .tm .nm{font:700 18px/1.15 var(--sans)}.sb .tm .sc{font:800 34px var(--sans);font-variant-numeric:tabular-nums;margin:0 6px}
+.sb .tm.l .nm,.sb .tm.l .sc{color:var(--muted);font-weight:500}
+.sb .mid{font:700 12px var(--sans);text-align:center;color:var(--ink);padding:0 18px}
+.ls{width:auto;margin:0 auto 14px;border-collapse:collapse;font:400 13px var(--sans)}
+.ls th{font:600 11px var(--sans);color:var(--muted);padding:6px 12px;border-bottom:1px solid var(--line);text-align:center}
+.ls td{padding:7px 12px;text-align:center;font-variant-numeric:tabular-nums;border-bottom:1px solid var(--line)}
+.ls tr:last-child td{border-bottom:0}.ls td:first-child,.ls th:first-child{text-align:left}.ls td.t{font-weight:700}
+.ls .tmn{display:flex;align-items:center;gap:8px;font-weight:600}.ls .tmn img,.ls .tmn .nologo{width:20px;height:20px}
+.pl{margin-top:14px}
+.pl .hd{display:flex;align-items:center;gap:8px}.pl .hd img,.pl .hd .nologo{width:20px;height:20px}
+.pt{width:100%;border-collapse:collapse;font:400 13px var(--sans)}
+.pt th{font:600 11px var(--sans);color:var(--muted);text-align:right;padding:9px 12px;border-bottom:1px solid var(--line);text-transform:uppercase}
+.pt th:first-child{text-align:left}
+.pt td{padding:7px 12px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bxs .sb+.card{margin-top:12px}
+.pt td:first-child{text-align:left;font-weight:600}
+.pt tr.tot td{font-weight:700;border-bottom:0}
+.pt th.n,.pt td.n{width:64px}
+.tf{padding:8px 12px 12px;font:400 12px var(--sans);color:var(--muted)}
+@media(max-width:720px){.bxs{padding:0 8px}.sb{padding:14px 10px}.sb .tm{gap:8px}.sb .tm img,.sb .tm .nologo{width:36px;height:36px}.sb .tm .nm{font-size:14px}.sb .tm .sc{font-size:26px}.sb .mid{padding:0 8px}.pt th.n,.pt td.n{width:48px}}
+</style>"""
+for B, g, Y in BOXES:
+    y = B["year"]; T = {t["name"]: t for t in B["teams"]}
+    A, H = T[g["w"]], T[g["l"]]                 # winner on the left
+    nq = len(A["quarters"])
+    def side(t, cls): return f'<div class="tm {cls}">{logo(t["name"], 56)}<div class="nm">{e(t["name"])}</div><div class="sc">{t["pts"]}</div></div>'
+    sb = f'<div class="card sb">{side(A, "")}<div class="mid">Final{"/" + g["ot"] if g["ot"] else ""}</div>{side(H, "h l")}</div>'
+    qh = "".join(f"<th>{i}</th>" for i in range(1, nq + 1))
+    ls = "".join(f'<tr><td><span class="tmn">{logo(t["name"], 20)}{e(t["name"])}</span></td>' + "".join(f"<td>{q}</td>" for q in t["quarters"]) + f'<td class="t">{t["pts"]}</td></tr>' for t in (A, H))
+    lsc = f'<div class="card" style="padding:12px 12px 0"><table class="ls"><thead><tr><th></th>{qh}<th>T</th></tr></thead><tbody>{ls}</tbody></table></div>'
+    def team_table(t):
+        rows = "".join(f'<tr><td>{e(p[0])}</td><td class="n">{p[1]}</td><td class="n">{p[2]}-{p[3]}</td><td class="n">{p[4]}</td></tr>' for p in t["players"])
+        fg, fm, fa, pts = t["totals"]
+        rows += f'<tr class="tot"><td>Totals</td><td class="n">{fg}</td><td class="n">{fm}-{fa}</td><td class="n">{pts}</td></tr>'
+        return (f'<div class="card pl"><div class="hd">{logo(t["name"], 20)}{e(t["name"])}</div>'
+                f'<table class="pt"><thead><tr><th>Player</th><th class="n">FG</th><th class="n">FT</th><th class="n">PTS</th></tr></thead><tbody>{rows}</tbody></table>'
+                f'<div class="tf">Team fouls: {t["fouls"]}</div></div>')
+    back = f'<a href="/bluestem-classic/history/{y}/">‹ {y}</a>'
+    title = f'<div class="bk-nav"><span class="pv">{back}</span><div><p class="hx-k">{y} Bluestem Classic · {e(B["game"])}</p><h1 class="hx-h1">{e(A["name"])} {A["pts"]}, {e(H["name"])} {H["pts"]}</h1></div><span class="nx"></span></div>'
+    body = f'<div class="bxs">{title}{sb}{lsc}{team_table(A)}{team_table(H)}</div>\n'
+    d = os.path.join(HERE, g["box"].replace("/bluestem-classic/", "", 1)); os.makedirs(d, exist_ok=True)
+    open(os.path.join(d, "index.html"), "w").write(page(f'{y} {B["game"]} Box Score', g["box"].replace("/bluestem-classic/", "", 1), body, BCSS2))
 
 rows = []
 for Y in reversed(years):

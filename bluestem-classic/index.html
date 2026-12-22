@@ -13,7 +13,7 @@
 <meta name="twitter:image" content="https://chaneymedia.org/bluestem-classic/card.png?v=3">
 <meta name="theme-color" content="#121212">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
 :root{--page:#EDEEF0;--card:#FFFFFF;--ink:#121212;--muted:#6C6D6F;--line:#DCDDDF;--red:#D6301E;--frank:'Libre Franklin',-apple-system,system-ui,Arial,sans-serif;--sans:-apple-system,system-ui,Roboto,Arial,"Helvetica Neue",Helvetica,sans-serif}
 *{box-sizing:border-box}
@@ -25,19 +25,19 @@ body{margin:0;background:var(--page);color:var(--ink);font-family:var(--sans)}
 .burger i::before{position:absolute;top:-7px}.burger i::after{position:absolute;top:7px}
 .menu{display:flex;align-items:stretch;margin:0 0 0 14px;padding:0;list-style:none}
 .menu>li{position:relative;display:flex}
-.menu a,.menu button,.menu span.it{display:flex;align-items:center;gap:6px;padding:0 13px;color:#fff;text-decoration:none;font:700 14px var(--sans);background:none;border:0;cursor:pointer;white-space:nowrap}
+.menu a,.menu button,.menu span.it{display:flex;align-items:center;gap:6px;padding:0 12px;color:#fff;text-decoration:none;font:500 13px var(--frank);background:none;border:0;cursor:pointer;white-space:nowrap}
 .menu span.it{cursor:default}
 .menu>li:hover>a,.menu>li:hover>button,.menu>li:hover>span.it,.menu .on{background:#3A3B3C}
 .caret{width:0;height:0;border:4px solid transparent;border-top:5px solid currentColor;margin-top:4px}
 .drop{display:none;position:absolute;top:100%;left:0;min-width:150px;background:#fff;box-shadow:0 4px 14px rgba(0,0,0,.25);border-radius:0 0 5px 5px;padding:6px 0;margin:0;list-style:none}
-.drop li{padding:8px 16px;font:600 14px var(--sans);color:var(--ink);cursor:default}
+.drop li{padding:8px 16px;font:500 13px var(--frank);color:var(--ink);cursor:default}
 .drop li:hover{background:#F1F2F3}
 .has-drop:hover .drop,.has-drop.open .drop{display:block}
 @media(max-width:720px){
  .nav{padding-left:0}.burger{display:flex}.mark{margin-left:0;clip-path:polygon(0 0,100% 0,calc(100% - 14px) 100%,0 100%)}
  .menu{display:none;position:absolute;top:46px;left:0;right:0;flex-direction:column;margin:0;background:#272829;padding:4px 0 10px;box-shadow:0 8px 18px rgba(0,0,0,.3)}
  .nav.open .menu{display:flex}
- .menu a,.menu button,.menu span.it{padding:13px 20px;font-size:16px;width:100%}
+ .menu a,.menu button,.menu span.it{padding:13px 20px;font-size:15px;width:100%}
  .menu>li{display:block}.drop{position:static;box-shadow:none;background:#1E1F20;border-radius:0;padding:0}
  .drop li{color:#fff;padding:11px 36px}.drop li:hover{background:#2E2F30}
  .has-drop:hover .drop{display:none}.has-drop.open .drop{display:block}
@@ -46,7 +46,7 @@ body{margin:0;background:var(--page);color:var(--ink);font-family:var(--sans)}
 .col{display:grid;gap:12px}
 .card{background:var(--card);border-radius:5px;box-shadow:0 1px 3px rgba(0,0,0,.10);overflow:hidden}
 .logo{padding:16px 14px}.logo img{display:block;width:100%;height:auto}
-.hd{font:700 13px var(--sans);padding:14px 12px 10px;margin:0 12px;border-bottom:1px solid var(--line)}
+.hd{font:800 12px var(--sans);padding:14px 12px 10px;margin:0 12px;border-bottom:1px solid var(--line)}
 .list{list-style:none;margin:0;padding:0 12px}
 .list li{padding:11px 0;border-bottom:1px solid var(--line)}.list li:last-child{border:0}
 .sk{display:block;height:11px;border-radius:3px;background:#E3E4E6}

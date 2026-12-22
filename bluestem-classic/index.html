@@ -76,6 +76,9 @@ body{margin:0;background:var(--page);color:var(--ink);font-family:var(--sans)}
 @media(max-width:1100px){.wrap{grid-template-columns:minmax(0,1fr) 300px}.left{grid-column:1/-1;grid-template-columns:1fr 1fr}}
 @media(max-width:720px){.wrap{grid-template-columns:1fr;padding:0 8px;gap:10px}.left{display:contents}.logo{order:-2}main.col{order:-1}.hero h1{font-size:22px}}
 /* sizes measured on espn.com, 1440 wide */
+/* ESPN caps the strip and the bar to one centered box just wider than the content (1400 measured) */
+.pb-in{max-width:1400px;margin:0 auto}
+.nav{padding-left:max(16px,calc((100% - 1400px)/2))}
 .pb-wk{padding:0 10px 0 12px}.pb-wk span{display:flex;align-items:center;height:30px;padding:0 12px;font:600 11px/1 var(--sans)}
 .pb-game{width:126px;padding:5px 12px;display:flex;flex-direction:column;justify-content:center;height:65px;box-sizing:border-box}
 .pb-st{font:600 11px/15px var(--sans);margin-bottom:3px}.pb-st span{font-weight:400}

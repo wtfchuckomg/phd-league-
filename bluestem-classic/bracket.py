@@ -5,15 +5,15 @@ Usage: python3 bracket.py 2026 OUT.html   (preview; not part of build.py yet)"""
 import os, sys, json, html
 HERE = os.path.dirname(os.path.abspath(__file__))
 
-# From the printed 2026 bracket (Chuck, 2026-12-22). Top team = home. Times by game.
-SHEET = {2026: {
-    "dates": "Jan. 22 - Jan. 26",
+# From the printed 2026 bracket (Chuck, 2026-12-22). Top team = home.
+SHEET = {2026: {   # weather moved games: dates only, no times (Chuck, 2026-12-22); 7th place was cancelled
+    "dates": "Jan. 22 - Feb. 16",
     "seeds": {"Wichita Collegiate": 1, "Kapaun Mt. Carmel": 2, "Emporia": 3, "Manhattan CHIEF": 4,
               "Wichita Trinity": 5, "Arkansas City": 6, "El Dorado": 7, "Goddard": 8},
-    "qf": [("Wichita Collegiate", "Goddard", "Jan 22 4:15"), ("Manhattan CHIEF", "Wichita Trinity", "Jan 22 2:30"),
-           ("Emporia", "Arkansas City", "Jan 22 6:00"), ("Kapaun Mt. Carmel", "El Dorado", "Jan 22 7:45")],
-    "sf": ["Jan 23 6:00", "Jan 23 4:15"], "co": ["Jan 23 12:45", "Jan 23 2:30"],
-    1: "Jan 26 7:45", 3: "Jan 26 6:00", 5: "Jan 26 4:15", 7: "Jan 26 2:30"}}
+    "qf": [("Wichita Collegiate", "Goddard", "Jan. 22"), ("Manhattan CHIEF", "Wichita Trinity", "Jan. 22"),
+           ("Emporia", "Arkansas City", "Jan. 22"), ("Kapaun Mt. Carmel", "El Dorado", "Jan. 22")],
+    "sf": ["Jan. 23", "Jan. 23"], "co": ["Jan. 23", "Jan. 23"],
+    1: "Feb. 16", 3: "Jan. 31", 5: "Feb. 16", 7: ""}}
 
 def bracket_ok(Y):
     rd = {r["name"]: r["games"] for r in Y["rounds"]}

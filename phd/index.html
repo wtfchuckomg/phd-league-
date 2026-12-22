@@ -6,12 +6,12 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="PHD Super Duper Fun League">
 <meta property="og:url" content="https://chaneymedia.org/phd/">
-<meta property="og:image" content="https://chaneymedia.org/phd/card.png?v=3">
+<meta property="og:image" content="https://chaneymedia.org/phd/card.png?v=4">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="PHD Super Duper Fun League">
-<meta name="twitter:image" content="https://chaneymedia.org/phd/card.png?v=3">
+<meta name="twitter:image" content="https://chaneymedia.org/phd/card.png?v=4">
 <meta name="theme-color" content="#dd0000">
 <title>PHD Super Duper Fun League</title>
 <style>
@@ -379,6 +379,20 @@ h2::before,h2::after,.hm-h h3::before,.hm-h h3::after{font-family:Arial,sans-ser
 .hm img,.hm-g img,.hm-pr img,.hm-t img,.hm-bye img,#teams td img{filter:drop-shadow(1px 0 0 #FCFCFC) drop-shadow(-1px 0 0 #FCFCFC) drop-shadow(0 1px 0 #FCFCFC) drop-shadow(0 -1px 0 #FCFCFC)}
 .dprev h1::before,.dprev h1::after,.dprev h2::before,.dprev h2::after,.dprev h3::before,.dprev h3::after{content:none!important}
 #sched .bye{padding-left:40px}#sched .tbl tr{height:34px}
+/* Home game cards as matchup screens: away | AT | home, big pixel logo over a big name */
+.hm-g{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:start;background:#000!important}
+.hm-g .gh{grid-column:1/-1;grid-row:1}
+.hm-g::before{content:"AT";grid-column:2;grid-row:2;align-self:center;color:var(--muted);font-size:10px;padding:0 4px;margin-top:-40px}
+.hm-g .row{grid-row:2;flex-direction:column;align-items:center;text-align:center;gap:8px;padding:16px 8px 14px!important;border:0!important}
+.hm-g .row:nth-of-type(1),.hm-g .gh + .row{grid-column:1}
+.hm-g .row + .row{grid-column:3}
+.hm-g .logo,.hm-g .row img{width:72px!important;height:72px!important}
+.hm-g .nm{flex:none;width:100%}
+.hm-g .nm b{font-size:12px;color:#FCFCFC;white-space:normal;line-height:1.4;overflow:visible}
+.hm-g .nm small{display:block;margin-top:4px}
+.hm-g .ov{min-width:0;text-align:center;font-size:12px;color:var(--gold)}
+.hm-g .ov small{display:inline;margin-left:6px}
+@media(max-width:620px){.hm-g .logo,.hm-g .row img{width:56px!important;height:56px!important}.hm-g .nm b{font-size:10px}}
 </style></head>
 <body>
 

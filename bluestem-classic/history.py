@@ -69,6 +69,11 @@ CSS = """<style>
 .ch td.sc{font-variant-numeric:tabular-nums;white-space:nowrap}
 .ch td.ru{color:var(--muted)}
 .ch tbody tr{cursor:pointer}.ch tbody tr:hover td{background:#F7F7F8}
+.bk-nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;margin:4px 0 14px}
+.bk-nav .bk-top{margin:0}.bk-nav .hx-h1{margin:2px 0 0}.bk-nav>div{text-align:center}
+.bk-nav .pv,.bk-nav .nx{font:600 14px var(--sans)}.bk-nav .nx{text-align:right}
+.bk-nav a{color:var(--ink);text-decoration:none}.bk-nav a:hover{text-decoration:underline}
+@media(max-width:720px){.bk-nav{gap:6px}.bk-nav .pv,.bk-nav .nx{font-size:12px}.bk-nav .bk-top img{display:none}.bk-nav .bk-h1{font-size:17px}}
 .yrs{display:flex;justify-content:space-between;margin:14px 0 4px;font:600 13px var(--sans)}
 .yrs a{color:var(--ink);text-decoration:none}.yrs a:hover{text-decoration:underline}
 @media(max-width:720px){.hx{padding:0 8px;margin:10px auto}.hx-h1{font-size:20px}.gms{grid-template-columns:1fr}.ch .hide{display:none}.champ .nm{font-size:19px}}
@@ -124,11 +129,14 @@ for i, Y in enumerate(years):
         first = "Quarterfinals" if "Quarterfinals" in R2 else "First Round"
         res = [round_card(n, [game(g, "") for g in R2[n]]) for n in (first, "Consolation", "Semifinals")]
         res.append(round_card("Medal Round", [game(g, PLACE.get(g["place"], ordinal(g["place"]) + " Place")) for g in sorted(Y["medal"], key=lambda g: g["place"])]))
-        body = bhtml + f'<div class="bk">' + (f'<div class="card pad xtra">{extra}</div>' if extra else "") + f'<div class="res">{"".join(res)}</div>{yrs}</div>\n'
+        assert bhtml.count('<div class="bk-top">') == 1 and bhtml.count('</div><div class="card" id="bkc">') == 1
+        bhtml = bhtml.replace('<div class="bk-top">', f'<div class="bk-nav"><span class="pv">{prev}</span><div class="bk-top">', 1)
+        bhtml = bhtml.replace('</div><div class="card" id="bkc">', f'</div><span class="nx">{nxt}</span></div><div class="card" id="bkc">', 1)
+        body = bhtml + f'<div class="bk">' + (f'<div class="card pad xtra">{extra}</div>' if extra else "") + f'<div class="res">{"".join(res)}</div></div>\n'
         css = bcss + "<style>.res .card{padding:0;overflow:visible}.res .rd:first-child{margin-top:14px}.xtra{padding:2px 0}.xtra .mvp:first-child,.xtra .note:first-child{border-top:0}</style>"
     else:
-        body = (f'<div class="hx"><p class="hx-k">{ordinal(Y["edition"])} Annual</p><h1 class="hx-h1">{y} Bluestem Classic</h1>'
-                f'{head}{"".join(cards)}{yrs}</div>\n')
+        body = (f'<div class="hx"><div class="bk-nav"><span class="pv">{prev}</span><div><p class="hx-k">{ordinal(Y["edition"])} Annual</p><h1 class="hx-h1">{y} Bluestem Classic</h1></div><span class="nx">{nxt}</span></div>'
+                f'{head}{"".join(cards)}</div>\n')
         css = ""
     d = os.path.join(HERE, "history", str(y)); os.makedirs(d, exist_ok=True)
     open(os.path.join(d, "index.html"), "w").write(page(f"{y} Results", f"history/{y}/", body, css))

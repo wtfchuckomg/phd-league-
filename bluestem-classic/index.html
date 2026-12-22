@@ -18,8 +18,30 @@
 :root{--page:#EDEEF0;--card:#FFFFFF;--ink:#121212;--muted:#6C6D6F;--line:#DCDDDF;--red:#D6301E;--frank:'Libre Franklin',-apple-system,system-ui,Arial,sans-serif;--sans:-apple-system,system-ui,Roboto,Arial,"Helvetica Neue",Helvetica,sans-serif}
 *{box-sizing:border-box}
 body{margin:0;background:var(--page);color:var(--ink);font-family:var(--sans)}
-.nav{background:#121212;height:46px;display:flex;align-items:stretch;padding-left:max(16px,calc((100% - 1272px)/2))}
-.mark{background:var(--red);color:#fff;display:flex;align-items:center;padding:0 22px 0 18px;margin-left:-14px;clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 100%,0 100%);font:italic 900 19px var(--frank);letter-spacing:.02em;text-transform:uppercase;white-space:nowrap}
+.nav{background:#272829;height:46px;display:flex;align-items:stretch;padding-left:max(16px,calc((100% - 1272px)/2));position:relative;z-index:20}
+.mark{background:var(--red);color:#fff;display:flex;align-items:center;padding:0 26px 0 18px;margin-left:-14px;clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 100%,0 100%);font:italic 900 19px var(--frank);letter-spacing:.02em;text-transform:uppercase;white-space:nowrap;text-decoration:none;box-shadow:inset -10px 0 0 #A82517}
+.burger{display:none;background:var(--red);border:0;color:#fff;width:52px;padding:0;cursor:pointer;align-items:center;justify-content:center}
+.burger i,.burger i::before,.burger i::after{display:block;width:22px;height:3px;border-radius:2px;background:#fff;position:relative;content:""}
+.burger i::before{position:absolute;top:-7px}.burger i::after{position:absolute;top:7px}
+.menu{display:flex;align-items:stretch;margin:0 0 0 14px;padding:0;list-style:none}
+.menu>li{position:relative;display:flex}
+.menu a,.menu button,.menu span.it{display:flex;align-items:center;gap:6px;padding:0 13px;color:#fff;text-decoration:none;font:700 14px var(--sans);background:none;border:0;cursor:pointer;white-space:nowrap}
+.menu span.it{cursor:default}
+.menu>li:hover>a,.menu>li:hover>button,.menu>li:hover>span.it,.menu .on{background:#3A3B3C}
+.caret{width:0;height:0;border:4px solid transparent;border-top:5px solid currentColor;margin-top:4px}
+.drop{display:none;position:absolute;top:100%;left:0;min-width:150px;background:#fff;box-shadow:0 4px 14px rgba(0,0,0,.25);border-radius:0 0 5px 5px;padding:6px 0;margin:0;list-style:none}
+.drop li{padding:8px 16px;font:600 14px var(--sans);color:var(--ink);cursor:default}
+.drop li:hover{background:#F1F2F3}
+.has-drop:hover .drop,.has-drop.open .drop{display:block}
+@media(max-width:720px){
+ .nav{padding-left:0}.burger{display:flex}.mark{margin-left:0;clip-path:polygon(0 0,100% 0,calc(100% - 14px) 100%,0 100%)}
+ .menu{display:none;position:absolute;top:46px;left:0;right:0;flex-direction:column;margin:0;background:#272829;padding:4px 0 10px;box-shadow:0 8px 18px rgba(0,0,0,.3)}
+ .nav.open .menu{display:flex}
+ .menu a,.menu button,.menu span.it{padding:13px 20px;font-size:16px;width:100%}
+ .menu>li{display:block}.drop{position:static;box-shadow:none;background:#1E1F20;border-radius:0;padding:0}
+ .drop li{color:#fff;padding:11px 36px}.drop li:hover{background:#2E2F30}
+ .has-drop:hover .drop{display:none}.has-drop.open .drop{display:block}
+}
 .wrap{max-width:1272px;margin:10px auto;padding:0 16px;display:grid;grid-template-columns:230px minmax(0,1fr) 312px;gap:20px;align-items:start}
 .col{display:grid;gap:12px}
 .card{background:var(--card);border-radius:5px;box-shadow:0 1px 3px rgba(0,0,0,.10);overflow:hidden}
@@ -36,7 +58,18 @@ body{margin:0;background:var(--page);color:var(--ink);font-family:var(--sans)}
 @media(max-width:720px){.wrap{grid-template-columns:1fr;padding:0 8px;gap:10px}.left{display:contents}.logo{order:-2}main.col{order:-1}.hero h1{font-size:22px}}
 </style>
 </head><body>
-<header class="nav"><div class="mark">Bluestem Classic</div></header>
+<header class="nav" id="nav">
+  <button class="burger" aria-label="Menu" aria-expanded="false" onclick="var n=document.getElementById('nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)"><i></i></button>
+  <a class="mark" href="/bluestem-classic/">Bluestem Classic</a>
+  <ul class="menu">
+    <li><a href="/bluestem-classic/" class="on">Home</a></li>
+    <li><span class="it">2027 Bracket</span></li>
+    <li><span class="it">Scoring</span></li>
+    <li class="has-drop"><button aria-expanded="false" onclick="var l=this.parentNode;var o=l.classList.toggle('open');this.setAttribute('aria-expanded',o)">History <span class="caret"></span></button>
+      <ul class="drop"><li>2026</li><li>2025</li><li>2024</li><li>2023</li><li>2022</li><li>2021</li></ul></li>
+  </ul>
+</header>
+<script>document.addEventListener('click',function(e){if(!e.target.closest('.has-drop'))document.querySelectorAll('.has-drop.open').forEach(function(l){l.classList.remove('open')});if(!e.target.closest('#nav'))document.getElementById('nav').classList.remove('open')})</script>
 <div class="wrap">
   <div class="col left">
     <div class="card logo"><img src="logo.jpg" alt="59th Annual Bluestem Classic" width="1000" height="361"></div>

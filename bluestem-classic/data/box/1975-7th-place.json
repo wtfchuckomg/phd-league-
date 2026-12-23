@@ -1,0 +1,149 @@
+{
+ "year": 1975,
+ "game": "7th Place",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "fixes": [
+  "Remington lines 65 vs 64: Klassen 7 -> 6",
+  "Derby lines 62 vs 56: Lang 16 -> 10"
+ ],
+ "teams": [
+  {
+   "name": "Remington",
+   "pts": 64,
+   "quarters": [
+    12,
+    15,
+    20,
+    17
+   ],
+   "fouls": 19,
+   "fouled_out": [],
+   "totals": [
+    21,
+    22,
+    null,
+    64
+   ],
+   "players": [
+    [
+     "Jacobs",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Whittington",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Unruh",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Klassen",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Regier",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Eicher",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Mann",
+     null,
+     null,
+     null,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "Derby",
+   "pts": 56,
+   "quarters": [
+    16,
+    12,
+    14,
+    14
+   ],
+   "fouls": 20,
+   "fouled_out": [],
+   "totals": [
+    23,
+    10,
+    null,
+    56
+   ],
+   "players": [
+    [
+     "Kersting",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Lang",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Howard",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Griffith",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Hearn",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Thompson",
+     null,
+     null,
+     null,
+     3
+    ]
+   ]
+  }
+ ]
+}

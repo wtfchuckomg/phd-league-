@@ -1,13 +1,32 @@
 # Scoring pages (exec'd at the end of history.py after alltime.py; uses BOXES, logo, e, page, ACSS, tm).
 # Every player line in data/box/*.json with known points counts. A player = name + school.
 from collections import defaultdict
+# A last name with no first name that turns up years apart is more than one player (Chuck, 2026-12-23):
+# split it into runs of years and show the years, e.g. "Cahoone (1977)", "Cahoone (1979-81)".
+def _bare(n): return " " not in n.strip() or re.match(r"^[A-Z][a-z]?\. ", n) is not None
+_YRS = defaultdict(set)
+for B, g, Y in BOXES:
+    for t in B["teams"]:
+        for p in t["players"]:
+            if _bare(p[0]): _YRS[(p[0], t["name"])].add(B["year"])
+LABEL = {}
+for (n, sc), ys in _YRS.items():
+    ys = sorted(ys); runs = [[ys[0]]]
+    for y in ys[1:]:
+        if y - runs[-1][-1] > 1 or y - runs[-1][0] > 3: runs.append([y])
+        else: runs[-1].append(y)
+    if len(runs) > 1:
+        for r in runs:
+            lab = f"{n} ({r[0]})" if r[0] == r[-1] else f"{n} ({r[0]}-{str(r[-1])[2:]})"
+            for y in r: LABEL[(y, n, sc)] = lab
+def label(y, n, sc): return LABEL.get((y, n, sc), n)
 LINES = []   # (pts, year, name, school, opponent, box url)
 for B, g, Y in BOXES:
     ts = B["teams"]
     for i, t in enumerate(ts):
         opp = ts[1 - i]["name"]
         for p in t["players"]:
-            if p[-1] is not None: LINES.append((p[-1], B["year"], p[0], t["name"], opp, g["box"]))
+            if p[-1] is not None: LINES.append((p[-1], B["year"], label(B["year"], p[0], t["name"]), t["name"], opp, g["box"]))
 CAR = defaultdict(lambda: [0, 0])   # (name, school) -> [games, points]
 # A player is taken to have played every game his team played that year (Chuck, 2026-12-23):
 # missing from a box = played and didn't score, unless data/missed.json says he missed games.
@@ -19,12 +38,12 @@ SEEN = set()
 for B, g, Y in BOXES:
     for t in B["teams"]:
         for p in t["players"]:
-            SEEN.add((B["year"], p[0], t["name"])); CAR[(p[0], t["name"])][1] += p[-1] or 0
+            L = label(B["year"], p[0], t["name"]); SEEN.add((B["year"], L, t["name"], p[0])); CAR[(L, t["name"])][1] += p[-1] or 0
 MISSED = json.load(open(os.path.join(HERE, "data", "missed.json"))) if os.path.exists(os.path.join(HERE, "data", "missed.json")) else []
 MISS = defaultdict(int)
 for m in MISSED: MISS[(m["year"], m["name"], m["school"])] += m["games"]
-for y, n, s in SEEN:
-    CAR[(n, s)][0] += max(TG[(y, s)] - MISS[(y, n, s)], 1)
+for y, L, s, n in SEEN:
+    CAR[(L, s)][0] += max(TG[(y, s)] - MISS[(y, n, s)], 1)
 
 SCJS = ("<script>(function(){var t=document.querySelector('.ch'),hs=t.querySelectorAll('th.so'),b=t.tBodies[0];"
         "hs.forEach(function(h){h.addEventListener('click',function(){var c=+h.dataset.c,d=h.classList.contains('on')&&h.dataset.d!=='asc'?'asc':'desc';"

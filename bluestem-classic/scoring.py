@@ -50,7 +50,7 @@ SCJS = ("<script>(function(){var t=document.querySelector('.ch'),hs=t.querySelec
         "hs.forEach(function(x){x.classList.remove('on');delete x.dataset.d});h.classList.add('on');h.dataset.d=d;"
         "var r=[].slice.call(b.rows);r.sort(function(a,z){var va=+a.cells[c].dataset.v,vz=+z.cells[c].dataset.v;if(va!==vz)return d==='desc'?vz-va:va-vz;"
         "return (z.cells[4].dataset.v-a.cells[4].dataset.v)||a.dataset.n.localeCompare(z.dataset.n)});"
-        "var v=r.map(function(x){return x.cells[c].dataset.v});r.forEach(function(x,i){var k=v.indexOf(v[i]),t=v.lastIndexOf(v[i])>k;x.cells[0].textContent=(t?'T':'')+(k+1);x.style.display=k<50?'':'none';b.appendChild(x)})})})})()</script>\n")
+        "var v=r.map(function(x){return x.cells[c].dataset.v});r.forEach(function(x,i){var k=v.indexOf(v[i]),t=v.lastIndexOf(v[i])>k;x.cells[0].textContent=(t?'T':'')+(k+1);x.style.display=(c===3?+v[i]>=12:k<50)?'':'none';b.appendChild(x)})})})})()</script>\n")
 SCSS = """<style>
 .ch td.pn{font-weight:600}
 .at .card{overflow-x:auto}

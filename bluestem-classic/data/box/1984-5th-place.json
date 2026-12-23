@@ -1,0 +1,139 @@
+{
+ "year": 1984,
+ "game": "5th Place",
+ "source": "Wichita Eagle, Jan. 29, 1984 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 58,
+   "quarters": [
+    15,
+    18,
+    6,
+    19
+   ],
+   "fouled_out": [],
+   "totals": [
+    23,
+    12,
+    16,
+    58
+   ],
+   "players": [
+    [
+     "Striegel",
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     "Porter",
+     2,
+     0,
+     1,
+     4
+    ],
+    [
+     "Hannah",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Theis",
+     2,
+     2,
+     2,
+     6
+    ],
+    [
+     "Rich Lee",
+     13,
+     3,
+     4,
+     29
+    ],
+    [
+     "Ken Huggins",
+     4,
+     5,
+     6,
+     13
+    ]
+   ],
+   "fouls": 12
+  },
+  {
+   "name": "Chase County",
+   "pts": 53,
+   "quarters": [
+    9,
+    12,
+    14,
+    18
+   ],
+   "fouled_out": [],
+   "totals": [
+    23,
+    7,
+    13,
+    53
+   ],
+   "players": [
+    [
+     "Kohls",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Francka",
+     5,
+     0,
+     2,
+     10
+    ],
+    [
+     "Dale Ouderkirk",
+     4,
+     5,
+     6,
+     13
+    ],
+    [
+     "Meyer",
+     4,
+     0,
+     0,
+     8
+    ],
+    [
+     "K. Ouderkirk",
+     3,
+     1,
+     1,
+     7
+    ],
+    [
+     "Carpenter",
+     6,
+     1,
+     4,
+     13
+    ]
+   ],
+   "fouls": 16
+  }
+ ]
+}

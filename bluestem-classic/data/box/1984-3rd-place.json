@@ -1,0 +1,174 @@
+{
+ "year": 1984,
+ "game": "3rd Place",
+ "source": "Wichita Eagle, Jan. 29, 1984 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 61,
+   "quarters": [
+    19,
+    13,
+    16,
+    13
+   ],
+   "fouled_out": [],
+   "totals": [
+    23,
+    15,
+    30,
+    61
+   ],
+   "players": [
+    [
+     "Harry",
+     3,
+     0,
+     2,
+     6
+    ],
+    [
+     "Bailey",
+     1,
+     0,
+     2,
+     2
+    ],
+    [
+     "Larry Sandifar",
+     4,
+     8,
+     12,
+     16
+    ],
+    [
+     "Woods",
+     1,
+     5,
+     8,
+     7
+    ],
+    [
+     "Keener",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Graham Frazier",
+     8,
+     0,
+     3,
+     16
+    ],
+    [
+     "Bruce",
+     5,
+     2,
+     2,
+     12
+    ]
+   ],
+   "fouls": 18
+  },
+  {
+   "name": "Bishop Carroll",
+   "pts": 51,
+   "quarters": [
+    9,
+    16,
+    8,
+    18
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    13,
+    24,
+    51
+   ],
+   "players": [
+    [
+     "Phil Iseman",
+     2,
+     3,
+     4,
+     7
+    ],
+    [
+     "Roman",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Brian Hornung",
+     5,
+     4,
+     8,
+     14
+    ],
+    [
+     "Tom Carney",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Neville",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "John Lyle",
+     1,
+     4,
+     6,
+     6
+    ],
+    [
+     "Jones",
+     1,
+     0,
+     2,
+     2
+    ],
+    [
+     "Mike Rosenhamer",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Dan Schulte",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Dugan",
+     1,
+     0,
+     0,
+     2
+    ]
+   ],
+   "fouls": 26
+  }
+ ]
+}

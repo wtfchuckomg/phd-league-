@@ -1,0 +1,146 @@
+{
+ "year": 1984,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 27, 1984 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 53,
+   "quarters": [
+    12,
+    8,
+    12,
+    21
+   ],
+   "fouled_out": [],
+   "totals": [
+    22,
+    9,
+    11,
+    53
+   ],
+   "players": [
+    [
+     "Rod Redo",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Stratton Smith",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Brian McGreevy",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Dave Rineberg",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Cory Koch",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "John Mersman",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Hartwell",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "fouls": 15
+  },
+  {
+   "name": "El Dorado",
+   "pts": 50,
+   "quarters": [
+    10,
+    8,
+    15,
+    17
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    12,
+    16,
+    50
+   ],
+   "players": [
+    [
+     "Porter",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Kaufman",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Theis",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Bergkamp",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Rich Lee",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Ken Huggins",
+     null,
+     null,
+     null,
+     19
+    ]
+   ],
+   "fouls": 11
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "year": 1984,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 29, 1984 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Northwest",
+   "pts": 54,
+   "quarters": [
+    14,
+    10,
+    12,
+    18
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    16,
+    19,
+    54
+   ],
+   "players": [
+    [
+     "D. Brown",
+     4,
+     1,
+     2,
+     9
+    ],
+    [
+     "Eric Love",
+     6,
+     2,
+     2,
+     14
+    ],
+    [
+     "Steve Wynn",
+     5,
+     2,
+     2,
+     12
+    ],
+    [
+     "Brandenberg",
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     "M. Brown",
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     "Troy Rochat",
+     2,
+     7,
+     9,
+     11
+    ],
+    [
+     "Chris Gilkey",
+     2,
+     0,
+     0,
+     4
+    ]
+   ],
+   "fouls": 12
+  },
+  {
+   "name": "Bishop Carroll",
+   "pts": 46,
+   "quarters": [
+    4,
+    14,
+    16,
+    12
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    6,
+    8,
+    46
+   ],
+   "players": [
+    [
+     "Brian Hornung",
+     1,
+     0,
+     1,
+     2
+    ],
+    [
+     "John Lyle",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Dan Schulte",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Tom Carney",
+     5,
+     4,
+     5,
+     14
+    ],
+    [
+     "Phil Iseman",
+     6,
+     0,
+     0,
+     12
+    ],
+    [
+     "Mike Rosenhamer",
+     5,
+     2,
+     2,
+     12
+    ]
+   ],
+   "fouls": 15
+  }
+ ]
+}

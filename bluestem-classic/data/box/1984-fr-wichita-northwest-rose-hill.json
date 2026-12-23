@@ -1,0 +1,195 @@
+{
+ "year": 1984,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 27, 1984 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Northwest",
+   "pts": 83,
+   "quarters": [
+    25,
+    22,
+    9,
+    27
+   ],
+   "fouled_out": [],
+   "totals": [
+    34,
+    15,
+    27,
+    83
+   ],
+   "players": [
+    [
+     "Rex Anderson",
+     2,
+     3,
+     4,
+     7
+    ],
+    [
+     "D. Brown",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Eric Love",
+     9,
+     0,
+     0,
+     18
+    ],
+    [
+     "Coleman",
+     4,
+     0,
+     1,
+     8
+    ],
+    [
+     "Steve Wynn",
+     3,
+     2,
+     2,
+     8
+    ],
+    [
+     "Brandenberg",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Roland",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "M. Brown",
+     2,
+     2,
+     5,
+     6
+    ],
+    [
+     "Troy Rochat",
+     5,
+     2,
+     4,
+     12
+    ],
+    [
+     "Chris Gilkey",
+     2,
+     2,
+     5,
+     6
+    ],
+    [
+     "Lanterman",
+     2,
+     1,
+     2,
+     5
+    ],
+    [
+     "Fralick",
+     2,
+     2,
+     2,
+     6
+    ]
+   ],
+   "fouls": 14
+  },
+  {
+   "name": "Rose Hill",
+   "pts": 45,
+   "quarters": [
+    12,
+    9,
+    10,
+    14
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    7,
+    13,
+    45
+   ],
+   "players": [
+    [
+     "Steve Moeder",
+     5,
+     0,
+     0,
+     10
+    ],
+    [
+     "Myers",
+     0,
+     2,
+     4,
+     2
+    ],
+    [
+     "Richardson",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Johannes",
+     1,
+     2,
+     2,
+     4
+    ],
+    [
+     "Potts",
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     "Farber",
+     4,
+     0,
+     0,
+     8
+    ],
+    [
+     "Kendall Gammon",
+     8,
+     2,
+     4,
+     18
+    ],
+    [
+     "Kringen",
+     0,
+     1,
+     2,
+     1
+    ]
+   ],
+   "fouls": 21
+  }
+ ]
+}

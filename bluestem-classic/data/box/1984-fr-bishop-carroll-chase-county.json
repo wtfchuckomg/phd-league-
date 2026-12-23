@@ -1,0 +1,160 @@
+{
+ "year": 1984,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 27, 1984 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bishop Carroll",
+   "pts": 60,
+   "quarters": [
+    14,
+    16,
+    13,
+    17
+   ],
+   "fouled_out": [],
+   "totals": [
+    25,
+    10,
+    12,
+    60
+   ],
+   "players": [
+    [
+     "Phil Iseman",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Roman",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Brian Hornung",
+     5,
+     3,
+     5,
+     13
+    ],
+    [
+     "Tom Carney",
+     6,
+     0,
+     0,
+     12
+    ],
+    [
+     "Miller",
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     "Neville",
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     "John Lyle",
+     4,
+     2,
+     2,
+     10
+    ],
+    [
+     "Mike Rosenhamer",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Dan Schulte",
+     4,
+     1,
+     1,
+     9
+    ]
+   ],
+   "fouls": 20
+  },
+  {
+   "name": "Chase County",
+   "pts": 36,
+   "quarters": [
+    13,
+    8,
+    6,
+    9
+   ],
+   "fouled_out": [],
+   "totals": [
+    14,
+    8,
+    16,
+    36
+   ],
+   "players": [
+    [
+     "Scott",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Francka",
+     3,
+     0,
+     2,
+     6
+    ],
+    [
+     "Dale Ouderkirk",
+     3,
+     6,
+     8,
+     12
+    ],
+    [
+     "Meyer",
+     4,
+     2,
+     2,
+     10
+    ],
+    [
+     "K. Ouderkirk",
+     1,
+     0,
+     1,
+     2
+    ],
+    [
+     "Carpenter",
+     2,
+     0,
+     2,
+     4
+    ]
+   ],
+   "fouls": 11
+  }
+ ]
+}

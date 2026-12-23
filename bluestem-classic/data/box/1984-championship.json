@@ -1,0 +1,139 @@
+{
+ "year": 1984,
+ "game": "Championship",
+ "source": "Wichita Eagle, Jan. 29, 1984 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Northwest",
+   "pts": 42,
+   "quarters": [
+    8,
+    11,
+    14,
+    9
+   ],
+   "fouled_out": [],
+   "totals": [
+    16,
+    10,
+    14,
+    42
+   ],
+   "players": [
+    [
+     "Rex Anderson",
+     0,
+     3,
+     4,
+     3
+    ],
+    [
+     "D. Brown",
+     2,
+     4,
+     4,
+     8
+    ],
+    [
+     "Eric Love",
+     3,
+     0,
+     1,
+     6
+    ],
+    [
+     "Steve Wynn",
+     6,
+     2,
+     2,
+     14
+    ],
+    [
+     "Troy Rochat",
+     2,
+     1,
+     4,
+     5
+    ],
+    [
+     "Chris Gilkey",
+     3,
+     0,
+     0,
+     6
+    ]
+   ],
+   "fouls": 12
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 40,
+   "quarters": [
+    8,
+    6,
+    12,
+    14
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    2,
+    5,
+    40
+   ],
+   "players": [
+    [
+     "Stratton Smith",
+     1,
+     0,
+     2,
+     2
+    ],
+    [
+     "Brian McGreevy",
+     4,
+     0,
+     0,
+     8
+    ],
+    [
+     "Dave Rineberg",
+     6,
+     0,
+     0,
+     12
+    ],
+    [
+     "Cory Koch",
+     4,
+     2,
+     3,
+     10
+    ],
+    [
+     "John Mersman",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Fox",
+     3,
+     0,
+     0,
+     6
+    ]
+   ],
+   "fouls": 12
+  }
+ ]
+}

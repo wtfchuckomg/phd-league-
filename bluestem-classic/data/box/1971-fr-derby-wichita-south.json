@@ -1,0 +1,152 @@
+{
+ "year": 1971,
+ "game": "First Round",
+ "source": "newspaper clipping Chuck sent 2026-12-22 (South's half held: its lines add to 52, not 62)",
+ "columns": [
+  "name",
+  "fg",
+  "fga",
+  "ftm",
+  "fta",
+  "reb",
+  "pf",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Derby",
+   "pts": 66,
+   "quarters": [
+    12,
+    18,
+    13,
+    11,
+    4,
+    8
+   ],
+   "totals": [
+    23,
+    41,
+    20,
+    28,
+    32,
+    21,
+    66
+   ],
+   "players": [
+    [
+     "Wilson",
+     1,
+     1,
+     0,
+     0,
+     0,
+     2,
+     2
+    ],
+    [
+     "Hermreck",
+     4,
+     10,
+     6,
+     10,
+     11,
+     5,
+     14
+    ],
+    [
+     "Wiseman",
+     1,
+     2,
+     2,
+     3,
+     2,
+     3,
+     4
+    ],
+    [
+     "Rutter",
+     0,
+     0,
+     3,
+     3,
+     0,
+     0,
+     3
+    ],
+    [
+     "Wrightsman",
+     2,
+     3,
+     1,
+     1,
+     5,
+     5,
+     5
+    ],
+    [
+     "Brewer",
+     2,
+     4,
+     3,
+     4,
+     5,
+     1,
+     7
+    ],
+    [
+     "Larry Johnson",
+     5,
+     9,
+     1,
+     2,
+     4,
+     3,
+     11
+    ],
+    [
+     "Mike Hall",
+     7,
+     9,
+     4,
+     5,
+     5,
+     2,
+     18
+    ],
+    [
+     "Lauber",
+     1,
+     3,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "Wichita South",
+   "pts": 62,
+   "quarters": [
+    17,
+    5,
+    19,
+    13,
+    4,
+    4
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    62
+   ],
+   "players": []
+  }
+ ]
+}

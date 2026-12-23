@@ -6,7 +6,8 @@ import os, sys, json, html
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 # From the printed 2026 bracket (Chuck, 2026-12-22). Top team = home.
-SHEET = {1970: {"qf": [("Augusta", "Wellington", "Jan. 23"), ("Wichita South", "Chanute", "Jan. 23"), ("El Dorado", "Chase County", "Jan. 23"), ("Derby", "Eureka", "Jan. 23")],
+SHEET = {1971: {"qf": [("Chase County", "Augusta", "Jan. 18"), ("Derby", "Wichita South", "Jan. 18"), ("El Dorado", "Nickerson", ""), ("Wellington", "Sedan", "")]},   # Chuck, 2026-12-22: first two on Monday, Jan. 18
+         1970: {"qf": [("Augusta", "Wellington", "Jan. 23"), ("Wichita South", "Chanute", "Jan. 23"), ("El Dorado", "Chase County", "Jan. 23"), ("Derby", "Eureka", "Jan. 23")],
                "sf": ["Jan. 24", "Jan. 24"], "co": ["Jan. 24", "Jan. 24"], 1: "Jan. 25", 3: "Jan. 25", 5: "Jan. 25", 7: "Jan. 25"},   # Chuck, 2026-12-22
          1969: {"qf": [("Augusta", "Eureka", "Jan. 23"), ("Wichita South", "Derby", "Jan. 23"), ("Newton", "Chase County", "Jan. 23"), ("Chanute", "El Dorado", "Jan. 23")], "sf": ["Jan. 24", "Jan. 24"], "co": ["Jan. 24", "Jan. 24"], 1: "Jan. 25", 3: "Jan. 25", 5: "Jan. 25", 7: "Jan. 25"},   # Chuck, 2026-12-22
          2026: {   # weather moved games: dates only, no times (Chuck, 2026-12-22); 7th place was cancelled

@@ -1,0 +1,139 @@
+{
+ "year": 1971,
+ "game": "First Round",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "pf",
+  "pts"
+ ],
+ "fixes": [
+  "results list said Augusta 45; the box (16 FG, 14 FT) and the story make it 46",
+  "Augusta's quarters print 6-12-14-9 = 41, not 46: shown as dashes",
+  "Augusta's fouls print 14; the lines add to 11"
+ ],
+ "teams": [
+  {
+   "name": "Chase County",
+   "pts": 51,
+   "quarters": [
+    14,
+    14,
+    8,
+    15
+   ],
+   "totals": [
+    16,
+    19,
+    16,
+    51
+   ],
+   "players": [
+    [
+     "Jim Brickell",
+     3,
+     8,
+     5,
+     14
+    ],
+    [
+     "Mike Horst",
+     1,
+     2,
+     2,
+     4
+    ],
+    [
+     "Bruce Krase",
+     5,
+     4,
+     1,
+     14
+    ],
+    [
+     "Dave Wilson",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Steve Klotz",
+     4,
+     2,
+     4,
+     10
+    ],
+    [
+     "Dave Cooper",
+     3,
+     3,
+     4,
+     9
+    ]
+   ]
+  },
+  {
+   "name": "Augusta",
+   "pts": 46,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "totals": [
+    16,
+    14,
+    11,
+    46
+   ],
+   "players": [
+    [
+     "Lenn Roberts",
+     2,
+     3,
+     4,
+     7
+    ],
+    [
+     "Joe Rovenstine",
+     0,
+     6,
+     3,
+     6
+    ],
+    [
+     "Chris Stanford",
+     0,
+     2,
+     4,
+     2
+    ],
+    [
+     "Randy Huddleston",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Greg Johnson",
+     11,
+     3,
+     0,
+     25
+    ],
+    [
+     "Williamson",
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  }
+ ]
+}

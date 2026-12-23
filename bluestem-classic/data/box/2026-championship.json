@@ -1,0 +1,97 @@
+{
+ "year": 2026,
+ "game": "Championship",
+ "source": "Points by jersey number, Chuck 2026-12-23",
+ "fixes": [
+  "Kapaun's listed points add to 76 of 79"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 55,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "players": [],
+   "totals": [
+    null,
+    null,
+    null,
+    55
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 79,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "players": [
+    [
+     "Jordan Maingu",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Jude Porter",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Rocco Keller",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Cole Rapp",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Blaise Dalian",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Braylon Jones",
+     null,
+     null,
+     null,
+     7
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    79
+   ],
+   "fouled_out": [],
+   "others": 3
+  }
+ ]
+}

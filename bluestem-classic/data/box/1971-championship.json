@@ -1,0 +1,164 @@
+{
+ "year": 1971,
+ "game": "Championship",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "pf",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 84,
+   "quarters": [
+    22,
+    24,
+    21,
+    17
+   ],
+   "fouls": 21,
+   "fouled_out": [
+    "Dave Livingston"
+   ],
+   "totals": [
+    31,
+    22,
+    21,
+    84
+   ],
+   "players": [
+    [
+     "Joe Spillman",
+     6,
+     7,
+     1,
+     19
+    ],
+    [
+     "Barry Cross",
+     1,
+     0,
+     4,
+     2
+    ],
+    [
+     "Randy Potter",
+     7,
+     6,
+     4,
+     20
+    ],
+    [
+     "Jim Jackson",
+     8,
+     4,
+     3,
+     20
+    ],
+    [
+     "Dave Livingston",
+     7,
+     2,
+     5,
+     16
+    ],
+    [
+     "Benson",
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     "Fagg",
+     2,
+     0,
+     2,
+     4
+    ],
+    [
+     "Rains",
+     0,
+     1,
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "Chase County",
+   "pts": 66,
+   "quarters": [
+    13,
+    17,
+    23,
+    13
+   ],
+   "fouls": 20,
+   "fouled_out": [
+    "Jim Brickell",
+    "Dave Cooper"
+   ],
+   "totals": [
+    25,
+    16,
+    20,
+    66
+   ],
+   "players": [
+    [
+     "Jim Brickell",
+     7,
+     2,
+     5,
+     16
+    ],
+    [
+     "Mike Horst",
+     2,
+     0,
+     1,
+     4
+    ],
+    [
+     "Bruce Krase",
+     7,
+     7,
+     3,
+     21
+    ],
+    [
+     "Steve Klotz",
+     2,
+     2,
+     4,
+     6
+    ],
+    [
+     "Dave Cooper",
+     6,
+     2,
+     5,
+     14
+    ],
+    [
+     "Mike Gibb",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Keneith Jones",
+     1,
+     2,
+     0,
+     4
+    ]
+   ]
+  }
+ ]
+}

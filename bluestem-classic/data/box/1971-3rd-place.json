@@ -1,0 +1,149 @@
+{
+ "year": 1971,
+ "game": "3rd Place",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "pf",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wellington",
+   "pts": 58,
+   "quarters": [
+    19,
+    8,
+    12,
+    19
+   ],
+   "fouls": 14,
+   "fouled_out": [
+    "Randy Walker"
+   ],
+   "totals": [
+    23,
+    12,
+    14,
+    58
+   ],
+   "players": [
+    [
+     "Jeff Deschaine",
+     4,
+     1,
+     0,
+     9
+    ],
+    [
+     "Randy Walker",
+     2,
+     0,
+     5,
+     4
+    ],
+    [
+     "Chad Renn",
+     3,
+     3,
+     1,
+     9
+    ],
+    [
+     "Steve Meeker",
+     6,
+     0,
+     1,
+     12
+    ],
+    [
+     "Daryl Heasty",
+     3,
+     3,
+     3,
+     9
+    ],
+    [
+     "Strader",
+     2,
+     2,
+     2,
+     6
+    ],
+    [
+     "Jeff Davis",
+     3,
+     3,
+     2,
+     9
+    ]
+   ]
+  },
+  {
+   "name": "Derby",
+   "pts": 41,
+   "quarters": [
+    10,
+    7,
+    10,
+    14
+   ],
+   "fouls": 13,
+   "fouled_out": [
+    "Wrightsman"
+   ],
+   "totals": [
+    17,
+    7,
+    13,
+    41
+   ],
+   "players": [
+    [
+     "Larry Johnson",
+     8,
+     0,
+     2,
+     16
+    ],
+    [
+     "Hermreck",
+     4,
+     1,
+     3,
+     9
+    ],
+    [
+     "Brewer",
+     1,
+     3,
+     0,
+     5
+    ],
+    [
+     "Wrightsman",
+     0,
+     2,
+     5,
+     2
+    ],
+    [
+     "Wiseman",
+     2,
+     0,
+     2,
+     4
+    ],
+    [
+     "McGuire",
+     2,
+     1,
+     1,
+     5
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "year": 1971,
+ "game": "5th Place",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "pf",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 54,
+   "quarters": [
+    6,
+    7,
+    16,
+    25
+   ],
+   "fouls": 12,
+   "fouled_out": [],
+   "totals": [
+    22,
+    10,
+    12,
+    54
+   ],
+   "players": [
+    [
+     "David Moon",
+     1,
+     1,
+     2,
+     3
+    ],
+    [
+     "Lyn Roberts",
+     2,
+     6,
+     1,
+     10
+    ],
+    [
+     "Joe Rovenstine",
+     1,
+     2,
+     1,
+     4
+    ],
+    [
+     "Randy Huddleston",
+     9,
+     1,
+     2,
+     19
+    ],
+    [
+     "Greg Johnson",
+     4,
+     0,
+     3,
+     8
+    ],
+    [
+     "Chris Stanford",
+     5,
+     0,
+     3,
+     10
+    ]
+   ]
+  },
+  {
+   "name": "Sedan",
+   "pts": 40,
+   "quarters": [
+    7,
+    7,
+    11,
+    15
+   ],
+   "fouls": 18,
+   "fouled_out": [
+    "Darnall"
+   ],
+   "totals": [
+    15,
+    10,
+    18,
+    40
+   ],
+   "players": [
+    [
+     "Jansen",
+     0,
+     2,
+     1,
+     2
+    ],
+    [
+     "Darnall",
+     1,
+     0,
+     5,
+     2
+    ],
+    [
+     "Mike Wilson",
+     2,
+     1,
+     2,
+     5
+    ],
+    [
+     "Borchers",
+     3,
+     2,
+     2,
+     8
+    ],
+    [
+     "Jeffrey",
+     2,
+     2,
+     4,
+     6
+    ],
+    [
+     "Terry Davidson",
+     7,
+     3,
+     4,
+     17
+    ]
+   ]
+  }
+ ]
+}

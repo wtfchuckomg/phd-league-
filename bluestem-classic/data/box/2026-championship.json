@@ -17,10 +17,10 @@
    "name": "Wichita Collegiate",
    "pts": 55,
    "quarters": [
-    null,
-    null,
-    null,
-    null
+    12,
+    15,
+    21,
+    7
    ],
    "players": [
     [
@@ -78,10 +78,10 @@
    "name": "Kapaun Mt. Carmel",
    "pts": 79,
    "quarters": [
-    null,
-    null,
-    null,
-    null
+    23,
+    18,
+    16,
+    22
    ],
    "players": [
     [

@@ -1,0 +1,159 @@
+{
+ "year": 1973,
+ "game": "First Round",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Sedan",
+   "pts": 59,
+   "quarters": [
+    21,
+    18,
+    12,
+    8
+   ],
+   "fouls": 19,
+   "fouled_out": [],
+   "totals": [
+    25,
+    9,
+    null,
+    59
+   ],
+   "players": [
+    [
+     "Rick Borchers",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Steve Burns",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Rodney Dickens",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Gragg Pape",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Calvin Carra",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Les Davis",
+     null,
+     null,
+     null,
+     5
+    ]
+   ]
+  },
+  {
+   "name": "Derby",
+   "pts": 47,
+   "quarters": [
+    12,
+    11,
+    12,
+    12
+   ],
+   "fouls": 19,
+   "fouled_out": [],
+   "totals": [
+    17,
+    13,
+    null,
+    47
+   ],
+   "players": [
+    [
+     "Wayne Gifford",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Bowern",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Randy Johnson",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Chris Flattery",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Pinkston",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Brown",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jim Dieckgrafe",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Bart Case",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Frank Gerwick",
+     null,
+     null,
+     null,
+     4
+    ]
+   ]
+  }
+ ]
+}

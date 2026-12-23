@@ -1,0 +1,147 @@
+{
+ "year": 1973,
+ "game": "First Round",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita South",
+   "pts": 65,
+   "quarters": [
+    8,
+    15,
+    22,
+    20
+   ],
+   "fouls": 17,
+   "fouled_out": [],
+   "totals": [
+    27,
+    11,
+    19,
+    65
+   ],
+   "players": [
+    [
+     "Scoville",
+     4,
+     0,
+     2,
+     8
+    ],
+    [
+     "Dave Roberts",
+     7,
+     2,
+     4,
+     16
+    ],
+    [
+     "Hardesty",
+     3,
+     1,
+     2,
+     7
+    ],
+    [
+     "Johnson",
+     4,
+     2,
+     2,
+     10
+    ],
+    [
+     "Schreck",
+     4,
+     1,
+     2,
+     9
+    ],
+    [
+     "McCarty",
+     3,
+     0,
+     1,
+     6
+    ],
+    [
+     "Horton",
+     2,
+     5,
+     6,
+     9
+    ]
+   ]
+  },
+  {
+   "name": "Valley Center",
+   "pts": 55,
+   "quarters": [
+    11,
+    11,
+    14,
+    19
+   ],
+   "fouls": 16,
+   "fouled_out": [
+    "Lawrence"
+   ],
+   "totals": [
+    21,
+    13,
+    21,
+    55
+   ],
+   "players": [
+    [
+     "Wornkey",
+     2,
+     1,
+     4,
+     5
+    ],
+    [
+     "Brian Westerfield",
+     5,
+     6,
+     8,
+     16
+    ],
+    [
+     "Lawrence",
+     4,
+     2,
+     2,
+     10
+    ],
+    [
+     "Kelly Minerd",
+     8,
+     1,
+     3,
+     17
+    ],
+    [
+     "Haas",
+     2,
+     2,
+     2,
+     6
+    ],
+    [
+     "Dawson",
+     0,
+     1,
+     2,
+     1
+    ]
+   ]
+  }
+ ]
+}

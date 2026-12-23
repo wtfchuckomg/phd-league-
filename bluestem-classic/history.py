@@ -192,15 +192,26 @@ for B, g, Y in BOXES:
     def side(t, cls): return f'<div class="tm {cls}">{logo(t["name"], 56)}<div class="nm">{e(t["name"])}</div><div class="sc">{t["pts"]}</div></div>'
     qh = "".join(f"<th>{i}</th>" for i in range(1, nq + 1))
     ls = "".join(f'<tr><td><span class="tmn">{logo(t["name"], 20)}{e(t["name"])}</span></td>' + "".join(f"<td>{q}</td>" for q in t["quarters"]) + f'<td class="t">{t["pts"]}</td></tr>' for t in (A, H))
+    lst = f'<table class="ls"><thead><tr><th></th>{qh}<th>T</th></tr></thead><tbody>{ls}</tbody></table>' if nq else ""
     sb = (f'<div class="card sb">{side(A, "")}<div class="mid"><div class="fin">Final{"/" + g["ot"] if g["ot"] else ""}</div>'
-          f'<table class="ls"><thead><tr><th></th>{qh}<th>T</th></tr></thead><tbody>{ls}</tbody></table></div>{side(H, "h l")}</div>')
+          f'{lst}</div>{side(H, "h l")}</div>')
+    PF = B.get("columns", [])[3:4] == ["pf"]   # older layout: FT made only, plus each player's fouls
     def team_table(t):
-        rows = "".join(f'<tr><td>{e(p[0])}</td><td class="n">{p[1]}</td><td class="n">{p[2]}-{p[3]}</td><td class="n">{p[4]}</td></tr>' for p in t["players"])
-        fg, fm, fa, pts = t["totals"]
-        rows += f'<tr class="tot"><td>Totals</td><td class="n">{fg}</td><td class="n">{fm}-{fa}</td><td class="n">{pts}</td></tr>'
+        if PF:
+            rows = "".join(f'<tr><td>{e(p[0])}</td><td class="n">{p[1]}</td><td class="n">{p[2]}</td><td class="n">{p[3]}</td><td class="n">{p[4]}</td></tr>' for p in t["players"])
+            rows += '<tr class="tot"><td>Totals</td>' + "".join(f'<td class="n">{v}</td>' for v in t["totals"]) + '</tr>'
+            hd = '<th>Player</th><th class="n">FG</th><th class="n">FT</th><th class="n">PF</th><th class="n">PTS</th>'
+        else:
+            rows = "".join(f'<tr><td>{e(p[0])}</td><td class="n">{p[1]}</td><td class="n">{p[2]}-{p[3]}</td><td class="n">{p[4]}</td></tr>' for p in t["players"])
+            fg, fm, fa, pts = t["totals"]
+            rows += f'<tr class="tot"><td>Totals</td><td class="n">{fg}</td><td class="n">{fm}-{fa}</td><td class="n">{pts}</td></tr>'
+            hd = '<th>Player</th><th class="n">FG</th><th class="n">FT</th><th class="n">PTS</th>'
+        foot = ""
+        if "fouls" in t or t.get("fouled_out"):
+            foot = (f'<div class="tf">' + (f'Team fouls: {t["fouls"]}' if "fouls" in t else "") + ("<br>" if "fouls" in t and t.get("fouled_out") else "")
+                    + (f'Fouled out: {e(", ".join(t["fouled_out"]))}' if t.get("fouled_out") else "") + '</div>')
         return (f'<div class="card pl"><div class="hd">{logo(t["name"], 20)}{e(t["name"])}</div>'
-                f'<table class="pt"><thead><tr><th>Player</th><th class="n">FG</th><th class="n">FT</th><th class="n">PTS</th></tr></thead><tbody>{rows}</tbody></table>'
-                f'<div class="tf">Team fouls: {t["fouls"]}' + (f'<br>Fouled out: {e(", ".join(t["fouled_out"]))}' if t.get("fouled_out") else "") + '</div></div>')
+                f'<table class="pt"><thead><tr>{hd}</tr></thead><tbody>{rows}</tbody></table>{foot}</div>')
     back = f'<a href="/bluestem-classic/history/{y}/">‹ {y}</a>'
     title = f'<div class="bk-nav"><span class="pv">{back}</span><div><p class="hx-k">{y} Bluestem Classic · {e(B["game"])}</p><h1 class="hx-h1">{e(A["name"])} {A["pts"]}, {e(H["name"])} {H["pts"]}</h1></div><span class="nx"></span></div>'
     body = f'<div class="bxs">{title}{sb}<div class="tms">{team_table(A)}{team_table(H)}</div></div>\n'

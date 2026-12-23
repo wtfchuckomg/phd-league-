@@ -1,0 +1,165 @@
+{
+ "year": 2017,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 20, 2017 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 51,
+   "quarters": [
+    19,
+    6,
+    10,
+    16
+   ],
+   "players": [
+    [
+     "Failes",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Cal Hartley",
+     null,
+     null,
+     null,
+     28
+    ],
+    [
+     "Meier",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Straw",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Seivley",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Erikson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jernigan",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    51
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Gardner-Edgerton",
+   "pts": 59,
+   "quarters": [
+    11,
+    14,
+    18,
+    16
+   ],
+   "players": [
+    [
+     "Hatton",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Toomey",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Nichols",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Rohr",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Conner Boyt",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Marshall",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jennings",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Reed",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Soza",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    59
+   ],
+   "fouled_out": []
+  }
+ ]
+}

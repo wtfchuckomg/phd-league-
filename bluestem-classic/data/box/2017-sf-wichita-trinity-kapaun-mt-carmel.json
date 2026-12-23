@@ -1,0 +1,165 @@
+{
+ "year": 2017,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 21, 2017 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 61,
+   "quarters": [
+    22,
+    12,
+    17,
+    10
+   ],
+   "players": [
+    [
+     "Chris Meitzner",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Thomas Wells",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Hutton",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Keaton Eberhart",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Valentas",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "J.T. Bell",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Jack Barrier",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    61
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Trinity",
+   "pts": 63,
+   "quarters": [
+    14,
+    25,
+    14,
+    10
+   ],
+   "players": [
+    [
+     "Prohaska",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Caden Williams",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Draper",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Caden VanLandingham",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Jacob Baker",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Jarrett Counts",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Reusser",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "B. Adler",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    63
+   ],
+   "fouled_out": []
+  }
+ ]
+}

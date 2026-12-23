@@ -1,0 +1,144 @@
+{
+ "year": 2017,
+ "game": "5th Place",
+ "source": "Wichita Eagle, Jan. 22, 2017 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Campus",
+   "pts": 51,
+   "quarters": [
+    10,
+    12,
+    9,
+    20
+   ],
+   "players": [
+    [
+     "Demetrius Schley",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Harvey",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Kahmann",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Leslie",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Howard",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Rogers",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    51
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Great Bend",
+   "pts": 56,
+   "quarters": [
+    8,
+    13,
+    15,
+    20
+   ],
+   "players": [
+    [
+     "Brayden Smith",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Crosby",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Perry",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Ireland",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Brock",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Murray",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Esfeld",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    56
+   ],
+   "fouled_out": []
+  }
+ ]
+}

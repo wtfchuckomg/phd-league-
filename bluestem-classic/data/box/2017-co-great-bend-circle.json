@@ -1,0 +1,151 @@
+{
+ "year": 2017,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 21, 2017 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 51,
+   "quarters": [
+    12,
+    12,
+    6,
+    21
+   ],
+   "players": [
+    [
+     "Cal Hartley",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Warren",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Erikson",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Meier",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Failes",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Straw",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jernigan",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    51
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Great Bend",
+   "pts": 59,
+   "quarters": [
+    14,
+    16,
+    14,
+    15
+   ],
+   "players": [
+    [
+     "Crosby",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Brayden Smith",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Murray",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Perry",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Ireland",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Esfeld",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Brock",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    59
+   ],
+   "fouled_out": []
+  }
+ ]
+}

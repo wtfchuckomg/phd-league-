@@ -1,0 +1,130 @@
+{
+ "year": 2017,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 21, 2017 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 42,
+   "quarters": [
+    15,
+    1,
+    6,
+    20
+   ],
+   "players": [
+    [
+     "Burnett",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Clausing",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Michaelis",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Jarin Koehler",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "K. Koehler",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    42
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Campus",
+   "pts": 46,
+   "quarters": [
+    10,
+    9,
+    13,
+    14
+   ],
+   "players": [
+    [
+     "Harvey",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Kahmann",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Demetrius Schley",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Lawrenz",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Howard",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    46
+   ],
+   "fouled_out": []
+  }
+ ]
+}

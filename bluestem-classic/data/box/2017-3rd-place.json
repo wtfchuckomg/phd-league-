@@ -1,0 +1,165 @@
+{
+ "year": 2017,
+ "game": "3rd Place",
+ "source": "Wichita Eagle, Jan. 22, 2017 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 54,
+   "quarters": [
+    11,
+    13,
+    19,
+    11
+   ],
+   "players": [
+    [
+     "Thomas Wells",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Woodward",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Hutton",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Keaton Eberhart",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Jack Barrier",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "J.T. Bell",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Engels",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Valentas",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    54
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Gardner-Edgerton",
+   "pts": 57,
+   "quarters": [
+    10,
+    7,
+    14,
+    26
+   ],
+   "players": [
+    [
+     "Hatton",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Reed",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Toomey",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Rohr",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Conner Boyt",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Rollhagen",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Marshall",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Nichols",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    57
+   ],
+   "fouled_out": []
+  }
+ ]
+}

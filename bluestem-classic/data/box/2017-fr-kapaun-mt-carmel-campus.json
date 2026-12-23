@@ -1,0 +1,158 @@
+{
+ "year": 2017,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 20, 2017 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Campus",
+   "pts": 44,
+   "quarters": [
+    4,
+    12,
+    6,
+    22
+   ],
+   "players": [
+    [
+     "Harvey",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Demetrius Schley",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Kahmann",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Harvey (2)",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Howard",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Lawrenz",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    44
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 58,
+   "quarters": [
+    22,
+    12,
+    12,
+    12
+   ],
+   "players": [
+    [
+     "Hutton",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Keaton Eberhart",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jack Barrier",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Chris Meitzner",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Kennedy",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Thomas Wells",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Engels",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "J.T. Bell",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Channell",
+     null,
+     null,
+     null,
+     7
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    58
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "year": 2017,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 20, 2017 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Great Bend",
+   "pts": 56,
+   "quarters": [
+    9,
+    12,
+    13,
+    22
+   ],
+   "players": [
+    [
+     "Esfeld",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Crosby",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Ireland",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Perry",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Brock",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Murray",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Brayden Smith",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    56
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 69,
+   "quarters": [
+    18,
+    9,
+    14,
+    28
+   ],
+   "players": [
+    [
+     "Cody McNerney",
+     null,
+     null,
+     null,
+     31
+    ],
+    [
+     "Bradley",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Dick",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Cuillo",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Fisher",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Ashley",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Root",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    69
+   ],
+   "fouled_out": []
+  }
+ ]
+}

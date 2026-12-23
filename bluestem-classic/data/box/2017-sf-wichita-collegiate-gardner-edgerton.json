@@ -1,0 +1,151 @@
+{
+ "year": 2017,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 21, 2017 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Gardner-Edgerton",
+   "pts": 54,
+   "quarters": [
+    7,
+    11,
+    21,
+    15
+   ],
+   "players": [
+    [
+     "Reed",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Hatton",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Rohr",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Sosa",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Toomey",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Nichols",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "McKelvey",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    54
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 62,
+   "quarters": [
+    15,
+    16,
+    14,
+    17
+   ],
+   "players": [
+    [
+     "Cody McNerney",
+     null,
+     null,
+     null,
+     25
+    ],
+    [
+     "Fisher",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Kelley",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Ashley",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Root",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Dick",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Cuillo",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    62
+   ],
+   "fouled_out": []
+  }
+ ]
+}

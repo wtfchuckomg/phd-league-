@@ -1,0 +1,151 @@
+{
+ "year": 2017,
+ "game": "7th Place",
+ "source": "Wichita Eagle, Jan. 22, 2017 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 48,
+   "quarters": [
+    12,
+    11,
+    12,
+    13
+   ],
+   "players": [
+    [
+     "Cal Hartley",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Straw",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Coulter",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Jernigan",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Warren",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Meier",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Failes",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    48
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 58,
+   "quarters": [
+    12,
+    16,
+    13,
+    17
+   ],
+   "players": [
+    [
+     "Jarin Koehler",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Burnett",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Michaelis",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Clausing",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Arnold",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Wittenberg",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    58
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -47,7 +47,7 @@ def games_page(slug, title, lines):
     sc_page(slug, title, '<th></th><th>Player</th><th>School</th><th class="n">PTS</th><th>Opponent</th><th class="n">Year</th>',
             [f'<tr><td class="rk">{i}</td><td class="pn">{e(n)}</td><td>{tm2(s)}</td><td class="n"><b>{pts}</b></td><td>{tm2(o)}</td>'
              f'<td class="n yl"><a href="{u}">{y}</a></td></tr>' for i, (pts, y, n, s, o, u) in zip(tied([x[0] for x in lines]), lines)])
-games_page("single-game", "Single-Game Scoring", [x for x in LINES if x[0] > 0])   # no scoreless games shown
+games_page("single-game", "Single-Game Scoring", [x for x in LINES if x[0] >= 15])   # public list: 15+ only for now (Chuck, 2026-12-22); all lines still tracked
 games_page("25-points", "25-Point Games", [x for x in LINES if x[0] >= 25])
 games_page("20-points", "20-Point Games", [x for x in LINES if x[0] >= 20])
 print("scoring:", len(LINES), "player games,", sum(x[0] > 0 for x in LINES), "shown,", len(CAR), "players,", sum(x[0] >= 20 for x in LINES), "20+,", sum(x[0] >= 25 for x in LINES), "25+")

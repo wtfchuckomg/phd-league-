@@ -1,0 +1,151 @@
+{
+ "year": 2016,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 23, 2016 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Great Bend",
+   "pts": 31,
+   "quarters": [
+    3,
+    10,
+    11,
+    7
+   ],
+   "players": [
+    [
+     "Trey Ibarra",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "T. Esfeld",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Murray",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Perry",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Crosby",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Smith",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    31
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 51,
+   "quarters": [
+    17,
+    17,
+    10,
+    7
+   ],
+   "players": [
+    [
+     "Cody McNerney",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Cameron Christian",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "A. Murphy",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Austin Waddell",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Xzavier Adams",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Jack Larsen",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "J. Newlin",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "N. Kelley",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    51
+   ],
+   "fouled_out": []
+  }
+ ]
+}

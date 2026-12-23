@@ -1,0 +1,151 @@
+{
+ "year": 2016,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 23, 2016 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 50,
+   "quarters": [
+    11,
+    19,
+    7,
+    13
+   ],
+   "players": [
+    [
+     "Brendan Horyna",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Cal Hartley",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "C. Parr",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "C. Straw",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "C. Eastridge",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "M. Walthers",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    50
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Newton",
+   "pts": 70,
+   "quarters": [
+    12,
+    20,
+    21,
+    17
+   ],
+   "players": [
+    [
+     "Tevin Berry",
+     null,
+     null,
+     null,
+     26
+    ],
+    [
+     "D. Peterson",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "C. Kelley",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "N. Ahrens",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "M. McKinney",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "J. Veenstra",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "J. Schroeder",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "C. Valdez",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    70
+   ],
+   "fouled_out": []
+  }
+ ]
+}

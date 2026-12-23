@@ -1,0 +1,172 @@
+{
+ "year": 2016,
+ "game": "Championship",
+ "source": "Wichita Eagle, Jan. 24, 2016 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 49,
+   "quarters": [
+    16,
+    12,
+    2,
+    19
+   ],
+   "players": [
+    [
+     "McCarthy",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "J. Kimble",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Trevor Burnett",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "K. Fowler",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Andrews",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "K. Koehler",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "J. Koehler",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Michaelis",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hildreth",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    49
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 64,
+   "quarters": [
+    7,
+    18,
+    15,
+    24
+   ],
+   "players": [
+    [
+     "Chris Meitzner",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Thomas Wells",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Brock Monty",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "M. Woodward",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "M. Hutton",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Edminston",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "J. Bell",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    64
+   ],
+   "fouled_out": []
+  }
+ ]
+}

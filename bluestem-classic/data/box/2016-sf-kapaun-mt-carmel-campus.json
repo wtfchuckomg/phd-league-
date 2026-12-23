@@ -1,0 +1,151 @@
+{
+ "year": 2016,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 23, 2016 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Campus",
+   "pts": 43,
+   "quarters": [
+    10,
+    8,
+    16,
+    9
+   ],
+   "players": [
+    [
+     "C. Leeper",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "T. Kahmann",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "N. Moody",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "D. Schley",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "J. Binkley",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "C. Howard",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "C. Harvey",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    43
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 55,
+   "quarters": [
+    14,
+    14,
+    20,
+    7
+   ],
+   "players": [
+    [
+     "Brock Monty",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Thomas Wells",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Chris Meitzner",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "J. Bell",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "C. Oatsdean",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "M. Woodward",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "M. Hutton",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    55
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "year": 2016,
+ "game": "7th Place",
+ "source": "Wichita Eagle, Jan. 24, 2016 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Great Bend",
+   "pts": 66,
+   "quarters": [
+    13,
+    16,
+    14,
+    23
+   ],
+   "players": [
+    [
+     "K. Crosby",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Trey Ibarra",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "J. Murray",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "K. Ireland",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "B. Smith",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "L. Perry",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Q. Elliott",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    66
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Circle",
+   "pts": 75,
+   "quarters": [
+    13,
+    21,
+    19,
+    22
+   ],
+   "players": [
+    [
+     "Cal Hartley",
+     null,
+     null,
+     null,
+     24
+    ],
+    [
+     "Brendan Horyna",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "C. Parr",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "C. Straw",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "M. Walthers",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "C. Eastridge",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "D. Meier",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    75
+   ],
+   "fouled_out": []
+  }
+ ]
+}

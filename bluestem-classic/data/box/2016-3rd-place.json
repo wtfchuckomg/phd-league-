@@ -1,0 +1,158 @@
+{
+ "year": 2016,
+ "game": "3rd Place",
+ "source": "Wichita Eagle, Jan. 24, 2016 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Campus",
+   "pts": 41,
+   "quarters": [
+    11,
+    13,
+    8,
+    9
+   ],
+   "players": [
+    [
+     "C. Howard",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "C. Leeper",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "N. Moody",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "J. Binkley",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "F. Harvey Jr.",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "D. Schley",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "T. McKenzie",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    41
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Trinity",
+   "pts": 45,
+   "quarters": [
+    10,
+    14,
+    4,
+    17
+   ],
+   "players": [
+    [
+     "Drew Thornton",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Ben Adler",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "J. Counts",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "T. Floyd",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "C. Johnson",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "J. Newport",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "M. List",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "L. Prohaska",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    45
+   ],
+   "fouled_out": []
+  }
+ ]
+}

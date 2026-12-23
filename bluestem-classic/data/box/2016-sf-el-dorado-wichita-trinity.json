@@ -1,0 +1,137 @@
+{
+ "year": 2016,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 23, 2016 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Trinity",
+   "pts": 37,
+   "quarters": [
+    6,
+    5,
+    9,
+    17
+   ],
+   "players": [
+    [
+     "Drew Thornton",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "L. Prohaska",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "J. Counts",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "C. Johnson",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "M. List",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Ben Adler",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "T. Floyd",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    37
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 40,
+   "quarters": [
+    14,
+    11,
+    7,
+    8
+   ],
+   "players": [
+    [
+     "Trevor Burnett",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "J. Kimble",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "K. Fowler",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "J. Koehler",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "K. Koehler",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    40
+   ],
+   "fouled_out": []
+  }
+ ]
+}

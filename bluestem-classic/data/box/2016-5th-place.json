@@ -1,0 +1,158 @@
+{
+ "year": 2016,
+ "game": "5th Place",
+ "source": "Wichita Eagle, Jan. 24, 2016 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Newton",
+   "pts": 51,
+   "quarters": [
+    11,
+    17,
+    10,
+    13
+   ],
+   "players": [
+    [
+     "Tevin Berry",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "D. Peterson",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "N. Ahrens",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "M. McKinney",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "C. Kelley",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "J. Veenstra",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    51
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 73,
+   "quarters": [
+    21,
+    19,
+    20,
+    13
+   ],
+   "players": [
+    [
+     "Cameron Christian",
+     null,
+     null,
+     null,
+     27
+    ],
+    [
+     "Cody McNerney",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Kendall Reed",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "J. Newlin",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "A. Murphy",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "I. Trebilcock",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Xzavier Adams",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "G. Fisher",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "K. Ashley",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    73
+   ],
+   "fouled_out": []
+  }
+ ]
+}

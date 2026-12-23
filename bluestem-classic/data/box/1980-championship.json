@@ -1,0 +1,146 @@
+{
+ "year": 1980,
+ "game": "Championship",
+ "source": "Wichita Eagle, Jan. 27, 1980 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Campus",
+   "pts": 53,
+   "quarters": [
+    14,
+    21,
+    10,
+    8
+   ],
+   "fouled_out": [],
+   "totals": [
+    22,
+    9,
+    10,
+    53
+   ],
+   "players": [
+    [
+     "Todd Kirtley",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Haywood",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Brad Pegg",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Slay",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Darryl Wiesner",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "James Schreiber",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Daryn Stroud",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Barton",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 17
+  },
+  {
+   "name": "Nickerson",
+   "pts": 50,
+   "quarters": [
+    14,
+    17,
+    6,
+    13
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    8,
+    12,
+    50
+   ],
+   "players": [
+    [
+     "Randy Stange",
+     null,
+     null,
+     null,
+     26
+    ],
+    [
+     "Jerry Neufeld",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Wayne Ziegler",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Murray",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Osborne",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 12
+  }
+ ]
+}

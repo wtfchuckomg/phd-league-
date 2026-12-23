@@ -1,0 +1,139 @@
+{
+ "year": 1980,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 26, 1980 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Nickerson",
+   "pts": 52,
+   "quarters": [
+    10,
+    15,
+    10,
+    17
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    14,
+    17,
+    52
+   ],
+   "players": [
+    [
+     "Mike Dirks",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Randy Stange",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Jerry Neufeld",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Ed Engelland",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Murray",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Ullom",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 16
+  },
+  {
+   "name": "El Dorado",
+   "pts": 47,
+   "quarters": [
+    14,
+    11,
+    12,
+    10
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    9,
+    16,
+    47
+   ],
+   "players": [
+    [
+     "Vernon Orndorff",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Mike McCluskey",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Andrews",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Boardman",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Eric Cooper",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Balzer",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "fouls": 15
+  }
+ ]
+}

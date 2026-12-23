@@ -1,0 +1,151 @@
+{
+ "year": 1980,
+ "game": "Consolation",
+ "source": "Salina Journal, Jan. 25, 1980 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 54,
+   "quarters": [
+    8,
+    14,
+    12,
+    20
+   ],
+   "fouled_out": [],
+   "totals": [
+    null,
+    null,
+    null,
+    54
+   ],
+   "players": [
+    [
+     "Gosch",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Hess",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Russell Gibson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Zinn",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Richey",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Patterson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Morgan",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "Beloit",
+   "pts": 45,
+   "quarters": [
+    9,
+    15,
+    14,
+    7
+   ],
+   "fouled_out": [],
+   "totals": [
+    null,
+    null,
+    null,
+    45
+   ],
+   "players": [
+    [
+     "Troy Hawk",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Fulhage",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Bice",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Murray",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Alexander",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Heiman",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Butterfield",
+     null,
+     null,
+     null,
+     1
+    ]
+   ]
+  }
+ ]
+}

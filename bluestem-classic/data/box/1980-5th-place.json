@@ -1,0 +1,160 @@
+{
+ "year": 1980,
+ "game": "5th Place",
+ "source": "Wichita Eagle, Jan. 27, 1980 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 55,
+   "quarters": [
+    10,
+    15,
+    14,
+    16
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    17,
+    28,
+    55
+   ],
+   "players": [
+    [
+     "Hess",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Gosch",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Patterson",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Eric Grooms",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Russell Gibson",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Zinn",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Richey",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Morgan",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 18
+  },
+  {
+   "name": "Chase County",
+   "pts": 48,
+   "quarters": [
+    6,
+    7,
+    13,
+    22
+   ],
+   "fouled_out": [],
+   "totals": [
+    16,
+    16,
+    21,
+    48
+   ],
+   "players": [
+    [
+     "Cress",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Bruch",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Francka",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Barr",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Osgood",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Bullock",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jay Redick",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "fouls": 22
+  }
+ ]
+}

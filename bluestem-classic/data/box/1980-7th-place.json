@@ -1,0 +1,137 @@
+{
+ "year": 1980,
+ "game": "7th Place",
+ "source": "Salina Journal, Jan. 27, 1980 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Beloit",
+   "pts": 48,
+   "quarters": [
+    12,
+    14,
+    11,
+    11
+   ],
+   "fouled_out": [],
+   "totals": [
+    null,
+    null,
+    null,
+    48
+   ],
+   "players": [
+    [
+     "Troy Hawk",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Fulhage",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Bice",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Murray",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Alexander",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Briggs",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Heiman",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "West Elk",
+   "pts": 33,
+   "quarters": [
+    5,
+    11,
+    6,
+    11
+   ],
+   "fouled_out": [],
+   "totals": [
+    null,
+    null,
+    null,
+    33
+   ],
+   "players": [
+    [
+     "Cuevas",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Walker",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Meisch",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Clyde",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Smith",
+     null,
+     null,
+     null,
+     5
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "year": 1980,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 26, 1980 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Campus",
+   "pts": 78,
+   "quarters": [
+    16,
+    14,
+    18,
+    30
+   ],
+   "fouled_out": [],
+   "totals": [
+    35,
+    8,
+    22,
+    78
+   ],
+   "players": [
+    [
+     "Haywood",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Brad Pegg",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Todd Kirtley",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Slay",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Barton",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "James Schreiber",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "George",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Darryl Wiesner",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Daryn Stroud",
+     null,
+     null,
+     null,
+     10
+    ]
+   ],
+   "fouls": 24
+  },
+  {
+   "name": "Sedan",
+   "pts": 70,
+   "quarters": [
+    18,
+    19,
+    19,
+    14
+   ],
+   "fouled_out": [],
+   "totals": [
+    22,
+    26,
+    36,
+    70
+   ],
+   "players": [
+    [
+     "Loyd",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Mark Potter",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Criss",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "McAlister",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Brad Dickens",
+     null,
+     null,
+     null,
+     30
+    ],
+    [
+     "Farris",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 23
+  }
+ ]
+}

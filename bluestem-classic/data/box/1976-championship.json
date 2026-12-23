@@ -1,0 +1,138 @@
+{
+ "year": 1976,
+ "game": "Championship",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Iola",
+   "pts": 65,
+   "quarters": [
+    16,
+    16,
+    15,
+    18
+   ],
+   "fouls": 13,
+   "fouled_out": [],
+   "totals": [
+    28,
+    9,
+    null,
+    65
+   ],
+   "players": [
+    [
+     "Toby McCammon",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Kyle McCammon",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Lind",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Wallace",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Tim Emmons",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Beshore",
+     null,
+     null,
+     null,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "El Dorado",
+   "pts": 57,
+   "quarters": [
+    14,
+    12,
+    11,
+    20
+   ],
+   "fouls": 19,
+   "fouled_out": [],
+   "totals": [
+    27,
+    3,
+    null,
+    57
+   ],
+   "players": [
+    [
+     "Dan Cook",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Wayne Leiker",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Charlie Silver",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Taylor",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Anderson",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Leach",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  }
+ ]
+}

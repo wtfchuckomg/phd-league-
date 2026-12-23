@@ -1,0 +1,138 @@
+{
+ "year": 1976,
+ "game": "3rd Place",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 51,
+   "quarters": [
+    14,
+    11,
+    16,
+    10
+   ],
+   "fouls": 13,
+   "fouled_out": [],
+   "totals": [
+    19,
+    13,
+    null,
+    51
+   ],
+   "players": [
+    [
+     "D. Alfaro",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "J. Alfaro",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "John Freeman",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Stewart",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Luper",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Sanfort",
+     null,
+     null,
+     null,
+     20
+    ]
+   ]
+  },
+  {
+   "name": "Chase County",
+   "pts": 50,
+   "quarters": [
+    13,
+    14,
+    10,
+    13
+   ],
+   "fouls": 15,
+   "fouled_out": [],
+   "totals": [
+    20,
+    10,
+    null,
+    50
+   ],
+   "players": [
+    [
+     "R. Potter",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "M. Potter",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Peacock",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Wilson",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Ramsey",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Diecker",
+     null,
+     null,
+     null,
+     5
+    ]
+   ]
+  }
+ ]
+}

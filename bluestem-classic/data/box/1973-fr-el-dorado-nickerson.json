@@ -1,0 +1,166 @@
+{
+ "year": 1973,
+ "game": "First Round",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 80,
+   "quarters": [
+    17,
+    24,
+    13,
+    26
+   ],
+   "fouls": 20,
+   "fouled_out": [],
+   "totals": [
+    32,
+    16,
+    null,
+    80
+   ],
+   "players": [
+    [
+     "Mike Watts",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Ron Parker",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Bob Burn",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "David Fowler",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Carmichael",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Cowan",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Lawrence",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Steve Gillies",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Clanton",
+     null,
+     null,
+     null,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "Nickerson",
+   "pts": 46,
+   "quarters": [
+    11,
+    15,
+    10,
+    10
+   ],
+   "fouls": 21,
+   "fouled_out": [],
+   "totals": [
+    18,
+    10,
+    null,
+    46
+   ],
+   "players": [
+    [
+     "Wray",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Walsten",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Bob Turner",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Dodson",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Ankerholz",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Mathias",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hoskinson",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  }
+ ]
+}

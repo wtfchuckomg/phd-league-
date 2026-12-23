@@ -1,0 +1,131 @@
+{
+ "year": 1973,
+ "game": "First Round",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Chase County",
+   "pts": 59,
+   "quarters": [
+    18,
+    15,
+    12,
+    14
+   ],
+   "fouls": 16,
+   "fouled_out": [],
+   "totals": [
+    15,
+    29,
+    null,
+    59
+   ],
+   "players": [
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Steve Armagost",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Horst",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Littler",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Williams",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Joe Ayers",
+     null,
+     null,
+     null,
+     13
+    ]
+   ]
+  },
+  {
+   "name": "Augusta",
+   "pts": 41,
+   "quarters": [
+    7,
+    8,
+    15,
+    11
+   ],
+   "fouls": 27,
+   "fouled_out": [],
+   "totals": [
+    16,
+    9,
+    null,
+    41
+   ],
+   "players": [
+    [
+     "Podd",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Roberts",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Rick Keltner",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Torkelson",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Larry Firebaugh",
+     null,
+     null,
+     null,
+     18
+    ]
+   ]
+  }
+ ]
+}

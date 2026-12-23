@@ -1,0 +1,152 @@
+{
+ "year": 2007,
+ "game": "Championship",
+ "source": "Wichita Eagle, Jan. 21, 2007 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Trinity",
+   "pts": 51,
+   "quarters": [
+    10,
+    11,
+    13,
+    17
+   ],
+   "players": [
+    [
+     "Lindley",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Henderson",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Netherton",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Seward",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Graddy",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Frankamp",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Kriwiel",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    51
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Great Bend",
+   "pts": 61,
+   "quarters": [
+    12,
+    12,
+    18,
+    19
+   ],
+   "players": [
+    [
+     "Scott",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Wells",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Wolf",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Marshall",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Rodriguez",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Reed",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Matt Simmons",
+     null,
+     null,
+     null,
+     18
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    61
+   ],
+   "fouled_out": [],
+   "others": 9
+  }
+ ]
+}

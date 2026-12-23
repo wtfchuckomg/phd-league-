@@ -1,0 +1,137 @@
+{
+ "year": 2007,
+ "game": "7th Place",
+ "source": "Wichita Eagle, Jan. 21, 2007 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 33,
+   "quarters": [
+    11,
+    3,
+    11,
+    8
+   ],
+   "players": [
+    [
+     "Taylor",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Urton",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Reilly",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Kolt Kinder",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Hendrix",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Siemens",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    33
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 51,
+   "quarters": [
+    10,
+    15,
+    8,
+    18
+   ],
+   "players": [
+    [
+     "Scott",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Taylor",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Tyler Barnes",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Hearn",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Banion",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Currier",
+     null,
+     null,
+     null,
+     17
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    51
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+{
+ "year": 2007,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 19, 2007 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Ulysses",
+   "pts": 56,
+   "quarters": [
+    14,
+    17,
+    7,
+    18
+   ],
+   "players": [
+    [
+     "Alexander",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Kevin Orr",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Trent Baker",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Irvin",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Garcia",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Morales",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Stein",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Porras",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Vera",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    56
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 73,
+   "quarters": [
+    18,
+    14,
+    20,
+    21
+   ],
+   "players": [
+    [
+     "Matt Boswell",
+     null,
+     null,
+     null,
+     25
+    ],
+    [
+     "Booker",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Tim Hull",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Lisenby",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Rickert",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Shaw",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Birkholtz",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Riter",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Torgler",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Galbert",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Cranmer",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Sullivan",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    73
+   ],
+   "fouled_out": []
+  }
+ ]
+}

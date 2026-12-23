@@ -1,0 +1,195 @@
+{
+ "year": 2007,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 19, 2007 (newspapers.com)",
+ "fixes": [
+  "Hearn printed 23; the quarters and totals (17 baskets, 7 free throws) make 41, so 12"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 41,
+   "quarters": [
+    6,
+    18,
+    6,
+    11
+   ],
+   "players": [
+    [
+     "Currier",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Taylor",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hearn",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Tyler Barnes",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Scott",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Banion",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Rebstock",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Smith",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    41
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Great Bend",
+   "pts": 72,
+   "quarters": [
+    14,
+    21,
+    17,
+    20
+   ],
+   "players": [
+    [
+     "Wolf",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Kern",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Matt Simmons",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Reed",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Wells",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Mauler",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Scott",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Marshall",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Rodriguez",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Hoff",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Schenkel",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Moyers",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    72
+   ],
+   "fouled_out": []
+  }
+ ]
+}

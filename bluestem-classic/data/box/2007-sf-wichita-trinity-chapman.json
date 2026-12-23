@@ -1,0 +1,165 @@
+{
+ "year": 2007,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 20, 2007 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Chapman",
+   "pts": 42,
+   "quarters": [
+    10,
+    11,
+    14,
+    7
+   ],
+   "players": [
+    [
+     "Mayberry",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Baier",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Kauffman",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Sims",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Livingston",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Snider",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Keating",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Nagley",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Tajchman",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    42
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Trinity",
+   "pts": 47,
+   "quarters": [
+    18,
+    8,
+    11,
+    10
+   ],
+   "players": [
+    [
+     "Graddy",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Netherton",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Kriwiel",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Frankamp",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Lindley",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Henderson",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Seward",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    47
+   ],
+   "fouled_out": []
+  }
+ ]
+}

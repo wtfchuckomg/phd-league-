@@ -1,0 +1,193 @@
+{
+ "year": 2007,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 20, 2007 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 42,
+   "quarters": [
+    4,
+    17,
+    11,
+    10
+   ],
+   "players": [
+    [
+     "Currier",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Taylor",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Hearn",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Tyler Barnes",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Scott",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Banion",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Rebstock",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Smith",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Ward",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Wagner",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "West",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    42
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Ulysses",
+   "pts": 65,
+   "quarters": [
+    14,
+    17,
+    17,
+    17
+   ],
+   "players": [
+    [
+     "Kevin Orr",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Trent Baker",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Morales",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Irvin",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Garcia",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Alexander",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Stein",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Porras",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Vera",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    65
+   ],
+   "fouled_out": []
+  }
+ ]
+}

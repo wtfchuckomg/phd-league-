@@ -1,0 +1,153 @@
+{
+ "year": 2007,
+ "game": "3rd Place",
+ "source": "Wichita Eagle, Jan. 21, 2007 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Chapman",
+   "pts": 57,
+   "quarters": [
+    13,
+    11,
+    9,
+    18,
+    6
+   ],
+   "players": [
+    [
+     "Sims",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Snider",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Livingston",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Mayberry",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Keating",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Horner",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Baier",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    57
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 60,
+   "quarters": [
+    10,
+    8,
+    14,
+    19,
+    9
+   ],
+   "players": [
+    [
+     "Birkholtz",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Rickert",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Matt Boswell",
+     null,
+     null,
+     null,
+     30
+    ],
+    [
+     "Torgler",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Booker",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Riter",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Sullivan",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    60
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,216 @@
+{
+ "year": 2007,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 20, 2007 (newspapers.com)",
+ "fixes": [
+  "Sullivan printed 3; his 2 baskets and 1 free throw make 5, and the totals make 58"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 58,
+   "quarters": [
+    13,
+    11,
+    16,
+    18
+   ],
+   "players": [
+    [
+     "Matt Boswell",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Booker",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Tim Hull",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Birkholtz",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Lisenby",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Rickert",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Sullivan",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Torgler",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Galbert",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Riter",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Cranmer",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Shaw",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    58
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Great Bend",
+   "pts": 74,
+   "quarters": [
+    20,
+    15,
+    25,
+    14
+   ],
+   "players": [
+    [
+     "Wolf",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Kern",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Matt Simmons",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Reed",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Wells",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Marshall",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Mauler",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Scott",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Schenkel",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Rodriguez",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hoff",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    74
+   ],
+   "fouled_out": []
+  }
+ ]
+}

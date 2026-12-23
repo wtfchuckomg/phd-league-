@@ -1,0 +1,200 @@
+{
+ "year": 2007,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 19, 2007 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 38,
+   "quarters": [
+    7,
+    12,
+    2,
+    17
+   ],
+   "players": [
+    [
+     "Gaylor",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Siemens",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Griffis",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Reilly",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Hendrix",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Kolt Kinder",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Urton",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Benaway",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Highbarger",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    38
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Chapman",
+   "pts": 53,
+   "quarters": [
+    10,
+    9,
+    19,
+    15
+   ],
+   "players": [
+    [
+     "Mayberry",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Kauffman",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Baier",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Sims",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Livingston",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Keating",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Nagley",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Snider",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Horner",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Tajchman",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Britt",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "McAntee",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    53
+   ],
+   "fouled_out": []
+  }
+ ]
+}

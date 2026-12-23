@@ -1,0 +1,180 @@
+{
+ "year": 2007,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 19, 2007 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Campus",
+   "pts": 51,
+   "quarters": [
+    8,
+    18,
+    11,
+    14
+   ],
+   "players": [
+    [
+     "Burke",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Krause",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Hyde",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Owens",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Regier",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Andrew Hooper",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Zogelman",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Sanders",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Doherty",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    51
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Trinity",
+   "pts": 53,
+   "quarters": [
+    18,
+    5,
+    14,
+    16
+   ],
+   "players": [
+    [
+     "Graddy",
+     null,
+     null,
+     null,
+     28
+    ],
+    [
+     "Kriwiel",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Netherton",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Frankamp",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Lindley",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Henderson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Rogg",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Seward",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Billings",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    53
+   ],
+   "fouled_out": [],
+   "others": 4
+  }
+ ]
+}

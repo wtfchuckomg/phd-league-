@@ -1,0 +1,193 @@
+{
+ "year": 2007,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 20, 2007 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 44,
+   "quarters": [
+    13,
+    5,
+    8,
+    18
+   ],
+   "players": [
+    [
+     "Gaylor",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Siemens",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Griffis",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hendrix",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Kolt Kinder",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Benaway",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Reilly",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Urton",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Highbarger",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    44
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Campus",
+   "pts": 65,
+   "quarters": [
+    20,
+    16,
+    19,
+    10
+   ],
+   "players": [
+    [
+     "Burke",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Krause",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "M. Hyde",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Andrew Hooper",
+     null,
+     null,
+     null,
+     29
+    ],
+    [
+     "Regier",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Darbyshire",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Doherty",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Zogelman",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Sanders",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Owens",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "B. Hyde",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    65
+   ],
+   "fouled_out": []
+  }
+ ]
+}

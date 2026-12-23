@@ -1,0 +1,123 @@
+{
+ "year": 2007,
+ "game": "5th Place",
+ "source": "Wichita Eagle, Jan. 21, 2007 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Ulysses",
+   "pts": 55,
+   "quarters": [
+    13,
+    16,
+    5,
+    21
+   ],
+   "players": [
+    [
+     "Garcia",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Kevin Orr",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Trent Baker",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Morales",
+     null,
+     null,
+     null,
+     13
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    55
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Campus",
+   "pts": 60,
+   "quarters": [
+    12,
+    16,
+    13,
+    19
+   ],
+   "players": [
+    [
+     "Regier",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Burke",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Hyde",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Andrew Hooper",
+     null,
+     null,
+     null,
+     25
+    ],
+    [
+     "Krause",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Darbyshire",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    60
+   ],
+   "fouled_out": []
+  }
+ ]
+}

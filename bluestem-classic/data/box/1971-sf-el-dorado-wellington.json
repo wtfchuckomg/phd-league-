@@ -1,0 +1,147 @@
+{
+ "year": 1971,
+ "game": "Semifinals",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "pf",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 34,
+   "quarters": [
+    4,
+    6,
+    6,
+    18
+   ],
+   "fouls": 9,
+   "fouled_out": [],
+   "totals": [
+    8,
+    18,
+    9,
+    34
+   ],
+   "players": [
+    [
+     "Joe Spillman",
+     2,
+     6,
+     1,
+     10
+    ],
+    [
+     "Randy Potter",
+     3,
+     6,
+     2,
+     12
+    ],
+    [
+     "Jim Jackson",
+     3,
+     0,
+     2,
+     6
+    ],
+    [
+     "Barry Cross",
+     0,
+     4,
+     1,
+     4
+    ],
+    [
+     "Dave Livingston",
+     0,
+     2,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "Wellington",
+   "pts": 29,
+   "quarters": [
+    2,
+    7,
+    8,
+    12
+   ],
+   "fouls": 16,
+   "fouled_out": [
+    "Jeff Davis"
+   ],
+   "totals": [
+    13,
+    3,
+    16,
+    29
+   ],
+   "players": [
+    [
+     "Jeff Deschaine",
+     3,
+     2,
+     3,
+     8
+    ],
+    [
+     "Steve Meeker",
+     3,
+     0,
+     1,
+     6
+    ],
+    [
+     "Chad Renn",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Daryl Heasty",
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     "Randy Walker",
+     1,
+     0,
+     2,
+     2
+    ],
+    [
+     "Jeff Davis",
+     5,
+     1,
+     5,
+     11
+    ],
+    [
+     "Strader",
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     "Roger Stallbaumer",
+     0,
+     0,
+     2,
+     0
+    ]
+   ]
+  }
+ ]
+}

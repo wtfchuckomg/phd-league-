@@ -1,0 +1,140 @@
+{
+ "year": 1971,
+ "game": "Semifinals",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "pf",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Chase County",
+   "pts": 58,
+   "quarters": [
+    9,
+    24,
+    13,
+    12
+   ],
+   "fouls": 8,
+   "fouled_out": [],
+   "totals": [
+    21,
+    16,
+    8,
+    58
+   ],
+   "players": [
+    [
+     "Bruce Krase",
+     3,
+     8,
+     0,
+     14
+    ],
+    [
+     "Jim Brickell",
+     9,
+     2,
+     4,
+     20
+    ],
+    [
+     "Dave Cooper",
+     6,
+     5,
+     1,
+     17
+    ],
+    [
+     "Steve Klotz",
+     1,
+     0,
+     3,
+     2
+    ],
+    [
+     "Mike Horst",
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     "Dave Wilson",
+     2,
+     0,
+     0,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "Derby",
+   "pts": 55,
+   "quarters": [
+    15,
+    10,
+    21,
+    9
+   ],
+   "fouls": 14,
+   "fouled_out": [
+    "Hermreck"
+   ],
+   "totals": [
+    24,
+    7,
+    14,
+    55
+   ],
+   "players": [
+    [
+     "Larry Johnson",
+     7,
+     2,
+     1,
+     16
+    ],
+    [
+     "Brewer",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Hermreck",
+     2,
+     3,
+     5,
+     7
+    ],
+    [
+     "Wrightsman",
+     7,
+     0,
+     3,
+     14
+    ],
+    [
+     "Mike Hall",
+     6,
+     2,
+     4,
+     14
+    ],
+    [
+     "Wiseman",
+     0,
+     0,
+     1,
+     0
+    ]
+   ]
+  }
+ ]
+}

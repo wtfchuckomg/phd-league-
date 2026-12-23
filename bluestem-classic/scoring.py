@@ -36,6 +36,7 @@ def sc_page(slug, title, head, rows, js=""):
     open(os.path.join(d, "index.html"), "w").write(p)
 
 order = sorted([k for k in CAR if CAR[k][1] > 0], key=lambda k: (-CAR[k][1], k[0].split()[-1], k[0]))
+if len(order) > 50: order = [k for k in order if CAR[k][1] >= CAR[order[49]][1]]   # public list: top 50 plus ties at 50th (Chuck, 2026-12-22)
 sc_page("all-time", "All-Time Scoring",
         '<th></th><th>Player</th><th>School</th><th class="n so" data-c="3">GP</th><th class="n so on" data-c="4">PTS</th><th class="n so" data-c="5">PPG</th>',
         [f'<tr data-n="{e(n)}"><td class="rk">{i}</td><td class="pn">{e(n)}</td><td>{tm2(s)}</td><td class="n" data-v="{CAR[(n, s)][0]}">{CAR[(n, s)][0]}</td>'

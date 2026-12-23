@@ -1,0 +1,162 @@
+{
+ "year": 1971,
+ "game": "First Round",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "fixes": [
+  "El Dorado's lines added to 68 and 18 fouls; Doile's 0-0-1 read as 0-1-0 makes 69 and 17 (Benson's 0-0-1 would too)"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "pf",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 69,
+   "quarters": [
+    21,
+    10,
+    21,
+    17
+   ],
+   "fouls": 17,
+   "fouled_out": [],
+   "totals": [
+    26,
+    17,
+    17,
+    69
+   ],
+   "players": [
+    [
+     "Joe Spillman",
+     5,
+     8,
+     1,
+     18
+    ],
+    [
+     "Doile",
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     "Randy Potter",
+     6,
+     2,
+     3,
+     14
+    ],
+    [
+     "Jim Jackson",
+     5,
+     1,
+     5,
+     11
+    ],
+    [
+     "Benson",
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     "Brown",
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     "Barry Cross",
+     2,
+     2,
+     3,
+     6
+    ],
+    [
+     "Dave Livingston",
+     8,
+     3,
+     2,
+     19
+    ]
+   ]
+  },
+  {
+   "name": "Nickerson",
+   "pts": 61,
+   "quarters": [
+    13,
+    11,
+    12,
+    25
+   ],
+   "fouls": 17,
+   "fouled_out": [],
+   "totals": [
+    23,
+    15,
+    17,
+    61
+   ],
+   "players": [
+    [
+     "Smith",
+     2,
+     3,
+     2,
+     7
+    ],
+    [
+     "Rod Wedel",
+     7,
+     1,
+     4,
+     15
+    ],
+    [
+     "Rick Thode",
+     6,
+     2,
+     4,
+     14
+    ],
+    [
+     "Larry Clark",
+     6,
+     6,
+     3,
+     18
+    ],
+    [
+     "Bozeman",
+     1,
+     1,
+     1,
+     3
+    ],
+    [
+     "Ron Dobson",
+     1,
+     2,
+     2,
+     4
+    ],
+    [
+     "Wixson",
+     0,
+     0,
+     1,
+     0
+    ]
+   ]
+  }
+ ]
+}

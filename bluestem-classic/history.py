@@ -185,13 +185,15 @@ BCSS2 = """<style>
 .tf{padding:8px 12px 12px;font:400 12px var(--sans);color:var(--muted)}
 @media(max-width:720px){.tms{grid-template-columns:1fr}.bxs{padding:0 8px}.sb{padding:14px 10px}.sb .tm{gap:8px}.sb .tm img,.sb .tm .nologo{width:36px;height:36px}.sb .tm .nm{font-size:14px}.sb .tm .sc{font-size:26px}.sb{grid-template-columns:1fr 1fr;row-gap:12px}.sb .mid{grid-column:1/-1;order:3;padding:0}.pt th.n,.pt td.n{width:48px}}
 </style>"""
+def dv(x): return "–" if x is None else x          # None = not in any source
+def ft(m, a): return "–" if m is None and a is None else f"{dv(m)}-{dv(a)}"
 for B, g, Y in BOXES:
     y = B["year"]; T = {t["name"]: t for t in B["teams"]}
     A, H = T[g["w"]], T[g["l"]]                 # winner on the left
     nq = len(A["quarters"])
     def side(t, cls): return f'<div class="tm {cls}">{logo(t["name"], 56)}<div class="nm">{e(t["name"])}</div><div class="sc">{t["pts"]}</div></div>'
     qh = "".join(f"<th>{i if i <= 4 else ('OT' if nq == 5 else f'OT{i - 4}')}</th>" for i in range(1, nq + 1))
-    ls = "".join(f'<tr><td><span class="tmn">{logo(t["name"], 20)}{e(t["name"])}</span></td>' + "".join(f"<td>{q}</td>" for q in t["quarters"]) + f'<td class="t">{t["pts"]}</td></tr>' for t in (A, H))
+    ls = "".join(f'<tr><td><span class="tmn">{logo(t["name"], 20)}{e(t["name"])}</span></td>' + "".join(f"<td>{dv(q)}</td>" for q in t["quarters"]) + f'<td class="t">{t["pts"]}</td></tr>' for t in (A, H))
     lst = f'<table class="ls"><thead><tr><th></th>{qh}<th>T</th></tr></thead><tbody>{ls}</tbody></table>' if nq else ""
     sb = (f'<div class="card sb">{side(A, "")}<div class="mid"><div class="fin">Final{"/" + g["ot"] if g["ot"] else ""}</div>'
           f'{lst}</div>{side(H, "h l")}</div>')
@@ -202,9 +204,9 @@ for B, g, Y in BOXES:
             rows += '<tr class="tot"><td>Totals</td>' + "".join(f'<td class="n">{v}</td>' for v in t["totals"]) + '</tr>'
             hd = '<th>Player</th><th class="n">FG</th><th class="n">FT</th><th class="n">PF</th><th class="n">PTS</th>'
         else:
-            rows = "".join(f'<tr><td>{e(p[0])}</td><td class="n">{p[1]}</td><td class="n">{p[2]}-{p[3]}</td><td class="n">{p[4]}</td></tr>' for p in t["players"])
+            rows = "".join(f'<tr><td>{e(p[0])}</td><td class="n">{dv(p[1])}</td><td class="n">{ft(p[2], p[3])}</td><td class="n">{dv(p[4])}</td></tr>' for p in t["players"])
             fg, fm, fa, pts = t["totals"]
-            rows += f'<tr class="tot"><td>Totals</td><td class="n">{fg}</td><td class="n">{fm}-{fa}</td><td class="n">{pts}</td></tr>'
+            rows += f'<tr class="tot"><td>Totals</td><td class="n">{dv(fg)}</td><td class="n">{ft(fm, fa)}</td><td class="n">{dv(pts)}</td></tr>'
             hd = '<th>Player</th><th class="n">FG</th><th class="n">FT</th><th class="n">PTS</th>'
         foot = ""
         if "fouls" in t or t.get("fouled_out"):

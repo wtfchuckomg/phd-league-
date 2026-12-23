@@ -1,0 +1,71 @@
+{
+ "year": 1969,
+ "game": "Consolation",
+ "source": "game story only, no box score found (Chuck sent 2026-12-22); unknown numbers are null",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 70,
+   "quarters": [
+    null,
+    null,
+    null,
+    27
+   ],
+   "totals": [
+    31,
+    8,
+    11,
+    70
+   ],
+   "players": [
+    [
+     "Jerry Cloud",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Joe Palmer",
+     null,
+     null,
+     null,
+     21
+    ]
+   ]
+  },
+  {
+   "name": "Chase County",
+   "pts": 56,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    56
+   ],
+   "players": [
+    [
+     "Wayne Samples",
+     5,
+     7,
+     7,
+     17
+    ]
+   ]
+  }
+ ]
+}

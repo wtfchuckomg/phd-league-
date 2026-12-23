@@ -1,0 +1,194 @@
+{
+ "year": 1975,
+ "game": "Consolation",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "pf",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Iola",
+   "pts": 82,
+   "quarters": [
+    19,
+    19,
+    22,
+    22
+   ],
+   "fouls": 22,
+   "fouled_out": [],
+   "totals": [
+    32,
+    18,
+    22,
+    82
+   ],
+   "players": [
+    [
+     "Toby McCammon",
+     8,
+     2,
+     1,
+     18
+    ],
+    [
+     "Brian Pannell",
+     2,
+     2,
+     2,
+     6
+    ],
+    [
+     "Gary Crabtree",
+     3,
+     2,
+     3,
+     8
+    ],
+    [
+     "Lyle Kern",
+     9,
+     2,
+     2,
+     20
+    ],
+    [
+     "Mike Wilmoth",
+     1,
+     4,
+     1,
+     6
+    ],
+    [
+     "Tim Emmons",
+     1,
+     1,
+     4,
+     3
+    ],
+    [
+     "Richard Regehr",
+     6,
+     2,
+     3,
+     14
+    ],
+    [
+     "Steve Purdon",
+     2,
+     3,
+     4,
+     7
+    ],
+    [
+     "Preston",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Yates",
+     0,
+     0,
+     2,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "Derby",
+   "pts": 63,
+   "quarters": [
+    16,
+    11,
+    17,
+    19
+   ],
+   "fouls": 21,
+   "fouled_out": [],
+   "totals": [
+    22,
+    19,
+    21,
+    63
+   ],
+   "players": [
+    [
+     "Buck",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Osborn",
+     1,
+     4,
+     3,
+     6
+    ],
+    [
+     "Marlin",
+     0,
+     3,
+     0,
+     3
+    ],
+    [
+     "Lang",
+     2,
+     2,
+     2,
+     6
+    ],
+    [
+     "Griffith",
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     "Kersting",
+     5,
+     1,
+     2,
+     11
+    ],
+    [
+     "Gaylor",
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     "Thompson",
+     4,
+     3,
+     3,
+     11
+    ],
+    [
+     "Howard",
+     7,
+     2,
+     3,
+     16
+    ],
+    [
+     "Hearn",
+     1,
+     2,
+     4,
+     4
+    ]
+   ]
+  }
+ ]
+}

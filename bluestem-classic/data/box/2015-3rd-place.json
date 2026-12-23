@@ -1,0 +1,151 @@
+{
+ "year": 2015,
+ "game": "3rd Place",
+ "source": "Wichita Eagle, Jan. 25, 2015 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Trinity",
+   "pts": 69,
+   "quarters": [
+    18,
+    20,
+    10,
+    21
+   ],
+   "players": [
+    [
+     "Alex Carro",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Thorton",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Tyler Burns",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Harkness",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "List",
+     null,
+     null,
+     null,
+     7
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    69
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Circle",
+   "pts": 74,
+   "quarters": [
+    18,
+    21,
+    11,
+    24
+   ],
+   "players": [
+    [
+     "Braden Kirkpatrick",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Hartley",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Cannon",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Parr",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Horyna",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Justin Wright",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Jantzen",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    74
+   ],
+   "fouled_out": []
+  }
+ ]
+}

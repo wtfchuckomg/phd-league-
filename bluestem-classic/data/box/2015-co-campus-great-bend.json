@@ -1,0 +1,144 @@
+{
+ "year": 2015,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 24, 2015 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Great Bend",
+   "pts": 49,
+   "quarters": [
+    13,
+    14,
+    10,
+    12
+   ],
+   "players": [
+    [
+     "Ibarra",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Crosby",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Smith",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Sullivan",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Murray",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Wondra",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Bryant",
+     null,
+     null,
+     null,
+     7
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    49
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Campus",
+   "pts": 54,
+   "quarters": [
+    11,
+    13,
+    11,
+    19
+   ],
+   "players": [
+    [
+     "Mario Ponds",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Noah Moody",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Brendon Haight",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Schley",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Colby Leeper",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Haefeli",
+     null,
+     null,
+     null,
+     7
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    54
+   ],
+   "fouled_out": []
+  }
+ ]
+}

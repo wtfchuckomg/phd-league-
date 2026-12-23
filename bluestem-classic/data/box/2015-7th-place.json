@@ -1,0 +1,144 @@
+{
+ "year": 2015,
+ "game": "7th Place",
+ "source": "Wichita Eagle, Jan. 25, 2015 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 42,
+   "quarters": [
+    7,
+    11,
+    6,
+    18
+   ],
+   "players": [
+    [
+     "Haines",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "McCarthy",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Burnett",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Garrett Howland",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Fowler",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Alec Hildreth",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Ruff",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    42
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Great Bend",
+   "pts": 45,
+   "quarters": [
+    9,
+    16,
+    12,
+    8
+   ],
+   "players": [
+    [
+     "Ibarra",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Crosby",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Smith",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Sullivan",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Murray",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Wondra",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    45
+   ],
+   "fouled_out": []
+  }
+ ]
+}

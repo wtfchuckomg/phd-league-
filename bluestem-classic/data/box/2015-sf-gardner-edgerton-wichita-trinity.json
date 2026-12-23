@@ -1,0 +1,137 @@
+{
+ "year": 2015,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 24, 2015 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Trinity",
+   "pts": 54,
+   "quarters": [
+    8,
+    14,
+    16,
+    16
+   ],
+   "players": [
+    [
+     "Alex Carro",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Tyler Burns",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Harvey",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "List",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    54
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Gardner-Edgerton",
+   "pts": 69,
+   "quarters": [
+    13,
+    16,
+    19,
+    21
+   ],
+   "players": [
+    [
+     "Brett Wright",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Bostwick",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Garrett",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Boyt",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Haywood",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Kyle Hultgren",
+     null,
+     null,
+     null,
+     30
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    69
+   ],
+   "fouled_out": []
+  }
+ ]
+}

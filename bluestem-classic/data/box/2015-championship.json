@@ -1,0 +1,179 @@
+{
+ "year": 2015,
+ "game": "Championship",
+ "source": "Wichita Eagle, Jan. 25, 2015 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 56,
+   "quarters": [
+    22,
+    11,
+    8,
+    15
+   ],
+   "players": [
+    [
+     "Cody McNerney",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jack Larsen",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Cameron Christian",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Austin Waddell",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Copher",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Xzavier Adams",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Chugg",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Kendall Reed",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Newlin",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    56
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Gardner-Edgerton",
+   "pts": 59,
+   "quarters": [
+    12,
+    15,
+    13,
+    19
+   ],
+   "players": [
+    [
+     "Toomey",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Brett Wright",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Haywood",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Kyle Hultgren",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Bostwick",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Bryson Rohr",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Boyt",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Wagner",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Garrett",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    59
+   ],
+   "fouled_out": []
+  }
+ ]
+}

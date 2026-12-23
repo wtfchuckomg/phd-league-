@@ -1,0 +1,151 @@
+{
+ "year": 2015,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 23, 2015 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Campus",
+   "pts": 64,
+   "quarters": [
+    9,
+    16,
+    20,
+    19
+   ],
+   "players": [
+    [
+     "Mario Ponds",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Harold Craig",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Noah Moody",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Colby Leeper",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Caleb Parker",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    64
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 69,
+   "quarters": [
+    6,
+    22,
+    20,
+    21
+   ],
+   "players": [
+    [
+     "Copher",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Austin Waddell",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Cameron Christian",
+     null,
+     null,
+     null,
+     28
+    ],
+    [
+     "Cody McNerney",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Jack Larsen",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Newlin",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Kendall Reed",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Root",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Xzavier Adams",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    69
+   ],
+   "fouled_out": []
+  }
+ ]
+}

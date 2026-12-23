@@ -1,0 +1,165 @@
+{
+ "year": 2015,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 23, 2015 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 52,
+   "quarters": [
+    10,
+    13,
+    14,
+    15
+   ],
+   "players": [
+    [
+     "Brock Monty",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Thomas O'Connor",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Cherne",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Joe Hickerson",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Paul Patton",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Lickteig",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Meitzner",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ocker",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    52
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Gardner-Edgerton",
+   "pts": 56,
+   "quarters": [
+    13,
+    14,
+    11,
+    18
+   ],
+   "players": [
+    [
+     "Toomey",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Brett Wright",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Haywood",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Kyle Hultgren",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Bostwick",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Boyt",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Garrett",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Bryson Rohr",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    56
+   ],
+   "fouled_out": []
+  }
+ ]
+}

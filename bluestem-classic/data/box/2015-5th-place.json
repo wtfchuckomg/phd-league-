@@ -1,0 +1,151 @@
+{
+ "year": 2015,
+ "game": "5th Place",
+ "source": "Wichita Eagle, Jan. 25, 2015 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Campus",
+   "pts": 33,
+   "quarters": [
+    8,
+    10,
+    8,
+    7
+   ],
+   "players": [
+    [
+     "Mario Ponds",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Noah Moody",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Harold Craig",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Colby Leeper",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Haefeli",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    33
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 69,
+   "quarters": [
+    22,
+    19,
+    19,
+    19
+   ],
+   "players": [
+    [
+     "Henning",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Lickteig",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Paul Patton",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Joe Hickerson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Thomas O'Connor",
+     null,
+     null,
+     null,
+     24
+    ],
+    [
+     "Brock Monty",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Cherne",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Singer",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Ocker",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    69
+   ],
+   "fouled_out": []
+  }
+ ]
+}

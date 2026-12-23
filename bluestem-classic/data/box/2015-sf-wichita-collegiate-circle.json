@@ -1,0 +1,158 @@
+{
+ "year": 2015,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 24, 2015 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 49,
+   "quarters": [
+    11,
+    8,
+    14,
+    16
+   ],
+   "players": [
+    [
+     "Braden Kirkpatrick",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Hartley",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Cannon",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Horyna",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Wallace",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Justin Wright",
+     null,
+     null,
+     null,
+     11
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    49
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 64,
+   "quarters": [
+    20,
+    24,
+    6,
+    14
+   ],
+   "players": [
+    [
+     "Xzavier Adams",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Chugg",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Austin Waddell",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Cameron Christian",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Cody McNerney",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Jack Larsen",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Root",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Copher",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Newlin",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    64
+   ],
+   "fouled_out": []
+  }
+ ]
+}

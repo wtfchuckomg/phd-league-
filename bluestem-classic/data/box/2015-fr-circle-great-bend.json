@@ -1,0 +1,158 @@
+{
+ "year": 2015,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 23, 2015 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Great Bend",
+   "pts": 46,
+   "quarters": [
+    11,
+    11,
+    17,
+    7
+   ],
+   "players": [
+    [
+     "Bryant",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Wondra",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Crosby",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Sullivan",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Ibarra",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Murray",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Basye",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Elliott",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    46
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Circle",
+   "pts": 66,
+   "quarters": [
+    15,
+    20,
+    12,
+    19
+   ],
+   "players": [
+    [
+     "Braden Kirkpatrick",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Horyna",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Cannon",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Justin Wright",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Hartley",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Jantzen",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Parr",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    66
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "year": 2015,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 23, 2015 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 48,
+   "quarters": [
+    13,
+    8,
+    11,
+    16
+   ],
+   "players": [
+    [
+     "Garrett Howland",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Alec Hildreth",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Ruff",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ladson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "D. Hildreth",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "McCarthy",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Burnett",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    48
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Trinity",
+   "pts": 56,
+   "quarters": [
+    12,
+    16,
+    11,
+    17
+   ],
+   "players": [
+    [
+     "Tyler Burns",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "List",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Alex Carro",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Kuntz",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Harkness",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    56
+   ],
+   "fouled_out": []
+  }
+ ]
+}

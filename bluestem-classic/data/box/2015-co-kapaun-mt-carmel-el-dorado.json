@@ -1,0 +1,172 @@
+{
+ "year": 2015,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 24, 2015 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 28,
+   "quarters": [
+    1,
+    8,
+    8,
+    11
+   ],
+   "players": [
+    [
+     "Kimble",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "McCarthy",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Garrett Howland",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Fowler",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Alec Hildreth",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "D. Hildreth",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Ruff",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    28
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 50,
+   "quarters": [
+    13,
+    16,
+    10,
+    11
+   ],
+   "players": [
+    [
+     "Lickteig",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Hope",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Paul Patton",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Joe Hickerson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Thomas O'Connor",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Brock Monty",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Cherne",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Singer",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Meitzner",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Ocker",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    50
+   ],
+   "fouled_out": []
+  }
+ ]
+}

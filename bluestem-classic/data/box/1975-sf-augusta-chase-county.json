@@ -1,0 +1,169 @@
+{
+ "year": 1975,
+ "game": "Semifinals",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "fixes": [
+  "Augusta totals printed 28-17 (73); 18 FT makes 74"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 74,
+   "quarters": [
+    12,
+    15,
+    25,
+    22
+   ],
+   "fouls": 15,
+   "fouled_out": [],
+   "totals": [
+    28,
+    18,
+    null,
+    74
+   ],
+   "players": [
+    [
+     "Sonny Simon",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "John Freeman",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Luper",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Mike Lytle",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Williamson",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Sanfort",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Alfaro",
+     null,
+     null,
+     null,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "Chase County",
+   "pts": 67,
+   "quarters": [
+    12,
+    21,
+    16,
+    18
+   ],
+   "fouls": 26,
+   "fouled_out": [],
+   "totals": [
+    29,
+    9,
+    null,
+    67
+   ],
+   "players": [
+    [
+     "Stubenhofer",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Ringler",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Doug Cahoone",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Soyer",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Grockert",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Potter",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Thompson",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Doolittle",
+     null,
+     null,
+     null,
+     21
+    ]
+   ]
+  }
+ ]
+}

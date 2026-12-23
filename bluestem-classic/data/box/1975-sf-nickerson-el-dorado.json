@@ -1,0 +1,155 @@
+{
+ "year": 1975,
+ "game": "Semifinals",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "fixes": [
+  "El Dorado lines added to 62 vs 61; Garland 5 -> 4"
+ ],
+ "teams": [
+  {
+   "name": "Nickerson",
+   "pts": 77,
+   "quarters": [
+    25,
+    11,
+    11,
+    30
+   ],
+   "fouls": 15,
+   "fouled_out": [],
+   "totals": [
+    30,
+    17,
+    null,
+    77
+   ],
+   "players": [
+    [
+     "Terry Davis",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Randy Mathias",
+     null,
+     null,
+     null,
+     24
+    ],
+    [
+     "Gary Schmitt",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Roger Hoffman",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Law",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Turner",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Neufeld",
+     null,
+     null,
+     null,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "El Dorado",
+   "pts": 61,
+   "quarters": [
+    12,
+    14,
+    13,
+    22
+   ],
+   "fouls": 22,
+   "fouled_out": [],
+   "totals": [
+    25,
+    11,
+    null,
+    61
+   ],
+   "players": [
+    [
+     "Cook",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Parker",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Taylor",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Worley",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Tomsche",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Howell",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Garland",
+     null,
+     null,
+     null,
+     4
+    ]
+   ]
+  }
+ ]
+}

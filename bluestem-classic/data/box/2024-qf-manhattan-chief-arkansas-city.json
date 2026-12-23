@@ -1,0 +1,160 @@
+{
+ "year": 2024,
+ "game": "Quarterfinals",
+ "source": "Butler County Times-Gazette, Jan. 19, 2024",
+ "fixes": [
+  "Arkansas City quarters printed 9-10-8-13; last quarter set by the math"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Arkansas City",
+   "pts": 42,
+   "quarters": [
+    9,
+    10,
+    8,
+    15
+   ],
+   "players": [
+    [
+     "Kamari Jennings",
+     3,
+     1,
+     2,
+     10
+    ],
+    [
+     "Jordey Pierce",
+     4,
+     3,
+     6,
+     12
+    ],
+    [
+     "Lee Abrams",
+     3,
+     0,
+     0,
+     8
+    ],
+    [
+     "Nathan Fleig",
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     "Stanley",
+     2,
+     0,
+     0,
+     2
+    ],
+    [
+     "Brantley",
+     1,
+     1,
+     2,
+     3
+    ],
+    [
+     "Wyatt Dickey",
+     2,
+     1,
+     2,
+     5
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    15,
+    8,
+    14,
+    42
+   ]
+  },
+  {
+   "name": "Manhattan CHIEF",
+   "pts": 55,
+   "quarters": [
+    5,
+    20,
+    11,
+    19
+   ],
+   "players": [
+    [
+     "Brecken Wertenberger",
+     6,
+     0,
+     1,
+     14
+    ],
+    [
+     "Tanner Schurle",
+     4,
+     2,
+     2,
+     11
+    ],
+    [
+     "Vincent Schrader",
+     3,
+     3,
+     4,
+     9
+    ],
+    [
+     "Zayne Peters",
+     2,
+     1,
+     2,
+     6
+    ],
+    [
+     "Mericle",
+     0,
+     5,
+     6,
+     5
+    ],
+    [
+     "Zimmerman",
+     0,
+     4,
+     6,
+     4
+    ],
+    [
+     "Leighton Wertenberger",
+     1,
+     1,
+     2,
+     3
+    ],
+    [
+     "Upshaw",
+     1,
+     0,
+     0,
+     3
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    16,
+    23,
+    55
+   ]
+  }
+ ]
+}

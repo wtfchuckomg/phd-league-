@@ -1,0 +1,146 @@
+{
+ "year": 2023,
+ "game": "Consolation",
+ "source": "Butler County Times-Gazette, Jan. 20, 2023",
+ "fixes": [
+  "Goddard missing quarter by the math"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Manhattan CHIEF",
+   "pts": 64,
+   "quarters": [
+    14,
+    14,
+    19,
+    17
+   ],
+   "players": [
+    [
+     "Aden Mericle",
+     13,
+     1,
+     3,
+     27
+    ],
+    [
+     "Grant Amerin",
+     5,
+     3,
+     5,
+     17
+    ],
+    [
+     "Cody Schurle",
+     4,
+     2,
+     2,
+     10
+    ],
+    [
+     "Brecken Wertenberger",
+     3,
+     null,
+     null,
+     6
+    ],
+    [
+     "Zimmerman",
+     1,
+     null,
+     null,
+     2
+    ],
+    [
+     "Vincent Schrader",
+     0,
+     2,
+     4,
+     2
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    26,
+    null,
+    null,
+    64
+   ]
+  },
+  {
+   "name": "Goddard",
+   "pts": 56,
+   "quarters": [
+    17,
+    12,
+    19,
+    8
+   ],
+   "players": [
+    [
+     "Ryan Bay",
+     6,
+     5,
+     8,
+     18
+    ],
+    [
+     "Nick Rogers",
+     5,
+     3,
+     5,
+     14
+    ],
+    [
+     "Jake Jasnoski",
+     5,
+     null,
+     null,
+     10
+    ],
+    [
+     "Ashton Sell",
+     2,
+     null,
+     null,
+     4
+    ],
+    [
+     "Logan Davis",
+     1,
+     1,
+     3,
+     4
+    ],
+    [
+     "Johnson",
+     1,
+     null,
+     null,
+     2
+    ],
+    [
+     "Healy",
+     1,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    null,
+    null,
+    56
+   ]
+  }
+ ]
+}

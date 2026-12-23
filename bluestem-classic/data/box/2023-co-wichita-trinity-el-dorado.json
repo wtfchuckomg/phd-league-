@@ -1,0 +1,151 @@
+{
+ "year": 2023,
+ "game": "Consolation",
+ "source": "Butler County Times-Gazette, Jan. 20, 2023",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Trinity",
+   "pts": 64,
+   "quarters": [
+    13,
+    21,
+    8,
+    22
+   ],
+   "players": [
+    [
+     "Drew Wertenberger",
+     5,
+     3,
+     3,
+     16
+    ],
+    [
+     "Matt Draper",
+     7,
+     1,
+     2,
+     15
+    ],
+    [
+     "Kolton Shaffer",
+     4,
+     2,
+     2,
+     13
+    ],
+    [
+     "Harvey Zimmerman",
+     3,
+     4,
+     10,
+     11
+    ],
+    [
+     "Cooper Garrison",
+     2,
+     0,
+     2,
+     4
+    ],
+    [
+     "Wuthnow",
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     "Roberson",
+     1,
+     null,
+     null,
+     3
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    22,
+    null,
+    null,
+    64
+   ]
+  },
+  {
+   "name": "El Dorado",
+   "pts": 53,
+   "quarters": [
+    16,
+    6,
+    10,
+    21
+   ],
+   "players": [
+    [
+     "Logan Garner",
+     8,
+     null,
+     null,
+     16
+    ],
+    [
+     "Summers",
+     6,
+     3,
+     4,
+     16
+    ],
+    [
+     "Lesh",
+     3,
+     2,
+     2,
+     8
+    ],
+    [
+     "Franklin",
+     1,
+     3,
+     4,
+     5
+    ],
+    [
+     "Trace Fowler",
+     1,
+     2,
+     4,
+     5
+    ],
+    [
+     "Rickard",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Gabe Harp-Jackson",
+     1,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    null,
+    null,
+    53
+   ]
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "year": 2025,
+ "game": "Quarterfinals",
+ "source": "Butler County Times-Gazette, Jan. 23, 2025",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 83,
+   "quarters": [
+    35,
+    20,
+    19,
+    9
+   ],
+   "players": [
+    [
+     "Keller",
+     3,
+     0,
+     0,
+     7
+    ],
+    [
+     "Jude Porter",
+     9,
+     0,
+     0,
+     19
+    ],
+    [
+     "Daniels",
+     2,
+     1,
+     1,
+     5
+    ],
+    [
+     "Corbin Johnson",
+     6,
+     1,
+     1,
+     16
+    ],
+    [
+     "Dalian",
+     6,
+     0,
+     2,
+     12
+    ],
+    [
+     "Stuhlsatz",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Owen Herlocker",
+     3,
+     1,
+     2,
+     7
+    ],
+    [
+     "Adams",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Barrier",
+     1,
+     0,
+     2,
+     3
+    ],
+    [
+     "Cary",
+     1,
+     0,
+     0,
+     3
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    35,
+    3,
+    8,
+    83
+   ]
+  },
+  {
+   "name": "El Dorado",
+   "pts": 14,
+   "quarters": [
+    3,
+    7,
+    2,
+    2
+   ],
+   "players": [
+    [
+     "Sam Greene",
+     2,
+     0,
+     0,
+     6
+    ],
+    [
+     "Will Lechtenberg",
+     1,
+     0,
+     2,
+     2
+    ],
+    [
+     "Peyton Wight",
+     3,
+     0,
+     2,
+     6
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    6,
+    0,
+    4,
+    14
+   ]
+  }
+ ]
+}

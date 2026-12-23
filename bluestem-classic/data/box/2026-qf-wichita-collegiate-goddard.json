@@ -1,0 +1,158 @@
+{
+ "year": 2026,
+ "game": "Quarterfinals",
+ "source": "Butler County Times-Gazette, Jan. 22, 2026",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 80,
+   "quarters": [
+    19,
+    23,
+    29,
+    9
+   ],
+   "players": [
+    [
+     "Sebastian Hines-Turner",
+     4,
+     4,
+     4,
+     13
+    ],
+    [
+     "A.J. Batiste",
+     6,
+     6,
+     8,
+     20
+    ],
+    [
+     "Shaad Issa",
+     5,
+     2,
+     2,
+     12
+    ],
+    [
+     "Johnson",
+     1,
+     0,
+     0,
+     3
+    ],
+    [
+     "Kamari Jennings",
+     6,
+     0,
+     0,
+     14
+    ],
+    [
+     "Corban Wiley",
+     3,
+     0,
+     0,
+     8
+    ],
+    [
+     "Langston",
+     1,
+     2,
+     2,
+     5
+    ],
+    [
+     "Bond",
+     2,
+     0,
+     0,
+     5
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    28,
+    14,
+    16,
+    80
+   ]
+  },
+  {
+   "name": "Goddard",
+   "pts": 32,
+   "quarters": [
+    16,
+    6,
+    6,
+    4
+   ],
+   "players": [
+    [
+     "Dakaree Small",
+     2,
+     4,
+     4,
+     9
+    ],
+    [
+     "Jaxen Terhune",
+     3,
+     2,
+     2,
+     8
+    ],
+    [
+     "Erik Olivas",
+     3,
+     0,
+     0,
+     7
+    ],
+    [
+     "Bentley Bliss",
+     1,
+     1,
+     2,
+     3
+    ],
+    [
+     "Zeltner",
+     1,
+     0,
+     1,
+     2
+    ],
+    [
+     "Rojas",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Huett",
+     0,
+     1,
+     2,
+     1
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    11,
+    8,
+    11,
+    32
+   ]
+  }
+ ]
+}

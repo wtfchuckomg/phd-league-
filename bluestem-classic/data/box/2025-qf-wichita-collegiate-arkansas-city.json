@@ -1,0 +1,174 @@
+{
+ "year": 2025,
+ "game": "Quarterfinals",
+ "source": "Butler County Times-Gazette, Jan. 23, 2025",
+ "fixes": [
+  "Wichita Collegiate Grace: points by the shooting line"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 70,
+   "quarters": [
+    20,
+    16,
+    31,
+    3
+   ],
+   "players": [
+    [
+     "Clay",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "A.J. Batiste",
+     6,
+     0,
+     0,
+     13
+    ],
+    [
+     "Bond",
+     1,
+     0,
+     0,
+     3
+    ],
+    [
+     "Chege",
+     4,
+     0,
+     0,
+     8
+    ],
+    [
+     "Jaden Parker",
+     4,
+     0,
+     1,
+     8
+    ],
+    [
+     "M. Drumright",
+     1,
+     0,
+     0,
+     3
+    ],
+    [
+     "Carter Drumright",
+     3,
+     2,
+     2,
+     10
+    ],
+    [
+     "Grace",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Kamari Jennings",
+     6,
+     0,
+     0,
+     16
+    ],
+    [
+     "Langston",
+     1,
+     0,
+     0,
+     3
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    29,
+    2,
+    3,
+    70
+   ]
+  },
+  {
+   "name": "Arkansas City",
+   "pts": 42,
+   "quarters": [
+    15,
+    11,
+    9,
+    7
+   ],
+   "players": [
+    [
+     "Collin Frazier",
+     8,
+     0,
+     0,
+     17
+    ],
+    [
+     "Nathan Fleig",
+     2,
+     0,
+     1,
+     5
+    ],
+    [
+     "Jaxson Jackson",
+     1,
+     0,
+     0,
+     3
+    ],
+    [
+     "Lee Abrams",
+     2,
+     2,
+     2,
+     11
+    ],
+    [
+     "Pinion",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Cockrell",
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     "J. Abrams",
+     1,
+     0,
+     0,
+     2
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    15,
+    4,
+    5,
+    42
+   ]
+  }
+ ]
+}

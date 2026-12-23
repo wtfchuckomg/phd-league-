@@ -1,0 +1,151 @@
+{
+ "year": 2025,
+ "game": "Semifinals",
+ "source": "Butler County Times-Gazette, Jan. 24, 2025",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 59,
+   "quarters": [
+    19,
+    9,
+    17,
+    14
+   ],
+   "players": [
+    [
+     "Sebastian Hines-Turner",
+     3,
+     1,
+     4,
+     7
+    ],
+    [
+     "Jaden Parker",
+     5,
+     1,
+     3,
+     12
+    ],
+    [
+     "A.J. Batiste",
+     8,
+     0,
+     0,
+     17
+    ],
+    [
+     "Kamari Jennings",
+     4,
+     0,
+     0,
+     10
+    ],
+    [
+     "Carter Drumright",
+     3,
+     2,
+     2,
+     9
+    ],
+    [
+     "Wiley",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Grace",
+     1,
+     0,
+     0,
+     2
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    25,
+    4,
+    9,
+    59
+   ]
+  },
+  {
+   "name": "Goddard",
+   "pts": 43,
+   "quarters": [
+    2,
+    18,
+    14,
+    9
+   ],
+   "players": [
+    [
+     "Manuel-Phillips",
+     1,
+     4,
+     6,
+     6
+    ],
+    [
+     "Sullivan",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Erik Olivas",
+     5,
+     0,
+     0,
+     10
+    ],
+    [
+     "Brysyn Warren",
+     3,
+     3,
+     6,
+     11
+    ],
+    [
+     "Logan Davis",
+     1,
+     2,
+     2,
+     4
+    ],
+    [
+     "Haskell",
+     3,
+     1,
+     3,
+     7
+    ],
+    [
+     "Henderson",
+     1,
+     2,
+     2,
+     4
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    14,
+    13,
+    21,
+    43
+   ]
+  }
+ ]
+}

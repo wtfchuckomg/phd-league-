@@ -1,0 +1,158 @@
+{
+ "year": 2025,
+ "game": "Consolation",
+ "source": "Butler County Times-Gazette, Jan. 24, 2025",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 41,
+   "quarters": [
+    3,
+    4,
+    15,
+    19
+   ],
+   "players": [
+    [
+     "Sam Greene",
+     6,
+     0,
+     0,
+     13
+    ],
+    [
+     "Zac Jacobs",
+     5,
+     2,
+     3,
+     12
+    ],
+    [
+     "Peyton Wight",
+     5,
+     0,
+     0,
+     10
+    ],
+    [
+     "Peffly",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Will Lechtenberg",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Charlie Beggs",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Jaxon Sheffler",
+     1,
+     0,
+     0,
+     2
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    18,
+    4,
+    7,
+    41
+   ]
+  },
+  {
+   "name": "Wichita Trinity",
+   "pts": 45,
+   "quarters": [
+    8,
+    17,
+    6,
+    14
+   ],
+   "players": [
+    [
+     "Kyler Moore",
+     1,
+     1,
+     2,
+     3
+    ],
+    [
+     "Jesse Eklund",
+     2,
+     2,
+     2,
+     8
+    ],
+    [
+     "Kolton Shaffer",
+     5,
+     1,
+     2,
+     15
+    ],
+    [
+     "Rodriguez",
+     3,
+     0,
+     0,
+     8
+    ],
+    [
+     "Koster",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Wertenberger",
+     0,
+     1,
+     4,
+     1
+    ],
+    [
+     "Cooper Garrison",
+     2,
+     4,
+     5,
+     8
+    ],
+    [
+     "Wilson",
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    14,
+    9,
+    19,
+    45
+   ]
+  }
+ ]
+}

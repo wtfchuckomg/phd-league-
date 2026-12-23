@@ -1,0 +1,172 @@
+{
+ "year": 2025,
+ "game": "Championship",
+ "source": "Butler County Times-Gazette, Jan. 25, 2025",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 83,
+   "quarters": [
+    24,
+    23,
+    16,
+    20
+   ],
+   "players": [
+    [
+     "Corbin Johnson",
+     14,
+     1,
+     2,
+     25
+    ],
+    [
+     "Maingu",
+     6,
+     0,
+     1,
+     12
+    ],
+    [
+     "Daniels",
+     6,
+     0,
+     0,
+     11
+    ],
+    [
+     "Jude Porter",
+     6,
+     0,
+     0,
+     10
+    ],
+    [
+     "Keller",
+     3,
+     1,
+     1,
+     7
+    ],
+    [
+     "Stuhlsatz",
+     2,
+     0,
+     0,
+     3
+    ],
+    [
+     "Rapp",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Owen Herlocker",
+     4,
+     0,
+     0,
+     8
+    ],
+    [
+     "Barrier",
+     2,
+     0,
+     0,
+     3
+    ],
+    [
+     "Gosch",
+     1,
+     0,
+     0,
+     2
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    45,
+    2,
+    4,
+    83
+   ]
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 50,
+   "quarters": [
+    14,
+    9,
+    12,
+    15
+   ],
+   "players": [
+    [
+     "Grace",
+     1,
+     3,
+     4,
+     5
+    ],
+    [
+     "A.J. Batiste",
+     7,
+     1,
+     1,
+     14
+    ],
+    [
+     "Jaden Parker",
+     8,
+     1,
+     1,
+     17
+    ],
+    [
+     "Kamari Jennings",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Carter Drumright",
+     4,
+     0,
+     0,
+     7
+    ],
+    [
+     "Bond",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Chege",
+     1,
+     1,
+     4,
+     3
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    23,
+    6,
+    10,
+    50
+   ]
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "year": 2023,
+ "game": "First Round",
+ "source": "Butler County Times-Gazette, Jan. 20, 2023",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Goddard",
+   "pts": 43,
+   "quarters": [
+    13,
+    10,
+    12,
+    8
+   ],
+   "players": [
+    [
+     "Nick Rogers",
+     4,
+     6,
+     8,
+     15
+    ],
+    [
+     "Ryan Bay",
+     4,
+     1,
+     3,
+     10
+    ],
+    [
+     "Jake Jasnoski",
+     2,
+     2,
+     4,
+     6
+    ],
+    [
+     "Healy",
+     1,
+     2,
+     2,
+     4
+    ],
+    [
+     "Durbin",
+     2,
+     null,
+     null,
+     4
+    ],
+    [
+     "Logan Davis",
+     1,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ashton Sell",
+     1,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    15,
+    null,
+    null,
+    43
+   ]
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 58,
+   "quarters": [
+    20,
+    7,
+    12,
+    19
+   ],
+   "players": [
+    [
+     "A.J. Batiste",
+     6,
+     null,
+     null,
+     14
+    ],
+    [
+     "Jaden Parker",
+     6,
+     2,
+     3,
+     14
+    ],
+    [
+     "Robby Rasberry",
+     4,
+     null,
+     null,
+     10
+    ],
+    [
+     "Sebastian Hines-Turner",
+     4,
+     null,
+     null,
+     8
+    ],
+    [
+     "Shackleford",
+     1,
+     null,
+     null,
+     3
+    ],
+    [
+     "Fair",
+     1,
+     null,
+     null,
+     2
+    ],
+    [
+     "Asa Ahmad",
+     1,
+     null,
+     null,
+     2
+    ],
+    [
+     "Carter Drumright",
+     0,
+     1,
+     2,
+     1
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    23,
+    null,
+    null,
+    58
+   ]
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "year": 2024,
+ "game": "Quarterfinals",
+ "source": "Butler County Times-Gazette, Jan. 19, 2024",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 39,
+   "quarters": [
+    11,
+    9,
+    5,
+    14
+   ],
+   "players": [
+    [
+     "Shackleford",
+     2,
+     0,
+     2,
+     4
+    ],
+    [
+     "Wetta",
+     2,
+     2,
+     2,
+     6
+    ],
+    [
+     "Robby Rasberry",
+     4,
+     0,
+     0,
+     9
+    ],
+    [
+     "Sebastian Hines-Turner",
+     5,
+     0,
+     0,
+     10
+    ],
+    [
+     "Carter Drumright",
+     3,
+     2,
+     2,
+     9
+    ],
+    [
+     "Chege",
+     0,
+     1,
+     2,
+     1
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    16,
+    5,
+    8,
+    39
+   ]
+  },
+  {
+   "name": "Emporia",
+   "pts": 43,
+   "quarters": [
+    3,
+    10,
+    19,
+    11
+   ],
+   "players": [
+    [
+     "Sheldon Stewart",
+     6,
+     4,
+     4,
+     19
+    ],
+    [
+     "Cooper Rech",
+     8,
+     1,
+     4,
+     17
+    ],
+    [
+     "Rios",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Harrison Trelc",
+     1,
+     1,
+     2,
+     3
+    ],
+    [
+     "Seeley",
+     1,
+     0,
+     0,
+     2
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    6,
+    10,
+    43
+   ]
+  }
+ ]
+}

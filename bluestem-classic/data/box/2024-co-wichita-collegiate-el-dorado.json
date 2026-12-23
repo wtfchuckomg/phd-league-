@@ -1,0 +1,160 @@
+{
+ "year": 2024,
+ "game": "Consolation",
+ "source": "Butler County Times-Gazette, Jan. 19, 2024",
+ "fixes": [
+  "El Dorado Greene: points by the shooting line"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 31,
+   "quarters": [
+    13,
+    6,
+    8,
+    4
+   ],
+   "players": [
+    [
+     "Sam Greene",
+     3,
+     1,
+     2,
+     8
+    ],
+    [
+     "Logan Garner",
+     3,
+     0,
+     0,
+     7
+    ],
+    [
+     "Trace Fowler",
+     3,
+     0,
+     0,
+     9
+    ],
+    [
+     "Scanlon",
+     1,
+     0,
+     0,
+     3
+    ],
+    [
+     "Dillon Scott",
+     2,
+     0,
+     0,
+     4
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    12,
+    1,
+    2,
+    31
+   ]
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 63,
+   "quarters": [
+    17,
+    24,
+    17,
+    5
+   ],
+   "players": [
+    [
+     "Shackleford",
+     2,
+     1,
+     2,
+     5
+    ],
+    [
+     "Wetta",
+     2,
+     2,
+     2,
+     7
+    ],
+    [
+     "Robby Rasberry",
+     5,
+     0,
+     0,
+     10
+    ],
+    [
+     "Sebastian Hines-Turner",
+     4,
+     5,
+     6,
+     13
+    ],
+    [
+     "Hourani",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Carter Drumright",
+     4,
+     2,
+     2,
+     12
+    ],
+    [
+     "Cyrus",
+     2,
+     2,
+     2,
+     6
+    ],
+    [
+     "Grace",
+     1,
+     1,
+     2,
+     3
+    ],
+    [
+     "Simon",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Clay",
+     1,
+     1,
+     2,
+     3
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    23,
+    14,
+    18,
+    63
+   ]
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "year": 2026,
+ "game": "Semifinals",
+ "source": "Butler County Times-Gazette, Jan. 23, 2026 (story points only)",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "fixes": [],
+ "teams": [
+  {
+   "name": "Emporia",
+   "pts": 52,
+   "quarters": [
+    9,
+    17,
+    17,
+    9
+   ],
+   "players": [
+    [
+     "Tre Franklin",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Tanner Seidl",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Harrison Trelc",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Rylan Crowell",
+     null,
+     null,
+     null,
+     8
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    null,
+    null,
+    null,
+    52
+   ]
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 68,
+   "quarters": [
+    20,
+    null,
+    null,
+    20
+   ],
+   "players": [
+    [
+     "Blaise Dalian",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Rocco Keller",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Cole Rapp",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Braylon Jones",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Jude Porter",
+     null,
+     null,
+     null,
+     9
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    null,
+    null,
+    null,
+    68
+   ]
+  }
+ ]
+}

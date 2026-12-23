@@ -1,0 +1,148 @@
+{
+ "year": 2025,
+ "game": "7th Place",
+ "source": "Butler County Times-Gazette, Jan. 25, 2025",
+ "fixes": [
+  "El Dorado Greene: points by the shooting line"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Arkansas City",
+   "pts": 47,
+   "quarters": [
+    8,
+    13,
+    8,
+    13,
+    5
+   ],
+   "players": [
+    [
+     "Josh Abrams",
+     3,
+     2,
+     2,
+     7
+    ],
+    [
+     "Jake Abrams",
+     7,
+     3,
+     7,
+     15
+    ],
+    [
+     "Jaxson Jackson",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Nathan Fleig",
+     5,
+     0,
+     0,
+     9
+    ],
+    [
+     "Collin Frazier",
+     2,
+     2,
+     4,
+     6
+    ],
+    [
+     "Rikat",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Pinion",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Cockrell",
+     1,
+     0,
+     0,
+     2
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    22,
+    7,
+    13,
+    47
+   ]
+  },
+  {
+   "name": "El Dorado",
+   "pts": 49,
+   "quarters": [
+    12,
+    7,
+    12,
+    11,
+    7
+   ],
+   "players": [
+    [
+     "Sam Greene",
+     5,
+     0,
+     2,
+     13
+    ],
+    [
+     "Pena",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Zac Jacobs",
+     7,
+     5,
+     8,
+     19
+    ],
+    [
+     "Peyton Wight",
+     4,
+     3,
+     6,
+     11
+    ],
+    [
+     "Peffly",
+     1,
+     2,
+     2,
+     5
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    11,
+    20,
+    49
+   ]
+  }
+ ]
+}

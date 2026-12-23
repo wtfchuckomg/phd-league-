@@ -1,0 +1,130 @@
+{
+ "year": 2024,
+ "game": "Semifinals",
+ "source": "Butler County Times-Gazette, Jan. 19, 2024",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Emporia",
+   "pts": 41,
+   "quarters": [
+    10,
+    16,
+    7,
+    8
+   ],
+   "players": [
+    [
+     "Sheldon Stewart",
+     4,
+     3,
+     4,
+     11
+    ],
+    [
+     "Cooper Rech",
+     4,
+     3,
+     5,
+     11
+    ],
+    [
+     "Harrison Trelc",
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     "Seidl",
+     1,
+     0,
+     0,
+     3
+    ],
+    [
+     "River Peters",
+     4,
+     1,
+     2,
+     12
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    14,
+    9,
+    14,
+    41
+   ]
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 57,
+   "quarters": [
+    17,
+    16,
+    12,
+    12
+   ],
+   "players": [
+    [
+     "Will Thengvall",
+     6,
+     0,
+     0,
+     13
+    ],
+    [
+     "Keller",
+     0,
+     3,
+     4,
+     3
+    ],
+    [
+     "Dalian",
+     2,
+     0,
+     0,
+     5
+    ],
+    [
+     "Corbin Johnson",
+     6,
+     4,
+     6,
+     18
+    ],
+    [
+     "Teagan Charles",
+     7,
+     2,
+     4,
+     16
+    ],
+    [
+     "Powers",
+     1,
+     0,
+     0,
+     2
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    22,
+    9,
+    14,
+    57
+   ]
+  }
+ ]
+}

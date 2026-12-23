@@ -1,0 +1,146 @@
+{
+ "year": 2023,
+ "game": "First Round",
+ "source": "Butler County Times-Gazette, Jan. 20, 2023",
+ "fixes": [
+  "Great Bend lines added to 67; totals say 19 two-point baskets, so Stuhlsatz 1 for 2"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Manhattan CHIEF",
+   "pts": 54,
+   "quarters": [
+    13,
+    9,
+    13,
+    19
+   ],
+   "players": [
+    [
+     "Grant Amerin",
+     2,
+     0,
+     4,
+     5
+    ],
+    [
+     "Brecken Wertenberger",
+     3,
+     null,
+     null,
+     7
+    ],
+    [
+     "Moldrup",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Aden Mericle",
+     5,
+     null,
+     null,
+     11
+    ],
+    [
+     "Vincent Schrader",
+     4,
+     1,
+     1,
+     9
+    ],
+    [
+     "Cody Schurle",
+     9,
+     null,
+     null,
+     21
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    23,
+    null,
+    null,
+    54
+   ]
+  },
+  {
+   "name": "Great Bend",
+   "pts": 65,
+   "quarters": [
+    18,
+    12,
+    10,
+    25
+   ],
+   "players": [
+    [
+     "Maddox Spray",
+     9,
+     1,
+     2,
+     20
+    ],
+    [
+     "Ian Premer",
+     8,
+     6,
+     7,
+     23
+    ],
+    [
+     "Council",
+     4,
+     2,
+     2,
+     13
+    ],
+    [
+     "Dicks",
+     1,
+     null,
+     null,
+     3
+    ],
+    [
+     "Cayden Scheuerman",
+     1,
+     0,
+     2,
+     2
+    ],
+    [
+     "Stuhlsatz",
+     1,
+     null,
+     null,
+     2
+    ],
+    [
+     "Coombs",
+     1,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    25,
+    null,
+    null,
+    65
+   ]
+  }
+ ]
+}

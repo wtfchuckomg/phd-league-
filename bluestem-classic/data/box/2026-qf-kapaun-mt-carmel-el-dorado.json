@@ -1,0 +1,167 @@
+{
+ "year": 2026,
+ "game": "Quarterfinals",
+ "source": "Butler County Times-Gazette, Jan. 22, 2026",
+ "fixes": [
+  "Stuhlsatz printed 4; 4 baskets make 8"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 29,
+   "quarters": [
+    4,
+    12,
+    10,
+    3
+   ],
+   "players": [
+    [
+     "Will Lechtenberg",
+     0,
+     6,
+     6,
+     6
+    ],
+    [
+     "Jaxon Sheffler",
+     1,
+     1,
+     2,
+     3
+    ],
+    [
+     "Peyton Wight",
+     2,
+     2,
+     4,
+     6
+    ],
+    [
+     "Scanlon",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Nate Lucero",
+     4,
+     0,
+     0,
+     10
+    ],
+    [
+     "Peffly",
+     1,
+     0,
+     0,
+     2
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    9,
+    9,
+    12,
+    29
+   ]
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 72,
+   "quarters": [
+    26,
+    21,
+    16,
+    9
+   ],
+   "players": [
+    [
+     "Jude Porter",
+     5,
+     0,
+     0,
+     11
+    ],
+    [
+     "Rocco Keller",
+     7,
+     3,
+     4,
+     17
+    ],
+    [
+     "Blaise Dalian",
+     5,
+     1,
+     1,
+     12
+    ],
+    [
+     "Cary",
+     3,
+     0,
+     2,
+     6
+    ],
+    [
+     "McKey",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Dold",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Stuhlsatz",
+     4,
+     0,
+     0,
+     8
+    ],
+    [
+     "Pougoue",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "P. Keller",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Pelfrey",
+     2,
+     0,
+     0,
+     4
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    30,
+    4,
+    7,
+    72
+   ]
+  }
+ ]
+}

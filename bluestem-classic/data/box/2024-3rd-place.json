@@ -1,0 +1,179 @@
+{
+ "year": 2024,
+ "game": "3rd Place",
+ "source": "Butler County Times-Gazette, Jan. 20, 2024",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Emporia",
+   "pts": 57,
+   "quarters": [
+    24,
+    14,
+    15,
+    4
+   ],
+   "players": [
+    [
+     "Sheldon Stewart",
+     5,
+     0,
+     0,
+     10
+    ],
+    [
+     "Cooper Rech",
+     5,
+     2,
+     2,
+     12
+    ],
+    [
+     "River Peters",
+     4,
+     3,
+     4,
+     12
+    ],
+    [
+     "Seeley",
+     3,
+     0,
+     0,
+     7
+    ],
+    [
+     "Nolan Jacob",
+     3,
+     0,
+     0,
+     7
+    ],
+    [
+     "Harrison Trelc",
+     1,
+     0,
+     0,
+     3
+    ],
+    [
+     "Chase Harrington",
+     0,
+     2,
+     4,
+     2
+    ],
+    [
+     "Spellman",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Rylan Crowell",
+     1,
+     0,
+     0,
+     2
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    23,
+    7,
+    10,
+    57
+   ]
+  },
+  {
+   "name": "Manhattan CHIEF",
+   "pts": 28,
+   "quarters": [
+    11,
+    5,
+    7,
+    5
+   ],
+   "players": [
+    [
+     "Vincent Schrader",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Zayne Peters",
+     1,
+     0,
+     0,
+     3
+    ],
+    [
+     "Brecken Wertenberger",
+     2,
+     2,
+     3,
+     7
+    ],
+    [
+     "Zimmerman",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Tanner Schurle",
+     1,
+     0,
+     3,
+     2
+    ],
+    [
+     "Upshaw",
+     0,
+     3,
+     4,
+     3
+    ],
+    [
+     "Leighton Wertenberger",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Goff",
+     2,
+     0,
+     1,
+     4
+    ],
+    [
+     "Mericle",
+     0,
+     2,
+     2,
+     2
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    9,
+    8,
+    15,
+    28
+   ]
+  }
+ ]
+}

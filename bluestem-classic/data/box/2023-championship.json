@@ -1,0 +1,167 @@
+{
+ "year": 2023,
+ "game": "Championship",
+ "source": "Butler County Times-Gazette, Jan. 21, 2023",
+ "fixes": [
+  "Kapaun quarters printed 17-15-18-14 (64); the story's 51-31 after three makes the 3rd quarter 19"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Great Bend",
+   "pts": 50,
+   "quarters": [
+    10,
+    11,
+    10,
+    19
+   ],
+   "players": [
+    [
+     "Ian Premer",
+     6,
+     2,
+     2,
+     13
+    ],
+    [
+     "Jacob Hall",
+     4,
+     2,
+     2,
+     9
+    ],
+    [
+     "Stuhlsatz",
+     4,
+     2,
+     3,
+     9
+    ],
+    [
+     "Maddox Spray",
+     2,
+     2,
+     2,
+     6
+    ],
+    [
+     "Cayden Scheuerman",
+     4,
+     0,
+     0,
+     6
+    ],
+    [
+     "Coombs",
+     3,
+     0,
+     0,
+     5
+    ],
+    [
+     "Dicks",
+     1,
+     0,
+     0,
+     2
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    24,
+    8,
+    9,
+    50
+   ]
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 65,
+   "quarters": [
+    17,
+    15,
+    19,
+    14
+   ],
+   "players": [
+    [
+     "Teagan Charles",
+     7,
+     0,
+     0,
+     14
+    ],
+    [
+     "Corbin Johnson",
+     7,
+     0,
+     0,
+     11
+    ],
+    [
+     "Will Thengvall",
+     6,
+     0,
+     0,
+     10
+    ],
+    [
+     "Will Anciaux",
+     4,
+     0,
+     0,
+     8
+    ],
+    [
+     "Wegeng",
+     4,
+     0,
+     0,
+     6
+    ],
+    [
+     "Beau Dalian",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Shibley",
+     1,
+     2,
+     2,
+     4
+    ],
+    [
+     "Powers",
+     2,
+     0,
+     1,
+     4
+    ],
+    [
+     "N. Thengvall",
+     1,
+     0,
+     0,
+     2
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    35,
+    2,
+    3,
+    65
+   ]
+  }
+ ]
+}

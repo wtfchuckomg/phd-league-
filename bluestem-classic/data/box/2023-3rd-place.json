@@ -1,0 +1,151 @@
+{
+ "year": 2023,
+ "game": "3rd Place",
+ "source": "Butler County Times-Gazette, Jan. 21, 2023",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Arkansas City",
+   "pts": 57,
+   "quarters": [
+    17,
+    21,
+    8,
+    11
+   ],
+   "players": [
+    [
+     "Trevor Pierce",
+     9,
+     4,
+     7,
+     21
+    ],
+    [
+     "Brantley",
+     2,
+     5,
+     9,
+     9
+    ],
+    [
+     "Jordey Pierce",
+     4,
+     0,
+     0,
+     8
+    ],
+    [
+     "Welch",
+     2,
+     3,
+     4,
+     7
+    ],
+    [
+     "Harper",
+     4,
+     0,
+     2,
+     6
+    ],
+    [
+     "Clark",
+     3,
+     0,
+     1,
+     6
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    24,
+    12,
+    23,
+    57
+   ]
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 71,
+   "quarters": [
+    13,
+    16,
+    16,
+    26
+   ],
+   "players": [
+    [
+     "Jaden Parker",
+     15,
+     6,
+     9,
+     33
+    ],
+    [
+     "Sebastian Hines-Turner",
+     8,
+     6,
+     10,
+     22
+    ],
+    [
+     "A.J. Batiste",
+     2,
+     0,
+     1,
+     4
+    ],
+    [
+     "Carter Drumright",
+     2,
+     0,
+     1,
+     4
+    ],
+    [
+     "Fair",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Asa Ahmad",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Wetta",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Chege",
+     1,
+     0,
+     1,
+     2
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    31,
+    12,
+    22,
+    71
+   ]
+  }
+ ]
+}

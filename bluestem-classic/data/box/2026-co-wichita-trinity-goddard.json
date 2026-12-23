@@ -1,0 +1,118 @@
+{
+ "year": 2026,
+ "game": "Consolation",
+ "source": "Butler County Times-Gazette, Jan. 23, 2026 (story points only)",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "fixes": [
+  "Story gives a 13-13 4th quarter; Trinity's 58 makes its 4th quarter 16"
+ ],
+ "teams": [
+  {
+   "name": "Goddard",
+   "pts": 45,
+   "quarters": [
+    9,
+    10,
+    13,
+    13
+   ],
+   "players": [
+    [
+     "Erik Olivas",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Dakaree Small",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Bentley Bliss",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Jaxen Terhune",
+     null,
+     null,
+     null,
+     7
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    null,
+    null,
+    null,
+    45
+   ]
+  },
+  {
+   "name": "Wichita Trinity",
+   "pts": 58,
+   "quarters": [
+    17,
+    7,
+    18,
+    16
+   ],
+   "players": [
+    [
+     "Jesse Eklund",
+     null,
+     null,
+     null,
+     25
+    ],
+    [
+     "Kaden Chalashtari",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Tyler Wertenberger",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Bryton Baty",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Korie Murphy",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    null,
+    null,
+    null,
+    58
+   ]
+  }
+ ]
+}

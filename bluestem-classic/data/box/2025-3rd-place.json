@@ -1,0 +1,186 @@
+{
+ "year": 2025,
+ "game": "3rd Place",
+ "source": "Butler County Times-Gazette, Jan. 25, 2025",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Emporia",
+   "pts": 84,
+   "quarters": [
+    17,
+    24,
+    31,
+    12
+   ],
+   "players": [
+    [
+     "Harrison Trelc",
+     12,
+     0,
+     0,
+     19
+    ],
+    [
+     "Nolan Jacob",
+     8,
+     0,
+     0,
+     12
+    ],
+    [
+     "Rylan Crowell",
+     7,
+     0,
+     0,
+     12
+    ],
+    [
+     "Rios",
+     3,
+     2,
+     2,
+     8
+    ],
+    [
+     "K. Franklin",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Tanner Seidl",
+     6,
+     0,
+     0,
+     9
+    ],
+    [
+     "Shivley",
+     2,
+     1,
+     2,
+     5
+    ],
+    [
+     "Bloomquist",
+     1,
+     1,
+     2,
+     3
+    ],
+    [
+     "Madden Seidl",
+     4,
+     0,
+     0,
+     6
+    ],
+    [
+     "Chase Harrington",
+     3,
+     2,
+     2,
+     8
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    47,
+    6,
+    8,
+    84
+   ]
+  },
+  {
+   "name": "Goddard",
+   "pts": 49,
+   "quarters": [
+    6,
+    16,
+    15,
+    12
+   ],
+   "players": [
+    [
+     "Brysyn Warren",
+     9,
+     2,
+     3,
+     18
+    ],
+    [
+     "Manuel-Phillips",
+     4,
+     0,
+     0,
+     7
+    ],
+    [
+     "Logan Davis",
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     "Jaxen Terhune",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Henderson",
+     2,
+     3,
+     4,
+     7
+    ],
+    [
+     "Erik Olivas",
+     3,
+     0,
+     1,
+     6
+    ],
+    [
+     "Haskell",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Sullivan",
+     2,
+     0,
+     0,
+     3
+    ],
+    [
+     "Trotter",
+     1,
+     0,
+     0,
+     2
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    23,
+    7,
+    10,
+    49
+   ]
+  }
+ ]
+}

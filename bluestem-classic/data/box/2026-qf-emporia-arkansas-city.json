@@ -1,0 +1,137 @@
+{
+ "year": 2026,
+ "game": "Quarterfinals",
+ "source": "Butler County Times-Gazette, Jan. 22, 2026",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Arkansas City",
+   "pts": 47,
+   "quarters": [
+    13,
+    7,
+    14,
+    13
+   ],
+   "players": [
+    [
+     "Jaxson Jackson",
+     7,
+     1,
+     2,
+     18
+    ],
+    [
+     "Trevin Miller",
+     6,
+     0,
+     0,
+     15
+    ],
+    [
+     "Camp",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Parr",
+     1,
+     2,
+     2,
+     5
+    ],
+    [
+     "Rikat",
+     2,
+     1,
+     1,
+     5
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    18,
+    4,
+    5,
+    47
+   ]
+  },
+  {
+   "name": "Emporia",
+   "pts": 66,
+   "quarters": [
+    21,
+    14,
+    8,
+    23
+   ],
+   "players": [
+    [
+     "Terrick Franklin",
+     4,
+     2,
+     4,
+     10
+    ],
+    [
+     "Seidl",
+     1,
+     2,
+     2,
+     5
+    ],
+    [
+     "Bloomquist",
+     3,
+     0,
+     0,
+     7
+    ],
+    [
+     "Harrison Trelc",
+     8,
+     0,
+     0,
+     16
+    ],
+    [
+     "Shivley",
+     2,
+     0,
+     0,
+     5
+    ],
+    [
+     "Rylan Crowell",
+     5,
+     0,
+     0,
+     12
+    ],
+    [
+     "Chase Harrington",
+     5,
+     1,
+     2,
+     11
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    28,
+    5,
+    8,
+    66
+   ]
+  }
+ ]
+}

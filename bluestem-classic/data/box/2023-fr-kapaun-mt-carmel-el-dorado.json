@@ -1,0 +1,151 @@
+{
+ "year": 2023,
+ "game": "First Round",
+ "source": "Butler County Times-Gazette, Jan. 20, 2023",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 67,
+   "quarters": [
+    13,
+    18,
+    26,
+    10
+   ],
+   "players": [
+    [
+     "Max Keller",
+     6,
+     1,
+     2,
+     15
+    ],
+    [
+     "Corbin Johnson",
+     5,
+     null,
+     null,
+     12
+    ],
+    [
+     "Beau Dalian",
+     5,
+     null,
+     null,
+     11
+    ],
+    [
+     "N. Thengvall",
+     3,
+     1,
+     1,
+     7
+    ],
+    [
+     "Will Anciaux",
+     3,
+     null,
+     null,
+     6
+    ],
+    [
+     "Will Thengvall",
+     2,
+     null,
+     null,
+     5
+    ],
+    [
+     "Teagan Charles",
+     2,
+     null,
+     null,
+     4
+    ],
+    [
+     "Wegeng",
+     1,
+     null,
+     null,
+     3
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    27,
+    null,
+    null,
+    67
+   ]
+  },
+  {
+   "name": "El Dorado",
+   "pts": 25,
+   "quarters": [
+    6,
+    3,
+    11,
+    5
+   ],
+   "players": [
+    [
+     "Logan Garner",
+     5,
+     1,
+     2,
+     13
+    ],
+    [
+     "Summers",
+     2,
+     0,
+     2,
+     4
+    ],
+    [
+     "Trace Fowler",
+     1,
+     null,
+     null,
+     3
+    ],
+    [
+     "Gabe Harp-Jackson",
+     1,
+     null,
+     null,
+     2
+    ],
+    [
+     "White",
+     1,
+     null,
+     null,
+     2
+    ],
+    [
+     "Rickard",
+     0,
+     1,
+     2,
+     1
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    10,
+    null,
+    null,
+    25
+   ]
+  }
+ ]
+}

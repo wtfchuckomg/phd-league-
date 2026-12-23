@@ -1,0 +1,144 @@
+{
+ "year": 2026,
+ "game": "Quarterfinals",
+ "source": "Butler County Times-Gazette, Jan. 22, 2026",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Manhattan CHIEF",
+   "pts": 68,
+   "quarters": [
+    18,
+    12,
+    20,
+    18
+   ],
+   "players": [
+    [
+     "Tanner Schurle",
+     5,
+     3,
+     4,
+     13
+    ],
+    [
+     "Vincent Schrader",
+     5,
+     1,
+     2,
+     11
+    ],
+    [
+     "Grant Disberger",
+     6,
+     1,
+     2,
+     13
+    ],
+    [
+     "Braden Sigle",
+     8,
+     null,
+     null,
+     20
+    ],
+    [
+     "Mericle",
+     2,
+     2,
+     4,
+     6
+    ],
+    [
+     "Wertenberger",
+     1,
+     2,
+     2,
+     5
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    27,
+    null,
+    null,
+    68
+   ]
+  },
+  {
+   "name": "Wichita Trinity",
+   "pts": 48,
+   "quarters": [
+    9,
+    11,
+    12,
+    16
+   ],
+   "players": [
+    [
+     "Jude Adkison",
+     2,
+     3,
+     4,
+     9
+    ],
+    [
+     "Jesse Eklund",
+     3,
+     2,
+     2,
+     10
+    ],
+    [
+     "Bryton Baty",
+     3,
+     0,
+     2,
+     7
+    ],
+    [
+     "Tyler Wertenberger",
+     3,
+     1,
+     2,
+     7
+    ],
+    [
+     "Kaden Chalashtari",
+     3,
+     3,
+     6,
+     9
+    ],
+    [
+     "Korie Murphy",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Lee",
+     2,
+     0,
+     0,
+     4
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    9,
+    16,
+    48
+   ]
+  }
+ ]
+}

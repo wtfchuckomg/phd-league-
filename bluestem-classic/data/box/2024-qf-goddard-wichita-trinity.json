@@ -1,0 +1,158 @@
+{
+ "year": 2024,
+ "game": "Quarterfinals",
+ "source": "Butler County Times-Gazette, Jan. 19, 2024",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Trinity",
+   "pts": 52,
+   "quarters": [
+    14,
+    11,
+    25,
+    2
+   ],
+   "players": [
+    [
+     "Harvey Zimmerman",
+     6,
+     1,
+     2,
+     17
+    ],
+    [
+     "Rodriguez",
+     3,
+     0,
+     0,
+     7
+    ],
+    [
+     "Womack",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Cooper Garrison",
+     4,
+     2,
+     2,
+     10
+    ],
+    [
+     "Kyler Moore",
+     3,
+     0,
+     0,
+     5
+    ],
+    [
+     "Donald Collier",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Jesse Eklund",
+     2,
+     1,
+     1,
+     6
+    ],
+    [
+     "Kolton Shaffer",
+     1,
+     0,
+     0,
+     3
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    4,
+    5,
+    52
+   ]
+  },
+  {
+   "name": "Goddard",
+   "pts": 70,
+   "quarters": [
+    14,
+    22,
+    16,
+    18
+   ],
+   "players": [
+    [
+     "Jake Jasnoski",
+     9,
+     3,
+     4,
+     21
+    ],
+    [
+     "Nick Rogers",
+     8,
+     4,
+     5,
+     21
+    ],
+    [
+     "Logan Davis",
+     5,
+     4,
+     4,
+     16
+    ],
+    [
+     "Brysyn Warren",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Ashton Sell",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Durbin",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Borin",
+     1,
+     0,
+     0,
+     2
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    28,
+    11,
+    13,
+    70
+   ]
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "year": 2023,
+ "game": "Semifinals",
+ "source": "Butler County Times-Gazette, Jan. 20, 2023",
+ "fixes": [
+  "Great Bend Hall: points by the shooting line"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Great Bend",
+   "pts": 61,
+   "quarters": [
+    9,
+    20,
+    19,
+    13
+   ],
+   "players": [
+    [
+     "Jacob Hall",
+     5,
+     4,
+     5,
+     14
+    ],
+    [
+     "Ian Premer",
+     6,
+     0,
+     3,
+     13
+    ],
+    [
+     "Cayden Scheuerman",
+     3,
+     2,
+     2,
+     9
+    ],
+    [
+     "Maddox Spray",
+     2,
+     5,
+     5,
+     9
+    ],
+    [
+     "Coombs",
+     3,
+     1,
+     2,
+     6
+    ],
+    [
+     "Council",
+     2,
+     2,
+     2,
+     6
+    ],
+    [
+     "Stuhlsatz",
+     0,
+     4,
+     4,
+     4
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    18,
+    23,
+    61
+   ]
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 55,
+   "quarters": [
+    13,
+    9,
+    15,
+    18
+   ],
+   "players": [
+    [
+     "Jaden Parker",
+     7,
+     7,
+     10,
+     21
+    ],
+    [
+     "A.J. Batiste",
+     3,
+     1,
+     1,
+     8
+    ],
+    [
+     "Sebastian Hines-Turner",
+     3,
+     2,
+     6,
+     8
+    ],
+    [
+     "Asa Ahmad",
+     1,
+     2,
+     2,
+     4
+    ],
+    [
+     "Robby Rasberry",
+     1,
+     null,
+     null,
+     3
+    ],
+    [
+     "Shackleford",
+     2,
+     null,
+     null,
+     2
+    ],
+    [
+     "Carter Drumright",
+     1,
+     null,
+     null,
+     2
+    ],
+    [
+     "Fair",
+     0,
+     2,
+     3,
+     2
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    18,
+    null,
+    null,
+    55
+   ]
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "year": 2024,
+ "game": "Consolation",
+ "source": "Butler County Times-Gazette, Jan. 19, 2024",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Trinity",
+   "pts": 42,
+   "quarters": [
+    12,
+    7,
+    15,
+    8
+   ],
+   "players": [
+    [
+     "Harvey Zimmerman",
+     5,
+     1,
+     1,
+     17
+    ],
+    [
+     "Rodriguez",
+     4,
+     0,
+     0,
+     10
+    ],
+    [
+     "Donald Collier",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Jesse Eklund",
+     2,
+     0,
+     0,
+     5
+    ],
+    [
+     "Cooper Garrison",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Kolton Shaffer",
+     1,
+     0,
+     0,
+     2
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    16,
+    1,
+    1,
+    42
+   ]
+  },
+  {
+   "name": "Arkansas City",
+   "pts": 52,
+   "quarters": [
+    17,
+    12,
+    16,
+    7
+   ],
+   "players": [
+    [
+     "Jordey Pierce",
+     4,
+     0,
+     0,
+     8
+    ],
+    [
+     "Collin Frazier",
+     4,
+     0,
+     0,
+     9
+    ],
+    [
+     "Kamari Jennings",
+     5,
+     2,
+     2,
+     15
+    ],
+    [
+     "Nathan Fleig",
+     3,
+     3,
+     3,
+     8
+    ],
+    [
+     "Wyatt Dickey",
+     4,
+     0,
+     0,
+     9
+    ],
+    [
+     "Brantley",
+     2,
+     1,
+     2,
+     3
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    22,
+    6,
+    7,
+    52
+   ]
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "year": 2025,
+ "game": "Consolation",
+ "source": "Butler County Times-Gazette, Jan. 24, 2025",
+ "fixes": [
+  "C. Mericle printed 7; 1 basket and 6 free throws make 8"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Manhattan CHIEF",
+   "pts": 58,
+   "quarters": [
+    16,
+    6,
+    19,
+    17
+   ],
+   "players": [
+    [
+     "Tanner Schurle",
+     3,
+     1,
+     4,
+     7
+    ],
+    [
+     "Vincent Schrader",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Conor Mericle",
+     1,
+     6,
+     10,
+     8
+    ],
+    [
+     "Brecken Wertenberger",
+     10,
+     5,
+     10,
+     27
+    ],
+    [
+     "Leighton Wertenberger",
+     1,
+     0,
+     4,
+     3
+    ],
+    [
+     "Moldrup",
+     1,
+     0,
+     0,
+     3
+    ],
+    [
+     "Goff",
+     2,
+     1,
+     2,
+     5
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    13,
+    30,
+    58
+   ]
+  },
+  {
+   "name": "Arkansas City",
+   "pts": 45,
+   "quarters": [
+    12,
+    13,
+    13,
+    7
+   ],
+   "players": [
+    [
+     "Jaxson Jackson",
+     4,
+     1,
+     2,
+     13
+    ],
+    [
+     "Jake Abrams",
+     2,
+     0,
+     0,
+     6
+    ],
+    [
+     "Nathan Fleig",
+     5,
+     0,
+     0,
+     12
+    ],
+    [
+     "Rikat",
+     1,
+     0,
+     0,
+     3
+    ],
+    [
+     "Collin Frazier",
+     2,
+     2,
+     4,
+     6
+    ],
+    [
+     "Jordey Pierce",
+     1,
+     1,
+     1,
+     3
+    ],
+    [
+     "Pinion",
+     1,
+     0,
+     0,
+     2
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    16,
+    4,
+    7,
+    45
+   ]
+  }
+ ]
+}

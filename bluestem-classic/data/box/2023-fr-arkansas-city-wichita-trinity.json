@@ -1,0 +1,144 @@
+{
+ "year": 2023,
+ "game": "First Round",
+ "source": "Butler County Times-Gazette, Jan. 20, 2023",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Trinity",
+   "pts": 40,
+   "quarters": [
+    5,
+    13,
+    13,
+    9
+   ],
+   "players": [
+    [
+     "Wuthnow",
+     6,
+     null,
+     null,
+     14
+    ],
+    [
+     "Roberson",
+     4,
+     null,
+     null,
+     11
+    ],
+    [
+     "Harvey Zimmerman",
+     2,
+     null,
+     null,
+     5
+    ],
+    [
+     "Matt Draper",
+     2,
+     null,
+     null,
+     5
+    ],
+    [
+     "Drew Wertenberger",
+     1,
+     null,
+     null,
+     3
+    ],
+    [
+     "Kolton Shaffer",
+     1,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    16,
+    null,
+    null,
+    40
+   ]
+  },
+  {
+   "name": "Arkansas City",
+   "pts": 61,
+   "quarters": [
+    19,
+    11,
+    19,
+    12
+   ],
+   "players": [
+    [
+     "Clark",
+     6,
+     3,
+     3,
+     16
+    ],
+    [
+     "Welch",
+     6,
+     0,
+     1,
+     13
+    ],
+    [
+     "Trevor Pierce",
+     5,
+     null,
+     null,
+     10
+    ],
+    [
+     "Collin Frazier",
+     3,
+     2,
+     3,
+     8
+    ],
+    [
+     "Abrams",
+     2,
+     null,
+     null,
+     6
+    ],
+    [
+     "Jordey Pierce",
+     1,
+     2,
+     2,
+     4
+    ],
+    [
+     "Brantley",
+     1,
+     2,
+     2,
+     4
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    24,
+    null,
+    null,
+    61
+   ]
+  }
+ ]
+}

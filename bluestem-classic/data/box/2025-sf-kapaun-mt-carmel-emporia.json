@@ -1,0 +1,144 @@
+{
+ "year": 2025,
+ "game": "Semifinals",
+ "source": "Butler County Times-Gazette, Jan. 24, 2025",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 62,
+   "quarters": [
+    18,
+    20,
+    7,
+    17
+   ],
+   "players": [
+    [
+     "Dalian",
+     7,
+     0,
+     1,
+     15
+    ],
+    [
+     "Corbin Johnson",
+     8,
+     0,
+     0,
+     17
+    ],
+    [
+     "Daniels",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Keller",
+     4,
+     1,
+     2,
+     9
+    ],
+    [
+     "Jude Porter",
+     6,
+     0,
+     0,
+     14
+    ],
+    [
+     "Maingu",
+     1,
+     3,
+     5,
+     5
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    27,
+    4,
+    8,
+    62
+   ]
+  },
+  {
+   "name": "Emporia",
+   "pts": 40,
+   "quarters": [
+    11,
+    11,
+    16,
+    2
+   ],
+   "players": [
+    [
+     "Harrison Trelc",
+     2,
+     0,
+     1,
+     6
+    ],
+    [
+     "Rylan Crowell",
+     4,
+     2,
+     2,
+     10
+    ],
+    [
+     "Nolan Jacob",
+     5,
+     0,
+     1,
+     13
+    ],
+    [
+     "Rios",
+     1,
+     0,
+     2,
+     3
+    ],
+    [
+     "Franklin",
+     1,
+     4,
+     4,
+     6
+    ],
+    [
+     "Chase Harrington",
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     "Seidl",
+     1,
+     0,
+     0,
+     2
+    ]
+   ],
+   "fouled_out": [],
+   "totals": [
+    14,
+    6,
+    11,
+    40
+   ]
+  }
+ ]
+}

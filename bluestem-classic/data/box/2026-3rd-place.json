@@ -3,7 +3,7 @@
  "game": "3rd Place",
  "source": "Quarters and points Chuck sent 2026-12-23",
  "fixes": [
-  "Final was listed 58-47; both teams' quarters make 56-49"
+  "4th quarter printed Emporia 15, CHIEF 15; the 58-47 final makes it 17-13"
  ],
  "columns": [
   "name",
@@ -15,30 +15,30 @@
  "teams": [
   {
    "name": "Manhattan CHIEF",
-   "pts": 49,
+   "pts": 47,
    "quarters": [
     16,
     11,
     7,
-    15
+    13
    ],
    "players": [],
    "totals": [
     null,
     null,
     null,
-    49
+    47
    ],
    "fouled_out": []
   },
   {
    "name": "Emporia",
-   "pts": 56,
+   "pts": 58,
    "quarters": [
     9,
     16,
     16,
-    15
+    17
    ],
    "players": [
     [
@@ -67,7 +67,7 @@
     null,
     null,
     null,
-    56
+    58
    ],
    "fouled_out": []
   }

@@ -165,6 +165,7 @@ def comb_card(title, rows, col):
 sec = lambda t: f'<h2 class="tr-h">{e(t)}</h2>'
 body = ('<div class="at"><h1 class="hx-h1">Team Records</h1>'
         + sec("Game") + rec_card("Most Points", topn(TEAMG, True), "Round") + rec_card("Fewest Points", topn(TEAMG, False), "Round")
+        + rec_card("Fewest Points in a Win", topn([(g["ws"], g["w"], g["l"], y, rd, g) for y, rd, g in GAMES if g["ws"] > g["ls"]], False), "Round")
         + comb_card("Most Points, Both Teams", topn(COMB, True), "PTS") + comb_card("Fewest Points, Both Teams", topn(COMB, False), "PTS")
         + comb_card("Largest Margin", topn(MARG, True), "MARGIN")
         + sec("Half") + rec_card("Most Points", topn(HS, True), "Half") + rec_card("Fewest Points", topn(HS, False), "Half")

@@ -3,7 +3,7 @@
  "game": "Championship",
  "source": "Points by jersey number (Chuck) and KSHSAA Covered, Feb. 20, 2026",
  "fixes": [
-  "Braylon Jones 10 and Sebastian Hines-Turner 24, per KSHSAA Covered; Kapaun's lines then make 79"
+  "Braylon Jones 10, per KSHSAA Covered; Kapaun's lines then make 79"
  ],
  "columns": [
   "name",
@@ -28,7 +28,7 @@
      null,
      null,
      null,
-     24
+     23
     ],
     [
      "Kamari Jennings",

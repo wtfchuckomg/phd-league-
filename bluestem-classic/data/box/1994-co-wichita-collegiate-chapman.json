@@ -1,0 +1,181 @@
+{
+ "year": 1994,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 22, 1994 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 60,
+   "quarters": [
+    16,
+    13,
+    13,
+    18
+   ],
+   "fouled_out": [],
+   "totals": [
+    25,
+    5,
+    8,
+    60
+   ],
+   "players": [
+    [
+     "Francisco",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Maurice Evans",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Ham. Hill",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Jed Bond",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "DeAngelo Evans",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Gehrer",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Har. Hill",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Talbot",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "fouls": 16
+  },
+  {
+   "name": "Chapman",
+   "pts": 41,
+   "quarters": [
+    16,
+    13,
+    5,
+    7
+   ],
+   "fouled_out": [],
+   "totals": [
+    16,
+    7,
+    14,
+    41
+   ],
+   "players": [
+    [
+     "Ferguson",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Hoffman",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Hines",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Edwards",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Costlow",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Phannenstiel",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Bathurst",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Small",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Becker",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Van DeCreek",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 13
+  }
+ ]
+}

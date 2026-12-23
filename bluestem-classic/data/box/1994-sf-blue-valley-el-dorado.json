@@ -1,0 +1,173 @@
+{
+ "year": 1994,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 22, 1994 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Blue Valley",
+   "pts": 66,
+   "quarters": [
+    24,
+    13,
+    16,
+    13
+   ],
+   "fouled_out": [],
+   "totals": [
+    24,
+    14,
+    19,
+    66
+   ],
+   "players": [
+    [
+     "Swift",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Ryan Schneider",
+     null,
+     null,
+     null,
+     26
+    ],
+    [
+     "Novak",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Stewart",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Newton",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "DeGraeve",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Harmon",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 20
+  },
+  {
+   "name": "El Dorado",
+   "pts": 64,
+   "quarters": [
+    12,
+    14,
+    21,
+    17
+   ],
+   "fouled_out": [],
+   "totals": [
+    null,
+    null,
+    null,
+    64
+   ],
+   "players": [
+    [
+     "Rob Greenfield",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Cory Morgan",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Brandon Balman",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Doile",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Brian McLaren",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Blaine",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Chris Botts",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Long",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Mathias",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Langley",
+     null,
+     null,
+     null,
+     6
+    ]
+   ]
+  }
+ ]
+}

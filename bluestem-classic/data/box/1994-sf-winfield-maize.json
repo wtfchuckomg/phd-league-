@@ -1,0 +1,174 @@
+{
+ "year": 1994,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 22, 1994 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 59,
+   "quarters": [
+    14,
+    17,
+    11,
+    17
+   ],
+   "fouled_out": [],
+   "totals": [
+    18,
+    19,
+    29,
+    59
+   ],
+   "players": [
+    [
+     "Steve Taylor",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Scott Lowe",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Ty Rhodes",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Metz",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Jeff Herlocker",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Helmer",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Baker",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Brock",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hundley",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "fouls": 18
+  },
+  {
+   "name": "Maize",
+   "pts": 45,
+   "quarters": [
+    4,
+    17,
+    8,
+    16
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    6,
+    13,
+    45
+   ],
+   "players": [
+    [
+     "Ryan Seals",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Ryan Welsh",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Shawn Beggs",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Heath Elliott",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Brad Gregory",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Hagman",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "J. Welsh",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Hull",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "fouls": 18
+  }
+ ]
+}

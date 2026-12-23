@@ -1,0 +1,167 @@
+{
+ "year": 1994,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 21, 1994 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Maize",
+   "pts": 46,
+   "quarters": [
+    13,
+    10,
+    16,
+    7
+   ],
+   "fouled_out": [],
+   "totals": [
+    18,
+    5,
+    11,
+    46
+   ],
+   "players": [
+    [
+     "Ryan Seals",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Shawn Beggs",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Ryan Welsh",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Heath Elliott",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Brad Gregory",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Hagman",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "J. Welsh",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 12
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 45,
+   "quarters": [
+    8,
+    16,
+    14,
+    7
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    4,
+    10,
+    45
+   ],
+   "players": [
+    [
+     "Maurice Evans",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Ham. Hill",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Talbot",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "DeAngelo Evans",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Gehrer",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Francisco",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Jed Bond",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Har. Hill",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Lies",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 15
+  }
+ ]
+}

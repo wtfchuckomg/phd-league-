@@ -1,0 +1,223 @@
+{
+ "year": 1994,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 22, 1994 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 80,
+   "quarters": [
+    15,
+    21,
+    18,
+    26
+   ],
+   "fouled_out": [],
+   "totals": [
+    31,
+    11,
+    15,
+    80
+   ],
+   "players": [
+    [
+     "Peters",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "John Rapp",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Brent Welch",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Chris Sobba",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Rich Ridder",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Dusenberry",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Wessling",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Grimsley",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Burrus",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Findlay",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Dreier",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Watson",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "fouls": 9
+  },
+  {
+   "name": "Wellington",
+   "pts": 66,
+   "quarters": [
+    18,
+    13,
+    12,
+    23
+   ],
+   "fouled_out": [],
+   "totals": [
+    29,
+    3,
+    7,
+    66
+   ],
+   "players": [
+    [
+     "Jesse Cornejo",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Thatcher",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Tracy",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Jeremy Troutman",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Zeka",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hinshaw",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Teague",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Biles",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Farley",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Leftwich",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Weber",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Boster",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "fouls": 17
+  }
+ ]
+}

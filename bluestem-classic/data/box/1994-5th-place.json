@@ -1,0 +1,188 @@
+{
+ "year": 1994,
+ "game": "5th Place",
+ "source": "Wichita Eagle, Jan. 23, 1994 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 68,
+   "quarters": [
+    12,
+    12,
+    19,
+    25
+   ],
+   "fouled_out": [],
+   "totals": [
+    26,
+    10,
+    20,
+    68
+   ],
+   "players": [
+    [
+     "Francisco",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Maurice Evans",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Ham. Hill",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Jed Bond",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "DeAngelo Evans",
+     null,
+     null,
+     null,
+     25
+    ],
+    [
+     "Gehrer",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Talbot",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Har. Hill",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Lies",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 20
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 60,
+   "quarters": [
+    16,
+    12,
+    13,
+    19
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    15,
+    18,
+    60
+   ],
+   "players": [
+    [
+     "John Rapp",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Peters",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Brent Welch",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Chris Sobba",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Rich Ridder",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Wessling",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Grimsley",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Burrus",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Dreier",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Findlay",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "fouls": 26
+  }
+ ]
+}

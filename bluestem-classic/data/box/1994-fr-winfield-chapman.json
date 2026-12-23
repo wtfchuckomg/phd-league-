@@ -1,0 +1,167 @@
+{
+ "year": 1994,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 21, 1994 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 57,
+   "quarters": [
+    8,
+    11,
+    20,
+    18
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    17,
+    27,
+    57
+   ],
+   "players": [
+    [
+     "Steve Taylor",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Scott Lowe",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Ty Rhodes",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Metz",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Jeff Herlocker",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Helmer",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Baker",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Brock",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 17
+  },
+  {
+   "name": "Chapman",
+   "pts": 53,
+   "quarters": [
+    10,
+    15,
+    6,
+    22
+   ],
+   "fouled_out": [],
+   "totals": [
+    23,
+    3,
+    5,
+    53
+   ],
+   "players": [
+    [
+     "Small",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Costlow",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Hoffman",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Hines",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Edwards",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Phannenstiel",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Ferguson",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Van DeCreek",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 21
+  }
+ ]
+}

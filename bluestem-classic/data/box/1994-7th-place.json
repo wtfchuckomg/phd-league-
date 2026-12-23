@@ -1,0 +1,209 @@
+{
+ "year": 1994,
+ "game": "7th Place",
+ "source": "Wichita Eagle, Jan. 23, 1994 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Chapman",
+   "pts": 54,
+   "quarters": [
+    11,
+    12,
+    17,
+    14
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    8,
+    16,
+    54
+   ],
+   "players": [
+    [
+     "Hines",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Ferguson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Hoffman",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Edwards",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Costlow",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Phannenstiel",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Bathurst",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Small",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Cook",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Van DeCreek",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Becker",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 14
+  },
+  {
+   "name": "Wellington",
+   "pts": 42,
+   "quarters": [
+    6,
+    13,
+    4,
+    19
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    6,
+    11,
+    42
+   ],
+   "players": [
+    [
+     "Thatcher",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Zeka",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Tracy",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Jesse Cornejo",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Jeremy Troutman",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Boster",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Teague",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hinshaw",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Farley",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Weber",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Leftwich",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "fouls": 19
+  }
+ ]
+}

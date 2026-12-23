@@ -1,0 +1,174 @@
+{
+ "year": 1994,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 21, 1994 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Blue Valley",
+   "pts": 65,
+   "quarters": [
+    4,
+    22,
+    18,
+    21
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    18,
+    30,
+    65
+   ],
+   "players": [
+    [
+     "Ryan Schneider",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Swift",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Novak",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Stewart",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Newton",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hannahs",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "DeGraeve",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Fitzpatrick",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 26
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 63,
+   "quarters": [
+    16,
+    16,
+    18,
+    13
+   ],
+   "fouled_out": [],
+   "totals": [
+    16,
+    22,
+    27,
+    63
+   ],
+   "players": [
+    [
+     "John Rapp",
+     null,
+     null,
+     null,
+     26
+    ],
+    [
+     "Peters",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Brent Welch",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Chris Sobba",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Rich Ridder",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Wessling",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Grimsley",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Burrus",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Dreier",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 23
+  }
+ ]
+}

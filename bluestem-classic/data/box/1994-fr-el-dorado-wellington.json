@@ -1,0 +1,195 @@
+{
+ "year": 1994,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 21, 1994 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 72,
+   "quarters": [
+    14,
+    13,
+    21,
+    24
+   ],
+   "fouled_out": [],
+   "totals": [
+    25,
+    20,
+    29,
+    72
+   ],
+   "players": [
+    [
+     "Rob Greenfield",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Cory Morgan",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Brandon Balman",
+     null,
+     null,
+     null,
+     27
+    ],
+    [
+     "Doile",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Brian McLaren",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Blaine",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Chris Botts",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Long",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Mathias",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Langley",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 21
+  },
+  {
+   "name": "Wellington",
+   "pts": 60,
+   "quarters": [
+    15,
+    22,
+    12,
+    11
+   ],
+   "fouled_out": [],
+   "totals": [
+    22,
+    14,
+    24,
+    60
+   ],
+   "players": [
+    [
+     "Jeremy Troutman",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Thatcher",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Tracy",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jesse Cornejo",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Zeka",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hinshaw",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Teague",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Biles",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Leftwich",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Weber",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 24
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "year": 1973,
+ "game": "5th Place",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 51,
+   "quarters": [
+    13,
+    12,
+    14,
+    12
+   ],
+   "fouls": 11,
+   "fouled_out": [],
+   "totals": [
+    18,
+    15,
+    null,
+    51
+   ],
+   "players": [
+    [
+     "Todd",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Roberts",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Rick Keltner",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Torkelson",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Larry Firebaugh",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Freeman",
+     null,
+     null,
+     null,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "Derby",
+   "pts": 47,
+   "quarters": [
+    18,
+    13,
+    2,
+    14
+   ],
+   "fouls": 17,
+   "fouled_out": [],
+   "totals": [
+    22,
+    3,
+    null,
+    47
+   ],
+   "players": [
+    [
+     "Wayne Gifford",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Bowren",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Chris Flattery",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Brown",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Doug Baber",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Randy Johnson",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Jim Dieckgrafe",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  }
+ ]
+}

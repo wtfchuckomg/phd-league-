@@ -1,0 +1,165 @@
+{
+ "year": 1973,
+ "game": "Championship",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 61,
+   "quarters": [
+    10,
+    9,
+    21,
+    12,
+    9
+   ],
+   "fouls": 15,
+   "fouled_out": [
+    "Lawrence"
+   ],
+   "totals": [
+    20,
+    21,
+    24,
+    61
+   ],
+   "players": [
+    [
+     "Ron Parker",
+     5,
+     11,
+     11,
+     21
+    ],
+    [
+     "Mike Watts",
+     6,
+     2,
+     3,
+     14
+    ],
+    [
+     "Carmichael",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Lawrence",
+     1,
+     5,
+     6,
+     7
+    ],
+    [
+     "Steve Gillies",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Clanton",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Wayne Taylor",
+     3,
+     3,
+     4,
+     9
+    ]
+   ]
+  },
+  {
+   "name": "Wichita South",
+   "pts": 60,
+   "quarters": [
+    10,
+    18,
+    12,
+    12,
+    8
+   ],
+   "fouls": 18,
+   "fouled_out": [
+    "Dave Roberts"
+   ],
+   "totals": [
+    25,
+    10,
+    16,
+    60
+   ],
+   "players": [
+    [
+     "Curtis Smith",
+     2,
+     0,
+     2,
+     4
+    ],
+    [
+     "Dave Roberts",
+     6,
+     0,
+     1,
+     12
+    ],
+    [
+     "Johnson",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Blake Schreck",
+     6,
+     4,
+     4,
+     16
+    ],
+    [
+     "Dave McCarty",
+     5,
+     4,
+     4,
+     14
+    ],
+    [
+     "Robert Horton",
+     5,
+     2,
+     5,
+     12
+    ],
+    [
+     "Steve Hardesty",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Scoville",
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  }
+ ]
+}

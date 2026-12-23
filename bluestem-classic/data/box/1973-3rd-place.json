@@ -1,0 +1,124 @@
+{
+ "year": 1973,
+ "game": "3rd Place",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Sedan",
+   "pts": 58,
+   "quarters": [
+    16,
+    14,
+    10,
+    18
+   ],
+   "fouls": 17,
+   "fouled_out": [],
+   "totals": [
+    27,
+    4,
+    null,
+    58
+   ],
+   "players": [
+    [
+     "Rick Borchers",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Steve Burns",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Rodney Dickens",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Gragg Pape",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Calvin Carra",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Les Davis",
+     null,
+     null,
+     null,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "Chase County",
+   "pts": 51,
+   "quarters": [
+    19,
+    12,
+    6,
+    14
+   ],
+   "fouls": 9,
+   "fouled_out": [],
+   "totals": [
+    19,
+    13,
+    null,
+    51
+   ],
+   "players": [
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Steve Armagost",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Horst",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Joe Ayers",
+     null,
+     null,
+     null,
+     17
+    ]
+   ]
+  }
+ ]
+}

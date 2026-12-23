@@ -1,0 +1,131 @@
+{
+ "year": 1976,
+ "game": "Consolation",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Nickerson",
+   "pts": 63,
+   "quarters": [
+    22,
+    18,
+    14,
+    9
+   ],
+   "fouls": 17,
+   "fouled_out": [],
+   "totals": [
+    26,
+    11,
+    null,
+    63
+   ],
+   "players": [
+    [
+     "Bergsten",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Kelley Law",
+     null,
+     null,
+     null,
+     24
+    ],
+    [
+     "Neufeld",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Kevin Priddle",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Heidebrecht",
+     null,
+     null,
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "name": "Remington",
+   "pts": 56,
+   "quarters": [
+    10,
+    22,
+    7,
+    17
+   ],
+   "fouls": 12,
+   "fouled_out": [],
+   "totals": [
+    21,
+    14,
+    null,
+    56
+   ],
+   "players": [
+    [
+     "James Eicher",
+     null,
+     null,
+     null,
+     35
+    ],
+    [
+     "Mann",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Smith",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Regier",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Augustine",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "year": 1976,
+ "game": "Consolation",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Humboldt",
+   "pts": 61,
+   "quarters": [
+    9,
+    14,
+    20,
+    18
+   ],
+   "fouls": 14,
+   "fouled_out": [],
+   "totals": [
+    27,
+    7,
+    null,
+    61
+   ],
+   "players": [
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Coykendall",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Rick Hemphill",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Grant Newman",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Hart",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Garcia",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Autry",
+     null,
+     null,
+     null,
+     16
+    ]
+   ]
+  },
+  {
+   "name": "Mulvane",
+   "pts": 60,
+   "quarters": [
+    15,
+    19,
+    13,
+    13
+   ],
+   "fouls": 18,
+   "fouled_out": [],
+   "totals": [
+    25,
+    10,
+    null,
+    60
+   ],
+   "players": [
+    [
+     "Turner",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Kent Hughes",
+     null,
+     null,
+     null,
+     30
+    ],
+    [
+     "Alumbaugh",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Butts",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Fry",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Crawford",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Steunkel",
+     null,
+     null,
+     null,
+     8
+    ]
+   ]
+  }
+ ]
+}

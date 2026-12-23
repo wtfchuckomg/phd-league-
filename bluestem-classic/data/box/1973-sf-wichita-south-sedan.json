@@ -1,0 +1,145 @@
+{
+ "year": 1973,
+ "game": "Semifinals",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita South",
+   "pts": 86,
+   "quarters": [
+    15,
+    17,
+    25,
+    29
+   ],
+   "fouls": 18,
+   "fouled_out": [],
+   "totals": [
+    38,
+    10,
+    17,
+    86
+   ],
+   "players": [
+    [
+     "Curtis Smith",
+     7,
+     2,
+     3,
+     16
+    ],
+    [
+     "Dave Roberts",
+     1,
+     3,
+     6,
+     5
+    ],
+    [
+     "Johnson",
+     3,
+     0,
+     1,
+     6
+    ],
+    [
+     "Blake Schreck",
+     6,
+     0,
+     0,
+     12
+    ],
+    [
+     "Dave McCarty",
+     10,
+     2,
+     4,
+     22
+    ],
+    [
+     "Robert Horton",
+     9,
+     0,
+     0,
+     18
+    ],
+    [
+     "Scoville",
+     0,
+     3,
+     3,
+     3
+    ],
+    [
+     "Hardesty",
+     2,
+     0,
+     0,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "Sedan",
+   "pts": 48,
+   "quarters": [
+    14,
+    14,
+    8,
+    12
+   ],
+   "fouls": 21,
+   "fouled_out": [],
+   "totals": [
+    16,
+    16,
+    21,
+    48
+   ],
+   "players": [
+    [
+     "Rick Borchers",
+     5,
+     6,
+     10,
+     16
+    ],
+    [
+     "Steve Burns",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Rodney Dickens",
+     3,
+     6,
+     7,
+     12
+    ],
+    [
+     "Gragg Pape",
+     4,
+     0,
+     0,
+     8
+    ],
+    [
+     "Les Davis",
+     2,
+     4,
+     4,
+     8
+    ]
+   ]
+  }
+ ]
+}

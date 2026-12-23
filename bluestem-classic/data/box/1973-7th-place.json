@@ -1,0 +1,131 @@
+{
+ "year": 1973,
+ "game": "7th Place",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Valley Center",
+   "pts": 55,
+   "quarters": [
+    14,
+    10,
+    9,
+    22
+   ],
+   "fouls": 13,
+   "fouled_out": [],
+   "totals": [
+    24,
+    7,
+    null,
+    55
+   ],
+   "players": [
+    [
+     "Wornkey",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Brian Westerfield",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Lawrence",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Kelly Minerd",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Haas",
+     null,
+     null,
+     null,
+     5
+    ]
+   ]
+  },
+  {
+   "name": "Nickerson",
+   "pts": 38,
+   "quarters": [
+    7,
+    10,
+    18,
+    3
+   ],
+   "fouls": 13,
+   "fouled_out": [],
+   "totals": [
+    17,
+    4,
+    null,
+    38
+   ],
+   "players": [
+    [
+     "Wray",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Bob Turner",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Eric Walsten",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Dobson",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Farney",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Mathias",
+     null,
+     null,
+     null,
+     6
+    ]
+   ]
+  }
+ ]
+}

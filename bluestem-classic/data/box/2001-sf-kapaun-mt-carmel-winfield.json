@@ -1,0 +1,179 @@
+{
+ "year": 2001,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 20, 2001 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 58,
+   "quarters": [
+    8,
+    15,
+    11,
+    24
+   ],
+   "players": [
+    [
+     "Nathan Vargas",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Berry",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Sisson",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Ryne Wheatcroft",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Jason Mettling",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Bennett",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Manga",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Bredehoft",
+     null,
+     null,
+     null,
+     10
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    58
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 76,
+   "quarters": [
+    16,
+    25,
+    16,
+    19
+   ],
+   "players": [
+    [
+     "Zenisek",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Brett Begnoche",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Brian Hess",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Kevin Blick",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Johnathan Pickert",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Guzman",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Bloomer",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Niemberger",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Rose",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Patton",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    76
+   ],
+   "fouled_out": []
+  }
+ ]
+}

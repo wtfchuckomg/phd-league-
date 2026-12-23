@@ -1,0 +1,158 @@
+{
+ "year": 2001,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 19, 2001 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wellington",
+   "pts": 52,
+   "quarters": [
+    17,
+    8,
+    12,
+    15
+   ],
+   "players": [
+    [
+     "Spencer",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Ferris",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Cody",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Ybarra",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Renn",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Dawson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Luke Byler",
+     null,
+     null,
+     null,
+     22
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    52
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Chapman",
+   "pts": 65,
+   "quarters": [
+    20,
+    16,
+    16,
+    13
+   ],
+   "players": [
+    [
+     "McDonald",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Tyler Paquette",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Heller",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Joe Deeds",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Owen",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Baier",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mark Toms",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Platt",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    65
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "year": 2001,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 20, 2001 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 57,
+   "quarters": [
+    19,
+    12,
+    7,
+    19
+   ],
+   "players": [
+    [
+     "Ryan",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Ja. Farmer",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Gibson",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Trotter",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Loeffler",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Goldsmith",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Brown",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    57
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Great Bend",
+   "pts": 59,
+   "quarters": [
+    8,
+    15,
+    18,
+    18
+   ],
+   "players": [
+    [
+     "Thul",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Hafner",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Erb",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Mauler",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Clint Snyder",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Beahm",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Schartz",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    59
+   ],
+   "fouled_out": []
+  }
+ ]
+}

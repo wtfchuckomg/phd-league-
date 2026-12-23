@@ -1,0 +1,151 @@
+{
+ "year": 2001,
+ "game": "7th Place",
+ "source": "Wichita Eagle, Jan. 21, 2001 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bluestem",
+   "pts": 35,
+   "quarters": [
+    4,
+    4,
+    9,
+    18
+   ],
+   "players": [
+    [
+     "Zach Freeman",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Carson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Downen",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Basquez",
+     null,
+     null,
+     null,
+     12
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    35
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Circle",
+   "pts": 70,
+   "quarters": [
+    16,
+    19,
+    16,
+    19
+   ],
+   "players": [
+    [
+     "Ryan",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Ja. Farmer",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Hobbs",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Gibson",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Trotter",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Loeffler",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Goldsmith",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Brown",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Wartick",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Ju. Farmer",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    70
+   ],
+   "fouled_out": []
+  }
+ ]
+}

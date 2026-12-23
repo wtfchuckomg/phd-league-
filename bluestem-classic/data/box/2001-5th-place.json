@@ -1,0 +1,180 @@
+{
+ "year": 2001,
+ "game": "5th Place",
+ "source": "Wichita Eagle, Jan. 21, 2001 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wellington",
+   "pts": 50,
+   "quarters": [
+    10,
+    16,
+    13,
+    11
+   ],
+   "players": [
+    [
+     "Spencer",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Saffell",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ferris",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Ybarra",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Brothers",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Renn",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Luke Byler",
+     null,
+     null,
+     null,
+     16
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    50
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Great Bend",
+   "pts": 72,
+   "quarters": [
+    18,
+    25,
+    14,
+    15
+   ],
+   "players": [
+    [
+     "Guerra",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Hughes",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Thul",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Hafner",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Schartz",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Erb",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Mauler",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Clint Snyder",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Olivier",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Flick",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Beahm",
+     null,
+     null,
+     null,
+     10
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    72
+   ],
+   "fouled_out": [],
+   "others": 3
+  }
+ ]
+}

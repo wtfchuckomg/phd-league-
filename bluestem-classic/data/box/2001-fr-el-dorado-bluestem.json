@@ -1,0 +1,158 @@
+{
+ "year": 2001,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 19, 2001 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bluestem",
+   "pts": 46,
+   "quarters": [
+    8,
+    11,
+    7,
+    20
+   ],
+   "players": [
+    [
+     "Spence",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Dome",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Zach Freeman",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Swagger",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Basquez",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Blackburn",
+     null,
+     null,
+     null,
+     8
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    46
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 59,
+   "quarters": [
+    20,
+    15,
+    10,
+    14
+   ],
+   "players": [
+    [
+     "Melcher",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Funk",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Reeser",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hamilton",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Matt Cook",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Garland",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Arnett",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Hus",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Coby Cost",
+     null,
+     null,
+     null,
+     10
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    59
+   ],
+   "fouled_out": []
+  }
+ ]
+}

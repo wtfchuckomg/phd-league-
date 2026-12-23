@@ -1,0 +1,138 @@
+{
+ "year": 2001,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 19, 2001 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 47,
+   "quarters": [
+    21,
+    8,
+    9,
+    9
+   ],
+   "players": [
+    [
+     "Ryan",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Gibson",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Loeffler",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Goldsmith",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Brown",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ju. Farmer",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    47
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Winfield",
+   "pts": 48,
+   "quarters": [
+    11,
+    14,
+    8,
+    15
+   ],
+   "players": [
+    [
+     "Ryne Wheatcroft",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Scholte",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Jason Mettling",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Manga",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Berry",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Nathan Vargas",
+     null,
+     null,
+     null,
+     12
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    48
+   ],
+   "fouled_out": [],
+   "others": 2
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "year": 2001,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 19, 2001 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Great Bend",
+   "pts": 65,
+   "quarters": [
+    14,
+    19,
+    18,
+    14
+   ],
+   "players": [
+    [
+     "Thul",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hafner",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Erb",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Clint Snyder",
+     null,
+     null,
+     null,
+     26
+    ],
+    [
+     "Flick",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Beahm",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    65
+   ],
+   "fouled_out": [],
+   "others": 5
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 67,
+   "quarters": [
+    16,
+    24,
+    17,
+    10
+   ],
+   "players": [
+    [
+     "Johnathan Pickert",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Brett Begnoche",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Guzman",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Kevin Blick",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Zenisek",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Bloomer",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Brian Hess",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    67
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "year": 2001,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 20, 2001 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bluestem",
+   "pts": 51,
+   "quarters": [
+    8,
+    17,
+    10,
+    16
+   ],
+   "players": [
+    [
+     "Spence",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Zach Freeman",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Carson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Downen",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Swagger",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Basquez",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Blackburn",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    51
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wellington",
+   "pts": 64,
+   "quarters": [
+    16,
+    14,
+    18,
+    16
+   ],
+   "players": [
+    [
+     "Spencer",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Saffell",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ferris",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Ybarra",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Renn",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Luke Byler",
+     null,
+     null,
+     null,
+     23
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    64
+   ],
+   "fouled_out": []
+  }
+ ]
+}

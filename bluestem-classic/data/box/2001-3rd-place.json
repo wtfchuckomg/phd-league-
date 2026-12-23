@@ -1,0 +1,165 @@
+{
+ "year": 2001,
+ "game": "3rd Place",
+ "source": "Wichita Eagle, Jan. 21, 2001 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 47,
+   "quarters": [
+    11,
+    15,
+    13,
+    8
+   ],
+   "players": [
+    [
+     "Melcher",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Funk",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Hamilton",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Matt Cook",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Garland",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Coby Cost",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Arnett",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    47
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Winfield",
+   "pts": 53,
+   "quarters": [
+    12,
+    11,
+    20,
+    10
+   ],
+   "players": [
+    [
+     "Bennett",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Scholte",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Jason Mettling",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Manga",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Berry",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Bredehoft",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Sisson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Nathan Vargas",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Ryne Wheatcroft",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    53
+   ],
+   "fouled_out": []
+  }
+ ]
+}

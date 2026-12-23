@@ -1,0 +1,151 @@
+{
+ "year": 2001,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 20, 2001 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 41,
+   "quarters": [
+    7,
+    14,
+    15,
+    5
+   ],
+   "players": [
+    [
+     "Arnett",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Matt Cook",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Coby Cost",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Melcher",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hamilton",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Garland",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hus",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hermreck",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    41
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Chapman",
+   "pts": 50,
+   "quarters": [
+    8,
+    11,
+    12,
+    19
+   ],
+   "players": [
+    [
+     "Owen",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Mark Toms",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "McDonald",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Tyler Paquette",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Joe Deeds",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Heller",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    50
+   ],
+   "fouled_out": []
+  }
+ ]
+}

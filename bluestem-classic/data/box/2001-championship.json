@@ -1,0 +1,172 @@
+{
+ "year": 2001,
+ "game": "Championship",
+ "source": "Wichita Eagle, Jan. 21, 2001 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Chapman",
+   "pts": 65,
+   "quarters": [
+    10,
+    25,
+    16,
+    14
+   ],
+   "players": [
+    [
+     "Joe Deeds",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Owen",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Mark Toms",
+     null,
+     null,
+     null,
+     29
+    ],
+    [
+     "Tyler Paquette",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Heller",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "McDonald",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Platt",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Kluesner",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Baier",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    65
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 76,
+   "quarters": [
+    20,
+    17,
+    19,
+    20
+   ],
+   "players": [
+    [
+     "Brett Begnoche",
+     null,
+     null,
+     null,
+     29
+    ],
+    [
+     "Zenisek",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Brian Hess",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Kevin Blick",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Johnathan Pickert",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Bloomer",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Rhea",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Guzman",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    76
+   ],
+   "fouled_out": []
+  }
+ ]
+}

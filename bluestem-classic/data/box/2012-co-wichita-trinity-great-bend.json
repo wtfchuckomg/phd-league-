@@ -1,0 +1,144 @@
+{
+ "year": 2012,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 21, 2012 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Great Bend",
+   "pts": 47,
+   "quarters": [
+    4,
+    1,
+    16,
+    17
+   ],
+   "players": [
+    [
+     "Sell",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Matt Marshall",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Touslee",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Jace Bowman",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Ethan Henderson",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Joiner",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Cain",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Beck",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    47
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Trinity",
+   "pts": 50,
+   "quarters": [
+    7,
+    13,
+    14,
+    16
+   ],
+   "players": [
+    [
+     "Ryan Miller",
+     null,
+     null,
+     null,
+     31
+    ],
+    [
+     "Green",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Kessinger",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Wiesber",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Alexander",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    50
+   ],
+   "fouled_out": []
+  }
+ ]
+}

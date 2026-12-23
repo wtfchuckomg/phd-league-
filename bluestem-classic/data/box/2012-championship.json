@@ -1,0 +1,165 @@
+{
+ "year": 2012,
+ "game": "Championship",
+ "source": "Wichita Eagle, Jan. 22, 2012 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 46,
+   "quarters": [
+    6,
+    7,
+    12,
+    21
+   ],
+   "players": [
+    [
+     "Riley Kemmer",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Harrison Morris",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Markus Phox",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Trace Clark",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Mann",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Holt",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Behzadpour",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    46
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 54,
+   "quarters": [
+    14,
+    7,
+    13,
+    20
+   ],
+   "players": [
+    [
+     "Hamilton",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Braden Hullings",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Toby Baxter",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Michael Martin",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Nick Cook",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Young",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "J. Martin",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Akao",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Jeremy Lickteig",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    54
+   ],
+   "fouled_out": []
+  }
+ ]
+}

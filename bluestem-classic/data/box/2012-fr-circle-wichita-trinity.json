@@ -1,0 +1,151 @@
+{
+ "year": 2012,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 20, 2012 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Trinity",
+   "pts": 31,
+   "quarters": [
+    8,
+    12,
+    8,
+    3
+   ],
+   "players": [
+    [
+     "Ryan Miller",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "C. Miller",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Green",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Alex Milby",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Kessinger",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Brewer",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Alexander",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    31
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Circle",
+   "pts": 32,
+   "quarters": [
+    10,
+    9,
+    8,
+    5
+   ],
+   "players": [
+    [
+     "Breault",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Evan Unruh",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Walker",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Adam Ronnebaum",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Smith",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Richard",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Dennison",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    32
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "year": 2012,
+ "game": "3rd Place",
+ "source": "Wichita Eagle, Jan. 22, 2012 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 32,
+   "quarters": [
+    4,
+    8,
+    9,
+    11
+   ],
+   "players": [
+    [
+     "Evan Unruh",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Kirkpatrick",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Adam Ronnebaum",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Dennison",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    32
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 40,
+   "quarters": [
+    9,
+    8,
+    9,
+    14
+   ],
+   "players": [
+    [
+     "Riedl",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Travis House",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Trevor Crain",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Brown",
+     null,
+     null,
+     null,
+     11
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    40
+   ],
+   "fouled_out": []
+  }
+ ]
+}

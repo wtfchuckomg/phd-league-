@@ -1,0 +1,137 @@
+{
+ "year": 2012,
+ "game": "5th Place",
+ "source": "Wichita Eagle, Jan. 22, 2012 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Trinity",
+   "pts": 39,
+   "quarters": [
+    9,
+    12,
+    10,
+    8
+   ],
+   "players": [
+    [
+     "Ryan Miller",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "C. Miller",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Green",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Kessinger",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Brewer",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Alexander",
+     null,
+     null,
+     null,
+     8
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    39
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Newton",
+   "pts": 41,
+   "quarters": [
+    9,
+    12,
+    8,
+    12
+   ],
+   "players": [
+    [
+     "Krogmeier",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Walker",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Shelby Grosch",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Jenson Kingsley",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Lawrence",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Pauls",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    41
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "year": 2012,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 21, 2012 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 42,
+   "quarters": [
+    13,
+    9,
+    8,
+    12
+   ],
+   "players": [
+    [
+     "Riedl",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Travis House",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Riffel",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Trevor Crain",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "A. Brown",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Haury",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    42
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 52,
+   "quarters": [
+    12,
+    12,
+    14,
+    13
+   ],
+   "players": [
+    [
+     "Riley Kemmer",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Harrison Morris",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Markus Phox",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Trace Clark",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Behzadpour",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    52
+   ],
+   "fouled_out": [],
+   "others": 2
+  }
+ ]
+}

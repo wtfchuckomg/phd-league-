@@ -1,0 +1,130 @@
+{
+ "year": 2012,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 20, 2012 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Newton",
+   "pts": 55,
+   "quarters": [
+    12,
+    19,
+    8,
+    16
+   ],
+   "players": [
+    [
+     "Krogmeier",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Walker",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Shelby Grosch",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Jenson Kingsley",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Lawrence",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Wright",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    55
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 63,
+   "quarters": [
+    17,
+    12,
+    14,
+    20
+   ],
+   "players": [
+    [
+     "Riley Kemmer",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Harrison Morris",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Markus Phox",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Trace Clark",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Go",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    63
+   ],
+   "fouled_out": []
+  }
+ ]
+}

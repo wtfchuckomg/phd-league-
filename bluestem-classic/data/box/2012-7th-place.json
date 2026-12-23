@@ -1,0 +1,174 @@
+{
+ "year": 2012,
+ "game": "7th Place",
+ "source": "Wichita Eagle, Jan. 22, 2012 (newspapers.com)",
+ "fixes": [
+  "Kuiper printed 7; the line score and final make Campus 31"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Campus",
+   "pts": 31,
+   "quarters": [
+    6,
+    9,
+    7,
+    9
+   ],
+   "players": [
+    [
+     "Chris Kelly",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Marcus Saucedo",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Pike",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Schutt",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Vaden",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Chavez",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Stef Kuiper",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    31
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Great Bend",
+   "pts": 45,
+   "quarters": [
+    11,
+    10,
+    11,
+    13
+   ],
+   "players": [
+    [
+     "Sell",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Matt Marshall",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Touslee",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Ibarra",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Beck",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Joiner",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Jace Bowman",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Ethan Henderson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Cain",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Bayless",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    45
+   ],
+   "fouled_out": []
+  }
+ ]
+}

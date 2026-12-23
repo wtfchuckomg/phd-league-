@@ -1,0 +1,130 @@
+{
+ "year": 2012,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 21, 2012 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Campus",
+   "pts": 42,
+   "quarters": [
+    5,
+    19,
+    5,
+    13
+   ],
+   "players": [
+    [
+     "Pike",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Vaden",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Myers",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Stef Kuiper",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Marcus Saucedo",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Chris Kelly",
+     null,
+     null,
+     null,
+     8
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    42
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Newton",
+   "pts": 46,
+   "quarters": [
+    7,
+    8,
+    8,
+    23
+   ],
+   "players": [
+    [
+     "Krogmeier",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Walker",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Shelby Grosch",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Jenson Kingsley",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Lawrence",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    46
+   ],
+   "fouled_out": []
+  }
+ ]
+}

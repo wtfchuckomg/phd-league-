@@ -1,0 +1,137 @@
+{
+ "year": 2012,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 20, 2012 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Campus",
+   "pts": 32,
+   "quarters": [
+    2,
+    6,
+    9,
+    15
+   ],
+   "players": [
+    [
+     "Pike",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Vaden",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Myers",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Hyde",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Strotkamp",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Chris Kelly",
+     null,
+     null,
+     null,
+     11
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    32
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 57,
+   "quarters": [
+    12,
+    14,
+    17,
+    14
+   ],
+   "players": [
+    [
+     "Riedl",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Travis House",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Riffel",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Trevor Crain",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Brown",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Wilson",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    57
+   ],
+   "fouled_out": []
+  }
+ ]
+}

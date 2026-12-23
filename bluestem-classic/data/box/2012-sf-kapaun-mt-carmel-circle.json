@@ -1,0 +1,97 @@
+{
+ "year": 2012,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 21, 2012 (newspapers.com)",
+ "fixes": [
+  "The rest of both lines ran on a page not found"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 42,
+   "quarters": [
+    10,
+    11,
+    14,
+    7
+   ],
+   "players": [],
+   "totals": [
+    null,
+    null,
+    null,
+    42
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 52,
+   "quarters": [
+    18,
+    15,
+    13,
+    6
+   ],
+   "players": [
+    [
+     "Hamilton",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Braden Hullings",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Toby Baxter",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Jeremy Lickteig",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Michael Martin",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Nick Cook",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    52
+   ],
+   "fouled_out": [],
+   "others": 2
+  }
+ ]
+}

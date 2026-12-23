@@ -1,0 +1,158 @@
+{
+ "year": 2012,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 20, 2012 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Great Bend",
+   "pts": 42,
+   "quarters": [
+    10,
+    14,
+    7,
+    11
+   ],
+   "players": [
+    [
+     "Sell",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Matt Marshall",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Touslee",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jace Bowman",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Ethan Henderson",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Ibarra",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Joiner",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Cain",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Bayless",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    42
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 49,
+   "quarters": [
+    12,
+    12,
+    9,
+    15
+   ],
+   "players": [
+    [
+     "Toby Baxter",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Michael Martin",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Nick Cook",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Young",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Braden Hullings",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Jeremy Lickteig",
+     null,
+     null,
+     null,
+     12
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    49
+   ],
+   "fouled_out": []
+  }
+ ]
+}

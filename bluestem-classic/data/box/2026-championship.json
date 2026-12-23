@@ -1,9 +1,9 @@
 {
  "year": 2026,
  "game": "Championship",
- "source": "Points by jersey number, Chuck 2026-12-23",
+ "source": "Points by jersey number (Chuck) and KSHSAA Covered, Feb. 20, 2026",
  "fixes": [
-  "Kapaun's listed points add to 76 of 79"
+  "Braylon Jones 10 and Sebastian Hines-Turner 24, per KSHSAA Covered; Kapaun's lines then make 79"
  ],
  "columns": [
   "name",
@@ -22,7 +22,50 @@
     null,
     null
    ],
-   "players": [],
+   "players": [
+    [
+     "Sebastian Hines-Turner",
+     null,
+     null,
+     null,
+     24
+    ],
+    [
+     "Kamari Jennings",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "A.J. Batiste",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Jai Johnson",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Shaad Issa",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Landon Langston",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
    "totals": [
     null,
     null,
@@ -81,7 +124,7 @@
      null,
      null,
      null,
-     7
+     10
     ]
    ],
    "totals": [
@@ -90,8 +133,7 @@
     null,
     79
    ],
-   "fouled_out": [],
-   "others": 3
+   "fouled_out": []
   }
  ]
 }

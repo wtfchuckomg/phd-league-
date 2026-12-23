@@ -1,0 +1,181 @@
+{
+ "year": 1991,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 18, 1991 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 59,
+   "quarters": [
+    20,
+    11,
+    19,
+    9
+   ],
+   "fouled_out": [],
+   "totals": [
+    18,
+    20,
+    34,
+    59
+   ],
+   "players": [
+    [
+     "Lygrisse",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Scott Swan",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Ryan Carter",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Thompson",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Trent Brown",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Casady",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Patton",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Cox",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 7
+  },
+  {
+   "name": "Winfield",
+   "pts": 46,
+   "quarters": [
+    6,
+    11,
+    16,
+    13
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    6,
+    10,
+    46
+   ],
+   "players": [
+    [
+     "Kevin Boline",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Horner",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Keener",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Greg Brock",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Hogan",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Galliart",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Khuesy",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Mull",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Henderson",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 24
+  }
+ ]
+}

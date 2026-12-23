@@ -1,0 +1,181 @@
+{
+ "year": 1991,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 19, 1991 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 58,
+   "quarters": [
+    12,
+    19,
+    7,
+    20
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    23,
+    34,
+    58
+   ],
+   "players": [
+    [
+     "Davidson",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Stewart",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Grill",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Kappelman",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Jackson",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Dougherty",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Mike Browning",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Ralston",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Veeman",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "fouls": 17
+  },
+  {
+   "name": "Winfield",
+   "pts": 51,
+   "quarters": [
+    15,
+    12,
+    13,
+    11
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    9,
+    15,
+    51
+   ],
+   "players": [
+    [
+     "Hogan",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Kevin Boline",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Galliart",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Horner",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Mull",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Keener",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Henderson",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Greg Brock",
+     null,
+     null,
+     null,
+     7
+    ]
+   ],
+   "fouls": 27
+  }
+ ]
+}

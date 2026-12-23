@@ -1,0 +1,174 @@
+{
+ "year": 1991,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 18, 1991 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bishop Carroll",
+   "pts": 54,
+   "quarters": [
+    11,
+    12,
+    19,
+    12
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    10,
+    13,
+    54
+   ],
+   "players": [
+    [
+     "Randy Staats",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Marc Haneberg",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Goertz",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Steve Hohl",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Jeremy Horsch",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Bolan",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Broehl",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Adams",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 14
+  },
+  {
+   "name": "Augusta",
+   "pts": 46,
+   "quarters": [
+    8,
+    12,
+    11,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    15,
+    14,
+    15,
+    46
+   ],
+   "players": [
+    [
+     "Grill",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Jackson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Dougherty",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Mike Browning",
+     null,
+     null,
+     null,
+     24
+    ],
+    [
+     "Ralston",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Davidson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Stewart",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Kappelman",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Veeman",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 13
+  }
+ ]
+}

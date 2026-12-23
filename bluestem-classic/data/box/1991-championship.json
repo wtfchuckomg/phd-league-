@@ -1,0 +1,167 @@
+{
+ "year": 1991,
+ "game": "Championship",
+ "source": "Wichita Eagle, Jan. 21, 1991 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bishop Carroll",
+   "pts": 75,
+   "quarters": [
+    10,
+    17,
+    24,
+    24
+   ],
+   "fouled_out": [],
+   "totals": [
+    26,
+    23,
+    34,
+    75
+   ],
+   "players": [
+    [
+     "Randy Staats",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Bolan",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Marc Haneberg",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Broehl",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hall",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Steve Hohl",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Baalman",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Jeremy Horsch",
+     null,
+     null,
+     null,
+     14
+    ]
+   ],
+   "fouls": 9
+  },
+  {
+   "name": "Labette County",
+   "pts": 49,
+   "quarters": [
+    9,
+    10,
+    13,
+    17
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    6,
+    9,
+    49
+   ],
+   "players": [
+    [
+     "Merrick",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Grant Bailey",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Darren Wegner",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Vance Holtzman",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Mike Griffin",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Gum",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Mike Raschen",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Anderegg",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 24
+  }
+ ]
+}

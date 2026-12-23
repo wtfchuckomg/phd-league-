@@ -1,0 +1,174 @@
+{
+ "year": 1991,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 19, 1991 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Labette County",
+   "pts": 82,
+   "quarters": [
+    16,
+    14,
+    23,
+    29
+   ],
+   "fouled_out": [],
+   "totals": [
+    27,
+    23,
+    32,
+    82
+   ],
+   "players": [
+    [
+     "Merrick",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Grant Bailey",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Darren Wegner",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Vance Holtzman",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "McAtee",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Mike Griffin",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Gum",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Mike Raschen",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Anderegg",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "E. Raschen",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Baird",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 23
+  },
+  {
+   "name": "El Dorado",
+   "pts": 73,
+   "quarters": [
+    10,
+    16,
+    18,
+    29
+   ],
+   "fouled_out": [],
+   "totals": [
+    24,
+    18,
+    24,
+    73
+   ],
+   "players": [
+    [
+     "McBride",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Dusty Rudicel",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Jilg",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Stewart",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Aaron Duryea",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Reynolds",
+     null,
+     null,
+     null,
+     11
+    ]
+   ],
+   "fouls": 24
+  }
+ ]
+}

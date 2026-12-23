@@ -1,0 +1,181 @@
+{
+ "year": 1991,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 19, 1991 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wellington",
+   "pts": 66,
+   "quarters": [
+    15,
+    10,
+    18,
+    23
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    23,
+    30,
+    66
+   ],
+   "players": [
+    [
+     "Russell",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Hill",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Lawrence",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Vargas",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Stover",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Miller",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Weaver",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Bacon",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Ryan Miller",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Neff",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 14
+  },
+  {
+   "name": "Rose Hill",
+   "pts": 56,
+   "quarters": [
+    8,
+    12,
+    14,
+    22
+   ],
+   "fouled_out": [],
+   "totals": [
+    25,
+    4,
+    9,
+    56
+   ],
+   "players": [
+    [
+     "Ward",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Bobby Simmons",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Rucas",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Chris Dye",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Coppage",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Kendel",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Farber",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Nickel",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 23
+  }
+ ]
+}

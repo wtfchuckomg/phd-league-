@@ -1,0 +1,209 @@
+{
+ "year": 1991,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 19, 1991 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bishop Carroll",
+   "pts": 71,
+   "quarters": [
+    18,
+    18,
+    16,
+    19
+   ],
+   "fouled_out": [],
+   "totals": [
+    32,
+    5,
+    12,
+    71
+   ],
+   "players": [
+    [
+     "Randy Staats",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Marc Haneberg",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Goertz",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Steve Hohl",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Jeremy Horsch",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Bolan",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Hall",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Perez",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Broehl",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Adams",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Baalman",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 18
+  },
+  {
+   "name": "Circle",
+   "pts": 44,
+   "quarters": [
+    11,
+    8,
+    10,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    16,
+    10,
+    15,
+    44
+   ],
+   "players": [
+    [
+     "Lygrisse",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Scott Swan",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Thompson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Trent Brown",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Ryan Carter",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Casady",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "McLean",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Patton",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Cox",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Harris",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Wellner",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 17
+  }
+ ]
+}

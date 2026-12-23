@@ -1,0 +1,139 @@
+{
+ "year": 1987,
+ "game": "5th Place",
+ "source": "Wichita Eagle, Jan. 25, 1987 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 45,
+   "quarters": [
+    12,
+    14,
+    5,
+    14
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    7,
+    13,
+    45
+   ],
+   "players": [
+    [
+     "Jimmy Gray",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Mays",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Kyle Bailey",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Eric King",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Brian Vossen",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Drennan",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "fouls": 12
+  },
+  {
+   "name": "El Dorado",
+   "pts": 35,
+   "quarters": [
+    6,
+    11,
+    9,
+    9
+   ],
+   "fouled_out": [],
+   "totals": [
+    15,
+    5,
+    12,
+    35
+   ],
+   "players": [
+    [
+     "Justin Lucas",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Brian Morrow",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Doug Chatman",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Johnny Mikel",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Thacker",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mears",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 15
+  }
+ ]
+}

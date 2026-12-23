@@ -1,0 +1,139 @@
+{
+ "year": 1987,
+ "game": "7th Place",
+ "source": "Wichita Eagle, Jan. 25, 1987 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Hesston",
+   "pts": 79,
+   "quarters": [
+    14,
+    27,
+    24,
+    14
+   ],
+   "fouled_out": [],
+   "totals": [
+    28,
+    23,
+    27,
+    79
+   ],
+   "players": [
+    [
+     "Brenneman",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Davis",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Wiens",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Walton",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Chad Schroeder",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Mike Isaacs",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Roth",
+     null,
+     null,
+     null,
+     18
+    ]
+   ],
+   "fouls": 18
+  },
+  {
+   "name": "Rose Hill",
+   "pts": 66,
+   "quarters": [
+    14,
+    22,
+    22,
+    8
+   ],
+   "fouled_out": [],
+   "totals": [
+    29,
+    8,
+    17,
+    66
+   ],
+   "players": [
+    [
+     "Scott",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Nelson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Farber",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Kendall Gammon",
+     null,
+     null,
+     null,
+     34
+    ],
+    [
+     "Joachims",
+     null,
+     null,
+     null,
+     11
+    ]
+   ],
+   "fouls": 22
+  }
+ ]
+}

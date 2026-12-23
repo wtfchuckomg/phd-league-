@@ -1,0 +1,146 @@
+{
+ "year": 1987,
+ "game": "Championship",
+ "source": "Wichita Eagle, Jan. 25, 1987 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bishop Carroll",
+   "pts": 81,
+   "quarters": [
+    23,
+    17,
+    23,
+    18
+   ],
+   "fouled_out": [],
+   "totals": [
+    34,
+    13,
+    20,
+    81
+   ],
+   "players": [
+    [
+     "Zac Roman",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Kevin Lewis",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "David Johanning",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Kenny Hansard",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Whitten",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Pierce",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Cherne",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 24
+  },
+  {
+   "name": "Circle",
+   "pts": 72,
+   "quarters": [
+    21,
+    18,
+    15,
+    18
+   ],
+   "fouled_out": [],
+   "totals": [
+    28,
+    16,
+    29,
+    72
+   ],
+   "players": [
+    [
+     "Dick Hogaboom",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "William Johnson",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "M. Johnson",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Jim Hollinger",
+     null,
+     null,
+     null,
+     25
+    ],
+    [
+     "Tolbert",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Sokolosky",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "fouls": 15
+  }
+ ]
+}

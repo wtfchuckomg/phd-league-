@@ -1,0 +1,174 @@
+{
+ "year": 1987,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 23, 1987 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bishop Carroll",
+   "pts": 72,
+   "quarters": [
+    24,
+    26,
+    9,
+    13
+   ],
+   "fouled_out": [],
+   "totals": [
+    31,
+    10,
+    13,
+    72
+   ],
+   "players": [
+    [
+     "Glynn",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Zac Roman",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Kevin Lewis",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Pierce",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Whitten",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Cherne",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Kenny Hansard",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "David Johanning",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Hirschler",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Klenda",
+     null,
+     null,
+     null,
+     8
+    ]
+   ],
+   "fouls": 16
+  },
+  {
+   "name": "Rose Hill",
+   "pts": 49,
+   "quarters": [
+    11,
+    12,
+    12,
+    14
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    11,
+    16,
+    49
+   ],
+   "players": [
+    [
+     "Chadic",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Liby",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Scott",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Farber",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Nelson",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Joachims",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Kendall Gammon",
+     null,
+     null,
+     null,
+     11
+    ]
+   ],
+   "fouls": 12
+  }
+ ]
+}

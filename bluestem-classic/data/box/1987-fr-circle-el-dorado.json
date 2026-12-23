@@ -1,0 +1,146 @@
+{
+ "year": 1987,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 23, 1987 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 55,
+   "quarters": [
+    10,
+    11,
+    17,
+    17
+   ],
+   "fouled_out": [],
+   "totals": [
+    23,
+    9,
+    20,
+    55
+   ],
+   "players": [
+    [
+     "M. Johnson",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "William Johnson",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Dick Hogaboom",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Jim Hollinger",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Tolbert",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Sokolosky",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "fouls": 17
+  },
+  {
+   "name": "El Dorado",
+   "pts": 47,
+   "quarters": [
+    10,
+    11,
+    11,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    7,
+    20,
+    47
+   ],
+   "players": [
+    [
+     "Johnny Mikel",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Justin Lucas",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Hatchett",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Brian Morrow",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Doug Chatman",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hughes",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Thacker",
+     null,
+     null,
+     null,
+     7
+    ]
+   ],
+   "fouls": 17
+  }
+ ]
+}

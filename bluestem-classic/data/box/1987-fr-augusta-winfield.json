@@ -1,0 +1,146 @@
+{
+ "year": 1987,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 23, 1987 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 41,
+   "quarters": [
+    12,
+    11,
+    8,
+    10
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    7,
+    9,
+    41
+   ],
+   "players": [
+    [
+     "Botterwick",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Scott Paske",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Slusser",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Trent Nesmith",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Cale Lytton",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Schild",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Rodriguez",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Weakley",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 7
+  },
+  {
+   "name": "Winfield",
+   "pts": 40,
+   "quarters": [
+    11,
+    7,
+    10,
+    12
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    2,
+    6,
+    40
+   ],
+   "players": [
+    [
+     "Jimmy Gray",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Townsley",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Brian Vossen",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Eric King",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Kyle Bailey",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "fouls": 12
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "year": 1987,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 24, 1987 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 46,
+   "quarters": [
+    18,
+    8,
+    7,
+    13
+   ],
+   "fouled_out": [],
+   "totals": [
+    18,
+    10,
+    24,
+    46
+   ],
+   "players": [
+    [
+     "Hatchett",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Justin Lucas",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Doug Chatman",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Johnny Mikel",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Thacker",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Brian Morrow",
+     null,
+     null,
+     null,
+     9
+    ]
+   ],
+   "fouls": 15
+  },
+  {
+   "name": "Hesston",
+   "pts": 45,
+   "quarters": [
+    8,
+    8,
+    4,
+    25
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    7,
+    13,
+    45
+   ],
+   "players": [
+    [
+     "Wiens",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Regier",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Chad Schroeder",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Vogt",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Walton",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Roth",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Mike Isaacs",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "fouls": 16
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "year": 1987,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 24, 1987 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bishop Carroll",
+   "pts": 69,
+   "quarters": [
+    20,
+    14,
+    21,
+    14
+   ],
+   "fouled_out": [],
+   "totals": [
+    32,
+    5,
+    14,
+    69
+   ],
+   "players": [
+    [
+     "David Johanning",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Kevin Lewis",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Kenny Hansard",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Zac Roman",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Pierce",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Hirschler",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Klenda",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Whitten",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "fouls": 19
+  },
+  {
+   "name": "Augusta",
+   "pts": 47,
+   "quarters": [
+    3,
+    16,
+    16,
+    12
+   ],
+   "fouled_out": [],
+   "totals": [
+    16,
+    15,
+    24,
+    47
+   ],
+   "players": [
+    [
+     "Botterwick",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Scott Paske",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Slusser",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Trent Nesmith",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Cale Lytton",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Weakley",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Schild",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "McDaniel",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Halmark",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Rodriguez",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 11
+  }
+ ]
+}

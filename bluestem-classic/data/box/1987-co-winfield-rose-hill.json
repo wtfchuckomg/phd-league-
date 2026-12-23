@@ -1,0 +1,160 @@
+{
+ "year": 1987,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 24, 1987 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 69,
+   "quarters": [
+    20,
+    13,
+    19,
+    17
+   ],
+   "fouled_out": [],
+   "totals": [
+    27,
+    15,
+    26,
+    69
+   ],
+   "players": [
+    [
+     "Jimmy Gray",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Townsley",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Kyle Bailey",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Eric King",
+     null,
+     null,
+     null,
+     25
+    ],
+    [
+     "Brian Vossen",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Drennan",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Kruse",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mays",
+     null,
+     null,
+     null,
+     8
+    ]
+   ],
+   "fouls": 16
+  },
+  {
+   "name": "Rose Hill",
+   "pts": 46,
+   "quarters": [
+    11,
+    7,
+    13,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    18,
+    10,
+    16,
+    46
+   ],
+   "players": [
+    [
+     "Liby",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Farber",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Joachims",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Kendall Gammon",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Dennis",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Snell",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Nelson",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 22
+  }
+ ]
+}

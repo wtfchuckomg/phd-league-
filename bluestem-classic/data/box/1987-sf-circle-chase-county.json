@@ -1,0 +1,139 @@
+{
+ "year": 1987,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 24, 1987 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 68,
+   "quarters": [
+    19,
+    9,
+    23,
+    17
+   ],
+   "fouled_out": [],
+   "totals": [
+    24,
+    20,
+    34,
+    68
+   ],
+   "players": [
+    [
+     "William Johnson",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Dick Hogaboom",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Tolbert",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Sokolosky",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Jim Hollinger",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "M. Johnson",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "fouls": 17
+  },
+  {
+   "name": "Chase County",
+   "pts": 61,
+   "quarters": [
+    15,
+    19,
+    13,
+    14
+   ],
+   "fouled_out": [],
+   "totals": [
+    25,
+    11,
+    19,
+    61
+   ],
+   "players": [
+    [
+     "Grant Youngdahl",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "John Rettiger",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Crawford",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Robert",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Simmons",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 26
+  }
+ ]
+}

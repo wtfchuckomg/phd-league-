@@ -1,0 +1,153 @@
+{
+ "year": 1987,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 23, 1987 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Chase County",
+   "pts": 51,
+   "quarters": [
+    6,
+    14,
+    15,
+    16
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    9,
+    14,
+    51
+   ],
+   "players": [
+    [
+     "Reed",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Robert",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Grant Youngdahl",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Simmons",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "John Rettiger",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Crawford",
+     null,
+     null,
+     null,
+     11
+    ]
+   ],
+   "fouls": 22
+  },
+  {
+   "name": "Hesston",
+   "pts": 50,
+   "quarters": [
+    12,
+    13,
+    15,
+    10
+   ],
+   "fouled_out": [],
+   "totals": [
+    18,
+    14,
+    23,
+    50
+   ],
+   "players": [
+    [
+     "Wiens",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Regier",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Chad Schroeder",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Vogt",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Walton",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Mike Isaacs",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Roth",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "fouls": 13
+  }
+ ]
+}

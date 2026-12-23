@@ -1,0 +1,139 @@
+{
+ "year": 1987,
+ "game": "3rd Place",
+ "source": "Wichita Eagle, Jan. 25, 1987 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 59,
+   "quarters": [
+    16,
+    12,
+    16,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    26,
+    7,
+    11,
+    59
+   ],
+   "players": [
+    [
+     "Trent Nesmith",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Scott Paske",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Cale Lytton",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Rodriguez",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Weakley",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Botterwick",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "fouls": 14
+  },
+  {
+   "name": "Chase County",
+   "pts": 42,
+   "quarters": [
+    11,
+    16,
+    8,
+    7
+   ],
+   "fouled_out": [],
+   "totals": [
+    16,
+    10,
+    13,
+    42
+   ],
+   "players": [
+    [
+     "Grant Youngdahl",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Simmons",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Crawford",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Robert",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "John Rettiger",
+     null,
+     null,
+     null,
+     14
+    ]
+   ],
+   "fouls": 14
+  }
+ ]
+}

@@ -1,0 +1,193 @@
+{
+ "year": 2003,
+ "game": "Championship",
+ "source": "Wichita Eagle, Jan. 26, 2003 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Campus",
+   "pts": 67,
+   "quarters": [
+    16,
+    12,
+    17,
+    22
+   ],
+   "players": [
+    [
+     "Hartman",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Speer",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Barber",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Harris",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Miller",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Harrison",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Adams",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Stobart",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mitchell",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    67
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Great Bend",
+   "pts": 89,
+   "quarters": [
+    18,
+    23,
+    21,
+    27
+   ],
+   "players": [
+    [
+     "Jay Barnett",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Guerra",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Rathbun",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Manwarren",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Seachris",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Meter",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Wells",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Schneider",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Rebel",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Friess",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Harvey",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    89
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "year": 2003,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 25, 2003 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Chapman",
+   "pts": 51,
+   "quarters": [
+    15,
+    19,
+    13,
+    4
+   ],
+   "players": [
+    [
+     "Paquette",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Adam Gobber",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Altenhofen",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Baier",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Hoskins",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Bathurst",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Riffel",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    51
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Great Bend",
+   "pts": 69,
+   "quarters": [
+    13,
+    20,
+    17,
+    19
+   ],
+   "players": [
+    [
+     "Jay Barnett",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Guerra",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Rathbun",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Manwarren",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Seachris",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Rebel",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Schneider",
+     null,
+     null,
+     null,
+     17
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    69
+   ],
+   "fouled_out": []
+  }
+ ]
+}

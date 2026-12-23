@@ -1,0 +1,165 @@
+{
+ "year": 2003,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 25, 2003 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bluestem",
+   "pts": 36,
+   "quarters": [
+    7,
+    4,
+    14,
+    11
+   ],
+   "players": [
+    [
+     "Joe Spence",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Kohls",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Patterson",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Hawley",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Barkus",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    36
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 54,
+   "quarters": [
+    11,
+    8,
+    14,
+    21
+   ],
+   "players": [
+    [
+     "Culbertson",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Greene",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Turner",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Gabe Barnes",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Locke",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Sarkett",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mays",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Garland",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Cosby",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "George",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Campbell",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    54
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "year": 2003,
+ "game": "7th Place",
+ "source": "Wichita Eagle, Jan. 26, 2003 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bluestem",
+   "pts": 59,
+   "quarters": [
+    15,
+    15,
+    12,
+    17
+   ],
+   "players": [
+    [
+     "Cox",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Joe Spence",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Kohls",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Hrabe",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Patterson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Hawley",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Keplar",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    59
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wellington",
+   "pts": 67,
+   "quarters": [
+    14,
+    17,
+    12,
+    24
+   ],
+   "players": [
+    [
+     "Aguilar",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "John Heath",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Newman",
+     null,
+     null,
+     null,
+     30
+    ],
+    [
+     "Murray",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Avalos",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Williams",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Dwyer",
+     null,
+     null,
+     null,
+     10
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    67
+   ],
+   "fouled_out": []
+  }
+ ]
+}

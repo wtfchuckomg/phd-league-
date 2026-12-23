@@ -1,0 +1,172 @@
+{
+ "year": 2003,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 24, 2003 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bluestem",
+   "pts": 45,
+   "quarters": [
+    11,
+    14,
+    8,
+    12
+   ],
+   "players": [
+    [
+     "Hawley",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Joe Spence",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Patterson",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Kohls",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Barkus",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Cox",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Hrabe",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Keplar",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    45
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Campus",
+   "pts": 93,
+   "quarters": [
+    34,
+    22,
+    22,
+    15
+   ],
+   "players": [
+    [
+     "Harris",
+     null,
+     null,
+     null,
+     24
+    ],
+    [
+     "Miller",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Adams",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Speer",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Hartman",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Stobart",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Regier",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Harrison",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Craig",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    93
+   ],
+   "fouled_out": []
+  }
+ ]
+}

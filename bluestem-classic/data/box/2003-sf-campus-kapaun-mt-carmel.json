@@ -1,0 +1,186 @@
+{
+ "year": 2003,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 25, 2003 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 62,
+   "quarters": [
+    15,
+    13,
+    13,
+    21
+   ],
+   "players": [
+    [
+     "Reinert",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Zenisek",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Gray",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Matt Rose",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Jason Niernberger",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Sattler",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Gerlach",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hampton",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Lazzo",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Stark",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    62
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Campus",
+   "pts": 73,
+   "quarters": [
+    12,
+    19,
+    22,
+    20
+   ],
+   "players": [
+    [
+     "Speer",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Barber",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Harris",
+     null,
+     null,
+     null,
+     25
+    ],
+    [
+     "Miller",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Adams",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Harrison",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Hartman",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Stobart",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Schuelke",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    73
+   ],
+   "fouled_out": []
+  }
+ ]
+}

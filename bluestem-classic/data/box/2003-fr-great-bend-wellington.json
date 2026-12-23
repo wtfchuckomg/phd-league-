@@ -1,0 +1,208 @@
+{
+ "year": 2003,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 24, 2003 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wellington",
+   "pts": 52,
+   "quarters": [
+    11,
+    18,
+    9,
+    14
+   ],
+   "players": [
+    [
+     "Newman",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Murray",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Dwyer",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Brothers",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Lira",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Spencer",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Saffell",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Avalos",
+     null,
+     null,
+     null,
+     10
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    52
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Great Bend",
+   "pts": 104,
+   "quarters": [
+    29,
+    25,
+    31,
+    19
+   ],
+   "players": [
+    [
+     "Jay Barnett",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Guerra",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Rathbun",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Manwarren",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Seachris",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Schneider",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Tinkel",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Meter",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Rebel",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Wells",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Koochel",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Harvey",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Friess",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Biggs",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    104
+   ],
+   "fouled_out": [],
+   "others": 3
+  }
+ ]
+}

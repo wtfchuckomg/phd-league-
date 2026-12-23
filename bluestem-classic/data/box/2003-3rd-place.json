@@ -1,0 +1,215 @@
+{
+ "year": 2003,
+ "game": "3rd Place",
+ "source": "Wichita Eagle, Jan. 26, 2003 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 39,
+   "quarters": [
+    3,
+    9,
+    8,
+    19
+   ],
+   "players": [
+    [
+     "Reinert",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Zenisek",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Gray",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Matt Rose",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Jason Niernberger",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Sattler",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Gerlach",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Lazzo",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Hampton",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hastings",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Schuster",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Stark",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    39
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Chapman",
+   "pts": 52,
+   "quarters": [
+    9,
+    16,
+    8,
+    19
+   ],
+   "players": [
+    [
+     "Paquette",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Adam Gobber",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Altenhofen",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Baier",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Hoskins",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Riffel",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Snider",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Swarthout",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Bathurst",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Crable",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    52
+   ],
+   "fouled_out": [],
+   "others": 1
+  }
+ ]
+}

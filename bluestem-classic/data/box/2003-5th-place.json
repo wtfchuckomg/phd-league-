@@ -1,0 +1,130 @@
+{
+ "year": 2003,
+ "game": "5th Place",
+ "source": "Wichita Eagle, Jan. 26, 2003 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 40,
+   "quarters": [
+    13,
+    11,
+    5,
+    11
+   ],
+   "players": [
+    [
+     "Duethman",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Kevin Brown",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Wartick",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Cogan",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Pyle",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    40
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 53,
+   "quarters": [
+    10,
+    15,
+    15,
+    13
+   ],
+   "players": [
+    [
+     "Greene",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Garland",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Turner",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Gabe Barnes",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Locke",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Culbertson",
+     null,
+     null,
+     null,
+     12
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    53
+   ],
+   "fouled_out": []
+  }
+ ]
+}

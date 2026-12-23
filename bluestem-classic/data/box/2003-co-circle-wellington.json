@@ -1,0 +1,158 @@
+{
+ "year": 2003,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 25, 2003 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wellington",
+   "pts": 67,
+   "quarters": [
+    14,
+    14,
+    10,
+    29
+   ],
+   "players": [
+    [
+     "Aguilar",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "John Heath",
+     null,
+     null,
+     null,
+     25
+    ],
+    [
+     "Newman",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Dwyer",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Avalos",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Norris",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    67
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Circle",
+   "pts": 85,
+   "quarters": [
+    28,
+    18,
+    13,
+    26
+   ],
+   "players": [
+    [
+     "Mills",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Duethman",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Kevin Brown",
+     null,
+     null,
+     null,
+     25
+    ],
+    [
+     "Wartick",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Cogan",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Green",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Pyle",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Pyles",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Rzinger",
+     null,
+     null,
+     null,
+     9
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    85
+   ],
+   "fouled_out": []
+  }
+ ]
+}

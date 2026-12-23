@@ -1,0 +1,179 @@
+{
+ "year": 2003,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 24, 2003 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 43,
+   "quarters": [
+    12,
+    12,
+    5,
+    14
+   ],
+   "players": [
+    [
+     "Greene",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Garland",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Turner",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Gabe Barnes",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Locke",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Sarkett",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mays",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Culbertson",
+     null,
+     null,
+     null,
+     12
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    43
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 44,
+   "quarters": [
+    12,
+    11,
+    13,
+    8
+   ],
+   "players": [
+    [
+     "Reinert",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Zenisek",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Matt Rose",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Gerlach",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Jason Niernberger",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Gray",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Hampton",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Sattler",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Lazzo",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hastings",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    44
+   ],
+   "fouled_out": []
+  }
+ ]
+}

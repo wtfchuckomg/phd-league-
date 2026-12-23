@@ -1,0 +1,186 @@
+{
+ "year": 2003,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 24, 2003 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 65,
+   "quarters": [
+    9,
+    28,
+    18,
+    10
+   ],
+   "players": [
+    [
+     "Mills",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Duethman",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Kevin Brown",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Wartick",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Cogan",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Green",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Pyle",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Pyles",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Wittlake",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    65
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Chapman",
+   "pts": 70,
+   "quarters": [
+    25,
+    14,
+    16,
+    15
+   ],
+   "players": [
+    [
+     "Paquette",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Adam Gobber",
+     null,
+     null,
+     null,
+     24
+    ],
+    [
+     "Altenhofen",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Baier",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Hoskins",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Bathurst",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Riffel",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Swarthout",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Snider",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hall",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    70
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -97,7 +97,12 @@
   {
    "name": "El Dorado",
    "pts": 53,
-   "quarters": null,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
    "fouled_out": [],
    "totals": [
     22,

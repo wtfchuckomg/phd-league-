@@ -1,0 +1,151 @@
+{
+ "year": 2006,
+ "game": "3rd Place",
+ "source": "Wichita Eagle, Jan. 22, 2006 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Chapman",
+   "pts": 52,
+   "quarters": [
+    14,
+    11,
+    9,
+    18
+   ],
+   "players": [
+    [
+     "Nagley",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Sims",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Fielder",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Burgett",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Black",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Baier",
+     null,
+     null,
+     null,
+     8
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    52
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Circle",
+   "pts": 65,
+   "quarters": [
+    19,
+    18,
+    18,
+    10
+   ],
+   "players": [
+    [
+     "Mills",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Gibson",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Berry",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Caldarera",
+     null,
+     null,
+     null,
+     26
+    ],
+    [
+     "Wood",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Loss",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Griffis",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Trotter",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    65
+   ],
+   "fouled_out": []
+  }
+ ]
+}

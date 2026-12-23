@@ -1,0 +1,151 @@
+{
+ "year": 2006,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 21, 2006 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 47,
+   "quarters": [
+    14,
+    5,
+    12,
+    16
+   ],
+   "players": [
+    [
+     "Bryan",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Nightengale",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Fleener",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Funk",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ingalls",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Currier",
+     null,
+     null,
+     null,
+     8
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    47
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wellington",
+   "pts": 51,
+   "quarters": [
+    17,
+    12,
+    10,
+    12
+   ],
+   "players": [
+    [
+     "Tanner Ybarra",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Crow",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hefley",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Stalcup",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Cody",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "White",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Heasty",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Rains",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    51
+   ],
+   "fouled_out": []
+  }
+ ]
+}

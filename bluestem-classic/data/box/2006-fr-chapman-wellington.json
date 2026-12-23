@@ -1,0 +1,137 @@
+{
+ "year": 2006,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 20, 2006 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wellington",
+   "pts": 38,
+   "quarters": [
+    7,
+    6,
+    14,
+    11
+   ],
+   "players": [
+    [
+     "Tanner Ybarra",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Stalcup",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "White",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Heasty",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Rains",
+     null,
+     null,
+     null,
+     12
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    38
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Chapman",
+   "pts": 45,
+   "quarters": [
+    10,
+    8,
+    13,
+    14
+   ],
+   "players": [
+    [
+     "Sims",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Snider",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Fielder",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Burgett",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Black",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Keating",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Baier",
+     null,
+     null,
+     null,
+     15
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    45
+   ],
+   "fouled_out": []
+  }
+ ]
+}

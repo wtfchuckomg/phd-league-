@@ -1,0 +1,137 @@
+{
+ "year": 2006,
+ "game": "7th Place",
+ "source": "Wichita Eagle, Jan. 22, 2006 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Trinity",
+   "pts": 42,
+   "quarters": [
+    10,
+    8,
+    9,
+    15
+   ],
+   "players": [
+    [
+     "Lindley",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "M. Kempin",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "David Kempin",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Campbell",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    42
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 56,
+   "quarters": [
+    17,
+    14,
+    14,
+    11
+   ],
+   "players": [
+    [
+     "Bryan",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Nightengale",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Fleener",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Funk",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Mathews",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Hearn",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ingalls",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Currier",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    56
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "year": 2006,
+ "game": "5th Place",
+ "source": "Wichita Eagle, Jan. 22, 2006 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Campus",
+   "pts": 52,
+   "quarters": [
+    19,
+    17,
+    5,
+    12
+   ],
+   "players": [
+    [
+     "Regier",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Ormiston",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Hyde",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Hooper",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Haywood",
+     null,
+     null,
+     null,
+     13
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    52
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wellington",
+   "pts": 53,
+   "quarters": [
+    17,
+    14,
+    17,
+    5
+   ],
+   "players": [
+    [
+     "Tanner Ybarra",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Cody",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "White",
+     null,
+     null,
+     null,
+     25
+    ],
+    [
+     "Heasty",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Rains",
+     null,
+     null,
+     null,
+     16
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    53
+   ],
+   "fouled_out": []
+  }
+ ]
+}

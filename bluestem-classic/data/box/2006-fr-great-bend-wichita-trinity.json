@@ -1,0 +1,179 @@
+{
+ "year": 2006,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 20, 2006 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Trinity",
+   "pts": 31,
+   "quarters": [
+    5,
+    11,
+    7,
+    8
+   ],
+   "players": [
+    [
+     "Lindley",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "M. Kempin",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Bennett",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "David Kempin",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Penner",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Funk",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Frankamp",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Kriwiel",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    31
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Great Bend",
+   "pts": 76,
+   "quarters": [
+    23,
+    18,
+    21,
+    14
+   ],
+   "players": [
+    [
+     "Schneider",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Scott",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Wells",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Kern",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Swafford",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Simmons",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Munz",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Reed",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Wolf",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Pike",
+     null,
+     null,
+     null,
+     10
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    76
+   ],
+   "fouled_out": []
+  }
+ ]
+}

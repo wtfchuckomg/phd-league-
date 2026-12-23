@@ -1,0 +1,214 @@
+{
+ "year": 2006,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 21, 2006 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Chapman",
+   "pts": 47,
+   "quarters": [
+    17,
+    9,
+    13,
+    8
+   ],
+   "players": [
+    [
+     "Sims",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Snider",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Fielder",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Burgett",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Livingston",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Black",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Hayes",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Kauffman",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Baier",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Nagley",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Mayberry",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Keating",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    47
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 71,
+   "quarters": [
+    12,
+    21,
+    18,
+    20
+   ],
+   "players": [
+    [
+     "Birkholtz",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Lazzo",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Boswell",
+     null,
+     null,
+     null,
+     25
+    ],
+    [
+     "Ragan",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Tim Hull",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Hotze",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Lisenby",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Booker",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "McGreevy",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Williams",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Tokarz",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    71
+   ],
+   "fouled_out": []
+  }
+ ]
+}

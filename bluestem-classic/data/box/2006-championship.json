@@ -1,0 +1,180 @@
+{
+ "year": 2006,
+ "game": "Championship",
+ "source": "Wichita Eagle, Jan. 22, 2006 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 49,
+   "quarters": [
+    11,
+    14,
+    10,
+    14
+   ],
+   "players": [
+    [
+     "Birkholtz",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Lazzo",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Boswell",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Ragan",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Tim Hull",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hotze",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Lisenby",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Booker",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "McGreevy",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Williams",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    49
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Great Bend",
+   "pts": 52,
+   "quarters": [
+    10,
+    13,
+    14,
+    15
+   ],
+   "players": [
+    [
+     "Schneider",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Simmons",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Munz",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Reed",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Pike",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Scott",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Swafford",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Wolf",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    52
+   ],
+   "fouled_out": [],
+   "others": 2
+  }
+ ]
+}

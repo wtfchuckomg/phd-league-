@@ -1,0 +1,165 @@
+{
+ "year": 2006,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 21, 2006 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 57,
+   "quarters": [
+    6,
+    12,
+    14,
+    25
+   ],
+   "players": [
+    [
+     "Mills",
+     null,
+     null,
+     null,
+     30
+    ],
+    [
+     "Gibson",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Walthers",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Caldarera",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Wood",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Loss",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    57
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Great Bend",
+   "pts": 74,
+   "quarters": [
+    15,
+    16,
+    19,
+    24
+   ],
+   "players": [
+    [
+     "Schneider",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Scott",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Wells",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Kern",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mauler",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Swasser",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Simmons",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Munz",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Wolf",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Pike",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    74
+   ],
+   "fouled_out": []
+  }
+ ]
+}

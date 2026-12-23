@@ -1,0 +1,130 @@
+{
+ "year": 2006,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 20, 2006 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Campus",
+   "pts": 47,
+   "quarters": [
+    8,
+    12,
+    14,
+    13
+   ],
+   "players": [
+    [
+     "Ormiston",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Burke",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hyde",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Hooper",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Haywood",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Krause",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    47
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Circle",
+   "pts": 57,
+   "quarters": [
+    10,
+    15,
+    14,
+    18
+   ],
+   "players": [
+    [
+     "Mills",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Gibson",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Berry",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Caldarera",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Wood",
+     null,
+     null,
+     null,
+     17
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    57
+   ],
+   "fouled_out": []
+  }
+ ]
+}

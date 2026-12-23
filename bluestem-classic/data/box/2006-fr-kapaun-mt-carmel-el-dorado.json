@@ -1,0 +1,193 @@
+{
+ "year": 2006,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 20, 2006 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 43,
+   "quarters": [
+    4,
+    14,
+    15,
+    10
+   ],
+   "players": [
+    [
+     "Bryan",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Nightengale",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Fleener",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Funk",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Mathews",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Hearn",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ingalls",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Currier",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    43
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 58,
+   "quarters": [
+    15,
+    15,
+    16,
+    12
+   ],
+   "players": [
+    [
+     "Lazzo",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Birkholtz",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Boswell",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Ragan",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Tim Hull",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Hotze",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Lisenby",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Booker",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "McGreevy",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Williams",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Tokarz",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Sullivan",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    58
+   ],
+   "fouled_out": []
+  }
+ ]
+}

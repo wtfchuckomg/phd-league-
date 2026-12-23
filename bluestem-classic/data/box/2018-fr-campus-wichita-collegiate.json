@@ -1,0 +1,151 @@
+{
+ "year": 2018,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 19, 2018 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 59,
+   "quarters": [
+    8,
+    20,
+    8,
+    23
+   ],
+   "players": [
+    [
+     "Gabe Fisher",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "R. Dick",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Cody McNerney",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "J. Baker",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "J. O'Hearn",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Fair",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "N. Kelley",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "G. Deiter",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    59
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Campus",
+   "pts": 68,
+   "quarters": [
+    10,
+    22,
+    20,
+    16
+   ],
+   "players": [
+    [
+     "Sterling Chapman",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Tyler Kahmann",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Steel Chapman",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Cade Howard",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Rico Harvey",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "T. Leslie",
+     null,
+     null,
+     null,
+     8
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    68
+   ],
+   "fouled_out": []
+  }
+ ]
+}

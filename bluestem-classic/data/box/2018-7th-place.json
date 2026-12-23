@@ -1,0 +1,123 @@
+{
+ "year": 2018,
+ "game": "7th Place",
+ "source": "Wichita Eagle, Jan. 21, 2018 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 44,
+   "quarters": [
+    8,
+    7,
+    13,
+    16
+   ],
+   "players": [
+    [
+     "Jarin Koehler",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "C. Clausing",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "C. Wittenberg",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "A. Haines",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Walker",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    44
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Newton",
+   "pts": 64,
+   "quarters": [
+    9,
+    20,
+    14,
+    21
+   ],
+   "players": [
+    [
+     "Tevin Berry",
+     null,
+     null,
+     null,
+     26
+    ],
+    [
+     "C. Valdez",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "D. Peterson",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "McBeth",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    64
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "year": 2018,
+ "game": "5th Place",
+ "source": "Wichita Eagle, Jan. 21, 2018 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Great Bend",
+   "pts": 66,
+   "quarters": [
+    16,
+    14,
+    11,
+    25
+   ],
+   "players": [
+    [
+     "Esfeld",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Schremmer",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Miller",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Ryan",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Brack",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Duvall",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Stueder",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Blessing",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    66
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 78,
+   "quarters": [
+    18,
+    19,
+    22,
+    19
+   ],
+   "players": [
+    [
+     "R. Dick",
+     null,
+     null,
+     null,
+     26
+    ],
+    [
+     "Cody McNerney",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Gabe Fisher",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Thornton",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "N. Kelley",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "J. O'Hearn",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Fair",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    78
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "year": 1976,
+ "game": "5th Place",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "pf",
+  "pts"
+ ],
+ "fixes": [
+  "Humboldt quarters printed 14-9-10-14 (47); 2nd quarter 8 makes 46"
+ ],
+ "teams": [
+  {
+   "name": "Nickerson",
+   "pts": 55,
+   "quarters": [
+    12,
+    16,
+    12,
+    15
+   ],
+   "fouls": 19,
+   "fouled_out": [],
+   "totals": [
+    26,
+    3,
+    19,
+    55
+   ],
+   "players": [
+    [
+     "Bergsten",
+     3,
+     2,
+     3,
+     8
+    ],
+    [
+     "Aleman",
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     "Kelley Law",
+     6,
+     0,
+     4,
+     12
+    ],
+    [
+     "Herren",
+     0,
+     1,
+     1,
+     1
+    ],
+    [
+     "Neufeld",
+     3,
+     0,
+     4,
+     6
+    ],
+    [
+     "Kevin Priddle",
+     4,
+     0,
+     1,
+     8
+    ],
+    [
+     "Jones",
+     7,
+     0,
+     2,
+     14
+    ],
+    [
+     "Heidebrecht",
+     3,
+     0,
+     3,
+     6
+    ]
+   ]
+  },
+  {
+   "name": "Humboldt",
+   "pts": 46,
+   "quarters": [
+    14,
+    8,
+    10,
+    14
+   ],
+   "fouls": 8,
+   "fouled_out": [],
+   "totals": [
+    20,
+    6,
+    8,
+    46
+   ],
+   "players": [
+    [
+     "Johnson",
+     3,
+     3,
+     2,
+     9
+    ],
+    [
+     "Mueller",
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     "Coykendall",
+     1,
+     1,
+     1,
+     3
+    ],
+    [
+     "Rick Hemphill",
+     4,
+     0,
+     0,
+     8
+    ],
+    [
+     "Grant Newman",
+     7,
+     1,
+     0,
+     15
+    ],
+    [
+     "Garcia",
+     2,
+     0,
+     1,
+     4
+    ],
+    [
+     "Autry",
+     3,
+     1,
+     3,
+     7
+    ]
+   ]
+  }
+ ]
+}

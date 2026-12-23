@@ -1,0 +1,146 @@
+{
+ "year": 1985,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 20, 1985 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bishop Carroll",
+   "pts": 50,
+   "quarters": [
+    10,
+    21,
+    12,
+    7
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    8,
+    13,
+    50
+   ],
+   "players": [
+    [
+     "Hornung",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Roman",
+     8,
+     0,
+     0,
+     16
+    ],
+    [
+     "Born",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Alvin Neville",
+     3,
+     1,
+     4,
+     7
+    ],
+    [
+     "Paul Dugan",
+     3,
+     2,
+     2,
+     8
+    ],
+    [
+     "Hansard",
+     1,
+     2,
+     2,
+     4
+    ],
+    [
+     "Bobby Smith",
+     1,
+     2,
+     2,
+     4
+    ],
+    [
+     "Burns",
+     2,
+     1,
+     2,
+     5
+    ]
+   ],
+   "fouls": 15
+  },
+  {
+   "name": "Winfield",
+   "pts": 49,
+   "quarters": [
+    11,
+    15,
+    12,
+    11
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    9,
+    15,
+    49
+   ],
+   "players": [
+    [
+     "Huffstetler",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Larry Sandifar",
+     10,
+     5,
+     6,
+     25
+    ],
+    [
+     "Pat Kaufman",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Ralph Keener",
+     2,
+     0,
+     3,
+     4
+    ],
+    [
+     "Graham Frazier",
+     6,
+     4,
+     6,
+     16
+    ]
+   ],
+   "fouls": 16
+  }
+ ]
+}

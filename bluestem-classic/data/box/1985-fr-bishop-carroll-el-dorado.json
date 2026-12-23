@@ -1,0 +1,167 @@
+{
+ "year": 1985,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 18, 1985 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bishop Carroll",
+   "pts": 59,
+   "quarters": [
+    11,
+    14,
+    14,
+    20
+   ],
+   "fouled_out": [],
+   "totals": [
+    27,
+    5,
+    11,
+    59
+   ],
+   "players": [
+    [
+     "Hornung",
+     4,
+     0,
+     0,
+     8
+    ],
+    [
+     "B. Roman",
+     3,
+     2,
+     2,
+     8
+    ],
+    [
+     "Born",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Alvin Neville",
+     3,
+     0,
+     4,
+     6
+    ],
+    [
+     "Paul Dugan",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Hansard",
+     3,
+     1,
+     2,
+     7
+    ],
+    [
+     "Bobby Smith",
+     5,
+     0,
+     0,
+     10
+    ],
+    [
+     "Miller",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "C. Roman",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Cherne",
+     2,
+     2,
+     3,
+     6
+    ]
+   ],
+   "fouls": 14
+  },
+  {
+   "name": "El Dorado",
+   "pts": 37,
+   "quarters": [
+    10,
+    4,
+    12,
+    11
+   ],
+   "fouled_out": [],
+   "totals": [
+    15,
+    7,
+    14,
+    37
+   ],
+   "players": [
+    [
+     "Striegel",
+     2,
+     1,
+     2,
+     5
+    ],
+    [
+     "Hanna",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Hatchett",
+     1,
+     1,
+     4,
+     3
+    ],
+    [
+     "Stan Bergkamp",
+     0,
+     2,
+     4,
+     2
+    ],
+    [
+     "Ken Huggins",
+     8,
+     3,
+     4,
+     19
+    ],
+    [
+     "Way",
+     2,
+     0,
+     0,
+     4
+    ]
+   ],
+   "fouls": 9
+  }
+ ]
+}

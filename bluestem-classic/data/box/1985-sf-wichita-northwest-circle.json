@@ -1,0 +1,139 @@
+{
+ "year": 1985,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 20, 1985 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Northwest",
+   "pts": 54,
+   "quarters": [
+    10,
+    9,
+    15,
+    20
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    14,
+    26,
+    54
+   ],
+   "players": [
+    [
+     "Marlon Brown",
+     3,
+     4,
+     5,
+     10
+    ],
+    [
+     "Willie Cooper",
+     9,
+     7,
+     15,
+     25
+    ],
+    [
+     "Fralick",
+     5,
+     1,
+     2,
+     11
+    ],
+    [
+     "Hinkle",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Lanterman",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Smith",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Sweet",
+     0,
+     1,
+     2,
+     1
+    ]
+   ],
+   "fouls": 20
+  },
+  {
+   "name": "Circle",
+   "pts": 41,
+   "quarters": [
+    3,
+    6,
+    18,
+    14
+   ],
+   "fouled_out": [],
+   "totals": [
+    14,
+    13,
+    20,
+    41
+   ],
+   "players": [
+    [
+     "Bud Cole",
+     7,
+     8,
+     9,
+     22
+    ],
+    [
+     "Brett Perry",
+     1,
+     1,
+     2,
+     3
+    ],
+    [
+     "Jones",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Taber",
+     0,
+     3,
+     4,
+     3
+    ],
+    [
+     "Johnson",
+     4,
+     1,
+     3,
+     9
+    ]
+   ],
+   "fouls": 17
+  }
+ ]
+}

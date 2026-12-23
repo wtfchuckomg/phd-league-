@@ -1,0 +1,146 @@
+{
+ "year": 1985,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 20, 1985 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 70,
+   "quarters": [
+    24,
+    14,
+    10,
+    22
+   ],
+   "fouled_out": [],
+   "totals": [
+    24,
+    22,
+    27,
+    70
+   ],
+   "players": [
+    [
+     "Hillier",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Bodyk",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Potts",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Slusser",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Sharp",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Palmer",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Patten",
+     null,
+     null,
+     null,
+     11
+    ]
+   ],
+   "fouls": 11
+  },
+  {
+   "name": "Chase County",
+   "pts": 46,
+   "quarters": [
+    13,
+    13,
+    14,
+    6
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    4,
+    8,
+    46
+   ],
+   "players": [
+    [
+     "Cahoone",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Cohlsept",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Ted Francka",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Meyer",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Ouderkirk",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Crawford",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "fouls": 23
+  }
+ ]
+}

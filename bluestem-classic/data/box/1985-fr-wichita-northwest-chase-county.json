@@ -1,0 +1,181 @@
+{
+ "year": 1985,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 18, 1985 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Northwest",
+   "pts": 79,
+   "quarters": [
+    20,
+    18,
+    21,
+    20
+   ],
+   "fouled_out": [],
+   "totals": [
+    31,
+    17,
+    26,
+    79
+   ],
+   "players": [
+    [
+     "Marlon Brown",
+     7,
+     5,
+     5,
+     19
+    ],
+    [
+     "Willie Cooper",
+     6,
+     4,
+     4,
+     16
+    ],
+    [
+     "Dixon",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Evans",
+     2,
+     3,
+     4,
+     7
+    ],
+    [
+     "Fralick",
+     5,
+     0,
+     1,
+     10
+    ],
+    [
+     "Hinkle",
+     4,
+     0,
+     0,
+     8
+    ],
+    [
+     "Lanterman",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Smith",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Stewart",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Vang",
+     0,
+     4,
+     6,
+     4
+    ]
+   ],
+   "fouls": 16
+  },
+  {
+   "name": "Chase County",
+   "pts": 43,
+   "quarters": [
+    14,
+    14,
+    9,
+    6
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    9,
+    16,
+    43
+   ],
+   "players": [
+    [
+     "Kohls",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Ted Francka",
+     3,
+     3,
+     4,
+     9
+    ],
+    [
+     "Meyer",
+     4,
+     1,
+     2,
+     9
+    ],
+    [
+     "Ayers",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Ouderkirk",
+     5,
+     2,
+     6,
+     12
+    ],
+    [
+     "Rettiger",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Youngdahl",
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     "Crawford",
+     1,
+     1,
+     2,
+     3
+    ]
+   ],
+   "fouls": 22
+  }
+ ]
+}

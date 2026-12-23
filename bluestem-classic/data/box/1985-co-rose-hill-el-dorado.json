@@ -1,0 +1,139 @@
+{
+ "year": 1985,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 20, 1985 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Rose Hill",
+   "pts": 55,
+   "quarters": [
+    22,
+    6,
+    10,
+    17
+   ],
+   "fouled_out": [],
+   "totals": [
+    23,
+    9,
+    16,
+    55
+   ],
+   "players": [
+    [
+     "Steve Moeder",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Myers",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Kendall Gammon",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Wilson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Tim Johannes",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Farmer",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "fouls": 10
+  },
+  {
+   "name": "El Dorado",
+   "pts": 43,
+   "quarters": [
+    18,
+    12,
+    6,
+    7
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    3,
+    5,
+    43
+   ],
+   "players": [
+    [
+     "Striegel",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hanna",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hatchett",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Stan Bergkamp",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Ken Huggins",
+     null,
+     null,
+     null,
+     25
+    ],
+    [
+     "Way",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 14
+  }
+ ]
+}

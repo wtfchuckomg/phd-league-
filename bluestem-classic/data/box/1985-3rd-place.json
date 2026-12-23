@@ -1,0 +1,167 @@
+{
+ "year": 1985,
+ "game": "3rd Place",
+ "source": "Wichita Eagle, Jan. 20, 1985 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 65,
+   "quarters": [
+    14,
+    13,
+    21,
+    17
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    27,
+    32,
+    65
+   ],
+   "players": [
+    [
+     "Hall",
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     "Huffstetler",
+     2,
+     1,
+     2,
+     5
+    ],
+    [
+     "Bailey",
+     0,
+     2,
+     4,
+     2
+    ],
+    [
+     "M. Sandifar",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Larry Sandifar",
+     3,
+     3,
+     4,
+     9
+    ],
+    [
+     "Woods",
+     2,
+     4,
+     4,
+     8
+    ],
+    [
+     "Pat Kaufman",
+     1,
+     2,
+     2,
+     4
+    ],
+    [
+     "Ralph Keener",
+     3,
+     9,
+     10,
+     15
+    ],
+    [
+     "Graham Frazier",
+     6,
+     4,
+     4,
+     16
+    ],
+    [
+     "Mayfield",
+     1,
+     0,
+     0,
+     2
+    ]
+   ],
+   "fouls": 14
+  },
+  {
+   "name": "Circle",
+   "pts": 44,
+   "quarters": [
+    10,
+    12,
+    12,
+    10
+   ],
+   "fouled_out": [],
+   "totals": [
+    18,
+    8,
+    14,
+    44
+   ],
+   "players": [
+    [
+     "Bud Cole",
+     9,
+     3,
+     5,
+     21
+    ],
+    [
+     "Brett Perry",
+     4,
+     1,
+     4,
+     9
+    ],
+    [
+     "Jones",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Egan",
+     2,
+     2,
+     2,
+     6
+    ],
+    [
+     "Taber",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Hollinger",
+     1,
+     2,
+     3,
+     4
+    ]
+   ],
+   "fouls": 21
+  }
+ ]
+}

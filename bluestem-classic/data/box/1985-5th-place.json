@@ -1,0 +1,160 @@
+{
+ "year": 1985,
+ "game": "5th Place",
+ "source": "Wichita Eagle, Jan. 20, 1985 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Rose Hill",
+   "pts": 59,
+   "quarters": [
+    17,
+    10,
+    18,
+    14
+   ],
+   "fouled_out": [],
+   "totals": [
+    23,
+    13,
+    19,
+    59
+   ],
+   "players": [
+    [
+     "Steve Moeder",
+     3,
+     5,
+     6,
+     11
+    ],
+    [
+     "Myers",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Potts",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Kendall Gammon",
+     5,
+     2,
+     2,
+     12
+    ],
+    [
+     "Tim Johannes",
+     3,
+     1,
+     2,
+     7
+    ],
+    [
+     "Farber",
+     4,
+     0,
+     1,
+     8
+    ],
+    [
+     "Bradfield",
+     6,
+     3,
+     4,
+     15
+    ],
+    [
+     "Garcia",
+     0,
+     1,
+     2,
+     1
+    ]
+   ],
+   "fouls": 17
+  },
+  {
+   "name": "Augusta",
+   "pts": 44,
+   "quarters": [
+    6,
+    11,
+    13,
+    14
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    10,
+    18,
+    44
+   ],
+   "players": [
+    [
+     "Duncan",
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     "Bodyk",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Potts",
+     1,
+     1,
+     2,
+     3
+    ],
+    [
+     "Slusser",
+     7,
+     0,
+     0,
+     14
+    ],
+    [
+     "Masterson",
+     1,
+     2,
+     2,
+     4
+    ],
+    [
+     "Sharp",
+     4,
+     1,
+     4,
+     9
+    ],
+    [
+     "Patten",
+     3,
+     4,
+     8,
+     10
+    ]
+   ],
+   "fouls": 14
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "year": 1985,
+ "game": "7th Place",
+ "source": "Wichita Eagle, Jan. 20, 1985 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 61,
+   "quarters": [
+    21,
+    16,
+    5,
+    19
+   ],
+   "fouled_out": [],
+   "totals": [
+    26,
+    9,
+    24,
+    61
+   ],
+   "players": [
+    [
+     "Striegel",
+     4,
+     2,
+     6,
+     10
+    ],
+    [
+     "Becker",
+     1,
+     1,
+     3,
+     3
+    ],
+    [
+     "Hanna",
+     6,
+     2,
+     7,
+     14
+    ],
+    [
+     "Hatchett",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Stan Bergkamp",
+     3,
+     3,
+     4,
+     9
+    ],
+    [
+     "Ken Huggins",
+     8,
+     1,
+     3,
+     17
+    ],
+    [
+     "Way",
+     2,
+     0,
+     0,
+     4
+    ]
+   ],
+   "fouls": 17
+  },
+  {
+   "name": "Chase County",
+   "pts": 44,
+   "quarters": [
+    8,
+    17,
+    10,
+    9
+   ],
+   "fouled_out": [],
+   "totals": [
+    16,
+    12,
+    18,
+    44
+   ],
+   "players": [
+    [
+     "Cahoone",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Kohls",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Ted Francka",
+     2,
+     2,
+     4,
+     6
+    ],
+    [
+     "Meyer",
+     2,
+     0,
+     3,
+     4
+    ],
+    [
+     "Ayers",
+     4,
+     5,
+     6,
+     13
+    ],
+    [
+     "Ouderkirk",
+     4,
+     5,
+     5,
+     13
+    ],
+    [
+     "Crawford",
+     2,
+     0,
+     0,
+     4
+    ]
+   ],
+   "fouls": 24
+  }
+ ]
+}

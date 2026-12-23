@@ -1,0 +1,158 @@
+{
+ "year": 2013,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 19, 2013 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 50,
+   "quarters": [
+    9,
+    15,
+    15,
+    13
+   ],
+   "players": [
+    [
+     "Riley Kemmer",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Taj Holt",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Behzadpour",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Root",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Chugg",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mann",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Copher",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Christian",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    50
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 60,
+   "quarters": [
+    15,
+    16,
+    18,
+    11
+   ],
+   "players": [
+    [
+     "Braden Hullings",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Akao",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Atir Cherne",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Toby Baxter",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Jeremy Lickteig",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Thomas O'Connor",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Santiago",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    60
+   ],
+   "fouled_out": []
+  }
+ ]
+}

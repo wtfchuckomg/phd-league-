@@ -1,0 +1,76 @@
+{
+ "year": 2013,
+ "game": "3rd Place",
+ "source": "Wichita Eagle, Jan. 20, 2013 (newspapers.com; story only, no box printed)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 66,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "players": [
+    [
+     "Riley Riley Kemmer",
+     null,
+     null,
+     null,
+     29
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    66
+   ],
+   "fouled_out": [],
+   "others": 37
+  },
+  {
+   "name": "El Dorado",
+   "pts": 74,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "players": [
+    [
+     "John Scott",
+     null,
+     null,
+     null,
+     26
+    ],
+    [
+     "Travis House",
+     null,
+     null,
+     null,
+     23
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    74
+   ],
+   "fouled_out": [],
+   "others": 25
+  }
+ ]
+}

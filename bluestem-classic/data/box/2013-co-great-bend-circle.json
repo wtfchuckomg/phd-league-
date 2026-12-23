@@ -1,0 +1,151 @@
+{
+ "year": 2013,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 19, 2013 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 32,
+   "quarters": [
+    8,
+    9,
+    4,
+    11
+   ],
+   "players": [
+    [
+     "Stewart Dennison",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Fowler",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Cannon",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Lara",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Blaha",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Richard",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    32
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Great Bend",
+   "pts": 43,
+   "quarters": [
+    13,
+    10,
+    5,
+    15
+   ],
+   "players": [
+    [
+     "Brock Ibarra",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Matt Marshall",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Touslee",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Bryce Beck",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Joiner",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Ethan Henderson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Wondra",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Bayless",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    43
+   ],
+   "fouled_out": []
+  }
+ ]
+}

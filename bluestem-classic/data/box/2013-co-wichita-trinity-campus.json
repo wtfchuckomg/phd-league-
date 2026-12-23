@@ -1,0 +1,165 @@
+{
+ "year": 2013,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 19, 2013 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Campus",
+   "pts": 55,
+   "quarters": [
+    12,
+    17,
+    11,
+    15
+   ],
+   "players": [
+    [
+     "Austin Vaden",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Colton Flax",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Marcus Saucedo",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Schutt",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Josh Strotkamp",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Nicks",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Solis",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Moore",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    55
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Trinity",
+   "pts": 62,
+   "quarters": [
+    20,
+    10,
+    19,
+    13
+   ],
+   "players": [
+    [
+     "Ryan Miller",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Matt Jones",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Mosley",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Burns",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Carro",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "P. Miller",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Shanks",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Loon",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    62
+   ],
+   "fouled_out": []
+  }
+ ]
+}

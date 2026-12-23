@@ -1,0 +1,158 @@
+{
+ "year": 2013,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 19, 2013 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 46,
+   "quarters": [
+    11,
+    10,
+    6,
+    19
+   ],
+   "players": [
+    [
+     "Trevor Crain",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Travis House",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "John Scott",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Jared Haury",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Riffel",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "S. Haines",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    46
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Gardner-Edgerton",
+   "pts": 62,
+   "quarters": [
+    14,
+    14,
+    18,
+    16
+   ],
+   "players": [
+    [
+     "Kyle Huppe",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Trae Wrench",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Dodson",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Matt Plank",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Brett Wright",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Hultgren",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Carpenter",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Clarke",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Jo. Lang",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    62
+   ],
+   "fouled_out": []
+  }
+ ]
+}

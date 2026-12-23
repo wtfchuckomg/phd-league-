@@ -1,0 +1,179 @@
+{
+ "year": 2013,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 18, 2013 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Trinity",
+   "pts": 45,
+   "quarters": [
+    8,
+    14,
+    10,
+    13
+   ],
+   "players": [
+    [
+     "Ryan Miller",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Burns",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Loon",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Mosley",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Carro",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "P. Miller",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Shanks",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    45
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Gardner-Edgerton",
+   "pts": 58,
+   "quarters": [
+    16,
+    12,
+    18,
+    12
+   ],
+   "players": [
+    [
+     "Dodson",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Kyle Huppe",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Trae Wrench",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Hultgren",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Carpenter",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Matt Plank",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Brett Wright",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Clarke",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Lang",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    58
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,193 @@
+{
+ "year": 2013,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 18, 2013 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Campus",
+   "pts": 55,
+   "quarters": [
+    17,
+    9,
+    14,
+    15
+   ],
+   "players": [
+    [
+     "Austin Vaden",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Colton Flax",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Jordan Sparks",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Josh Strotkamp",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Marcus Saucedo",
+     null,
+     null,
+     null,
+     25
+    ],
+    [
+     "Nicks",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Moore",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Gabe Chavez",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Schutt",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hyde",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Smith",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Solis",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    55
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 73,
+   "quarters": [
+    18,
+    23,
+    10,
+    22
+   ],
+   "players": [
+    [
+     "Trevor Crain",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Travis House",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Haines",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Jared Haury",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Riffel",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "John Scott",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Collin Just",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Scanlon",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    73
+   ],
+   "fouled_out": []
+  }
+ ]
+}

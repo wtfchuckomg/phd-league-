@@ -1,0 +1,200 @@
+{
+ "year": 2013,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 18, 2013 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 32,
+   "quarters": [
+    4,
+    13,
+    9,
+    6
+   ],
+   "players": [
+    [
+     "Fowler",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Kirkpatrick",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Lechner",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Blaha",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Lara",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Cannon",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Davis",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Smith",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Richard",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Dennison",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Wright",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Scott",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    32
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 77,
+   "quarters": [
+    14,
+    19,
+    34,
+    10
+   ],
+   "players": [
+    [
+     "Ewers",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Braden Hullings",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Toby Baxter",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Jeremy Lickteig",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Thomas O'Connor",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Santiago",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Atir Cherne",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Akao",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Gross",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    77
+   ],
+   "fouled_out": []
+  }
+ ]
+}

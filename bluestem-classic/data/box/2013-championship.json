@@ -1,0 +1,165 @@
+{
+ "year": 2013,
+ "game": "Championship",
+ "source": "Wichita Eagle, Jan. 20, 2013 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 62,
+   "quarters": [
+    13,
+    8,
+    22,
+    19
+   ],
+   "players": [
+    [
+     "Braden Hullings",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Toby Baxter",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Jeremy Lickteig",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Akao",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Hamilton",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Santiago",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Atir Cherne",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    62
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Gardner-Edgerton",
+   "pts": 69,
+   "quarters": [
+    18,
+    22,
+    11,
+    18
+   ],
+   "players": [
+    [
+     "Brett Wright",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Trae Wrench",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Matt Plank",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Kyle Huppe",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Carpenter",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Dodson",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Jo. Lang",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Clarke",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hultgren",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    69
+   ],
+   "fouled_out": []
+  }
+ ]
+}

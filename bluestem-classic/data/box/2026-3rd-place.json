@@ -1,0 +1,75 @@
+{
+ "year": 2026,
+ "game": "3rd Place",
+ "source": "Quarters and points Chuck sent 2026-12-23",
+ "fixes": [
+  "Final was listed 58-47; both teams' quarters make 56-49"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Manhattan CHIEF",
+   "pts": 49,
+   "quarters": [
+    16,
+    11,
+    7,
+    15
+   ],
+   "players": [],
+   "totals": [
+    null,
+    null,
+    null,
+    49
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Emporia",
+   "pts": 56,
+   "quarters": [
+    9,
+    16,
+    16,
+    15
+   ],
+   "players": [
+    [
+     "Harrison Trelc",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Rylan Crowell",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Terrick Franklin",
+     null,
+     null,
+     null,
+     12
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    56
+   ],
+   "fouled_out": []
+  }
+ ]
+}

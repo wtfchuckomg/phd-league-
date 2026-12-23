@@ -1,0 +1,158 @@
+{
+ "year": 2011,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 21, 2011 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Great Bend",
+   "pts": 52,
+   "quarters": [
+    12,
+    7,
+    14,
+    19
+   ],
+   "players": [
+    [
+     "Jace Bowman",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Hildebrand",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Casey",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Gray",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Ellis",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Frise",
+     null,
+     null,
+     null,
+     7
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    52
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Gardner-Edgerton",
+   "pts": 61,
+   "quarters": [
+    11,
+    13,
+    15,
+    22
+   ],
+   "players": [
+    [
+     "Brady",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Huppe",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Starling",
+     null,
+     null,
+     null,
+     24
+    ],
+    [
+     "Dodson",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Webb",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Plank",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Hickman",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Hall",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Mauszycki",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    61
+   ],
+   "fouled_out": []
+  }
+ ]
+}

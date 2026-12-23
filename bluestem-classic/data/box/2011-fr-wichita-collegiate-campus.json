@@ -1,0 +1,165 @@
+{
+ "year": 2011,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 21, 2011 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Campus",
+   "pts": 47,
+   "quarters": [
+    14,
+    8,
+    11,
+    14
+   ],
+   "players": [
+    [
+     "Thomas",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Sparks",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Lauxman",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Haight",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Emerson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Vaden",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Pike",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Meier",
+     null,
+     null,
+     null,
+     15
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    47
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 63,
+   "quarters": [
+    11,
+    21,
+    16,
+    15
+   ],
+   "players": [
+    [
+     "Atnip",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Tisdale",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Richardson",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Taylor",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Phox",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Adams",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Kemmer",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Clark",
+     null,
+     null,
+     null,
+     16
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    63
+   ],
+   "fouled_out": []
+  }
+ ]
+}

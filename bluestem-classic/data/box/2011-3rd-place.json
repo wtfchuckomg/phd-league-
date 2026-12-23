@@ -1,0 +1,172 @@
+{
+ "year": 2011,
+ "game": "3rd Place",
+ "source": "Wichita Eagle, Jan. 23, 2011 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Trinity",
+   "pts": 44,
+   "quarters": [
+    6,
+    13,
+    14,
+    11
+   ],
+   "players": [
+    [
+     "Billings",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Dohm",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Kempin",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Kessinger",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Burns",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Ziesch",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Welch",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    44
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Gardner-Edgerton",
+   "pts": 66,
+   "quarters": [
+    21,
+    16,
+    14,
+    15
+   ],
+   "players": [
+    [
+     "Brady",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Huppe",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Starling",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Webb",
+     null,
+     null,
+     null,
+     24
+    ],
+    [
+     "Mauszycki",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Hall",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hickman",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Plank",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Gruber",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Clarke",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    66
+   ],
+   "fouled_out": []
+  }
+ ]
+}

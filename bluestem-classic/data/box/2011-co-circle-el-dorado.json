@@ -1,0 +1,137 @@
+{
+ "year": 2011,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 22, 2011 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 28,
+   "quarters": [
+    6,
+    10,
+    7,
+    5
+   ],
+   "players": [
+    [
+     "Payne",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Nuckolls",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Riffel",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Crain",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Bookout",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Brown",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    28
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Circle",
+   "pts": 49,
+   "quarters": [
+    11,
+    15,
+    13,
+    10
+   ],
+   "players": [
+    [
+     "Kirkpatrick",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Warren",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Kinder",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Gardinier",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Phillips",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Ronnebaum",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    49
+   ],
+   "fouled_out": []
+  }
+ ]
+}

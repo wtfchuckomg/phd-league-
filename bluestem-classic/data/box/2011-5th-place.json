@@ -1,0 +1,151 @@
+{
+ "year": 2011,
+ "game": "5th Place",
+ "source": "Wichita Eagle, Jan. 23, 2011 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Campus",
+   "pts": 31,
+   "quarters": [
+    8,
+    9,
+    11,
+    3
+   ],
+   "players": [
+    [
+     "Blaha",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Thomas",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Sparks",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Haight",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Emerson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Vaden",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Meier",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    31
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Circle",
+   "pts": 58,
+   "quarters": [
+    22,
+    19,
+    12,
+    5
+   ],
+   "players": [
+    [
+     "Breault",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Kirkpatrick",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Warren",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Kinder",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Gardinier",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Phillips",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Ronnebaum",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    58
+   ],
+   "fouled_out": []
+  }
+ ]
+}

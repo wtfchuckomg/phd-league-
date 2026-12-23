@@ -1,0 +1,151 @@
+{
+ "year": 2011,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 22, 2011 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Gardner-Edgerton",
+   "pts": 62,
+   "quarters": [
+    12,
+    14,
+    17,
+    19
+   ],
+   "players": [
+    [
+     "Brady",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Starling",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Webb",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Plank",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hickman",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Hall",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Mauszycki",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    62
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 68,
+   "quarters": [
+    12,
+    13,
+    23,
+    20
+   ],
+   "players": [
+    [
+     "Richardson",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Taylor",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Phox",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Adams",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Kemmer",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Sullivan",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Clark",
+     null,
+     null,
+     null,
+     25
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    68
+   ],
+   "fouled_out": []
+  }
+ ]
+}

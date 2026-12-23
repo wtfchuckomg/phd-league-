@@ -1,0 +1,165 @@
+{
+ "year": 2011,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 21, 2011 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 44,
+   "quarters": [
+    8,
+    13,
+    8,
+    15
+   ],
+   "players": [
+    [
+     "Riedl",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Payne",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Riffel",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Crain",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Brown",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Nuckolls",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Bookout",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "House",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    44
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Trinity",
+   "pts": 45,
+   "quarters": [
+    13,
+    10,
+    9,
+    13
+   ],
+   "players": [
+    [
+     "Billings",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Dohm",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Kempin",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Kessinger",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Burns",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Ziesch",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Welch",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Milby",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    45
+   ],
+   "fouled_out": []
+  }
+ ]
+}

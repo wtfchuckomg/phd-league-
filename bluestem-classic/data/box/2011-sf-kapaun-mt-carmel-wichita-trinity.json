@@ -1,0 +1,186 @@
+{
+ "year": 2011,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 22, 2011 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Trinity",
+   "pts": 54,
+   "quarters": [
+    10,
+    17,
+    7,
+    20
+   ],
+   "players": [
+    [
+     "Billings",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Dohm",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Kempin",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Ziesch",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Kessinger",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Burns",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Welch",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Alexander",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    54
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 63,
+   "quarters": [
+    13,
+    16,
+    20,
+    14
+   ],
+   "players": [
+    [
+     "Washington",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Martin",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Lewis",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Cook",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Hullings",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Hagan",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Baxter",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Meitzner",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Floyd",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Griffith",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Sheets",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    63
+   ],
+   "fouled_out": []
+  }
+ ]
+}

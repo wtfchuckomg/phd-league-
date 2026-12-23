@@ -1,0 +1,151 @@
+{
+ "year": 2011,
+ "game": "7th Place",
+ "source": "Wichita Eagle, Jan. 23, 2011 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 30,
+   "quarters": [
+    9,
+    6,
+    2,
+    13
+   ],
+   "players": [
+    [
+     "Payne",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Nuckolls",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "House",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Brown",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Crain",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    30
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Great Bend",
+   "pts": 41,
+   "quarters": [
+    10,
+    15,
+    9,
+    7
+   ],
+   "players": [
+    [
+     "Sell",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hildebrand",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Casey",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Pike",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Gray",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ellis",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Frise",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Bayless",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jace Bowman",
+     null,
+     null,
+     null,
+     12
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    41
+   ],
+   "fouled_out": []
+  }
+ ]
+}

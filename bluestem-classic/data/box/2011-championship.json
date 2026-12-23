@@ -1,0 +1,200 @@
+{
+ "year": 2011,
+ "game": "Championship",
+ "source": "Wichita Eagle, Jan. 23, 2011 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 48,
+   "quarters": [
+    10,
+    14,
+    11,
+    13
+   ],
+   "players": [
+    [
+     "Hullings",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Martin",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Lewis",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Cook",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Hagan",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Baxter",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Meitzner",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Floyd",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Sheets",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Griffith",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    48
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 57,
+   "quarters": [
+    17,
+    10,
+    11,
+    19
+   ],
+   "players": [
+    [
+     "Tisdale",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Richardson",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Taylor",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Phox",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Adams",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Kemmer",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Burton",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Clark",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Atnip",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Morris",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Sullivan",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    57
+   ],
+   "fouled_out": []
+  }
+ ]
+}

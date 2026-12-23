@@ -9,12 +9,16 @@
   "fta",
   "pts"
  ],
- "note": "line score left off: printed 13-9-18-6 (46) and 17-9-16-11 (53) don't add to 50 and 63; asked",
  "teams": [
   {
    "name": "Wellington",
    "pts": 63,
-   "quarters": [],
+   "quarters": [
+    17,
+    19,
+    16,
+    11
+   ],
    "fouls": 20,
    "fouled_out": [],
    "totals": [
@@ -78,7 +82,12 @@
   {
    "name": "Chanute",
    "pts": 50,
-   "quarters": [],
+   "quarters": [
+    13,
+    13,
+    18,
+    6
+   ],
    "fouls": 15,
    "fouled_out": [],
    "totals": [
@@ -146,5 +155,8 @@
     ]
    ]
   }
+ ],
+ "fixes": [
+  "both teams' 2nd quarters print as 9 (13-9-18-6 = 46, 17-9-16-11 = 53); 13 and 19 there are what make 50 and 63 (Chuck: do the math)"
  ]
 }

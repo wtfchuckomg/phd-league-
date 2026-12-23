@@ -8,9 +8,11 @@ for B, g, Y in BOXES:
         opp = ts[1 - i]["name"]
         for p in t["players"]:
             if p[-1] is not None: LINES.append((p[-1], B["year"], p[0], t["name"], opp, g["box"]))
-CAR = defaultdict(lambda: [0, 0])   # (name, school) -> [games, points]
-for pts, y, n, s, o, u in LINES:
-    CAR[(n, s)][0] += 1; CAR[(n, s)][1] += pts
+CAR = defaultdict(lambda: [0, 0])   # (name, school) -> [games, points]; a line with unknown points still counts as a game
+for B, g, Y in BOXES:
+    for t in B["teams"]:
+        for p in t["players"]:
+            CAR[(p[0], t["name"])][0] += 1; CAR[(p[0], t["name"])][1] += p[-1] or 0
 
 SCJS = ("<script>(function(){var t=document.querySelector('.ch'),hs=t.querySelectorAll('th.so'),b=t.tBodies[0];"
         "hs.forEach(function(h){h.addEventListener('click',function(){var c=+h.dataset.c,d=h.classList.contains('on')&&h.dataset.d!=='asc'?'asc':'desc';"

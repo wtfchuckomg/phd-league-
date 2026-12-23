@@ -1,0 +1,147 @@
+{
+ "year": 1970,
+ "game": "5th Place",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Chase County",
+   "pts": 68,
+   "quarters": [
+    17,
+    17,
+    17,
+    17
+   ],
+   "fouls": 12,
+   "fouled_out": [],
+   "totals": [
+    19,
+    30,
+    40,
+    68
+   ],
+   "players": [
+    [
+     "Jay Ringler",
+     6,
+     8,
+     8,
+     20
+    ],
+    [
+     "Joe Sigel",
+     4,
+     6,
+     8,
+     14
+    ],
+    [
+     "Lee Ayers",
+     4,
+     5,
+     8,
+     13
+    ],
+    [
+     "Bruce Krase",
+     3,
+     6,
+     8,
+     12
+    ],
+    [
+     "Dave Cooper",
+     2,
+     5,
+     8,
+     9
+    ],
+    [
+     "Solis",
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "Wellington",
+   "pts": 58,
+   "quarters": [
+    14,
+    6,
+    19,
+    19
+   ],
+   "fouls": 25,
+   "fouled_out": [
+    "Tom Byler"
+   ],
+   "totals": [
+    25,
+    8,
+    16,
+    58
+   ],
+   "players": [
+    [
+     "Jeff Deschaine",
+     4,
+     1,
+     1,
+     9
+    ],
+    [
+     "Chad Renn",
+     6,
+     1,
+     2,
+     13
+    ],
+    [
+     "Steve Meeker",
+     4,
+     0,
+     0,
+     8
+    ],
+    [
+     "Tom Byler",
+     9,
+     3,
+     6,
+     21
+    ],
+    [
+     "Lemaster",
+     1,
+     2,
+     5,
+     4
+    ],
+    [
+     "Stallbaumer",
+     1,
+     1,
+     2,
+     3
+    ],
+    [
+     "Walker",
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  }
+ ]
+}

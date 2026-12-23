@@ -1,0 +1,202 @@
+{
+ "year": 1970,
+ "game": "7th Place",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "fixes": [
+  "Starkey's points print as 2; 1 FG + 2 FT = 4, and 4 is what adds up to 68",
+  "Eureka FT attempts total prints 19; the lines add to 29"
+ ],
+ "teams": [
+  {
+   "name": "Chanute",
+   "pts": 87,
+   "quarters": [
+    29,
+    22,
+    19,
+    17
+   ],
+   "fouls": 21,
+   "fouled_out": [],
+   "totals": [
+    31,
+    25,
+    44,
+    87
+   ],
+   "players": [
+    [
+     "Seger",
+     5,
+     0,
+     0,
+     10
+    ],
+    [
+     "Dunaway",
+     2,
+     0,
+     1,
+     4
+    ],
+    [
+     "Larry Barnhart",
+     6,
+     6,
+     12,
+     18
+    ],
+    [
+     "Barnow",
+     2,
+     3,
+     4,
+     7
+    ],
+    [
+     "McKinney",
+     6,
+     2,
+     5,
+     14
+    ],
+    [
+     "Malson",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Thurston",
+     1,
+     2,
+     2,
+     4
+    ],
+    [
+     "Herron",
+     0,
+     2,
+     3,
+     2
+    ],
+    [
+     "Larry Bright",
+     6,
+     7,
+     11,
+     19
+    ],
+    [
+     "Tony Cline",
+     3,
+     3,
+     6,
+     9
+    ]
+   ]
+  },
+  {
+   "name": "Eureka",
+   "pts": 68,
+   "quarters": [
+    12,
+    19,
+    17,
+    20
+   ],
+   "fouls": 30,
+   "fouled_out": [
+    "Ron Hawthorne",
+    "Duke Coulter",
+    "Wilson"
+   ],
+   "totals": [
+    26,
+    16,
+    29,
+    68
+   ],
+   "players": [
+    [
+     "Starkey",
+     1,
+     2,
+     4,
+     4
+    ],
+    [
+     "Roger Bilson",
+     7,
+     1,
+     3,
+     15
+    ],
+    [
+     "Ron Hawthorne",
+     3,
+     8,
+     12,
+     14
+    ],
+    [
+     "Duke Coulter",
+     4,
+     3,
+     4,
+     11
+    ],
+    [
+     "Wilson",
+     2,
+     2,
+     3,
+     6
+    ],
+    [
+     "Schooler",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Bedigrew",
+     3,
+     0,
+     1,
+     6
+    ],
+    [
+     "Hayward",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Chilcott",
+     1,
+     0,
+     2,
+     2
+    ],
+    [
+     "Harding",
+     2,
+     0,
+     0,
+     4
+    ]
+   ]
+  }
+ ]
+}

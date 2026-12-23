@@ -1,0 +1,156 @@
+{
+ "year": 1970,
+ "game": "Championship",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "note": "Augusta 11-22 in the first half (story: 14-11 after one, 33-27 at the half); its 3rd/4th print 13-9 = 22, not the 24 needed, so dashes",
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 57,
+   "quarters": [
+    11,
+    22,
+    null,
+    null
+   ],
+   "fouls": 13,
+   "fouled_out": [
+    "Joe Rovenstein",
+    "Tom Bechtold"
+   ],
+   "totals": [
+    20,
+    17,
+    24,
+    57
+   ],
+   "players": [
+    [
+     "Malone",
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     "Randy Glock",
+     0,
+     1,
+     3,
+     1
+    ],
+    [
+     "Joe Rovenstein",
+     4,
+     1,
+     1,
+     9
+    ],
+    [
+     "Chris Stanford",
+     5,
+     1,
+     3,
+     11
+    ],
+    [
+     "Paul Palmer",
+     5,
+     7,
+     7,
+     17
+    ],
+    [
+     "Tom Bechtold",
+     4,
+     5,
+     7,
+     13
+    ],
+    [
+     "Greg Johnson",
+     2,
+     0,
+     1,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "El Dorado",
+   "pts": 49,
+   "quarters": [
+    14,
+    13,
+    8,
+    14
+   ],
+   "fouls": 13,
+   "fouled_out": [],
+   "totals": [
+    18,
+    13,
+    18,
+    49
+   ],
+   "players": [
+    [
+     "Kris Harsh",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Jim Hays",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Randy Potter",
+     6,
+     10,
+     13,
+     22
+    ],
+    [
+     "Jim Jackson",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Bart Long",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Terry Cloud",
+     3,
+     3,
+     4,
+     9
+    ],
+    [
+     "Rains",
+     2,
+     0,
+     1,
+     4
+    ]
+   ]
+  }
+ ]
+}

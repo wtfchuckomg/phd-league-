@@ -151,7 +151,8 @@ for i, Y in enumerate(years):
         bhtml = bhtml.replace('</div><div class="card" id="bkc">', f'</div><span class="nx">{nxt}</span></div><div class="card" id="bkc">', 1)
         AT = ATEAMS.get(str(y))
         if AT:   # all-tournament team, from data/alltourney.json
-            rows = '<div class="at-g">' + "".join(f'<div class="at-c"><div class="at-h">{e(k)}</div>' + "".join(f'<div class="at-r">{logo(sch, 20)}<b>{e(n)}</b><span>{e(sch)}</span></div>' for n, sch in v) + '</div>' for k, v in AT.items()) + '</div>'
+            AT = {f"_{i}": AT[""][i * 5:(i + 1) * 5] for i in range(2)} if list(AT) == [""] else AT   # one unsplit list: two columns, no headers
+            rows = '<div class="at-g">' + "".join(f'<div class="at-c">' + ("" if k.startswith("_") else f'<div class="at-h">{e(k)}</div>') + "".join(f'<div class="at-r">{logo(sch, 20)}<b>{e(n)}</b><span>{e(sch)}</span></div>' for n, sch in v) + '</div>' for k, v in AT.items()) + '</div>'
             res.insert(0, f'<div class="card rd at-t"><div class="hd">All-Tournament Team</div>{rows}</div>')
         body = bhtml + f'<div class="bk">' + (f'<div class="card pad xtra">{extra}</div>' if extra else "") + f'<div class="res">{"".join(res)}</div></div>\n'
         css = bcss + "<style>.res .card{padding:0;overflow:visible}.res .rd:first-child{margin-top:14px}.xtra{padding:2px 0}.xtra .mvp:first-child,.xtra .note:first-child{border-top:0}.at-h{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:#6c6d6f;padding:10px 14px 4px}.at-r{display:flex;align-items:center;gap:8px;padding:6px 14px;font-size:13px}.at-r span{color:#6c6d6f;margin-left:0}.at-g{display:grid;grid-template-columns:1fr 1fr;padding-bottom:6px}.at-r{padding:4px 14px}@media(max-width:720px){.at-g{grid-template-columns:1fr}}.at-t{padding-bottom:6px}</style>"

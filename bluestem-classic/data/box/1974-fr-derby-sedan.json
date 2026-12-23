@@ -1,0 +1,183 @@
+{
+ "year": 1974,
+ "game": "First Round",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "fixes": [
+  "Derby's lines add to 82; 85 (33 FG, 19 FT) and the quarters say 85, so 3 points aren't on any line"
+ ],
+ "teams": [
+  {
+   "name": "Derby",
+   "pts": 85,
+   "quarters": [
+    21,
+    20,
+    21,
+    23
+   ],
+   "fouls": 23,
+   "fouled_out": [],
+   "totals": [
+    33,
+    19,
+    null,
+    85
+   ],
+   "players": [
+    [
+     "Clark",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Bowren",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Howard",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Hein",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Pinkston",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Brown",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Austin",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Thompson",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Fischer",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Tubbs",
+     null,
+     null,
+     null,
+     6
+    ]
+   ]
+  },
+  {
+   "name": "Sedan",
+   "pts": 57,
+   "quarters": [
+    8,
+    12,
+    21,
+    16
+   ],
+   "fouls": 17,
+   "fouled_out": [],
+   "totals": [
+    20,
+    17,
+    null,
+    57
+   ],
+   "players": [
+    [
+     "Hills",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "M. Davis",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Carra",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Stephenson",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "R. Davis",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "McAlister",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Bouner",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Uhls",
+     null,
+     null,
+     null,
+     10
+    ]
+   ]
+  }
+ ]
+}

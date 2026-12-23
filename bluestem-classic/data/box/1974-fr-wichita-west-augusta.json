@@ -1,0 +1,191 @@
+{
+ "year": 1974,
+ "game": "First Round",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita West",
+   "pts": 95,
+   "quarters": [
+    23,
+    24,
+    29,
+    19
+   ],
+   "fouls": 27,
+   "fouled_out": [
+    "Rohleder"
+   ],
+   "totals": [
+    40,
+    15,
+    23,
+    95
+   ],
+   "players": [
+    [
+     "Marvin Parker",
+     4,
+     0,
+     0,
+     8
+    ],
+    [
+     "Keffer",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Arnold Kidd",
+     10,
+     4,
+     6,
+     24
+    ],
+    [
+     "Bennett",
+     3,
+     1,
+     2,
+     7
+    ],
+    [
+     "Johnson",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Showalter",
+     3,
+     2,
+     5,
+     8
+    ],
+    [
+     "Webb",
+     3,
+     1,
+     2,
+     7
+    ],
+    [
+     "Rohleder",
+     7,
+     1,
+     1,
+     15
+    ],
+    [
+     "Mark Heaton",
+     6,
+     6,
+     7,
+     18
+    ]
+   ]
+  },
+  {
+   "name": "Augusta",
+   "pts": 71,
+   "quarters": [
+    11,
+    16,
+    16,
+    28
+   ],
+   "fouls": 24,
+   "fouled_out": [
+    "Lytle"
+   ],
+   "totals": [
+    27,
+    17,
+    32,
+    71
+   ],
+   "players": [
+    [
+     "Critchfield",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Freeman",
+     6,
+     4,
+     5,
+     16
+    ],
+    [
+     "Simon",
+     10,
+     1,
+     3,
+     21
+    ],
+    [
+     "Luper",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Roberts",
+     0,
+     5,
+     7,
+     5
+    ],
+    [
+     "Suther",
+     3,
+     1,
+     1,
+     7
+    ],
+    [
+     "Lytle",
+     2,
+     3,
+     4,
+     7
+    ],
+    [
+     "Bode",
+     1,
+     0,
+     2,
+     2
+    ],
+    [
+     "Ruggles",
+     0,
+     2,
+     3,
+     2
+    ],
+    [
+     "Presnell",
+     1,
+     1,
+     7,
+     3
+    ]
+   ]
+  }
+ ]
+}

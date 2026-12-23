@@ -1,0 +1,160 @@
+{
+ "year": 1994,
+ "game": "Championship",
+ "source": "Wichita Eagle, Jan. 24, 1994 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Blue Valley",
+   "pts": 53,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "fouled_out": [],
+   "totals": [
+    18,
+    13,
+    21,
+    53
+   ],
+   "players": [
+    [
+     "Swift",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Ryan Schneider",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Novak",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Newton",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "DeGraeve",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Fitzpatrick",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Stewart",
+     null,
+     null,
+     null,
+     7
+    ]
+   ],
+   "fouls": 12
+  },
+  {
+   "name": "Winfield",
+   "pts": 50,
+   "quarters": [
+    10,
+    13,
+    17,
+    10
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    4,
+    8,
+    50
+   ],
+   "players": [
+    [
+     "Jeff Herlocker",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Steve Taylor",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Ty Rhodes",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Metz",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Scott Lowe",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Helmer",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Baker",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hundley",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 19
+  }
+ ]
+}

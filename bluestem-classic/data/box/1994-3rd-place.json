@@ -1,0 +1,181 @@
+{
+ "year": 1994,
+ "game": "3rd Place",
+ "source": "Wichita Eagle, Jan. 24, 1994 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 59,
+   "quarters": [
+    15,
+    14,
+    6,
+    24
+   ],
+   "fouled_out": [],
+   "totals": [
+    18,
+    15,
+    21,
+    59
+   ],
+   "players": [
+    [
+     "Rob Greenfield",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Cory Morgan",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Brandon Balman",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Doile",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Brian McLaren",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Blaine",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Chris Botts",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Long",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Mathias",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Langley",
+     null,
+     null,
+     null,
+     9
+    ]
+   ],
+   "fouls": 21
+  },
+  {
+   "name": "Maize",
+   "pts": 58,
+   "quarters": [
+    8,
+    19,
+    17,
+    14
+   ],
+   "fouled_out": [],
+   "totals": [
+    23,
+    10,
+    16,
+    58
+   ],
+   "players": [
+    [
+     "Ryan Seals",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Ryan Welsh",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Shawn Beggs",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Heath Elliott",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Brad Gregory",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Hagman",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "J. Welsh",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Hull",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "fouls": 19
+  }
+ ]
+}

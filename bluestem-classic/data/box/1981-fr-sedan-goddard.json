@@ -1,0 +1,130 @@
+{
+ "year": 1981,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 23, 1981 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Sedan",
+   "pts": 57,
+   "quarters": [
+    19,
+    12,
+    14,
+    12
+   ],
+   "fouled_out": [],
+   "totals": [
+    23,
+    11,
+    11,
+    57
+   ],
+   "players": [
+    [
+     "Loyd",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Mark Potter",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Farris",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "McAlister",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Brewster",
+     null,
+     null,
+     null,
+     13
+    ]
+   ]
+  },
+  {
+   "name": "Goddard",
+   "pts": 53,
+   "quarters": [
+    15,
+    11,
+    12,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    24,
+    5,
+    18,
+    53
+   ],
+   "players": [
+    [
+     "Bindrum",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Noller",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Marty Frankamp",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Hutchens",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mike Orth",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Perkins",
+     null,
+     null,
+     null,
+     4
+    ]
+   ]
+  }
+ ]
+}

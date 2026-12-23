@@ -1,0 +1,132 @@
+{
+ "year": 1981,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 24, 1981 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Nickerson",
+   "pts": 64,
+   "quarters": [
+    18,
+    20,
+    8,
+    18
+   ],
+   "fouled_out": [],
+   "totals": [
+    28,
+    8,
+    13,
+    64
+   ],
+   "players": [
+    [
+     "Randy Stange",
+     null,
+     null,
+     null,
+     24
+    ],
+    [
+     "Osborne",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Ed Engelland",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Ziegler",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Nyborg",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "fouls": 15
+  },
+  {
+   "name": "Winfield",
+   "pts": 59,
+   "quarters": [
+    10,
+    13,
+    16,
+    20
+   ],
+   "fouled_out": [],
+   "totals": [
+    26,
+    7,
+    13,
+    59
+   ],
+   "players": [
+    [
+     "Marcus Adler",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Marion Adler",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Beckler",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Mark Hanna",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Barry Hanna",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Conner",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "fouls": 14
+  }
+ ]
+}

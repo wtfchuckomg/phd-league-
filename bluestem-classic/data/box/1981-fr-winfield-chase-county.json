@@ -1,0 +1,186 @@
+{
+ "year": 1981,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 23, 1981 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 82,
+   "quarters": [
+    30,
+    11,
+    18,
+    23
+   ],
+   "fouled_out": [],
+   "totals": [
+    37,
+    8,
+    19,
+    82
+   ],
+   "players": [
+    [
+     "Marcus Adler",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Farris",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Beckler",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Reed",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Marion Adler",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Mark Hanna",
+     null,
+     null,
+     null,
+     26
+    ],
+    [
+     "Conner",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Feste",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Kircher",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "McKay",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Graham",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Barry Hanna",
+     null,
+     null,
+     null,
+     13
+    ]
+   ]
+  },
+  {
+   "name": "Chase County",
+   "pts": 46,
+   "quarters": [
+    9,
+    15,
+    11,
+    11
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    12,
+    14,
+    46
+   ],
+   "players": [
+    [
+     "Miller",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Bruch",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Bullock",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Cahoone",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Francka",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Redick",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Sigler",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  }
+ ]
+}

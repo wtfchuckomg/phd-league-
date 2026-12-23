@@ -1,0 +1,144 @@
+{
+ "year": 1981,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 24, 1981 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 51,
+   "quarters": [
+    10,
+    13,
+    12,
+    16
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    13,
+    17,
+    51
+   ],
+   "players": [
+    [
+     "Grooms",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Williams",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Gibson",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Patterson",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Gosch",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Flaming",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Hess",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Young",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "Chase County",
+   "pts": 40,
+   "quarters": [
+    5,
+    20,
+    4,
+    11
+   ],
+   "fouled_out": [],
+   "totals": [
+    15,
+    10,
+    19,
+    40
+   ],
+   "players": [
+    [
+     "Bruch",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Bullock",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Francka",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Redick",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Sigler",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  }
+ ]
+}

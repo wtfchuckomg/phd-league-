@@ -1,0 +1,132 @@
+{
+ "year": 1981,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 24, 1981 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Rose Hill",
+   "pts": 64,
+   "quarters": [
+    16,
+    10,
+    15,
+    23
+   ],
+   "fouled_out": [],
+   "totals": [
+    28,
+    8,
+    12,
+    64
+   ],
+   "players": [
+    [
+     "Brett Adair",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Rick Smith",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Chris Holland",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Kiser",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "McCune",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Selsor",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 13
+  },
+  {
+   "name": "Sedan",
+   "pts": 43,
+   "quarters": [
+    10,
+    13,
+    11,
+    9
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    5,
+    13,
+    43
+   ],
+   "players": [
+    [
+     "Loyd",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Mark Potter",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Farris",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "McAlister",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Brewster",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "fouls": 13
+  }
+ ]
+}

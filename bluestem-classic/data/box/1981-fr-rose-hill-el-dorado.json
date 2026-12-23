@@ -1,0 +1,144 @@
+{
+ "year": 1981,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 23, 1981 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Rose Hill",
+   "pts": 70,
+   "quarters": [
+    16,
+    14,
+    17,
+    23
+   ],
+   "fouled_out": [],
+   "totals": [
+    28,
+    14,
+    14,
+    70
+   ],
+   "players": [
+    [
+     "Brett Adair",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Rick Smith",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Chris Holland",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Holder",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Kiser",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Selsor",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Swamey",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "El Dorado",
+   "pts": 46,
+   "quarters": [
+    10,
+    15,
+    10,
+    11
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    6,
+    25,
+    46
+   ],
+   "players": [
+    [
+     "Shinbaugh",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Whaley",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Brock Faulkner",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "White",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Cooper",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Balzer",
+     null,
+     null,
+     null,
+     12
+    ]
+   ]
+  }
+ ]
+}

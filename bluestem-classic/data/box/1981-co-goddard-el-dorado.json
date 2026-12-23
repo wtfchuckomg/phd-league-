@@ -1,0 +1,165 @@
+{
+ "year": 1981,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 24, 1981 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Goddard",
+   "pts": 75,
+   "quarters": [
+    21,
+    8,
+    21,
+    25
+   ],
+   "fouled_out": [],
+   "totals": [
+    31,
+    13,
+    20,
+    75
+   ],
+   "players": [
+    [
+     "Bindrum",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Noller",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Blake",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Marty Frankamp",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Hutchens",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Mike Orth",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Greenwood",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Perkins",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Minish",
+     null,
+     null,
+     null,
+     11
+    ]
+   ]
+  },
+  {
+   "name": "El Dorado",
+   "pts": 48,
+   "quarters": [
+    6,
+    17,
+    10,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    8,
+    19,
+    48
+   ],
+   "players": [
+    [
+     "Whaley",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Brock Faulkner",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Cooper",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Balzer",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Hooton",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Kevin Wishart",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Gahagan",
+     null,
+     null,
+     null,
+     8
+    ]
+   ]
+  }
+ ]
+}

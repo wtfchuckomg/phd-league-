@@ -1,0 +1,146 @@
+{
+ "year": 1981,
+ "game": "Championship",
+ "source": "Wichita Eagle, Jan. 25, 1981 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Rose Hill",
+   "pts": 61,
+   "quarters": [
+    13,
+    16,
+    15,
+    17
+   ],
+   "fouled_out": [],
+   "totals": [
+    22,
+    17,
+    null,
+    61
+   ],
+   "players": [
+    [
+     "Brett Adair",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Rick Smith",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Chris Holland",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Holder",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Kiser",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "McCune",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Selsor",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 10
+  },
+  {
+   "name": "Nickerson",
+   "pts": 55,
+   "quarters": [
+    19,
+    12,
+    8,
+    16
+   ],
+   "fouled_out": [],
+   "totals": [
+    26,
+    3,
+    6,
+    55
+   ],
+   "players": [
+    [
+     "Randy Stange",
+     null,
+     null,
+     null,
+     27
+    ],
+    [
+     "Osborne",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Schweizer",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ed Engelland",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Ziegler",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Nyborg",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "fouls": 21
+  }
+ ]
+}

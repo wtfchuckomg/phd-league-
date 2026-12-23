@@ -1,0 +1,144 @@
+{
+ "year": 2004,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 24, 2004 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Campus",
+   "pts": 61,
+   "quarters": [
+    16,
+    10,
+    14,
+    21
+   ],
+   "players": [
+    [
+     "Hartman",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Justin Speer",
+     null,
+     null,
+     null,
+     24
+    ],
+    [
+     "Harrison",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Bruner",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Barber",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     13
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    61
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 62,
+   "quarters": [
+    19,
+    11,
+    18,
+    14
+   ],
+   "players": [
+    [
+     "Culbertson",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Cogan",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Mays",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Greene",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Turner",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Nightengale",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Locke",
+     null,
+     null,
+     null,
+     17
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    62
+   ],
+   "fouled_out": []
+  }
+ ]
+}

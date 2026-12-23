@@ -1,0 +1,165 @@
+{
+ "year": 2004,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 24, 2004 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Great Bend",
+   "pts": 53,
+   "quarters": [
+    4,
+    16,
+    20,
+    13
+   ],
+   "players": [
+    [
+     "S. Schneider",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Wells",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Harvey",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Rathbun",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Friess",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Gerstner",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "J. Schneider",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Demel",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    53
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 58,
+   "quarters": [
+    13,
+    10,
+    12,
+    23
+   ],
+   "players": [
+    [
+     "Reed",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Reinert",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Zenisek",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Stark",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Lazzo",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Hampton",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Sattler",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Kaiser",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    58
+   ],
+   "fouled_out": []
+  }
+ ]
+}

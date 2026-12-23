@@ -1,0 +1,173 @@
+{
+ "year": 2004,
+ "game": "Championship",
+ "source": "Wichita Eagle, Jan. 25, 2004 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 65,
+   "quarters": [
+    19,
+    18,
+    11,
+    17
+   ],
+   "players": [
+    [
+     "Reinert",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Zenisek",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Lazzo",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Hampton",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Sattler",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Kaiser",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Reed",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Stark",
+     null,
+     null,
+     null,
+     8
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    65
+   ],
+   "fouled_out": [],
+   "others": 2
+  },
+  {
+   "name": "El Dorado",
+   "pts": 71,
+   "quarters": [
+    18,
+    15,
+    15,
+    23
+   ],
+   "players": [
+    [
+     "Culbertson",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Cogan",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Mays",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Greene",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Locke",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Turner",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Nightengale",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Ingalls",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Campbell",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    71
+   ],
+   "fouled_out": []
+  }
+ ]
+}

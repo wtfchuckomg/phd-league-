@@ -1,0 +1,165 @@
+{
+ "year": 2004,
+ "game": "3rd Place",
+ "source": "Wichita Eagle, Jan. 25, 2004 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Campus",
+   "pts": 44,
+   "quarters": [
+    14,
+    14,
+    5,
+    11
+   ],
+   "players": [
+    [
+     "Hartman",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Barker",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Justin Speer",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Harrison",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Barber",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Bruner",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Schuelke",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    44
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Great Bend",
+   "pts": 67,
+   "quarters": [
+    22,
+    23,
+    15,
+    7
+   ],
+   "players": [
+    [
+     "S. Schneider",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Wells",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Rathbun",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "J. Schneider",
+     null,
+     null,
+     null,
+     24
+    ],
+    [
+     "Demel",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Friess",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Koochel",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Swafford",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    67
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "year": 2004,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 23, 2004 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 44,
+   "quarters": [
+    9,
+    8,
+    14,
+    13
+   ],
+   "players": [
+    [
+     "Ryan Mills",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Duethman",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Wittlake",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Pyle",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Wood",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    44
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 46,
+   "quarters": [
+    10,
+    14,
+    8,
+    14
+   ],
+   "players": [
+    [
+     "Culbertson",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Cogan",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Campbell",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Mays",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Nightengale",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Locke",
+     null,
+     null,
+     null,
+     12
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    46
+   ],
+   "fouled_out": []
+  }
+ ]
+}

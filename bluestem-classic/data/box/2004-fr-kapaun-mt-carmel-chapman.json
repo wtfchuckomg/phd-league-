@@ -1,0 +1,179 @@
+{
+ "year": 2004,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 23, 2004 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Chapman",
+   "pts": 56,
+   "quarters": [
+    14,
+    15,
+    14,
+    13
+   ],
+   "players": [
+    [
+     "Snider",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Heller",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Bathurst",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Dill",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Altenhofen",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Sam Riffel",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Jon Baier",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    56
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 80,
+   "quarters": [
+    16,
+    17,
+    21,
+    26
+   ],
+   "players": [
+    [
+     "Reed",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Reinert",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Zenisek",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Stark",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Lazzo",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "J. Hastings",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "B. Hastings",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Hampton",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Sattler",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Kaiser",
+     null,
+     null,
+     null,
+     10
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    80
+   ],
+   "fouled_out": []
+  }
+ ]
+}

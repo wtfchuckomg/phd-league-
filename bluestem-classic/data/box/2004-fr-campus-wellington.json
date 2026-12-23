@@ -1,0 +1,179 @@
+{
+ "year": 2004,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 23, 2004 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wellington",
+   "pts": 51,
+   "quarters": [
+    12,
+    9,
+    16,
+    14
+   ],
+   "players": [
+    [
+     "Spencer",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Aguilar",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "John Heath",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "B. Norris",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "T. Norris",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Williams",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Dierksen",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Dwyer",
+     null,
+     null,
+     null,
+     17
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    51
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Campus",
+   "pts": 77,
+   "quarters": [
+    18,
+    19,
+    18,
+    22
+   ],
+   "players": [
+    [
+     "Hartman",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Schuelke",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Mitchell",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Barker",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Justin Speer",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Regier",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Harrison",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Bruner",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Barber",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     11
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    77
+   ],
+   "fouled_out": []
+  }
+ ]
+}

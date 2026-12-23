@@ -1,0 +1,137 @@
+{
+ "year": 2004,
+ "game": "5th Place",
+ "source": "Wichita Eagle, Jan. 25, 2004 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Chapman",
+   "pts": 35,
+   "quarters": [
+    14,
+    10,
+    5,
+    6
+   ],
+   "players": [
+    [
+     "Snider",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Bathurst",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Altenhofen",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Sam Riffel",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Dill",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    35
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Circle",
+   "pts": 49,
+   "quarters": [
+    18,
+    9,
+    13,
+    9
+   ],
+   "players": [
+    [
+     "Ryan Mills",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Duethman",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Wittlake",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Pyle",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Wood",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Loss",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Gibson",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    49
+   ],
+   "fouled_out": []
+  }
+ ]
+}

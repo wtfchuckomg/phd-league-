@@ -1,0 +1,179 @@
+{
+ "year": 2004,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 23, 2004 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bluestem",
+   "pts": 39,
+   "quarters": [
+    9,
+    10,
+    6,
+    14
+   ],
+   "players": [
+    [
+     "Kyle Hrabe",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Starkel",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Allen",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Kohls",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Haffner",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Keplar",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hawley",
+     null,
+     null,
+     null,
+     9
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    39
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Great Bend",
+   "pts": 85,
+   "quarters": [
+    18,
+    21,
+    21,
+    25
+   ],
+   "players": [
+    [
+     "S. Schneider",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Wells",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Harvey",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Rathbun",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Friess",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Gerstner",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Swafford",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "J. Schneider",
+     null,
+     null,
+     null,
+     29
+    ],
+    [
+     "Demel",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Pike",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Koochel",
+     null,
+     null,
+     null,
+     7
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    85
+   ],
+   "fouled_out": []
+  }
+ ]
+}

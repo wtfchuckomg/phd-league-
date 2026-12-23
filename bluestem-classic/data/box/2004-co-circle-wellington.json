@@ -1,0 +1,193 @@
+{
+ "year": 2004,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 24, 2004 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wellington",
+   "pts": 37,
+   "quarters": [
+    8,
+    4,
+    13,
+    12
+   ],
+   "players": [
+    [
+     "Aguilar",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "John Heath",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Lira",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Cody",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "B. Norris",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "T. Norris",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Williams",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Dierksen",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Dwyer",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    37
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Circle",
+   "pts": 69,
+   "quarters": [
+    16,
+    24,
+    12,
+    17
+   ],
+   "players": [
+    [
+     "Loss",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Tucker",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "K. Tracy",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "T. Tracy",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Ryan Mills",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Gibson",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Berry",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Duethman",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Wittlake",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Pyle",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Wood",
+     null,
+     null,
+     null,
+     7
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    69
+   ],
+   "fouled_out": []
+  }
+ ]
+}

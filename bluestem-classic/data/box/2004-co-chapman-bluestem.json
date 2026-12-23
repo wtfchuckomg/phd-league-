@@ -1,0 +1,158 @@
+{
+ "year": 2004,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 24, 2004 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bluestem",
+   "pts": 45,
+   "quarters": [
+    14,
+    10,
+    13,
+    8
+   ],
+   "players": [
+    [
+     "Hawley",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Kyle Hrabe",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Starkel",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Allen",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Kohls",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Haffner",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Blackburn",
+     null,
+     null,
+     null,
+     8
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    45
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Chapman",
+   "pts": 65,
+   "quarters": [
+    14,
+    17,
+    12,
+    22
+   ],
+   "players": [
+    [
+     "Snider",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Woods",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Bathurst",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Altenhofen",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Sam Riffel",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Jon Baier",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    65
+   ],
+   "fouled_out": []
+  }
+ ]
+}

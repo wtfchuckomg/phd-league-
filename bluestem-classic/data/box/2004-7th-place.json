@@ -1,0 +1,158 @@
+{
+ "year": 2004,
+ "game": "7th Place",
+ "source": "Wichita Eagle, Jan. 25, 2004 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bluestem",
+   "pts": 54,
+   "quarters": [
+    18,
+    12,
+    13,
+    11
+   ],
+   "players": [
+    [
+     "Kyle Hrabe",
+     null,
+     null,
+     null,
+     25
+    ],
+    [
+     "Allen",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Kohls",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Keplar",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hawley",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Starkel",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Arnold",
+     null,
+     null,
+     null,
+     12
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    54
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wellington",
+   "pts": 67,
+   "quarters": [
+    16,
+    20,
+    20,
+    11
+   ],
+   "players": [
+    [
+     "John Heath",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Lira",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Cody",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "White",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Dwyer",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Aguilar",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "B. Norris",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Williams",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    67
+   ],
+   "fouled_out": []
+  }
+ ]
+}

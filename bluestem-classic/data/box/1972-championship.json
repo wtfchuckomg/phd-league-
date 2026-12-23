@@ -1,0 +1,124 @@
+{
+ "year": 1972,
+ "game": "Championship",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 63,
+   "quarters": [
+    12,
+    13,
+    21,
+    17
+   ],
+   "fouls": 12,
+   "fouled_out": [],
+   "totals": [
+    23,
+    17,
+    null,
+    63
+   ],
+   "players": [
+    [
+     "Lyn Roberts",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Dennis Roberts",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Randy Huddleston",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Greg Johnson",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Mike Shryock",
+     null,
+     null,
+     null,
+     8
+    ]
+   ]
+  },
+  {
+   "name": "El Dorado",
+   "pts": 57,
+   "quarters": [
+    15,
+    15,
+    13,
+    14
+   ],
+   "fouls": 12,
+   "fouled_out": [],
+   "totals": [
+    22,
+    13,
+    null,
+    57
+   ],
+   "players": [
+    [
+     "Joe Spellman",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Dave Livingston",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Mike Fagg",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Duane McCracken",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Cross",
+     null,
+     null,
+     null,
+     9
+    ]
+   ]
+  }
+ ]
+}

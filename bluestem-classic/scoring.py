@@ -8,11 +8,23 @@ for B, g, Y in BOXES:
         opp = ts[1 - i]["name"]
         for p in t["players"]:
             if p[-1] is not None: LINES.append((p[-1], B["year"], p[0], t["name"], opp, g["box"]))
-CAR = defaultdict(lambda: [0, 0])   # (name, school) -> [games, points]; a line with unknown points still counts as a game
+CAR = defaultdict(lambda: [0, 0])   # (name, school) -> [games, points]
+# A player is taken to have played every game his team played that year (Chuck, 2026-12-23):
+# missing from a box = played and didn't score, unless data/missed.json says he missed games.
+TG = defaultdict(int)
+for Y in years:
+    for gm in [x for r in Y["rounds"] for x in r["games"]] + Y["medal"]:
+        if not gm.get("cancelled"): TG[(Y["year"], gm["w"])] += 1; TG[(Y["year"], gm["l"])] += 1
+SEEN = set()
 for B, g, Y in BOXES:
     for t in B["teams"]:
         for p in t["players"]:
-            CAR[(p[0], t["name"])][0] += 1; CAR[(p[0], t["name"])][1] += p[-1] or 0
+            SEEN.add((B["year"], p[0], t["name"])); CAR[(p[0], t["name"])][1] += p[-1] or 0
+MISSED = json.load(open(os.path.join(HERE, "data", "missed.json"))) if os.path.exists(os.path.join(HERE, "data", "missed.json")) else []
+MISS = defaultdict(int)
+for m in MISSED: MISS[(m["year"], m["name"], m["school"])] += m["games"]
+for y, n, s in SEEN:
+    CAR[(n, s)][0] += max(TG[(y, s)] - MISS[(y, n, s)], 1)
 
 SCJS = ("<script>(function(){var t=document.querySelector('.ch'),hs=t.querySelectorAll('th.so'),b=t.tBodies[0];"
         "hs.forEach(function(h){h.addEventListener('click',function(){var c=+h.dataset.c,d=h.classList.contains('on')&&h.dataset.d!=='asc'?'asc':'desc';"

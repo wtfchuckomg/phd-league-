@@ -10,5 +10,51 @@
   "fta",
   "pts"
  ],
- "teams": []
+ "teams": [
+  {
+   "name": "Great Bend",
+   "pts": 39,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "players": [],
+   "totals": [
+    null,
+    null,
+    null,
+    39
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Trinity",
+   "pts": 52,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "players": [
+    [
+     "Ryan Miller",
+     null,
+     null,
+     null,
+     14
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    52
+   ],
+   "fouled_out": [],
+   "others": 38
+  }
+ ]
 }

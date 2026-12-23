@@ -10,5 +10,65 @@
   "fta",
   "pts"
  ],
- "teams": []
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 62,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "players": [],
+   "totals": [
+    null,
+    null,
+    null,
+    62
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Campus",
+   "pts": 69,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "players": [
+    [
+     "Colton Flax",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Josh Strotkamp",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Gabe Chavez",
+     null,
+     null,
+     null,
+     10
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    69
+   ],
+   "fouled_out": [],
+   "others": 37
+  }
+ ]
 }

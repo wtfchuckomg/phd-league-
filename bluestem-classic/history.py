@@ -166,6 +166,7 @@ for i, Y in enumerate(years):
     open(os.path.join(d, "index.html"), "w").write(page(f"{y} Results", f"history/{y}/", body, css))
 
 BCSS2 = """<style>
+.clp{margin-top:14px}.clp-in{display:flex;flex-wrap:wrap;gap:12px;padding:12px}.clp-in a{display:block;border:1px solid var(--line);background:#fff}.clp-in img{display:block;height:220px;width:auto;max-width:100%;object-fit:contain}.clp-in a:hover{border-color:#999}
 .bxs{max-width:1000px;margin:16px auto;padding:0 16px}
 .bxs .bk-nav{margin-bottom:12px}
 .sb{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:18px 20px}
@@ -232,7 +233,9 @@ for B, g, Y in BOXES:
                 f'<table class="pt"><thead><tr>{hd}</tr></thead><tbody>{rows}</tbody></table>{foot}</div>')
     back = f'<a href="/bluestem-classic/history/{y}/">‹ {y}</a>'
     title = f'<div class="bk-nav"><span class="pv">{back}</span><div><p class="hx-k">{y} Bluestem Classic · {e(B["game"])}</p><h1 class="hx-h1">{e(A["name"])} {A["pts"]}, {e(H["name"])} {H["pts"]}</h1></div><span class="nx"></span></div>'
-    body = f'<div class="bxs">{title}{sb}<div class="tms">{team_table(A)}{team_table(H)}</div></div>\n'
+    clips = "".join(f'<a href="/bluestem-classic/{c}" target="_blank" rel="noopener"><img src="/bluestem-classic/{c}" alt="Newspaper clipping" loading="lazy"></a>' for c in B.get("clips", []))
+    clips = f'<div class="card clp"><div class="hd">From the paper</div><div class="clp-in">{clips}</div></div>' if clips else ""
+    body = f'<div class="bxs">{title}{sb}<div class="tms">{team_table(A)}{team_table(H)}</div>{clips}</div>\n'
     d = os.path.join(HERE, g["box"].replace("/bluestem-classic/", "", 1)); os.makedirs(d, exist_ok=True)
     open(os.path.join(d, "index.html"), "w").write(page(f'{y} {B["game"]} Box Score', g["box"].replace("/bluestem-classic/", "", 1), body, BCSS2))
 

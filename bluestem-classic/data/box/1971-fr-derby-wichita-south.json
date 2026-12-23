@@ -124,7 +124,8 @@
      0,
      2
     ]
-   ]
+   ],
+   "fouled_out": []
   },
   {
    "name": "Wichita South",
@@ -168,7 +169,7 @@
      8
     ],
     [
-     "Turner",
+     "Dexter Turner",
      2,
      7,
      0,
@@ -237,7 +238,8 @@
      2,
      2
     ]
-   ]
+   ],
+   "fouled_out": []
   }
  ],
  "fixes": [

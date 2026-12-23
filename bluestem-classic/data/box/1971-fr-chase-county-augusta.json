@@ -73,7 +73,8 @@
      4,
      9
     ]
-   ]
+   ],
+   "fouled_out": []
   },
   {
    "name": "Augusta",
@@ -92,7 +93,7 @@
    ],
    "players": [
     [
-     "Lenn Roberts",
+     "Lyn Roberts",
      2,
      3,
      4,
@@ -133,7 +134,8 @@
      0,
      0
     ]
-   ]
+   ],
+   "fouled_out": []
   }
  ]
 }

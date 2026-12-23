@@ -1,0 +1,164 @@
+{
+ "year": 1971,
+ "game": "Consolation",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "pf",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Sedan",
+   "pts": 53,
+   "quarters": [
+    15,
+    10,
+    12,
+    16
+   ],
+   "fouls": 20,
+   "fouled_out": [
+    "Darnall",
+    "Jeffrey"
+   ],
+   "totals": [
+    19,
+    15,
+    20,
+    53
+   ],
+   "players": [
+    [
+     "Darnall",
+     1,
+     3,
+     5,
+     5
+    ],
+    [
+     "Dunn",
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     "Mike Wilson",
+     6,
+     1,
+     4,
+     13
+    ],
+    [
+     "Borchers",
+     4,
+     1,
+     3,
+     9
+    ],
+    [
+     "Brown",
+     0,
+     3,
+     1,
+     3
+    ],
+    [
+     "Jeffrey",
+     3,
+     1,
+     5,
+     7
+    ],
+    [
+     "Terry Davidson",
+     5,
+     6,
+     1,
+     16
+    ]
+   ]
+  },
+  {
+   "name": "Nickerson",
+   "pts": 46,
+   "quarters": [
+    14,
+    8,
+    3,
+    21
+   ],
+   "fouls": 19,
+   "fouled_out": [
+    "Rick Thode"
+   ],
+   "totals": [
+    17,
+    12,
+    19,
+    46
+   ],
+   "players": [
+    [
+     "Smith",
+     4,
+     0,
+     2,
+     8
+    ],
+    [
+     "Wixson",
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     "Pallister",
+     0,
+     2,
+     1,
+     2
+    ],
+    [
+     "Rod Wedel",
+     0,
+     3,
+     1,
+     3
+    ],
+    [
+     "Rick Thode",
+     4,
+     0,
+     5,
+     8
+    ],
+    [
+     "Larry Clark",
+     4,
+     3,
+     3,
+     11
+    ],
+    [
+     "Bozeman",
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     "Ron Dobson",
+     5,
+     4,
+     3,
+     14
+    ]
+   ]
+  }
+ ]
+}

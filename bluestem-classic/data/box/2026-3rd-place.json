@@ -3,8 +3,7 @@
  "game": "3rd Place",
  "source": "Quarters and points Chuck sent 2026-12-23",
  "fixes": [
-  "3rd quarter from the story: Emporia led 43-32 after three",
-  "CHIEF's scorers add to 48; 4th quarter 16"
+  "Final 57-48 (Chuck); quarters from the story and stat sheet"
  ],
  "columns": [
   "name",
@@ -77,12 +76,12 @@
   },
   {
    "name": "Emporia",
-   "pts": 58,
+   "pts": 57,
    "quarters": [
     9,
     16,
     18,
-    15
+    14
    ],
    "players": [
     [
@@ -111,7 +110,7 @@
     null,
     null,
     null,
-    58
+    57
    ],
    "fouled_out": []
   }

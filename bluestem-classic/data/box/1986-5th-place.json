@@ -1,0 +1,144 @@
+{
+ "year": 1986,
+ "game": "5th Place",
+ "source": "Wichita Eagle, Jan. 26, 1986 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 62,
+   "quarters": [
+    9,
+    16,
+    16,
+    21
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    20,
+    33,
+    62
+   ],
+   "players": [
+    [
+     "Cale Lytton",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Curtis Patten",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Scott Paske",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Craig Sharp",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Slusser",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Towns",
+     null,
+     null,
+     null,
+     5
+    ]
+   ]
+  },
+  {
+   "name": "Circle",
+   "pts": 54,
+   "quarters": [
+    10,
+    9,
+    18,
+    17
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    20,
+    29,
+    54
+   ],
+   "players": [
+    [
+     "Hogaboom",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Mike Johnson",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "W. Johnson",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Javier Dominguez",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Jim Hollinger",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Sokolosky",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mikel",
+     null,
+     null,
+     null,
+     3
+    ]
+   ]
+  }
+ ]
+}

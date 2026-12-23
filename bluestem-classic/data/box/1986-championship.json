@@ -1,0 +1,125 @@
+{
+ "year": 1986,
+ "game": "Championship",
+ "source": "Wichita Eagle, Jan. 26, 1986 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bishop Carroll",
+   "pts": 62,
+   "quarters": [
+    16,
+    14,
+    16,
+    16
+   ],
+   "fouled_out": [],
+   "totals": [
+    27,
+    8,
+    15,
+    62
+   ],
+   "players": [
+    [
+     "Roman",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Lewis",
+     4,
+     0,
+     2,
+     8
+    ],
+    [
+     "Kenny Hansard",
+     5,
+     2,
+     4,
+     12
+    ],
+    [
+     "David Johanning",
+     5,
+     1,
+     2,
+     11
+    ],
+    [
+     "Chris Chrisman",
+     10,
+     5,
+     7,
+     25
+    ]
+   ],
+   "fouls": 15
+  },
+  {
+   "name": "Winfield",
+   "pts": 57,
+   "quarters": [
+    18,
+    8,
+    19,
+    12
+   ],
+   "fouled_out": [],
+   "totals": [
+    25,
+    7,
+    18,
+    57
+   ],
+   "players": [
+    [
+     "Terry Sandifar",
+     1,
+     1,
+     2,
+     3
+    ],
+    [
+     "Larry Sandifar",
+     15,
+     5,
+     12,
+     35
+    ],
+    [
+     "Ralph Keener",
+     6,
+     1,
+     2,
+     13
+    ],
+    [
+     "Vossen",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "King",
+     1,
+     0,
+     2,
+     2
+    ]
+   ],
+   "fouls": 14
+  }
+ ]
+}

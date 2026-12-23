@@ -1,0 +1,183 @@
+{
+ "year": 1986,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 24, 1986 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Hesston",
+   "pts": 71,
+   "quarters": [
+    14,
+    19,
+    15,
+    23
+   ],
+   "fouled_out": [],
+   "totals": [
+    28,
+    15,
+    24,
+    71
+   ],
+   "players": [
+    [
+     "Wiens",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Regier",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Tim Rubke",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Patterson",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Chad Schroeder",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Walton",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Jeff Osborne",
+     null,
+     null,
+     null,
+     28
+    ],
+    [
+     "Esposito",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Brenneman",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 18
+  },
+  {
+   "name": "El Dorado",
+   "pts": 53,
+   "quarters": null,
+   "fouled_out": [],
+   "totals": [
+    22,
+    9,
+    14,
+    53
+   ],
+   "players": [
+    [
+     "David Striegel",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Bailey",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Chavez",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Gahagan",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Hatchett",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Becker",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jackson",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Lucas",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Way",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Thacker",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 21
+  }
+ ]
+}

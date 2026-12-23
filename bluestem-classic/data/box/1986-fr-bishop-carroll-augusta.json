@@ -1,0 +1,207 @@
+{
+ "year": 1986,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 24, 1986 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bishop Carroll",
+   "pts": 51,
+   "quarters": [
+    15,
+    12,
+    14,
+    10
+   ],
+   "fouled_out": [],
+   "totals": [
+    22,
+    7,
+    15,
+    51
+   ],
+   "players": [
+    [
+     "Hageman",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Roman",
+     4,
+     0,
+     0,
+     8
+    ],
+    [
+     "D. Glynn",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "J. Glynn",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Hanson",
+     1,
+     0,
+     2,
+     2
+    ],
+    [
+     "Lewis",
+     5,
+     0,
+     0,
+     10
+    ],
+    [
+     "Cherne",
+     2,
+     1,
+     2,
+     5
+    ],
+    [
+     "Kenny Hansard",
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     "Robbin",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "David Johanning",
+     3,
+     5,
+     5,
+     11
+    ],
+    [
+     "Chris Chrisman",
+     7,
+     1,
+     2,
+     15
+    ]
+   ]
+  },
+  {
+   "name": "Augusta",
+   "pts": 48,
+   "quarters": [
+    6,
+    15,
+    14,
+    13
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    6,
+    10,
+    48
+   ],
+   "players": [
+    [
+     "Hillier",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Botterwak",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Scott Paske",
+     1,
+     1,
+     2,
+     3
+    ],
+    [
+     "Slusser",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Potts",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Trebbe",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Cale Lytton",
+     7,
+     2,
+     3,
+     16
+    ],
+    [
+     "Craig Sharp",
+     6,
+     3,
+     5,
+     15
+    ],
+    [
+     "Rodriguez",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Curtis Patten",
+     4,
+     0,
+     1,
+     8
+    ],
+    [
+     "Towns",
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  }
+ ]
+}

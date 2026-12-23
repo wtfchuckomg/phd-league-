@@ -1,0 +1,174 @@
+{
+ "year": 1986,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 26, 1986 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bishop Carroll",
+   "pts": 63,
+   "quarters": [
+    13,
+    17,
+    12,
+    21
+   ],
+   "fouled_out": [],
+   "totals": [
+    22,
+    19,
+    26,
+    63
+   ],
+   "players": [
+    [
+     "Hageman",
+     0,
+     4,
+     4,
+     4
+    ],
+    [
+     "Roman",
+     1,
+     2,
+     2,
+     4
+    ],
+    [
+     "D. Glynn",
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     "Hanson",
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     "J. Glynn",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Lewis",
+     4,
+     4,
+     5,
+     12
+    ],
+    [
+     "Cherne",
+     1,
+     1,
+     3,
+     3
+    ],
+    [
+     "Kenny Hansard",
+     5,
+     3,
+     4,
+     13
+    ],
+    [
+     "David Johanning",
+     5,
+     2,
+     2,
+     12
+    ],
+    [
+     "Chris Chrisman",
+     5,
+     1,
+     3,
+     11
+    ]
+   ],
+   "fouls": 16
+  },
+  {
+   "name": "Hesston",
+   "pts": 49,
+   "quarters": [
+    8,
+    13,
+    13,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    9,
+    16,
+    49
+   ],
+   "players": [
+    [
+     "Regier",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Tim Rubke",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Patterson",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Chad Schroeder",
+     6,
+     3,
+     7,
+     15
+    ],
+    [
+     "Walton",
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     "Jeff Osborne",
+     5,
+     3,
+     4,
+     13
+    ],
+    [
+     "Esposito",
+     4,
+     1,
+     3,
+     9
+    ]
+   ],
+   "fouls": 22
+  }
+ ]
+}

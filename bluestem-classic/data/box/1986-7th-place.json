@@ -1,0 +1,172 @@
+{
+ "year": 1986,
+ "game": "7th Place",
+ "source": "Wichita Eagle, Jan. 26, 1986 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 71,
+   "quarters": [
+    15,
+    18,
+    16,
+    22
+   ],
+   "fouled_out": [],
+   "totals": [
+    27,
+    17,
+    25,
+    71
+   ],
+   "players": [
+    [
+     "David Striegel",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Becker",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Hatchett",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Way",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Jackson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Thacker",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Gahagan",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Lucas",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Mears",
+     null,
+     null,
+     null,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "Chase County",
+   "pts": 52,
+   "quarters": [
+    12,
+    14,
+    16,
+    10
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    12,
+    25,
+    52
+   ],
+   "players": [
+    [
+     "Burton",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Reed",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "John Rettiger",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Grant Youngdahl",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Crawford",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Scott",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Lawrence",
+     null,
+     null,
+     null,
+     1
+    ]
+   ]
+  }
+ ]
+}

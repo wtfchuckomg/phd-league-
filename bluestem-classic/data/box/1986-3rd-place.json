@@ -1,0 +1,146 @@
+{
+ "year": 1986,
+ "game": "3rd Place",
+ "source": "Wichita Eagle, Jan. 26, 1986 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Hesston",
+   "pts": 57,
+   "quarters": [
+    10,
+    18,
+    12,
+    17
+   ],
+   "fouled_out": [],
+   "totals": [
+    22,
+    13,
+    16,
+    57
+   ],
+   "players": [
+    [
+     "Regier",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Tim Rubke",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Patterson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Jeff Osborne",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Esposito",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Walton",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Vogt",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 18
+  },
+  {
+   "name": "Rose Hill",
+   "pts": 50,
+   "quarters": [
+    11,
+    8,
+    12,
+    19
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    10,
+    20,
+    50
+   ],
+   "players": [
+    [
+     "Kendall Gammon",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Brower",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Wilson",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Mike Potts",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Perry",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Herndon",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 16
+  }
+ ]
+}

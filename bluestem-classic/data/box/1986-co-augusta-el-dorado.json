@@ -1,0 +1,153 @@
+{
+ "year": 1986,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 26, 1986 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 53,
+   "quarters": [
+    10,
+    12,
+    13,
+    18
+   ],
+   "fouled_out": [],
+   "totals": [
+    18,
+    17,
+    27,
+    53
+   ],
+   "players": [
+    [
+     "Cale Lytton",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Curtis Patten",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Scott Paske",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Craig Sharp",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Slusser",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Rodriguez",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Schild",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "fouls": 16
+  },
+  {
+   "name": "El Dorado",
+   "pts": 43,
+   "quarters": [
+    11,
+    13,
+    12,
+    7
+   ],
+   "fouled_out": [],
+   "totals": [
+    18,
+    7,
+    11,
+    43
+   ],
+   "players": [
+    [
+     "Jackson",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Becker",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "David Striegel",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Hatchett",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Way",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Gahagan",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Lucas",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 22
+  }
+ ]
+}

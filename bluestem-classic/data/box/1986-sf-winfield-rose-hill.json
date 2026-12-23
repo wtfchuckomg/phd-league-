@@ -1,0 +1,125 @@
+{
+ "year": 1986,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 26, 1986 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 59,
+   "quarters": [
+    13,
+    9,
+    18,
+    19
+   ],
+   "fouled_out": [],
+   "totals": [
+    22,
+    15,
+    18,
+    59
+   ],
+   "players": [
+    [
+     "Terry Sandifar",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Larry Sandifar",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Ralph Keener",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Vossen",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "King",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "fouls": 12
+  },
+  {
+   "name": "Rose Hill",
+   "pts": 51,
+   "quarters": [
+    14,
+    5,
+    16,
+    16
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    9,
+    14,
+    51
+   ],
+   "players": [
+    [
+     "Kendall Gammon",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Brower",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Mike Potts",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Perry",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Herndon",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "fouls": 13
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "year": 1986,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 26, 1986 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 60,
+   "quarters": [
+    16,
+    16,
+    18,
+    10
+   ],
+   "fouled_out": [],
+   "totals": [
+    26,
+    8,
+    14,
+    60
+   ],
+   "players": [
+    [
+     "Taber",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mike Johnson",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "W. Johnson",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Javier Dominguez",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Tolbert",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jim Hollinger",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Sokolosky",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mikel",
+     null,
+     null,
+     null,
+     9
+    ]
+   ],
+   "fouls": 11
+  },
+  {
+   "name": "Chase County",
+   "pts": 47,
+   "quarters": [
+    15,
+    8,
+    10,
+    14
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    7,
+    13,
+    47
+   ],
+   "players": [
+    [
+     "Reed",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Methvin",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Robert",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "John Rettiger",
+     null,
+     null,
+     null,
+     24
+    ],
+    [
+     "Grant Youngdahl",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Simmons",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Crawford",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "fouls": 17
+  }
+ ]
+}

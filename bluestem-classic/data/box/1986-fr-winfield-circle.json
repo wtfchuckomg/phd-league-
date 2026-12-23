@@ -1,0 +1,185 @@
+{
+ "year": 1986,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 24, 1986 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 78,
+   "quarters": [
+    20,
+    20,
+    19,
+    11,
+    2,
+    6
+   ],
+   "fouled_out": [],
+   "totals": [
+    29,
+    20,
+    26,
+    78
+   ],
+   "players": [
+    [
+     "Gray",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Terry Sandifar",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Drennan",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Dempsey",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Larry Sandifar",
+     null,
+     null,
+     null,
+     33
+    ],
+    [
+     "Vossen",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Ralph Keener",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "King",
+     null,
+     null,
+     null,
+     11
+    ]
+   ],
+   "fouls": 20
+  },
+  {
+   "name": "Circle",
+   "pts": 74,
+   "quarters": [
+    13,
+    22,
+    15,
+    20,
+    2,
+    2
+   ],
+   "fouled_out": [],
+   "totals": [
+    27,
+    20,
+    29,
+    74
+   ],
+   "players": [
+    [
+     "Egan",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mike Johnson",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Taber",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hogaboom",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Tolbert",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jim Hollinger",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Javier Dominguez",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mikel",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Sokolosky",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "W. Johnson",
+     null,
+     null,
+     null,
+     15
+    ]
+   ],
+   "fouls": 20
+  }
+ ]
+}

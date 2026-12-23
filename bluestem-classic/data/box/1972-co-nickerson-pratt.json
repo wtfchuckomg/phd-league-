@@ -1,0 +1,138 @@
+{
+ "year": 1972,
+ "game": "Consolation",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Nickerson",
+   "pts": 61,
+   "quarters": [
+    14,
+    22,
+    10,
+    15
+   ],
+   "fouls": 16,
+   "fouled_out": [],
+   "totals": [
+    20,
+    21,
+    null,
+    61
+   ],
+   "players": [
+    [
+     "Walsten",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Richardson",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Engelland",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Paul Givens",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ankerholz",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Karlin",
+     null,
+     null,
+     null,
+     17
+    ]
+   ]
+  },
+  {
+   "name": "Pratt",
+   "pts": 60,
+   "quarters": [
+    7,
+    21,
+    15,
+    17
+   ],
+   "fouls": 14,
+   "fouled_out": [],
+   "totals": [
+    25,
+    10,
+    null,
+    60
+   ],
+   "players": [
+    [
+     "Blasi",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Winningham",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ohley",
+     null,
+     null,
+     null,
+     29
+    ],
+    [
+     "Doubek",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Gatz",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Holder",
+     null,
+     null,
+     null,
+     6
+    ]
+   ]
+  }
+ ]
+}

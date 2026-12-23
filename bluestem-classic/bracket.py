@@ -6,7 +6,7 @@ import os, sys, json, html
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 # From the printed 2026 bracket (Chuck, 2026-12-22). Top team = home.
-SHEET = {1972: {"qf": [("Augusta", "Derby", "Jan. 17"), ("Chase County", "Wichita South", "Jan. 17"), ("El Dorado", "Nickerson", "Jan. 18"), ("Sedan", "Pratt", "Jan. 18")], "co": ["Jan. 20", "Jan. 20"], "sf": ["Jan. 21", "Jan. 21"]},   # Chuck 2026-12-22: Mon Jan. 17 / Tue Jan. 18; story: consolations Thursday, semis Friday
+SHEET = {1972: {"qf": [("Augusta", "Derby", "Jan. 17"), ("Chase County", "Wichita South", "Jan. 17"), ("El Dorado", "Nickerson", "Jan. 18"), ("Sedan", "Pratt", "Jan. 18")], "co": ["Jan. 20", "Jan. 20"], "sf": ["Jan. 21", "Jan. 21"], 7: "Jan. 21"},   # Chuck 2026-12-22: Mon Jan. 17 / Tue Jan. 18; story: consolations Thursday, semis Friday
          1971: {"qf": [("Chase County", "Augusta", "Jan. 18"), ("Derby", "Wichita South", "Jan. 18"), ("El Dorado", "Nickerson", "Jan. 19"), ("Wellington", "Sedan", "Jan. 19")], "co": ["Jan. 20", "Jan. 20"], "sf": ["Jan. 22", "Jan. 22"], 7: "Jan. 22", 1: "Jan. 23", 3: "Jan. 23", 5: "Jan. 23"},   # Chuck 2026-12-22: Mon Jan. 18 / Tue Jan. 19; story: consolations Wednesday, semis Friday
          1970: {"qf": [("Augusta", "Wellington", "Jan. 23"), ("Wichita South", "Chanute", "Jan. 23"), ("El Dorado", "Chase County", "Jan. 23"), ("Derby", "Eureka", "Jan. 23")],
                "sf": ["Jan. 24", "Jan. 24"], "co": ["Jan. 24", "Jan. 24"], 1: "Jan. 25", 3: "Jan. 25", 5: "Jan. 25", 7: "Jan. 25"},   # Chuck, 2026-12-22

@@ -190,7 +190,7 @@ for B, g, Y in BOXES:
     A, H = T[g["w"]], T[g["l"]]                 # winner on the left
     nq = len(A["quarters"])
     def side(t, cls): return f'<div class="tm {cls}">{logo(t["name"], 56)}<div class="nm">{e(t["name"])}</div><div class="sc">{t["pts"]}</div></div>'
-    qh = "".join(f"<th>{i}</th>" for i in range(1, nq + 1))
+    qh = "".join(f"<th>{i if i <= 4 else ('OT' if nq == 5 else f'OT{i - 4}')}</th>" for i in range(1, nq + 1))
     ls = "".join(f'<tr><td><span class="tmn">{logo(t["name"], 20)}{e(t["name"])}</span></td>' + "".join(f"<td>{q}</td>" for q in t["quarters"]) + f'<td class="t">{t["pts"]}</td></tr>' for t in (A, H))
     lst = f'<table class="ls"><thead><tr><th></th>{qh}<th>T</th></tr></thead><tbody>{ls}</tbody></table>' if nq else ""
     sb = (f'<div class="card sb">{side(A, "")}<div class="mid"><div class="fin">Final{"/" + g["ot"] if g["ot"] else ""}</div>'

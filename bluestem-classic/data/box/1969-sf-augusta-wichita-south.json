@@ -1,9 +1,152 @@
-{"year": 1969, "game": "Semifinals", "source": "newspaper clipping Chuck sent 2026-12-22",
+{
+ "year": 1969,
+ "game": "Semifinals",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
  "teams": [
-  {"name": "Augusta", "pts": 56, "quarters": [14, 11, 12, 19], "fouls": 11, "fouled_out": [],
-   "players": [["Bob Colvin",3,5,8,11],["Steve Buskirk",0,2,3,2],["Mike Penney",2,0,2,4],["Larry Ewart",8,3,7,19],["Markley",2,1,1,5],["Rick Stewart",6,3,7,15]],
-   "totals": [21,14,28,56]},
-  {"name": "Wichita South", "pts": 50, "quarters": [14, 7, 14, 15], "fouls": 18, "fouled_out": [],
-   "players": [["Bucheit",2,2,2,6],["Ron Friedman",9,1,1,19],["Tinius",4,0,1,8],["Morrison",1,0,0,2],["Hoffman",0,1,1,1],["Lassley",0,4,6,4],["Roger Gutzmer",2,1,1,5],["Goodman",2,1,1,5]],
-   "totals": [20,10,13,50]}],
- "columns": ["name","fg","ftm","fta","pts"]}
+  {
+   "name": "Augusta",
+   "pts": 56,
+   "quarters": [
+    14,
+    11,
+    12,
+    19
+   ],
+   "fouls": 11,
+   "fouled_out": [],
+   "players": [
+    [
+     "Bob Colvin",
+     3,
+     5,
+     8,
+     11
+    ],
+    [
+     "Steve Buskirk",
+     0,
+     2,
+     3,
+     2
+    ],
+    [
+     "Mike Penney",
+     2,
+     0,
+     2,
+     4
+    ],
+    [
+     "Larry Ewart",
+     8,
+     3,
+     7,
+     19
+    ],
+    [
+     "Markley",
+     2,
+     1,
+     1,
+     5
+    ],
+    [
+     "Rick Stewart",
+     6,
+     3,
+     7,
+     15
+    ]
+   ],
+   "totals": [
+    21,
+    14,
+    28,
+    56
+   ]
+  },
+  {
+   "name": "Wichita South",
+   "pts": 50,
+   "quarters": [
+    14,
+    7,
+    14,
+    15
+   ],
+   "fouls": 18,
+   "fouled_out": [],
+   "players": [
+    [
+     "Bucheit",
+     2,
+     2,
+     2,
+     6
+    ],
+    [
+     "Ron Friedman",
+     9,
+     1,
+     1,
+     19
+    ],
+    [
+     "Tinius",
+     4,
+     0,
+     1,
+     8
+    ],
+    [
+     "Morrison",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Hoffman",
+     0,
+     1,
+     1,
+     1
+    ],
+    [
+     "Tom Lassley",
+     0,
+     4,
+     6,
+     4
+    ],
+    [
+     "Roger Gutzmer",
+     2,
+     1,
+     1,
+     5
+    ],
+    [
+     "Goodman",
+     2,
+     1,
+     1,
+     5
+    ]
+   ],
+   "totals": [
+    20,
+    10,
+    13,
+    50
+   ]
+  }
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ]
+}

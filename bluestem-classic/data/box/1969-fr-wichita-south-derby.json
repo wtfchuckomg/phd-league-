@@ -1,0 +1,192 @@
+{
+ "year": 1969,
+ "game": "First Round",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "fixes": [
+  "Morrison's points print like 5; 1 FG + 2 FT = 4, and 4 is what adds up to 76"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita South",
+   "pts": 76,
+   "quarters": [
+    21,
+    27,
+    11,
+    17
+   ],
+   "fouls": 17,
+   "fouled_out": [],
+   "totals": [
+    32,
+    12,
+    24,
+    76
+   ],
+   "players": [
+    [
+     "Bucheit",
+     4,
+     0,
+     0,
+     8
+    ],
+    [
+     "Ron Friedman",
+     13,
+     0,
+     3,
+     26
+    ],
+    [
+     "Tinius",
+     4,
+     0,
+     3,
+     8
+    ],
+    [
+     "Morrison",
+     1,
+     2,
+     2,
+     4
+    ],
+    [
+     "Hoffman",
+     1,
+     3,
+     5,
+     5
+    ],
+    [
+     "Tom Lassley",
+     5,
+     5,
+     7,
+     15
+    ],
+    [
+     "Roger Gutzmer",
+     4,
+     0,
+     0,
+     8
+    ],
+    [
+     "Palmer",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "DeGarmo",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Goodman",
+     0,
+     1,
+     2,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "Derby",
+   "pts": 36,
+   "quarters": [
+    8,
+    5,
+    7,
+    16
+   ],
+   "fouls": 19,
+   "fouled_out": [
+    "Loyd Brown"
+   ],
+   "totals": [
+    13,
+    10,
+    23,
+    36
+   ],
+   "players": [
+    [
+     "Loyd Brown",
+     3,
+     0,
+     2,
+     6
+    ],
+    [
+     "Greg Mitchell",
+     3,
+     6,
+     11,
+     12
+    ],
+    [
+     "Udden",
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     "Guy",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Williams",
+     1,
+     1,
+     2,
+     3
+    ],
+    [
+     "Lynn Klein",
+     3,
+     1,
+     3,
+     7
+    ],
+    [
+     "Landes",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Hoesch",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Townsley",
+     0,
+     1,
+     2,
+     1
+    ]
+   ]
+  }
+ ]
+}

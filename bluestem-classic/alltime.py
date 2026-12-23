@@ -74,5 +74,51 @@ body = ('<div class="at"><h1 class="hx-h1">Overtime</h1>'
 p_ = page("Overtime", "all-time/overtime/", body, ACSS + "<style>.ch td.sc .ot{color:var(--muted);font-size:11px;font-weight:600}.at .card .hd{margin:0 12px}</style>")
 p_ = p_.replace('<li class="has-drop"><button class="on"', '<li class="has-drop"><button', 1).replace('<li class="has-drop" id="m-at"><button', '<li class="has-drop" id="m-at"><button class="on"', 1)
 os.makedirs(os.path.join(HERE, "all-time", "overtime"), exist_ok=True); open(os.path.join(HERE, "all-time", "overtime", "index.html"), "w").write(p_)
+# Win streaks: every team's tournament games in order (rounds as listed, then medal games), across years; a loss ends a streak,
+# cancelled games and years a team sat out do not.
+SEQ = defaultdict(list)   # team -> [(year, won)]
+for Y in years:
+    for g in [g for r in Y["rounds"] for g in r["games"]] + Y["medal"]:
+        if g.get("cancelled") or g["ws"] == g["ls"]: continue
+        SEQ[g["w"]].append((Y["year"], 1)); SEQ[g["l"]].append((Y["year"], 0))
+STREAKS = []; CUR = {}   # (wins, team, first year, last year, active)
+for t, gs in SEQ.items():
+    run = []
+    for y, w in gs + [(None, 0)]:
+        if w: run.append(y); continue
+        if run: STREAKS.append((len(run), t, run[0], run[-1], y is None))
+        run = []
+    if gs[-1][1]:
+        n = 0
+        for y, w in reversed(gs):
+            if not w: break
+            n += 1; y0 = y
+        CUR[t] = (n, y0, gs[-1][0])
+STREAKS.sort(key=lambda s: (-s[0], -s[3], s[1]))
+cut = STREAKS[9][0] if len(STREAKS) >= 10 else 0
+WTOP = [s for s in STREAKS if s[0] >= cut]          # top 10, plus any tied with 10th
+def span(a, b): return ylink(a) if a == b else f"{ylink(a)}–{ylink(b)}"
+top_rows = [f'<tr><td class="rk">{i}</td><td>{tm(t)}</td><td class="n"><b>{n}</b></td><td class="yl">{span(a, b)}</td></tr>' for i, (n, t, a, b, act) in enumerate(WTOP, 1)]
+def cur_streak(t):   # the 2027 field's streak going in: (+wins or -losses, first year, last year)
+    gs = SEQ.get(t, [])
+    if not gs: return (0, None, None)
+    k = gs[-1][1]; n = 0
+    for y, w in reversed(gs):
+        if w != k: break
+        n += 1; y0 = y
+    return (n if k else -n, y0, gs[-1][0])
+CURF = {name: cur_streak(name) for name, *_ in FIELD}
+assert all(CURF[t][0] for t in CURF), [t for t in CURF if not CURF[t][0]]
+cur_order = sorted(CURF, key=lambda t: (-CURF[t][0], t))
+cur_rows = [f'<tr><td class="rk">{i}</td><td>{tm(t)}</td><td class="n"><b>{"W" if CURF[t][0] > 0 else "L"}{abs(CURF[t][0])}</b></td><td class="yl">{span(CURF[t][1], CURF[t][2])}</td></tr>' for i, t in enumerate(cur_order, 1)]
+body = ('<div class="at"><h1 class="hx-h1">Win Streaks</h1>'
+        '<div class="card"><div class="hd">Longest Win Streaks</div><table class="ch"><thead><tr><th></th><th>Team</th><th class="n">W</th><th>Years</th></tr></thead>'
+        f'<tbody>{"".join(top_rows)}</tbody></table></div>'
+        '<div class="card" style="margin-top:14px"><div class="hd">Current Streaks</div><table class="ch"><thead><tr><th></th><th>Team</th><th class="n">STRK</th><th>Years</th></tr></thead>'
+        f'<tbody>{"".join(cur_rows)}</tbody></table></div></div>\n')
+p_ = page("Win Streaks", "all-time/win-streaks/", body, ACSS + "<style>.at .card .hd{margin:0 12px}</style>")
+p_ = p_.replace('<li class="has-drop"><button class="on"', '<li class="has-drop"><button', 1).replace('<li class="has-drop" id="m-at"><button', '<li class="has-drop" id="m-at"><button class="on"', 1)
+os.makedirs(os.path.join(HERE, "all-time", "win-streaks"), exist_ok=True); open(os.path.join(HERE, "all-time", "win-streaks", "index.html"), "w").write(p_)
+print("win streaks top:", [(n, t, a, b) for n, t, a, b, _ in WTOP]); print("current:", [(t, CURF[t]) for t in cur_order])
 print("overtime games:", len(OTG), [(y, g["w"], g["ws"], g["l"], g["ls"], g["ot"]) for y, _, g in OTG])
 print("all-time:", len(TITLES), "champions,", len(APPS), "teams,", sum(w for w, l in WL.values()), "games counted")

@@ -1,0 +1,149 @@
+{
+ "year": 1972,
+ "game": "Semifinals",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 65,
+   "quarters": [
+    17,
+    20,
+    14,
+    14
+   ],
+   "fouls": 13,
+   "fouled_out": [],
+   "totals": [
+    24,
+    17,
+    null,
+    65
+   ],
+   "players": [
+    [
+     "Mike Shryock",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "L. Roberts",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "D. Roberts",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Greg Johnson",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Randy Huddleston",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Ray",
+     null,
+     null,
+     null,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "Chase County",
+   "pts": 60,
+   "quarters": [
+    8,
+    22,
+    15,
+    15
+   ],
+   "fouls": null,
+   "fouled_out": [],
+   "totals": [
+    null,
+    null,
+    null,
+    60
+   ],
+   "players": [
+    [
+     "Ron Armagost",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Steve Armagost",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Steve Klotz",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Joe Ayers",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Dave Cooper",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Horst",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Steve Dieker",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  }
+ ],
+ "fixes": [
+  "Augusta's lines add to 61; 65 (24 FG, 17 FT) and the quarters say 65, so 4 points aren't on any line",
+  "Chase County's totals line repeats Augusta's; only the 60 is used"
+ ]
+}

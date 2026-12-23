@@ -1,0 +1,169 @@
+{
+ "year": 1972,
+ "game": "Semifinals",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 84,
+   "quarters": [
+    21,
+    26,
+    17,
+    20
+   ],
+   "fouls": 18,
+   "fouled_out": [],
+   "totals": [
+    28,
+    28,
+    null,
+    84
+   ],
+   "players": [
+    [
+     "Joe Spellman",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Duane McCracken",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Mike Fagg",
+     null,
+     null,
+     null,
+     26
+    ],
+    [
+     "Dave Livingston",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Carmichael",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Long",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Cross",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Gillies",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Watts",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "Sedan",
+   "pts": 60,
+   "quarters": [
+    23,
+    12,
+    14,
+    11
+   ],
+   "fouls": 23,
+   "fouled_out": [
+    "Steve Burns",
+    "Rick Borchers"
+   ],
+   "totals": [
+    22,
+    16,
+    null,
+    60
+   ],
+   "players": [
+    [
+     "Terry Davidson",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Rick Borchers",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Diekens",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Brown",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Pape",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Carra",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Steve Burns",
+     null,
+     null,
+     null,
+     3
+    ]
+   ]
+  }
+ ]
+}

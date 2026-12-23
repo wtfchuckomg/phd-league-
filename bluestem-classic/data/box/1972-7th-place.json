@@ -1,0 +1,138 @@
+{
+ "year": 1972,
+ "game": "7th Place",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Derby",
+   "pts": 76,
+   "quarters": [
+    16,
+    14,
+    24,
+    22
+   ],
+   "fouls": 14,
+   "fouled_out": [],
+   "totals": [
+    29,
+    18,
+    null,
+    76
+   ],
+   "players": [
+    [
+     "Greg Caldwell",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Gifford",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Flattery",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Dieckgrafe",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Doug Baber",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Gerwick",
+     null,
+     null,
+     null,
+     12
+    ]
+   ]
+  },
+  {
+   "name": "Pratt",
+   "pts": 66,
+   "quarters": [
+    20,
+    13,
+    14,
+    19
+   ],
+   "fouls": 17,
+   "fouled_out": [],
+   "totals": [
+    26,
+    14,
+    null,
+    66
+   ],
+   "players": [
+    [
+     "Doubek",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Gatz",
+     null,
+     null,
+     null,
+     28
+    ],
+    [
+     "Ohley",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Holder",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Blasi",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Taylor",
+     null,
+     null,
+     null,
+     4
+    ]
+   ]
+  }
+ ]
+}

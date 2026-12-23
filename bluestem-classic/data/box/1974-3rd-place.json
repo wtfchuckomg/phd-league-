@@ -1,0 +1,148 @@
+{
+ "year": 1974,
+ "game": "3rd Place",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Derby",
+   "pts": 54,
+   "quarters": [
+    11,
+    11,
+    10,
+    22
+   ],
+   "fouls": 9,
+   "fouled_out": [],
+   "totals": [
+    23,
+    8,
+    null,
+    54
+   ],
+   "players": [
+    [
+     "Clark",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Bowren",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Scot Hein",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Doug Pinkston",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Brown",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Thompson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Fischer",
+     null,
+     null,
+     null,
+     6
+    ]
+   ]
+  },
+  {
+   "name": "Valley Center",
+   "pts": 52,
+   "quarters": [
+    18,
+    12,
+    16,
+    6
+   ],
+   "fouls": 6,
+   "fouled_out": [],
+   "totals": [
+    21,
+    10,
+    null,
+    52
+   ],
+   "players": [
+    [
+     "Stanley Carter",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jeff Myers",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Terry Hunsinger",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Gerald Lawrence",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Kelly Minerd",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Jim Dawson",
+     null,
+     null,
+     null,
+     10
+    ]
+   ]
+  }
+ ],
+ "fixes": [
+  "Valley Center's lines added to 54; 52 (21 FG, 10 FT) and the quarters say 52. Dawson 12 -> 10"
+ ]
+}

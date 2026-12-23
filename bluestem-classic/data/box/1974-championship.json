@@ -1,0 +1,145 @@
+{
+ "year": 1974,
+ "game": "Championship",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita West",
+   "pts": 78,
+   "quarters": [
+    20,
+    16,
+    24,
+    18
+   ],
+   "fouls": 25,
+   "fouled_out": [],
+   "totals": [
+    32,
+    14,
+    null,
+    78
+   ],
+   "players": [
+    [
+     "Marvin Parker",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Bennett",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Showalter",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Al Rohleder",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Mark Heaton",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Arnold Kidd",
+     null,
+     null,
+     null,
+     33
+    ]
+   ]
+  },
+  {
+   "name": "El Dorado",
+   "pts": 73,
+   "quarters": [
+    15,
+    16,
+    21,
+    21
+   ],
+   "fouls": 21,
+   "fouled_out": [],
+   "totals": [
+    26,
+    21,
+    null,
+    73
+   ],
+   "players": [
+    [
+     "Mike Watts",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Steve Gillies",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Burns",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Reynolds",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Dennis Whaley",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Parker",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Gary Tenneyson",
+     null,
+     null,
+     null,
+     23
+    ]
+   ]
+  }
+ ]
+}

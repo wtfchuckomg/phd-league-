@@ -1,0 +1,124 @@
+{
+ "year": 1974,
+ "game": "5th Place",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 53,
+   "quarters": [
+    18,
+    14,
+    10,
+    11
+   ],
+   "fouls": 9,
+   "fouled_out": [],
+   "totals": [
+    23,
+    7,
+    null,
+    53
+   ],
+   "players": [
+    [
+     "John Freeman",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Sonny Simon",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Dennis Roberts",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Mike Lytle",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Bode",
+     null,
+     null,
+     null,
+     6
+    ]
+   ]
+  },
+  {
+   "name": "Nickerson",
+   "pts": 43,
+   "quarters": [
+    16,
+    6,
+    12,
+    9
+   ],
+   "fouls": 18,
+   "fouled_out": [],
+   "totals": [
+    20,
+    3,
+    null,
+    43
+   ],
+   "players": [
+    [
+     "Gary Schmitt",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Terry Davis",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Randy Mathias",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Roger Hoffman",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Bob Turner",
+     null,
+     null,
+     null,
+     16
+    ]
+   ]
+  }
+ ]
+}

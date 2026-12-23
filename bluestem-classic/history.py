@@ -223,6 +223,7 @@ for B, g, Y in BOXES:
         else:
             rows = "".join(f'<tr><td>{e(p[0])}</td><td class="n">{dv(p[1])}</td><td class="n">{ft(p[2], p[3])}</td><td class="n">{dv(p[4])}</td></tr>' for p in t["players"])
             fg, fm, fa, pts = t["totals"]
+            if t.get("others"): rows += f'<tr><td>Others</td><td class="n"></td><td class="n"></td><td class="n">{t["others"]}</td></tr>'
             rows += f'<tr class="tot"><td>Totals</td><td class="n">{dv(fg)}</td><td class="n">{ft(fm, fa)}</td><td class="n">{dv(pts)}</td></tr>'
             hd = '<th>Player</th><th class="n">FG</th><th class="n">FT</th><th class="n">PTS</th>'
         foot = ""

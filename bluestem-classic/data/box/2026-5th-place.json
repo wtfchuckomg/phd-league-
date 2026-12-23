@@ -1,0 +1,130 @@
+{
+ "year": 2026,
+ "game": "5th Place",
+ "source": "Butler County Times-Gazette, Jan. 26, 2026",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 42,
+   "quarters": [
+    10,
+    7,
+    10,
+    15
+   ],
+   "players": [
+    [
+     "Will Lechtenberg",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Jaxon Sheffler",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Nate Lucero",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Peyton Wight",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Grady Scanlon",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    42
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Trinity",
+   "pts": 55,
+   "quarters": [
+    12,
+    17,
+    11,
+    15
+   ],
+   "players": [
+    [
+     "Jude Adkison",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Jesse Eklund",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Korie Murphy",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Brody Lee",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Tyler Wertenberger",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Gabe Koster",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    55
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "year": 1979,
+ "game": "First Round",
+ "source": "Wichita Eagle (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 69,
+   "quarters": [
+    12,
+    15,
+    18,
+    24
+   ],
+   "fouled_out": [],
+   "totals": [
+    null,
+    null,
+    null,
+    69
+   ],
+   "players": [
+    [
+     "Orndorff",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Murray",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Garman",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ed Fagg",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Lara",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Boardman",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Andrews",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Cooper",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Mark Fowler",
+     null,
+     null,
+     null,
+     17
+    ]
+   ]
+  },
+  {
+   "name": "Neodesha",
+   "pts": 47,
+   "quarters": [
+    10,
+    6,
+    10,
+    21
+   ],
+   "fouled_out": [],
+   "totals": [
+    null,
+    null,
+    null,
+    47
+   ],
+   "players": [
+    [
+     "Caffell",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Bressie",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Kraige",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Chesser",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Kauth",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Bohammon",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Howe",
+     null,
+     null,
+     null,
+     10
+    ]
+   ]
+  }
+ ]
+}

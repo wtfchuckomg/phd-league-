@@ -1,0 +1,158 @@
+{
+ "year": 1979,
+ "game": "Semifinals",
+ "source": "Wichita Eagle (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Remington",
+   "pts": 60,
+   "quarters": [
+    15,
+    14,
+    13,
+    18
+   ],
+   "fouled_out": [],
+   "totals": [
+    23,
+    14,
+    18,
+    60
+   ],
+   "players": [
+    [
+     "Mike Coats",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "L. Wiebe",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Barber",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Harms",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "V. Coats",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "M. Wiebe",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "James Regier",
+     null,
+     null,
+     null,
+     32
+    ]
+   ]
+  },
+  {
+   "name": "El Dorado",
+   "pts": 57,
+   "quarters": [
+    12,
+    9,
+    19,
+    17
+   ],
+   "fouled_out": [],
+   "totals": [
+    23,
+    11,
+    22,
+    57
+   ],
+   "players": [
+    [
+     "Orndorff",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Murray",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Ed Fagg",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Lara",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Boardman",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Andrews",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Cooper",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mark Fowler",
+     null,
+     null,
+     null,
+     22
+    ]
+   ]
+  }
+ ]
+}

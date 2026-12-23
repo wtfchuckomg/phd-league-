@@ -1,0 +1,130 @@
+{
+ "year": 1979,
+ "game": "Championship",
+ "source": "Wichita Eagle (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Sedan",
+   "pts": 60,
+   "quarters": [
+    19,
+    9,
+    18,
+    14
+   ],
+   "fouled_out": [],
+   "totals": [
+    null,
+    null,
+    null,
+    60
+   ],
+   "players": [
+    [
+     "Davis",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Farris",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Lloyd",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Mark Potter",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Brad Dickens",
+     null,
+     null,
+     null,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "Remington",
+   "pts": 51,
+   "quarters": [
+    14,
+    15,
+    15,
+    7
+   ],
+   "fouled_out": [],
+   "totals": [
+    null,
+    null,
+    null,
+    51
+   ],
+   "players": [
+    [
+     "Mike Coats",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "L. Wiebe",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Barber",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Harms",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "M. Wiebe",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "James Regier",
+     null,
+     null,
+     null,
+     19
+    ]
+   ]
+  }
+ ]
+}

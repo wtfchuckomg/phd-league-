@@ -1,0 +1,200 @@
+{
+ "year": 1979,
+ "game": "5th Place",
+ "source": "Wichita Eagle (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Mulvane",
+   "pts": 84,
+   "quarters": [
+    12,
+    25,
+    15,
+    32
+   ],
+   "fouled_out": [],
+   "totals": [
+    34,
+    16,
+    22,
+    84
+   ],
+   "players": [
+    [
+     "Gammon",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Smith",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Storey",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Sorensen",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Wayman",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Fagan",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Fortner",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Phillips",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Nelson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Staska",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Pribble",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "Augusta",
+   "pts": 52,
+   "quarters": [
+    9,
+    12,
+    12,
+    19
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    12,
+    21,
+    52
+   ],
+   "players": [
+    [
+     "Nordman",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Hamilton",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Lytton",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Poore",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Alfaro",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "K. Huddleston",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Shryock",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Dennett",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Williams",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "M. Huddleston",
+     null,
+     null,
+     null,
+     1
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+{
+ "year": 1979,
+ "game": "Consolation",
+ "source": "Wichita Eagle (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Mulvane",
+   "pts": 82,
+   "quarters": [
+    24,
+    26,
+    16,
+    16
+   ],
+   "fouled_out": [],
+   "totals": [
+    27,
+    18,
+    37,
+    82
+   ],
+   "players": [
+    [
+     "Sorensen",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Storey",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Smith",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Wayman",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Gammon",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Fagan",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Fortner",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Pribble",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Nelson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Dossey",
+     null,
+     null,
+     null,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "Chase County",
+   "pts": 52,
+   "quarters": [
+    9,
+    8,
+    13,
+    22
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    10,
+    17,
+    52
+   ],
+   "players": [
+    [
+     "Osgood",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Barr",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ray",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Richard",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Cahoone",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Cress",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Radick",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Wittker",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Mann",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Mayo",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Hovey",
+     null,
+     null,
+     null,
+     5
+    ]
+   ]
+  }
+ ]
+}

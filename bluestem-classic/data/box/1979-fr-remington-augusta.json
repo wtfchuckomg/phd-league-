@@ -1,0 +1,158 @@
+{
+ "year": 1979,
+ "game": "First Round",
+ "source": "Wichita Eagle (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Remington",
+   "pts": 61,
+   "quarters": [
+    10,
+    21,
+    15,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    null,
+    null,
+    null,
+    61
+   ],
+   "players": [
+    [
+     "Mike Coats",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "L. Wiebe",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Barber",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Z. Coats",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "M. Wiebe",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "James Regier",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Segrates",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hall",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Arms",
+     null,
+     null,
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "name": "Augusta",
+   "pts": 49,
+   "quarters": [
+    10,
+    7,
+    8,
+    24
+   ],
+   "fouled_out": [],
+   "totals": [
+    null,
+    null,
+    null,
+    49
+   ],
+   "players": [
+    [
+     "Dennett",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Nordman",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Lytton",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Alfaro",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "S. Shryock",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Williams",
+     null,
+     null,
+     null,
+     7
+    ]
+   ]
+  }
+ ]
+}

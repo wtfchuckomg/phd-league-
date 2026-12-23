@@ -1,0 +1,160 @@
+{
+ "year": 1990,
+ "game": "5th Place",
+ "source": "Wichita Eagle, Jan. 21, 1990 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 75,
+   "quarters": [
+    17,
+    11,
+    22,
+    25
+   ],
+   "fouled_out": [],
+   "totals": [
+    31,
+    11,
+    20,
+    75
+   ],
+   "players": [
+    [
+     "Wesbrooks",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Mike Browning",
+     null,
+     null,
+     null,
+     33
+    ],
+    [
+     "Stewart",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Jackson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Divine",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Hall",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Leedom",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ralston",
+     null,
+     null,
+     null,
+     8
+    ]
+   ],
+   "fouls": 23
+  },
+  {
+   "name": "Circle",
+   "pts": 57,
+   "quarters": [
+    19,
+    4,
+    11,
+    23
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    18,
+    29,
+    57
+   ],
+   "players": [
+    [
+     "Ryan Carter",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Scott Swan",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Coby Creed",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Lygrisse",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Brown",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "McLean",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Unger",
+     null,
+     null,
+     null,
+     8
+    ]
+   ],
+   "fouls": 20
+  }
+ ]
+}

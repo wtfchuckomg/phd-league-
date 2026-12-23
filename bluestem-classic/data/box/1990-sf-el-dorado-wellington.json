@@ -1,0 +1,118 @@
+{
+ "year": 1990,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 20, 1990 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 51,
+   "quarters": [
+    8,
+    12,
+    17,
+    14
+   ],
+   "fouled_out": [],
+   "totals": [
+    23,
+    5,
+    10,
+    51
+   ],
+   "players": [
+    [
+     "Aaron Duryea",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Bengie West",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Overly",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "McBride",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Dusty Rudicel",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "fouls": 9
+  },
+  {
+   "name": "Wellington",
+   "pts": 48,
+   "quarters": [
+    12,
+    18,
+    8,
+    10
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    1,
+    5,
+    48
+   ],
+   "players": [
+    [
+     "Kelly Adams",
+     null,
+     null,
+     null,
+     24
+    ],
+    [
+     "Cornejo",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Erickson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Vargas",
+     null,
+     null,
+     null,
+     7
+    ]
+   ],
+   "fouls": 11
+  }
+ ]
+}

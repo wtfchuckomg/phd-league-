@@ -1,0 +1,153 @@
+{
+ "year": 1990,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 20, 1990 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 70,
+   "quarters": [
+    18,
+    17,
+    12,
+    23
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    26,
+    29,
+    70
+   ],
+   "players": [
+    [
+     "Mike Browning",
+     null,
+     null,
+     null,
+     39
+    ],
+    [
+     "Stewart",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Hall",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Wesbrooks",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Beeman",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Ralston",
+     null,
+     null,
+     null,
+     8
+    ]
+   ],
+   "fouls": 13
+  },
+  {
+   "name": "Labette County",
+   "pts": 57,
+   "quarters": [
+    14,
+    16,
+    18,
+    9
+   ],
+   "fouled_out": [],
+   "totals": [
+    23,
+    7,
+    12,
+    57
+   ],
+   "players": [
+    [
+     "Bailey",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Mike Hayward",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Lynn",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Eaton",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "McAtee",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Dean",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Gum",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Mike Griffin",
+     null,
+     null,
+     null,
+     8
+    ]
+   ],
+   "fouls": 20
+  }
+ ]
+}

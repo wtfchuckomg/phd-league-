@@ -1,0 +1,155 @@
+{
+ "year": 1990,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 20, 1990 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bishop Carroll",
+   "pts": 54,
+   "quarters": [
+    11,
+    14,
+    7,
+    17,
+    5
+   ],
+   "fouled_out": [],
+   "totals": [
+    18,
+    12,
+    20,
+    54
+   ],
+   "players": [
+    [
+     "Randy Staats",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Marc Haneberg",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Chris LeFevre",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Steve Hohl",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Paul Bachman",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Jeremy Horsch",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "fouls": 18
+  },
+  {
+   "name": "Winfield",
+   "pts": 51,
+   "quarters": [
+    15,
+    15,
+    9,
+    10,
+    2
+   ],
+   "fouled_out": [],
+   "totals": [
+    22,
+    6,
+    16,
+    51
+   ],
+   "players": [
+    [
+     "Kevin Boline",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Justin Brown",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Randall",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Mull",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Shawn Sterling",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Keener",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Thiel",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Brock",
+     null,
+     null,
+     null,
+     14
+    ]
+   ],
+   "fouls": 18
+  }
+ ]
+}

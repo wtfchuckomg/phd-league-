@@ -1,0 +1,188 @@
+{
+ "year": 1990,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 20, 1990 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 89,
+   "quarters": [
+    16,
+    24,
+    25,
+    24
+   ],
+   "fouled_out": [],
+   "totals": [
+    31,
+    20,
+    31,
+    89
+   ],
+   "players": [
+    [
+     "Coby Creed",
+     null,
+     null,
+     null,
+     24
+    ],
+    [
+     "Scott Swan",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Ryan Carter",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Sommers",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Michaelis",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Harris",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "McLean",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Unger",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Cox",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Brock",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 18
+  },
+  {
+   "name": "Rose Hill",
+   "pts": 65,
+   "quarters": [
+    14,
+    13,
+    14,
+    24
+   ],
+   "fouled_out": [],
+   "totals": [
+    25,
+    14,
+    23,
+    65
+   ],
+   "players": [
+    [
+     "Josh Self",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Coppage",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Ward",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Bobby Simmons",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Martsolf",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Farber",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Nickel",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Chambers",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Engel",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 23
+  }
+ ]
+}

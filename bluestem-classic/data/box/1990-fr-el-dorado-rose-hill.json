@@ -1,0 +1,188 @@
+{
+ "year": 1990,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 19, 1990 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 84,
+   "quarters": [
+    19,
+    17,
+    21,
+    27
+   ],
+   "fouled_out": [],
+   "totals": [
+    29,
+    24,
+    42,
+    84
+   ],
+   "players": [
+    [
+     "Aaron Duryea",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Bengie West",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Arnold",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Stewart",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Overly",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "McBride",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Dusty Rudicel",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Jilg",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Wilbur",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Reynolds",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Burr",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Roberts",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "fouls": 20
+  },
+  {
+   "name": "Rose Hill",
+   "pts": 47,
+   "quarters": [
+    2,
+    16,
+    2,
+    27
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    12,
+    21,
+    47
+   ],
+   "players": [
+    [
+     "Chris Dye",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Chambers",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Bobby Simmons",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Martsolf",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Coppage",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Farber",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Nickel",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "fouls": 32
+  }
+ ]
+}

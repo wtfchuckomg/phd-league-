@@ -1,0 +1,186 @@
+{
+ "year": 1990,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 19, 1990 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wellington",
+   "pts": 64,
+   "quarters": [
+    19,
+    15,
+    14,
+    16
+   ],
+   "fouled_out": [],
+   "totals": [
+    24,
+    11,
+    14,
+    64
+   ],
+   "players": [
+    [
+     "Vargas",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Kelly Adams",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Je. Hill",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Cornejo",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "McConnell",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Hays",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Ja. Hill",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Erickson",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Harris",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Stover",
+     null,
+     null,
+     null,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "Circle",
+   "pts": 53,
+   "quarters": [
+    6,
+    14,
+    13,
+    20
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    7,
+    16,
+    53
+   ],
+   "players": [
+    [
+     "Ryan Carter",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Scott Swan",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Brown",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Coby Creed",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "McLean",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Unger",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Lygrisse",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Michaelis",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Brock",
+     null,
+     null,
+     null,
+     0
+    ]
+   ]
+  }
+ ]
+}

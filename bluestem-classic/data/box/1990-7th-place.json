@@ -1,0 +1,159 @@
+{
+ "year": 1990,
+ "game": "7th Place",
+ "source": "Wichita Eagle, Jan. 21, 1990 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Labette County",
+   "pts": 63,
+   "quarters": [
+    11,
+    16,
+    16,
+    20
+   ],
+   "fouled_out": [],
+   "totals": [
+    26,
+    11,
+    21,
+    63
+   ],
+   "players": [
+    [
+     "McAtee",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Dean",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Mike Griffin",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Merrick",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Bailey",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Eaton",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Lynn",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "fouls": 16
+  },
+  {
+   "name": "Rose Hill",
+   "pts": 47,
+   "quarters": [
+    8,
+    8,
+    17,
+    14
+   ],
+   "fouled_out": [],
+   "totals": [
+    18,
+    10,
+    14,
+    47
+   ],
+   "players": [
+    [
+     "Bobby Simmons",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Ward",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Martsolf",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Coppage",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Josh Self",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Farber",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Nickel",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Chambers",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  }
+ ]
+}

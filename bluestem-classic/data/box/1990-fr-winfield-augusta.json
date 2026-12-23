@@ -1,0 +1,186 @@
+{
+ "year": 1990,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 19, 1990 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 66,
+   "quarters": [
+    5,
+    11,
+    26,
+    24
+   ],
+   "fouled_out": [],
+   "totals": [
+    22,
+    16,
+    20,
+    66
+   ],
+   "players": [
+    [
+     "Hogan",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Kevin Boline",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Justin Brown",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Randall",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mull",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Shawn Sterling",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Keener",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Thiel",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Brock",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Greer",
+     null,
+     null,
+     null,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "Augusta",
+   "pts": 48,
+   "quarters": [
+    15,
+    14,
+    4,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    null,
+    15,
+    20,
+    48
+   ],
+   "players": [
+    [
+     "Stewart",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jackson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Divine",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Hall",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Wesbrooks",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Mike Browning",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Beeman",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ralston",
+     null,
+     null,
+     null,
+     4
+    ]
+   ]
+  }
+ ]
+}

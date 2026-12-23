@@ -1,0 +1,167 @@
+{
+ "year": 1990,
+ "game": "3rd Place",
+ "source": "Wichita Eagle, Jan. 21, 1990 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 41,
+   "quarters": [
+    18,
+    7,
+    8,
+    8
+   ],
+   "fouled_out": [],
+   "totals": [
+    13,
+    11,
+    16,
+    41
+   ],
+   "players": [
+    [
+     "Kevin Boline",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Justin Brown",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Randall",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mull",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Shawn Sterling",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Keener",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Thiel",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Brock",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "fouls": 12
+  },
+  {
+   "name": "Wellington",
+   "pts": 40,
+   "quarters": [
+    14,
+    9,
+    10,
+    7
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    2,
+    9,
+    40
+   ],
+   "players": [
+    [
+     "Hays",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Erickson",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Vargas",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Kelly Adams",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Je. Hill",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Harris",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Cornejo",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "McConnell",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "fouls": 14
+  }
+ ]
+}

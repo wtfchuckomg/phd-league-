@@ -1,0 +1,160 @@
+{
+ "year": 1990,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 19, 1990 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bishop Carroll",
+   "pts": 44,
+   "quarters": [
+    15,
+    8,
+    6,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    7,
+    14,
+    44
+   ],
+   "players": [
+    [
+     "Randy Staats",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Marc Haneberg",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Chris LeFevre",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Steve Hohl",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Adams",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Paul Bachman",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Jeremy Horsch",
+     null,
+     null,
+     null,
+     8
+    ]
+   ],
+   "fouls": 10
+  },
+  {
+   "name": "Labette County",
+   "pts": 33,
+   "quarters": [
+    7,
+    14,
+    7,
+    5
+   ],
+   "fouled_out": [],
+   "totals": [
+    12,
+    8,
+    12,
+    33
+   ],
+   "players": [
+    [
+     "Bailey",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Eaton",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mike Hayward",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Holtzman",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "McAtee",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Dean",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Lynn",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Mike Griffin",
+     null,
+     null,
+     null,
+     14
+    ]
+   ],
+   "fouls": 15
+  }
+ ]
+}

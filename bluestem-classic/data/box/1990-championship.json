@@ -1,0 +1,174 @@
+{
+ "year": 1990,
+ "game": "Championship",
+ "source": "Wichita Eagle, Jan. 21, 1990 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 68,
+   "quarters": [
+    16,
+    19,
+    20,
+    13
+   ],
+   "fouled_out": [],
+   "totals": [
+    22,
+    21,
+    36,
+    68
+   ],
+   "players": [
+    [
+     "Arnold",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Aaron Duryea",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Overly",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "McBride",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Dusty Rudicel",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Jilg",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Bengie West",
+     null,
+     null,
+     null,
+     12
+    ]
+   ],
+   "fouls": 18
+  },
+  {
+   "name": "Bishop Carroll",
+   "pts": 61,
+   "quarters": [
+    11,
+    13,
+    13,
+    24
+   ],
+   "fouled_out": [],
+   "totals": [
+    22,
+    13,
+    21,
+    61
+   ],
+   "players": [
+    [
+     "Jansen",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Broehl",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Randy Staats",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Marc Haneberg",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Perez",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Chris LeFevre",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Steve Hohl",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Paul Bachman",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Baalman",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Jeremy Horsch",
+     null,
+     null,
+     null,
+     7
+    ]
+   ],
+   "fouls": 28
+  }
+ ]
+}

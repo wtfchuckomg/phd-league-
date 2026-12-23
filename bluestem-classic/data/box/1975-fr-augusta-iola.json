@@ -1,0 +1,134 @@
+{
+ "year": 1975,
+ "game": "First Round",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "fixes": [
+  "Augusta totals printed 24-8 (56); 23 FG makes 54"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 54,
+   "quarters": [
+    16,
+    10,
+    21,
+    7
+   ],
+   "fouls": 12,
+   "fouled_out": [],
+   "totals": [
+    23,
+    8,
+    null,
+    54
+   ],
+   "players": [
+    [
+     "John Freeman",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Sonny Simon",
+     null,
+     null,
+     null,
+     25
+    ],
+    [
+     "Luper",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Mike Lytle",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     8
+    ]
+   ]
+  },
+  {
+   "name": "Iola",
+   "pts": 53,
+   "quarters": [
+    10,
+    12,
+    13,
+    18
+   ],
+   "fouls": 13,
+   "fouled_out": [],
+   "totals": [
+    23,
+    7,
+    null,
+    53
+   ],
+   "players": [
+    [
+     "Brian Pannell",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Gary Crabtree",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Lyle Kern",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Tim Emmons",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Richard Regehr",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Steve Purdon",
+     null,
+     null,
+     null,
+     8
+    ]
+   ]
+  }
+ ]
+}

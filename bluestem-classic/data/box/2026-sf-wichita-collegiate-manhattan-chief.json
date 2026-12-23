@@ -1,0 +1,151 @@
+{
+ "year": 2026,
+ "game": "Semifinals",
+ "source": "Stat sheet Chuck sent 2026-12-23",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Manhattan CHIEF",
+   "pts": 57,
+   "quarters": [
+    14,
+    10,
+    19,
+    14
+   ],
+   "players": [
+    [
+     "Grant Disberger",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Braden Sigle",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Vincent Schrader",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Tanner Schurle",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Leighton Wertenberger",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Conor Mericle",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Caleb Classen",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    20,
+    14,
+    25,
+    57
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 78,
+   "quarters": [
+    22,
+    18,
+    26,
+    12
+   ],
+   "players": [
+    [
+     "Kamari Jennings",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Sebastian Hines-Turner",
+     null,
+     null,
+     null,
+     26
+    ],
+    [
+     "A.J. Batiste",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Shaad Issa",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Landon Langston",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Mason Bond",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Jai Johnson",
+     null,
+     null,
+     null,
+     9
+    ]
+   ],
+   "totals": [
+    28,
+    14,
+    20,
+    78
+   ],
+   "fouled_out": []
+  }
+ ]
+}

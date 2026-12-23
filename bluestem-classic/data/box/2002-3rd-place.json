@@ -1,0 +1,172 @@
+{
+ "year": 2002,
+ "game": "3rd Place",
+ "source": "Wichita Eagle, Jan. 20, 2002 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Chapman",
+   "pts": 58,
+   "quarters": [
+    13,
+    15,
+    15,
+    15
+   ],
+   "players": [
+    [
+     "Paquette",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Justin McDonald",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Adam Gobber",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Baier",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Toms",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Kluesner",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hoskins",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Austin Murphy",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    58
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Circle",
+   "pts": 60,
+   "quarters": [
+    20,
+    21,
+    10,
+    9
+   ],
+   "players": [
+    [
+     "Gibson",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Hecker",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Nathan Brown",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Wartick",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Farner",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Hobbs",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "K. Brown",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Loss",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Goldsmith",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    60
+   ],
+   "fouled_out": []
+  }
+ ]
+}

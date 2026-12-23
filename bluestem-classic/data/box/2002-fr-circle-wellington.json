@@ -1,0 +1,151 @@
+{
+ "year": 2002,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 18, 2002 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wellington",
+   "pts": 45,
+   "quarters": [
+    4,
+    12,
+    18,
+    11
+   ],
+   "players": [
+    [
+     "Aguilar",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ferris",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Newman",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Cody",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "B. Baker",
+     null,
+     null,
+     null,
+     15
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    45
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Circle",
+   "pts": 62,
+   "quarters": [
+    20,
+    10,
+    13,
+    19
+   ],
+   "players": [
+    [
+     "Gibson",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Hecker",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "N. Brown",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Loss",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Goldsmith",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "K. Brown",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Wartick",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Farner",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Green",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    62
+   ],
+   "fouled_out": []
+  }
+ ]
+}

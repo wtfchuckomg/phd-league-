@@ -1,0 +1,193 @@
+{
+ "year": 2002,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 19, 2002 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 69,
+   "quarters": [
+    8,
+    20,
+    20,
+    21
+   ],
+   "players": [
+    [
+     "Schotte",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Glendale Berry",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Bredehoft",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Nathan Vargas",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Manga",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Patton",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Andreas",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Witte",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    69
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 71,
+   "quarters": [
+    21,
+    18,
+    15,
+    17
+   ],
+   "players": [
+    [
+     "Cleary",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Guzman",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Matt Rose",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Frank Zenisek",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "M. Zenisek",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Dolechek",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Carvalho",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Reinert",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Patton",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Jason Niernberger",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Whitehead",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Cook",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    71
+   ],
+   "fouled_out": []
+  }
+ ]
+}

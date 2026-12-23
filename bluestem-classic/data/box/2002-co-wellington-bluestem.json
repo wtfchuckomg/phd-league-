@@ -1,0 +1,193 @@
+{
+ "year": 2002,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 19, 2002 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bluestem",
+   "pts": 50,
+   "quarters": [
+    8,
+    12,
+    12,
+    18
+   ],
+   "players": [
+    [
+     "Xavier",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Cox",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Nighswonger",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Patterson",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Zach Freeman",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Keplar",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hrabe",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Kohls",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    50
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wellington",
+   "pts": 79,
+   "quarters": [
+    15,
+    8,
+    27,
+    29
+   ],
+   "players": [
+    [
+     "Aguilar",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Ferris",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Newman",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Cody",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Baker",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Brothers",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Dwyer",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Spencer",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Saffell",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Farley",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Norris",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Ybarra",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    79
+   ],
+   "fouled_out": []
+  }
+ ]
+}

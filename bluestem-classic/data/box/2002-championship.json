@@ -1,0 +1,193 @@
+{
+ "year": 2002,
+ "game": "Championship",
+ "source": "Wichita Eagle, Jan. 20, 2002 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 44,
+   "quarters": [
+    11,
+    12,
+    10,
+    11
+   ],
+   "players": [
+    [
+     "Mike Melcher",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Ethan Funk",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Adam Hamilton",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Garland",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Ryan Locke",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Culbertson",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Willbanks",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Sarkett",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Turner",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    44
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Great Bend",
+   "pts": 53,
+   "quarters": [
+    10,
+    12,
+    10,
+    21
+   ],
+   "players": [
+    [
+     "Jay Barnett",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Hafner",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Erb",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Mauler",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Manwarren",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Rathbun",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Guerra",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Rebel",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Seachris",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Schartz",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Schneider",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    53
+   ],
+   "fouled_out": []
+  }
+ ]
+}

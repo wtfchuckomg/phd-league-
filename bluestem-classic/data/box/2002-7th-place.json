@@ -1,0 +1,167 @@
+{
+ "year": 2002,
+ "game": "7th Place",
+ "source": "Wichita Eagle, Jan. 20, 2002 (newspapers.com)",
+ "fixes": [
+  "Vargas printed 15; 7 baskets with 3 threes and 2 free throws make 19, and the totals make 105"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bluestem",
+   "pts": 56,
+   "quarters": [
+    15,
+    12,
+    16,
+    13
+   ],
+   "players": [
+    [
+     "Xavier",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Cox",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Zach Freeman",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Nighswonger",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Patterson",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Keplar",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Barkus",
+     null,
+     null,
+     null,
+     11
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    56
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Winfield",
+   "pts": 105,
+   "quarters": [
+    23,
+    29,
+    29,
+    24
+   ],
+   "players": [
+    [
+     "Ryan Bennett",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Schotte",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Glendale Berry",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Bredehoft",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Nathan Vargas",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Witte",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Manga",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Patton",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Andrews",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    105
+   ],
+   "fouled_out": []
+  }
+ ]
+}

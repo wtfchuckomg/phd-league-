@@ -1,0 +1,144 @@
+{
+ "year": 2002,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 19, 2002 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 42,
+   "quarters": [
+    4,
+    7,
+    9,
+    22
+   ],
+   "players": [
+    [
+     "Gibson",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Hecker",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Nathan Brown",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Wartick",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Farner",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "K. Brown",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Goldsmith",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    42
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 46,
+   "quarters": [
+    11,
+    17,
+    4,
+    14
+   ],
+   "players": [
+    [
+     "Mike Melcher",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Sarkett",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ethan Funk",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Adam Hamilton",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Garland",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Willbanks",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    46
+   ],
+   "fouled_out": []
+  }
+ ]
+}

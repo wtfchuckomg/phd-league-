@@ -1,0 +1,144 @@
+{
+ "year": 2002,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 18, 2002 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bluestem",
+   "pts": 37,
+   "quarters": [
+    5,
+    9,
+    8,
+    15
+   ],
+   "players": [
+    [
+     "Xavier",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Nighswonger",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hrabe",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Patterson",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Zach Freeman",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Hill",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    37
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 50,
+   "quarters": [
+    6,
+    10,
+    19,
+    15
+   ],
+   "players": [
+    [
+     "Culbertson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Mike Melcher",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Sarkett",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Ethan Funk",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Adam Hamilton",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Garland",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Ryan Locke",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    50
+   ],
+   "fouled_out": []
+  }
+ ]
+}

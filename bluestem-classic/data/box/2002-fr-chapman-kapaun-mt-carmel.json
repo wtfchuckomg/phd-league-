@@ -1,0 +1,159 @@
+{
+ "year": 2002,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 18, 2002 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 67,
+   "quarters": [
+    20,
+    17,
+    17,
+    13
+   ],
+   "players": [
+    [
+     "Dolechek",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Cleary",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Guzman",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Matt Rose",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Cook",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "M. Zenisek",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Frank Zenisek",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Reshert",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Patton",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    67
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Chapman",
+   "pts": 73,
+   "quarters": [
+    21,
+    12,
+    17,
+    23
+   ],
+   "players": [
+    [
+     "Kluesner",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Paquette",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Justin McDonald",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Austin Murphy",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Baier",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Toms",
+     null,
+     null,
+     null,
+     15
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    73
+   ],
+   "fouled_out": [],
+   "others": 15
+  }
+ ]
+}

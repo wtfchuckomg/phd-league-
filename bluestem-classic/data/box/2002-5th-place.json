@@ -1,0 +1,201 @@
+{
+ "year": 2002,
+ "game": "5th Place",
+ "source": "Wichita Eagle, Jan. 20, 2002 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wellington",
+   "pts": 52,
+   "quarters": [
+    3,
+    18,
+    17,
+    14
+   ],
+   "players": [
+    [
+     "Aguilar",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Ferris",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Newman",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Cody",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Baker",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Spencer",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Saffell",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Brothers",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Dwyer",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    52
+   ],
+   "fouled_out": [],
+   "others": 2
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 70,
+   "quarters": [
+    22,
+    17,
+    11,
+    20
+   ],
+   "players": [
+    [
+     "Guzman",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Matt Rose",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "M. Zenisek",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Frank Zenisek",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jason Niernberger",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Carvalho",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Dolechek",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Cleary",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Cook",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Patton",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Reinert",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Whitehead",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    70
+   ],
+   "fouled_out": []
+  }
+ ]
+}

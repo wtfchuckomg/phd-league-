@@ -1,0 +1,193 @@
+{
+ "year": 2002,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 18, 2002 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 55,
+   "quarters": [
+    10,
+    12,
+    14,
+    19
+   ],
+   "players": [
+    [
+     "Andrews",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "White",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Ryan Bennett",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Schotte",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Manga",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Glendale Berry",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Nathan Vargas",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Patton",
+     null,
+     null,
+     null,
+     8
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    55
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Great Bend",
+   "pts": 86,
+   "quarters": [
+    25,
+    22,
+    22,
+    17
+   ],
+   "players": [
+    [
+     "Jay Barnett",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Guerra",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Rathbun",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Hafner",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Schartz",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Rebel",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Erb",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Mauler",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Manwarren",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Ruble",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Seachris",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Tinkle",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    86
+   ],
+   "fouled_out": []
+  }
+ ]
+}

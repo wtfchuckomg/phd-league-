@@ -1,0 +1,131 @@
+{
+ "year": 1973,
+ "game": "Consolation",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 65,
+   "quarters": [
+    13,
+    10,
+    14,
+    28
+   ],
+   "fouls": 14,
+   "fouled_out": [],
+   "totals": [
+    28,
+    9,
+    null,
+    65
+   ],
+   "players": [
+    [
+     "Luper",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Todd",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Roberts",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Rick Keltner",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Larry Firebaugh",
+     null,
+     null,
+     null,
+     35
+    ]
+   ]
+  },
+  {
+   "name": "Nickerson",
+   "pts": 55,
+   "quarters": [
+    10,
+    12,
+    13,
+    20
+   ],
+   "fouls": 14,
+   "fouled_out": [],
+   "totals": [
+    24,
+    7,
+    null,
+    55
+   ],
+   "players": [
+    [
+     "Wray",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Bob Turner",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Eric Walsten",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Dobson",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Farney",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Mathias",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  }
+ ]
+}

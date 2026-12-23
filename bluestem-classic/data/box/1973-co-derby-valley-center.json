@@ -1,0 +1,152 @@
+{
+ "year": 1973,
+ "game": "Consolation",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Derby",
+   "pts": 63,
+   "quarters": [
+    17,
+    13,
+    22,
+    11
+   ],
+   "fouls": 21,
+   "fouled_out": [],
+   "totals": [
+    24,
+    15,
+    null,
+    63
+   ],
+   "players": [
+    [
+     "Wayne Gifford",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Bowren",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Chris Flattery",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Doug Baber",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Jim Dieckgrafe",
+     null,
+     null,
+     null,
+     6
+    ]
+   ]
+  },
+  {
+   "name": "Valley Center",
+   "pts": 56,
+   "quarters": [
+    12,
+    16,
+    11,
+    17
+   ],
+   "fouls": 18,
+   "fouled_out": [],
+   "totals": [
+    22,
+    12,
+    null,
+    56
+   ],
+   "players": [
+    [
+     "Wornkey",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Brian Westerfield",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Lawrence",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Kelly Minerd",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Haas",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Witham",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Lehr",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Dawson",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Bartel",
+     null,
+     null,
+     null,
+     1
+    ]
+   ]
+  }
+ ]
+}

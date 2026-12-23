@@ -1,0 +1,159 @@
+{
+ "year": 1975,
+ "game": "3rd Place",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Chase County",
+   "pts": 83,
+   "quarters": [
+    23,
+    14,
+    23,
+    23
+   ],
+   "fouls": 24,
+   "fouled_out": [],
+   "totals": [
+    30,
+    23,
+    null,
+    83
+   ],
+   "players": [
+    [
+     "Ramsey",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Potter",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Doolittle",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Doug Cahoone",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Stubenhofer",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Soyer",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Thompson",
+     null,
+     null,
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "name": "El Dorado",
+   "pts": 73,
+   "quarters": [
+    11,
+    22,
+    17,
+    23
+   ],
+   "fouls": 33,
+   "fouled_out": [],
+   "totals": [
+    28,
+    17,
+    null,
+    73
+   ],
+   "players": [
+    [
+     "Cook",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Parker",
+     null,
+     null,
+     null,
+     30
+    ],
+    [
+     "Worley",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Taylor",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Tomsche",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Garland",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Silver",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Kohls",
+     null,
+     null,
+     null,
+     8
+    ]
+   ]
+  }
+ ]
+}

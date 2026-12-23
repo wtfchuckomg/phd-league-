@@ -1,0 +1,152 @@
+{
+ "year": 1975,
+ "game": "Championship",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 55,
+   "quarters": [
+    16,
+    15,
+    13,
+    11
+   ],
+   "fouls": 13,
+   "fouled_out": [],
+   "totals": [
+    17,
+    21,
+    null,
+    55
+   ],
+   "players": [
+    [
+     "John Freeman",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Sonny Simon",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Luper",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Mike Lytle",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Alfaro",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Williamson",
+     null,
+     null,
+     null,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "Nickerson",
+   "pts": 53,
+   "quarters": [
+    14,
+    19,
+    12,
+    8
+   ],
+   "fouls": 18,
+   "fouled_out": [],
+   "totals": [
+    22,
+    9,
+    null,
+    53
+   ],
+   "players": [
+    [
+     "Terry Davis",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Randy Mathias",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Gary Schmitt",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Turner",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Roger Hoffman",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Law",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Heidebrecht",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  }
+ ]
+}

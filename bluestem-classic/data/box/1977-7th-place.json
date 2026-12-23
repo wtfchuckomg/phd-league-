@@ -1,7 +1,7 @@
 {
  "year": 1977,
  "game": "7th Place",
- "source": "Iola Register story, Jan. 29, 1977 (no box score printed)",
+ "source": "Iola Register story, Jan. 29, 1977; score by quarters from Chuck's clipping",
  "fixes": [],
  "columns": [
   "name",
@@ -15,8 +15,8 @@
    "name": "Chase County",
    "pts": 51,
    "quarters": [
-    null,
-    null,
+    12,
+    14,
     12,
     13
    ],
@@ -33,8 +33,8 @@
    "name": "Humboldt",
    "pts": 49,
    "quarters": [
-    null,
-    null,
+    10,
+    11,
     16,
     12
    ],

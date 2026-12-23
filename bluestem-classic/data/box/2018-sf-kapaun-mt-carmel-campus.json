@@ -1,0 +1,87 @@
+{
+ "year": 2018,
+ "game": "Semifinals",
+ "source": "Campus scoring sent by Chuck",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Campus",
+   "pts": 38,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "players": [
+    [
+     "Sterling Chapman",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Tyler Kahmann",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "T. Leslie",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Steel Chapman",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Cade Howard",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    38
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 40,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "players": [],
+   "totals": [
+    null,
+    null,
+    null,
+    40
+   ],
+   "fouled_out": []
+  }
+ ]
+}

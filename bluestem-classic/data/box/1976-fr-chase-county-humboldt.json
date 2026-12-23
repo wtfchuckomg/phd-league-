@@ -1,0 +1,159 @@
+{
+ "year": 1976,
+ "game": "First Round",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Chase County",
+   "pts": 67,
+   "quarters": [
+    15,
+    23,
+    17,
+    12
+   ],
+   "fouls": 14,
+   "fouled_out": [],
+   "totals": [
+    30,
+    7,
+    null,
+    67
+   ],
+   "players": [
+    [
+     "R. Potter",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "M. Potter",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Hunter",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Peacock",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Wilson",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Ramsey",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Grokett",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Diecker",
+     null,
+     null,
+     null,
+     10
+    ]
+   ]
+  },
+  {
+   "name": "Humboldt",
+   "pts": 53,
+   "quarters": [
+    14,
+    15,
+    12,
+    12
+   ],
+   "fouls": 11,
+   "fouled_out": [],
+   "totals": [
+    24,
+    5,
+    null,
+    53
+   ],
+   "players": [
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Mueller",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Rick Hemphill",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Grant Newman",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Heart",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Garcia",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Autry",
+     null,
+     null,
+     null,
+     12
+    ]
+   ]
+  }
+ ]
+}

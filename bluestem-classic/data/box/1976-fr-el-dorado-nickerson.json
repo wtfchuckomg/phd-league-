@@ -1,0 +1,148 @@
+{
+ "year": 1976,
+ "game": "First Round",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 67,
+   "quarters": [
+    15,
+    13,
+    22,
+    17
+   ],
+   "fouls": 16,
+   "fouled_out": [],
+   "totals": [
+    25,
+    17,
+    null,
+    67
+   ],
+   "players": [
+    [
+     "Cook",
+     null,
+     null,
+     null,
+     26
+    ],
+    [
+     "Silver",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Worley",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Taylor",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Anderson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Garland",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Leiker",
+     null,
+     null,
+     null,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "Nickerson",
+   "pts": 62,
+   "quarters": [
+    22,
+    16,
+    12,
+    12
+   ],
+   "fouls": 18,
+   "fouled_out": [],
+   "totals": [
+    28,
+    6,
+    null,
+    62
+   ],
+   "players": [
+    [
+     "Law",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Priedle",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Heidebrecht",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Bergsten",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Neufeld",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  }
+ ],
+ "fixes": [
+  "El Dorado totals printed 24-17 (65); 25 FG makes 67"
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "year": 1976,
+ "game": "First Round",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 46,
+   "quarters": [
+    14,
+    10,
+    13,
+    9
+   ],
+   "fouls": 18,
+   "fouled_out": [],
+   "totals": [
+    20,
+    6,
+    null,
+    46
+   ],
+   "players": [
+    [
+     "John Freeman",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Stewart",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Luper",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Alfaro",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Grimm",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Sanfort",
+     null,
+     null,
+     null,
+     7
+    ]
+   ]
+  },
+  {
+   "name": "Remington",
+   "pts": 40,
+   "quarters": [
+    6,
+    12,
+    4,
+    18
+   ],
+   "fouls": 13,
+   "fouled_out": [],
+   "totals": [
+    12,
+    16,
+    null,
+    40
+   ],
+   "players": [
+    [
+     "Eicher",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Mann",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Regier",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Sprecker",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Patterson",
+     null,
+     null,
+     null,
+     6
+    ]
+   ]
+  }
+ ]
+}

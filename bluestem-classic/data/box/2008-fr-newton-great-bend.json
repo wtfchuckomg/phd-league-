@@ -1,0 +1,165 @@
+{
+ "year": 2008,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 18, 2008 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Great Bend",
+   "pts": 42,
+   "quarters": [
+    10,
+    6,
+    10,
+    16
+   ],
+   "players": [
+    [
+     "Mauler",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Branham",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Marshall",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Rodriguez",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Hoff",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Langrehr",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Holt",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Moyers",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    42
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Newton",
+   "pts": 44,
+   "quarters": [
+    16,
+    11,
+    4,
+    13
+   ],
+   "players": [
+    [
+     "Voelker",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Douvier",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Thaw",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Joe Wolfenberger",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Kaufman",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Jake Reinhardt",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Thompson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "LaCoste",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    44
+   ],
+   "fouled_out": []
+  }
+ ]
+}

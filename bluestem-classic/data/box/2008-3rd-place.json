@@ -1,0 +1,158 @@
+{
+ "year": 2008,
+ "game": "3rd Place",
+ "source": "Wichita Eagle, Jan. 20, 2008 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Newton",
+   "pts": 62,
+   "quarters": [
+    11,
+    19,
+    19,
+    13
+   ],
+   "players": [
+    [
+     "Thompson",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Thaw",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Jake Reinhardt",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Voelker",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Douvier",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Kaufman",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Joe Wolfenberger",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "LaCoste",
+     null,
+     null,
+     null,
+     9
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    62
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 66,
+   "quarters": [
+    9,
+    20,
+    18,
+    19
+   ],
+   "players": [
+    [
+     "Cornejo",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Hourani",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Fiegel",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Massey",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Schooler",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Taylor",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Jablonski",
+     null,
+     null,
+     null,
+     14
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    66
+   ],
+   "fouled_out": []
+  }
+ ]
+}

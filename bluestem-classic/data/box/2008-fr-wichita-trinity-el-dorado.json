@@ -1,0 +1,130 @@
+{
+ "year": 2008,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 18, 2008 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 47,
+   "quarters": [
+    6,
+    18,
+    16,
+    7
+   ],
+   "players": [
+    [
+     "West",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Barnes",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Wright",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Jensen",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Smith",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Banion",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    47
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Trinity",
+   "pts": 53,
+   "quarters": [
+    7,
+    17,
+    15,
+    14
+   ],
+   "players": [
+    [
+     "Lindley",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Henderson",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Graddy",
+     null,
+     null,
+     null,
+     29
+    ],
+    [
+     "Kriwiel",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Swank",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    53
+   ],
+   "fouled_out": []
+  }
+ ]
+}

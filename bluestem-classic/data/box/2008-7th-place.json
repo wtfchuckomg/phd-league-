@@ -1,0 +1,130 @@
+{
+ "year": 2008,
+ "game": "7th Place",
+ "source": "Wichita Eagle, Jan. 20, 2008 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Campus",
+   "pts": 28,
+   "quarters": [
+    7,
+    7,
+    9,
+    5
+   ],
+   "players": [
+    [
+     "Channing Tate",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Regier",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Tre Doherty",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Darbyshire",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Reinhard",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    28
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 37,
+   "quarters": [
+    9,
+    9,
+    5,
+    14
+   ],
+   "players": [
+    [
+     "West",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Smith",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Barnes",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Banion",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Wright",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Jensen",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    37
+   ],
+   "fouled_out": []
+  }
+ ]
+}

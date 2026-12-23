@@ -1,0 +1,186 @@
+{
+ "year": 2008,
+ "game": "5th Place",
+ "source": "Wichita Eagle, Jan. 20, 2008 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Chapman",
+   "pts": 35,
+   "quarters": [
+    5,
+    14,
+    6,
+    10
+   ],
+   "players": [
+    [
+     "Tajchman",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Snider",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Keating",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Britt",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Hultgren",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Nagley",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Haynes",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Farris",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    35
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Great Bend",
+   "pts": 59,
+   "quarters": [
+    15,
+    10,
+    17,
+    17
+   ],
+   "players": [
+    [
+     "Moyers",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Marshall",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Mauler",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Rodriguez",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Hoff",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Holt",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Branham",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Kutina",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Langrehr",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Leuenberger",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Hildebrand",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    59
+   ],
+   "fouled_out": []
+  }
+ ]
+}

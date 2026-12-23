@@ -1,0 +1,172 @@
+{
+ "year": 2008,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 19, 2008 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 61,
+   "quarters": [
+    15,
+    13,
+    15,
+    18
+   ],
+   "players": [
+    [
+     "Cornejo",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Hourani",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Fiegel",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Massey",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Schooler",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Taylor",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "McGuire",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Bailey",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Jablonski",
+     null,
+     null,
+     null,
+     9
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    61
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 65,
+   "quarters": [
+    12,
+    14,
+    17,
+    22
+   ],
+   "players": [
+    [
+     "Rickert",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Torgler",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Knox",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Booker",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Riter",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Sullivan",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hayes",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "McDonough",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    65
+   ],
+   "fouled_out": []
+  }
+ ]
+}

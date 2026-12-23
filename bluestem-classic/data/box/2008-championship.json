@@ -1,0 +1,165 @@
+{
+ "year": 2008,
+ "game": "Championship",
+ "source": "Wichita Eagle, Jan. 20, 2008 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 53,
+   "quarters": [
+    9,
+    16,
+    16,
+    12
+   ],
+   "players": [
+    [
+     "Rickert",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Torgler",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Knox",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Booker",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Riter",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Sullivan",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Hayes",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    53
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Trinity",
+   "pts": 72,
+   "quarters": [
+    15,
+    23,
+    15,
+    19
+   ],
+   "players": [
+    [
+     "Lindley",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Funk",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Henderson",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Graddy",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Kriwiel",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Kempin",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Swank",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Billings",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Storey",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    72
+   ],
+   "fouled_out": []
+  }
+ ]
+}

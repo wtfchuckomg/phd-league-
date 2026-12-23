@@ -1,0 +1,144 @@
+{
+ "year": 2008,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 19, 2008 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Campus",
+   "pts": 44,
+   "quarters": [
+    13,
+    10,
+    6,
+    15
+   ],
+   "players": [
+    [
+     "Regier",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Gose",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Reinhard",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Darbyshire",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Tre Doherty",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Channing Tate",
+     null,
+     null,
+     null,
+     10
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    44
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Chapman",
+   "pts": 51,
+   "quarters": [
+    10,
+    11,
+    14,
+    16
+   ],
+   "players": [
+    [
+     "Tajchman",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Snider",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Mayberry",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Keating",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Britt",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Nagley",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Hultgren",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    51
+   ],
+   "fouled_out": []
+  }
+ ]
+}

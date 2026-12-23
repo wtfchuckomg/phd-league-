@@ -1,0 +1,144 @@
+{
+ "year": 2008,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 19, 2008 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Newton",
+   "pts": 45,
+   "quarters": [
+    13,
+    12,
+    7,
+    13
+   ],
+   "players": [
+    [
+     "Thaw",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Jake Reinhardt",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Voelker",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Douvier",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Joe Wolfenberger",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "LaCoste",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Kaufman",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    45
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Trinity",
+   "pts": 59,
+   "quarters": [
+    14,
+    11,
+    15,
+    19
+   ],
+   "players": [
+    [
+     "Lindley",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Funk",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Henderson",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Graddy",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Kriwiel",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Storey",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    59
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "year": 2008,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 19, 2008 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 51,
+   "quarters": [
+    10,
+    13,
+    15,
+    13
+   ],
+   "players": [
+    [
+     "West",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Smith",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Barnes",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Wright",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Banion",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Jensen",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Wagner",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Clites",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    51
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Great Bend",
+   "pts": 57,
+   "quarters": [
+    13,
+    14,
+    16,
+    14
+   ],
+   "players": [
+    [
+     "Marshall",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Mauler",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Hoff",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Mitchell",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Branham",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Holt",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Langrehr",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Kutina",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    57
+   ],
+   "fouled_out": []
+  }
+ ]
+}

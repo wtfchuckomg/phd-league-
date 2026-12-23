@@ -1,0 +1,151 @@
+{
+ "year": 2008,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 18, 2008 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Campus",
+   "pts": 28,
+   "quarters": [
+    7,
+    5,
+    12,
+    6
+   ],
+   "players": [
+    [
+     "Channing Tate",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Manuel",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Regier",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Reinhard",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Tre Doherty",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Darbyshire",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    28
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 45,
+   "quarters": [
+    13,
+    7,
+    16,
+    9
+   ],
+   "players": [
+    [
+     "Schooler",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Fiegel",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Cornejo",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Massey",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Hourani",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Taylor",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Jablonski",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Bailey",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    45
+   ],
+   "fouled_out": []
+  }
+ ]
+}

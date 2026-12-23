@@ -1,0 +1,209 @@
+{
+ "year": 1997,
+ "game": "Championship",
+ "source": "Wichita Eagle, Jan. 26, 1997 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 59,
+   "quarters": [
+    10,
+    23,
+    11,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    22,
+    10,
+    16,
+    59
+   ],
+   "players": [
+    [
+     "Troy Dusenberry",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Mike Mileusnic",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Tony Javier",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Perkins",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Jon Rivera",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Rupp",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Jeff Harms",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Schuckman",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Bobby Pirtle",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Stump",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Utter",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hartman",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 17
+  },
+  {
+   "name": "Winfield",
+   "pts": 47,
+   "quarters": [
+    13,
+    8,
+    11,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    6,
+    15,
+    47
+   ],
+   "players": [
+    [
+     "Wheatcroft",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Lowe",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Jeremy Frazier",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Andrew Vargas",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Welu",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Nick Biby",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Hutto",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Herrenbruck",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Nation",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 19
+  }
+ ]
+}

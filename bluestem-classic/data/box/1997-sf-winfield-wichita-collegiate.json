@@ -1,0 +1,130 @@
+{
+ "year": 1997,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 25, 1997 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 40,
+   "quarters": [
+    4,
+    18,
+    12,
+    6
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    4,
+    8,
+    40
+   ],
+   "players": [
+    [
+     "Wheatcroft",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Nick Biby",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jeremy Frazier",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Andrew Vargas",
+     null,
+     null,
+     null,
+     16
+    ]
+   ]
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 39,
+   "quarters": [
+    9,
+    12,
+    13,
+    5
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    3,
+    8,
+    39
+   ],
+   "players": [
+    [
+     "Zach Hawley",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Maurice Evans",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "C. Jablonski",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Freeman",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Bric Schultz",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "M. Alexander",
+     null,
+     null,
+     null,
+     4
+    ]
+   ]
+  }
+ ]
+}

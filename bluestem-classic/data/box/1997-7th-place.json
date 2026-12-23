@@ -1,0 +1,172 @@
+{
+ "year": 1997,
+ "game": "7th Place",
+ "source": "Wichita Eagle, Jan. 26, 1997 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Maize",
+   "pts": 57,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "fouled_out": [],
+   "totals": [
+    null,
+    null,
+    null,
+    57
+   ],
+   "players": [
+    [
+     "Bessey",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Kidwell",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Hamm",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Davis",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Rickard",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Douglass",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Turkle",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Fletcher",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Wolff",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Cook",
+     null,
+     null,
+     null,
+     6
+    ]
+   ]
+  },
+  {
+   "name": "Chapman",
+   "pts": 47,
+   "quarters": [
+    13,
+    8,
+    14,
+    12
+   ],
+   "fouled_out": [],
+   "totals": [
+    null,
+    null,
+    null,
+    47
+   ],
+   "players": [
+    [
+     "Whaley",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Neddo",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Rickley",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Adams",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Jameson",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Crump",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  }
+ ]
+}

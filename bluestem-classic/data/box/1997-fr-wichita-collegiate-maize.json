@@ -1,0 +1,160 @@
+{
+ "year": 1997,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 24, 1997 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 62,
+   "quarters": [
+    19,
+    9,
+    16,
+    18
+   ],
+   "fouled_out": [],
+   "totals": [
+    25,
+    10,
+    16,
+    62
+   ],
+   "players": [
+    [
+     "Zach Hawley",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Hill",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Maurice Evans",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "C. Jablonski",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Freeman",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Bric Schultz",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "M. Alexander",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Wymer",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "T. Alexander",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 11
+  },
+  {
+   "name": "Maize",
+   "pts": 42,
+   "quarters": [
+    15,
+    5,
+    9,
+    13
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    1,
+    5,
+    42
+   ],
+   "players": [
+    [
+     "Kidwell",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Hamm",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Davis",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Douglas",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Fletcher",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Cook",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 19
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "year": 1997,
+ "game": "3rd Place",
+ "source": "Wichita Eagle, Jan. 26, 1997 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 63,
+   "quarters": [
+    13,
+    15,
+    18,
+    17
+   ],
+   "fouled_out": [],
+   "totals": [
+    null,
+    null,
+    null,
+    63
+   ],
+   "players": [
+    [
+     "Justin Shelmon",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Zac Zager",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Jared Swilley",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Mike Palmer",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Jason Swilley",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Cooper",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Ryan Murphy",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Smithson",
+     null,
+     null,
+     null,
+     11
+    ]
+   ],
+   "fouls": 18
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 59,
+   "quarters": [
+    11,
+    15,
+    13,
+    20
+   ],
+   "fouled_out": [],
+   "totals": [
+    null,
+    null,
+    null,
+    59
+   ],
+   "players": [
+    [
+     "Hill",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Maurice Evans",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "C. Jablonski",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Bric Schultz",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "M. Alexander",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Zach Hawley",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "B. Jablonski",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "T. Alexander",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Freeman",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Wood",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "fouls": 20
+  }
+ ]
+}

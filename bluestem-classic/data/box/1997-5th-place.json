@@ -1,0 +1,167 @@
+{
+ "year": 1997,
+ "game": "5th Place",
+ "source": "Wichita Eagle, Jan. 26, 1997 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 56,
+   "quarters": [
+    12,
+    10,
+    19,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    null,
+    null,
+    null,
+    56
+   ],
+   "players": [
+    [
+     "Pasley",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Cutsinger",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Evan Funk",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Johnston",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Brickley",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Bennington",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Spencer Stewart",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Tim Taylor",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Nathan Hiebert",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Fowler",
+     null,
+     null,
+     null,
+     7
+    ]
+   ],
+   "fouls": 18
+  },
+  {
+   "name": "Wellington",
+   "pts": 52,
+   "quarters": [
+    9,
+    11,
+    10,
+    22
+   ],
+   "fouled_out": [],
+   "totals": [
+    null,
+    null,
+    null,
+    52
+   ],
+   "players": [
+    [
+     "Mangan",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Scott Yessen",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Nate Cornejo",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Weikal",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Sikes",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Callender",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "fouls": 19
+  }
+ ]
+}

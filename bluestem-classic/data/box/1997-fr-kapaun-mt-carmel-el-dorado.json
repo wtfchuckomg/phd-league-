@@ -1,0 +1,209 @@
+{
+ "year": 1997,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 24, 1997 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 66,
+   "quarters": [
+    11,
+    20,
+    14,
+    21
+   ],
+   "fouled_out": [],
+   "totals": [
+    24,
+    12,
+    15,
+    66
+   ],
+   "players": [
+    [
+     "Mike Mileusnic",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Perkins",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Troy Dusenberry",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Tony Javier",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Jon Rivera",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Jeff Harms",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Rupp",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Stump",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Schuckman",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Utter",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Bobby Pirtle",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "fouls": 16
+  },
+  {
+   "name": "El Dorado",
+   "pts": 45,
+   "quarters": [
+    9,
+    15,
+    3,
+    18
+   ],
+   "fouled_out": [],
+   "totals": [
+    18,
+    5,
+    10,
+    45
+   ],
+   "players": [
+    [
+     "Pasley",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Brickley",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Nathan Hiebert",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Fowler",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Spencer Stewart",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Johnston",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Tim Taylor",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Evan Funk",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Cutsinger",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Bennington",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Huggins",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 16
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "year": 1997,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 25, 1997 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 62,
+   "quarters": [
+    18,
+    17,
+    12,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    16,
+    24,
+    41,
+    62
+   ],
+   "players": [
+    [
+     "Brickley",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Johnston",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Spencer Stewart",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Tim Taylor",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Evan Funk",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Cutsinger",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Pasley",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Bennington",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Nathan Hiebert",
+     null,
+     null,
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "name": "Chapman",
+   "pts": 53,
+   "quarters": [
+    15,
+    16,
+    11,
+    11
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    17,
+    22,
+    53
+   ],
+   "players": [
+    [
+     "Whaley",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Heller",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Small",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jameson",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Crump",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Neddo",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Michaelson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Adams",
+     null,
+     null,
+     null,
+     14
+    ]
+   ]
+  }
+ ]
+}

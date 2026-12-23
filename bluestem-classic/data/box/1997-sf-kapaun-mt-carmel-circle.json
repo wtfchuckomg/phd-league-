@@ -1,0 +1,174 @@
+{
+ "year": 1997,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 25, 1997 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 61,
+   "quarters": [
+    10,
+    17,
+    8,
+    26
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    22,
+    26,
+    61
+   ],
+   "players": [
+    [
+     "Troy Dusenberry",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Perkins",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Jon Rivera",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Tony Javier",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Mike Mileusnic",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Jeff Harms",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Rupp",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Schuckman",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Bobby Pirtle",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 16
+  },
+  {
+   "name": "Circle",
+   "pts": 54,
+   "quarters": [
+    8,
+    13,
+    14,
+    19
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    13,
+    15,
+    54
+   ],
+   "players": [
+    [
+     "Jason Swilley",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Mike Palmer",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Ryan Murphy",
+     null,
+     null,
+     null,
+     30
+    ],
+    [
+     "Zac Zager",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Jared Swilley",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Justin Shelmon",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Smithson",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Cooper",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 21
+  }
+ ]
+}

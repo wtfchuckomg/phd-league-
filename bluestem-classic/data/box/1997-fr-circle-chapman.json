@@ -1,0 +1,167 @@
+{
+ "year": 1997,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 24, 1997 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 62,
+   "quarters": [
+    17,
+    15,
+    15,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    23,
+    14,
+    20,
+    62
+   ],
+   "players": [
+    [
+     "Justin Shelmon",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Zac Zager",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Jared Swilley",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Smithson",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Mike Palmer",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Jason Swilley",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Ryan Murphy",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Cooper",
+     null,
+     null,
+     null,
+     13
+    ]
+   ],
+   "fouls": 17
+  },
+  {
+   "name": "Chapman",
+   "pts": 43,
+   "quarters": [
+    10,
+    6,
+    9,
+    18
+   ],
+   "fouled_out": [],
+   "totals": [
+    16,
+    10,
+    15,
+    43
+   ],
+   "players": [
+    [
+     "Whaley",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Kluesner",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Jameson",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Crump",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Neddo",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Michaelson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Adams",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Rickley",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 19
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "year": 1997,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 24, 1997 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 59,
+   "quarters": [
+    13,
+    12,
+    17,
+    17
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    16,
+    31,
+    59
+   ],
+   "players": [
+    [
+     "Wheatcroft",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Hutto",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Herrenbruck",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Nick Biby",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Lowe",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Welu",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Jeremy Frazier",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Andrew Vargas",
+     null,
+     null,
+     null,
+     16
+    ]
+   ],
+   "fouls": 16
+  },
+  {
+   "name": "Wellington",
+   "pts": 44,
+   "quarters": [
+    8,
+    14,
+    6,
+    16
+   ],
+   "fouled_out": [],
+   "totals": [
+    14,
+    12,
+    15,
+    44
+   ],
+   "players": [
+    [
+     "Shaw",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Beck",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mangan",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Scott Yessen",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Nate Cornejo",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Weikal",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Sikes",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "fouls": 23
+  }
+ ]
+}

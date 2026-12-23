@@ -1,0 +1,158 @@
+{
+ "year": 1997,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 25, 1997 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wellington",
+   "pts": 58,
+   "quarters": [
+    12,
+    17,
+    10,
+    19
+   ],
+   "fouled_out": [],
+   "totals": [
+    22,
+    11,
+    15,
+    58
+   ],
+   "players": [
+    [
+     "Crittenden",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Fagan",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mangan",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Scott Yessen",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Nate Cornejo",
+     null,
+     null,
+     null,
+     24
+    ],
+    [
+     "Weikal",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Sikes",
+     null,
+     null,
+     null,
+     8
+    ]
+   ]
+  },
+  {
+   "name": "Maize",
+   "pts": 49,
+   "quarters": [
+    9,
+    13,
+    12,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    5,
+    12,
+    49
+   ],
+   "players": [
+    [
+     "Kidwell",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Hamm",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Davis",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Rickard",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Douglass",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Wolff",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Fletcher",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Cook",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  }
+ ]
+}

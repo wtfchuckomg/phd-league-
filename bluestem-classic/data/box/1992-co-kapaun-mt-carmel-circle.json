@@ -1,0 +1,195 @@
+{
+ "year": 1992,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 25, 1992 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 71,
+   "quarters": [
+    15,
+    18,
+    21,
+    17
+   ],
+   "fouled_out": [],
+   "totals": [
+    28,
+    7,
+    15,
+    71
+   ],
+   "players": [
+    [
+     "Brian Lewis",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Jeff Knudson",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Ridder",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Todd Hotze",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Brian Welch",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Jansen",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Ryan Dusek",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Sobba",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ghidoni",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Burrus",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Shank",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Dreier",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 25
+  },
+  {
+   "name": "Circle",
+   "pts": 55,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    15,
+    25,
+    55
+   ],
+   "players": [
+    [
+     "Bacon",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Casady",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Nester",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Zac Zager",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Cox",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Ken McLean",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Hummel",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Harris",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "fouls": 15
+  }
+ ]
+}

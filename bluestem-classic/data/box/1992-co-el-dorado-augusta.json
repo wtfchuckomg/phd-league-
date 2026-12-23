@@ -1,0 +1,176 @@
+{
+ "year": 1992,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 25, 1992 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 74,
+   "quarters": [
+    23,
+    15,
+    16,
+    13,
+    7
+   ],
+   "fouled_out": [],
+   "totals": [
+    27,
+    15,
+    20,
+    74
+   ],
+   "players": [
+    [
+     "Todd Hinnenkamp",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Derek Gaulding",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Vann",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Mike Reynolds",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Morgan",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Baker",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Culbertson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Nichols",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Ellet",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "fouls": 18
+  },
+  {
+   "name": "Augusta",
+   "pts": 72,
+   "quarters": [
+    20,
+    25,
+    6,
+    16,
+    5
+   ],
+   "fouled_out": [],
+   "totals": [
+    24,
+    19,
+    23,
+    72
+   ],
+   "players": [
+    [
+     "Davidson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Rawlings",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Chris Grill",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Brian Jackson",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Hirschfeld",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Brock Kappelman",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Goeken",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Shane Duncan",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 16
+  }
+ ]
+}

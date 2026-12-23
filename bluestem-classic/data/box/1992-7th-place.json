@@ -1,0 +1,167 @@
+{
+ "year": 1992,
+ "game": "7th Place",
+ "source": "Wichita Eagle, Jan. 26, 1992 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 54,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    18,
+    24,
+    54
+   ],
+   "players": [
+    [
+     "Davidson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Rawlings",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Chris Grill",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Brian Jackson",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Hirschfeld",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Kelley",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Brock Kappelman",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Goeken",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Miller",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 19
+  },
+  {
+   "name": "Circle",
+   "pts": 51,
+   "quarters": [
+    19,
+    16,
+    7,
+    9
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    8,
+    19,
+    51
+   ],
+   "players": [
+    [
+     "Bacon",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Ken McLean",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Harris",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Zac Zager",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Cox",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Casady",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Nester",
+     null,
+     null,
+     null,
+     8
+    ]
+   ],
+   "fouls": 20
+  }
+ ]
+}

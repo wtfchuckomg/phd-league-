@@ -1,0 +1,137 @@
+{
+ "year": 1992,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 24, 1992 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wellington",
+   "pts": 46,
+   "quarters": [
+    9,
+    12,
+    10,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    4,
+    9,
+    46
+   ],
+   "players": [
+    [
+     "L. Russell",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Lawrence",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Troutman",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mott",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "E. Russell",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "D. Miller",
+     null,
+     null,
+     null,
+     18
+    ]
+   ]
+  },
+  {
+   "name": "El Dorado",
+   "pts": 45,
+   "quarters": [
+    15,
+    12,
+    14,
+    4
+   ],
+   "fouled_out": [],
+   "totals": [
+    16,
+    6,
+    13,
+    45
+   ],
+   "players": [
+    [
+     "Todd Hinnenkamp",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Derek Gaulding",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Vann",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Ellet",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mike Reynolds",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Morgan",
+     null,
+     null,
+     null,
+     6
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "year": 1992,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 25, 1992 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bishop Carroll",
+   "pts": 67,
+   "quarters": [
+    19,
+    11,
+    19,
+    18
+   ],
+   "fouled_out": [],
+   "totals": [
+    25,
+    15,
+    19,
+    67
+   ],
+   "players": [
+    [
+     "Randy Staats",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Josh Bolan",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Marc Haneberg",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "McMillin",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Jeremy Horsch",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Perez",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Hall",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Steve Hohl",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Legy",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "P. Damm",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Martin",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "K. Damm",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 15
+  },
+  {
+   "name": "Winfield",
+   "pts": 40,
+   "quarters": [
+    6,
+    6,
+    12,
+    16
+   ],
+   "fouled_out": [],
+   "totals": [
+    14,
+    9,
+    12,
+    40
+   ],
+   "players": [
+    [
+     "Barron",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Brady Hanes",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Brian Horner",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Galliart",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Rhodes",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Shah",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Metz",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Warbinton",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Herlocker",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Snyder",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Baker",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Lowe",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "fouls": 19
+  }
+ ]
+}

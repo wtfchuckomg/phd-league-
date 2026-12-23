@@ -1,0 +1,167 @@
+{
+ "year": 1992,
+ "game": "3rd Place",
+ "source": "Wichita Eagle, Jan. 27, 1992 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wellington",
+   "pts": 55,
+   "quarters": [
+    11,
+    16,
+    10,
+    18
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    8,
+    13,
+    55
+   ],
+   "players": [
+    [
+     "L. Russell",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Lawrence",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Mott",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "E. Russell",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "D. Miller",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Darby",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Troutman",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Thatcher",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 9
+  },
+  {
+   "name": "Winfield",
+   "pts": 44,
+   "quarters": [
+    14,
+    11,
+    15,
+    4
+   ],
+   "fouled_out": [],
+   "totals": [
+    18,
+    4,
+    5,
+    44
+   ],
+   "players": [
+    [
+     "Barron",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Brady Hanes",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Brian Horner",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Galliart",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Rhodes",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Shah",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Warbinton",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Lowe",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 17
+  }
+ ]
+}

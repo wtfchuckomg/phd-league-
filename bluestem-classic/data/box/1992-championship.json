@@ -1,0 +1,160 @@
+{
+ "year": 1992,
+ "game": "Championship",
+ "source": "Wichita Eagle, Jan. 26, 1992 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bishop Carroll",
+   "pts": 60,
+   "quarters": [
+    17,
+    8,
+    19,
+    16
+   ],
+   "fouled_out": [],
+   "totals": [
+    22,
+    15,
+    24,
+    60
+   ],
+   "players": [
+    [
+     "Randy Staats",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Josh Bolan",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Marc Haneberg",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Steve Hohl",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Jeremy Horsch",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Perez",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hall",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "McMillin",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "fouls": 18
+  },
+  {
+   "name": "Labette County",
+   "pts": 55,
+   "quarters": [
+    16,
+    12,
+    8,
+    19
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    11,
+    18,
+    55
+   ],
+   "players": [
+    [
+     "Darren Wegner",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Carson",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Gum",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Vance Holtzman",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Mike Raschen",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Billingsley",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Baird",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 22
+  }
+ ]
+}

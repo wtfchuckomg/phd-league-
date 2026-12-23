@@ -1,0 +1,160 @@
+{
+ "year": 1992,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 24, 1992 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Labette County",
+   "pts": 56,
+   "quarters": [
+    11,
+    14,
+    16,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    23,
+    3,
+    12,
+    56
+   ],
+   "players": [
+    [
+     "Darren Wegner",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Carson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Billingsley",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Gum",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Vance Holtzman",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Trout",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mike Raschen",
+     null,
+     null,
+     null,
+     16
+    ]
+   ],
+   "fouls": 21
+  },
+  {
+   "name": "Augusta",
+   "pts": 51,
+   "quarters": [
+    8,
+    8,
+    16,
+    19
+   ],
+   "fouled_out": [],
+   "totals": [
+    16,
+    16,
+    26,
+    51
+   ],
+   "players": [
+    [
+     "Davidson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Rawlings",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Chris Grill",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Brock Kappelman",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Brian Jackson",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Goeken",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hirschfeld",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Shane Duncan",
+     null,
+     null,
+     null,
+     9
+    ]
+   ],
+   "fouls": 18
+  }
+ ]
+}

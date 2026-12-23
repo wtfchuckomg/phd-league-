@@ -1,0 +1,216 @@
+{
+ "year": 1992,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 25, 1992 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Labette County",
+   "pts": 71,
+   "quarters": [
+    23,
+    16,
+    14,
+    18
+   ],
+   "fouled_out": [],
+   "totals": [
+    30,
+    5,
+    8,
+    71
+   ],
+   "players": [
+    [
+     "Darren Wegner",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Carson",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Gum",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Vance Holtzman",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Mike Raschen",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Grazes",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hornbark",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Billingsley",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Baird",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Sloan",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Trout",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "McCarty",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 15
+  },
+  {
+   "name": "Wellington",
+   "pts": 50,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "fouled_out": [],
+   "totals": [
+    23,
+    2,
+    5,
+    50
+   ],
+   "players": [
+    [
+     "L. Russell",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Erwin",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Lawrence",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Mott",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "D. Miller",
+     null,
+     null,
+     null,
+     26
+    ],
+    [
+     "Ybarra",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Troutman",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "R. Miller",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "E. Russell",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Thatcher",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Darby",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 12
+  }
+ ]
+}

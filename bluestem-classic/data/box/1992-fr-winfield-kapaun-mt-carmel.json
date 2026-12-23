@@ -1,0 +1,160 @@
+{
+ "year": 1992,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 24, 1992 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 61,
+   "quarters": [
+    19,
+    13,
+    12,
+    17
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    16,
+    20,
+    61
+   ],
+   "players": [
+    [
+     "Barron",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Herlocker",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Snyder",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Brady Hanes",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Rowe",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Brian Horner",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Galliart",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Rhodes",
+     null,
+     null,
+     null,
+     13
+    ]
+   ],
+   "fouls": 14
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 55,
+   "quarters": [
+    17,
+    13,
+    12,
+    13
+   ],
+   "fouled_out": [],
+   "totals": [
+    23,
+    5,
+    9,
+    55
+   ],
+   "players": [
+    [
+     "Jansen",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ryan Dusek",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Jeff Knudson",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Ridder",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Shank",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Todd Hotze",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Brian Welch",
+     null,
+     null,
+     null,
+     14
+    ]
+   ],
+   "fouls": 21
+  }
+ ]
+}

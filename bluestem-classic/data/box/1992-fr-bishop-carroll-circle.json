@@ -1,0 +1,181 @@
+{
+ "year": 1992,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 24, 1992 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bishop Carroll",
+   "pts": 66,
+   "quarters": [
+    8,
+    12,
+    22,
+    24
+   ],
+   "fouled_out": [],
+   "totals": [
+    24,
+    13,
+    21,
+    66
+   ],
+   "players": [
+    [
+     "Randy Staats",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Josh Bolan",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Marc Haneberg",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Perez",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hall",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Steve Hohl",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "McMillin",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "P. Damm",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Jeremy Horsch",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "K. Damm",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "fouls": 13
+  },
+  {
+   "name": "Circle",
+   "pts": 41,
+   "quarters": [
+    8,
+    9,
+    10,
+    14
+   ],
+   "fouled_out": [],
+   "totals": [
+    16,
+    7,
+    15,
+    41
+   ],
+   "players": [
+    [
+     "Bacon",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Casady",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Nester",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Ken McLean",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Hummel",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Zac Zager",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Cox",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Borgeldt",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "fouls": 18
+  }
+ ]
+}

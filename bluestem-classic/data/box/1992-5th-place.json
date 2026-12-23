@@ -1,0 +1,216 @@
+{
+ "year": 1992,
+ "game": "5th Place",
+ "source": "Wichita Eagle, Jan. 26, 1992 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 65,
+   "quarters": [
+    17,
+    13,
+    16,
+    19
+   ],
+   "fouled_out": [],
+   "totals": [
+    24,
+    13,
+    20,
+    65
+   ],
+   "players": [
+    [
+     "Todd Hinnenkamp",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Derek Gaulding",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Vann",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Mike Reynolds",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Morgan",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Baker",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Culbertson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Nichols",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Anderson",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "McLaren",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ellet",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hughes",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 19
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 45,
+   "quarters": [
+    5,
+    12,
+    8,
+    20
+   ],
+   "fouled_out": [],
+   "totals": [
+    18,
+    7,
+    13,
+    45
+   ],
+   "players": [
+    [
+     "Brian Lewis",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Jeff Knudson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ridder",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Shank",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Brian Welch",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Ryan Dusek",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Todd Hotze",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Jansen",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Sobba",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Ghidoni",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Dreier",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 25
+  }
+ ]
+}

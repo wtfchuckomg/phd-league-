@@ -1,0 +1,176 @@
+{
+ "year": 1988,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 23, 1988 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 75,
+   "quarters": [
+    14,
+    21,
+    7,
+    26,
+    7
+   ],
+   "fouled_out": [],
+   "totals": [
+    25,
+    16,
+    19,
+    75
+   ],
+   "players": [
+    [
+     "Bob Gahagan",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Brockway",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Doug Chatman",
+     null,
+     null,
+     null,
+     34
+    ],
+    [
+     "Jon Mikel",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Kevin Mears",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Bengie West",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Overly",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Wilbur",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Vann",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 21
+  },
+  {
+   "name": "Bishop Carroll",
+   "pts": 72,
+   "quarters": [
+    15,
+    25,
+    17,
+    11,
+    4
+   ],
+   "fouled_out": [],
+   "totals": [
+    23,
+    20,
+    26,
+    72
+   ],
+   "players": [
+    [
+     "Vaughn Bailey",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Carpenter",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Jon Whitton",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Mike Pierce",
+     null,
+     null,
+     null,
+     26
+    ],
+    [
+     "Bill Hirschler",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Leitch",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Aaron McKee",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Brent Youngers",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "fouls": 16
+  }
+ ]
+}

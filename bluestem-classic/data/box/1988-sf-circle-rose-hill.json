@@ -1,0 +1,174 @@
+{
+ "year": 1988,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 23, 1988 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 57,
+   "quarters": [
+    14,
+    16,
+    15,
+    12
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    13,
+    19,
+    57
+   ],
+   "players": [
+    [
+     "Hoffman",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Wiltshire",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "W. Johnson",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Creed",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "West",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "D. Johnson",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Estes",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hollinger",
+     null,
+     null,
+     null,
+     18
+    ]
+   ],
+   "fouls": 10
+  },
+  {
+   "name": "Rose Hill",
+   "pts": 45,
+   "quarters": [
+    10,
+    9,
+    12,
+    14
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    4,
+    8,
+    45
+   ],
+   "players": [
+    [
+     "Kurimski",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Liby",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Houdashelt",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Herndon",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mitchell",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Nelson",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Abbott",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Dennis",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Joachims",
+     null,
+     null,
+     null,
+     16
+    ]
+   ],
+   "fouls": 21
+  }
+ ]
+}

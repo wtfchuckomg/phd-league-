@@ -1,0 +1,146 @@
+{
+ "year": 1988,
+ "game": "7th Place",
+ "source": "Wichita Eagle, Jan. 24, 1988 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Labette County",
+   "pts": 56,
+   "quarters": [
+    22,
+    7,
+    17,
+    10
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    9,
+    17,
+    56
+   ],
+   "players": [
+    [
+     "Russell",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Sloan",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Eddings",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Thomas",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Shane Holtzman",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Brad Mullinax",
+     null,
+     null,
+     null,
+     18
+    ]
+   ],
+   "fouls": 18
+  },
+  {
+   "name": "Chase County",
+   "pts": 46,
+   "quarters": [
+    8,
+    6,
+    19,
+    13
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    9,
+    17,
+    46
+   ],
+   "players": [
+    [
+     "Shawn Potts",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Griffin",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Burton",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Scott Lawrence",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Larry Soyez",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Carpenter",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 16
+  }
+ ]
+}

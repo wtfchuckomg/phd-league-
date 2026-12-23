@@ -1,0 +1,139 @@
+{
+ "year": 1988,
+ "game": "Championship",
+ "source": "Wichita Eagle, Jan. 24, 1988 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 54,
+   "quarters": [
+    13,
+    11,
+    12,
+    18
+   ],
+   "fouled_out": [],
+   "totals": [
+    15,
+    9,
+    15,
+    54
+   ],
+   "players": [
+    [
+     "Bob Gahagan",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Brockway",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Kevin Mears",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Doug Chatman",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Wilbur",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Jon Mikel",
+     null,
+     null,
+     null,
+     9
+    ]
+   ],
+   "fouls": 22
+  },
+  {
+   "name": "Circle",
+   "pts": 53,
+   "quarters": [
+    8,
+    22,
+    9,
+    14
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    13,
+    null,
+    53
+   ],
+   "players": [
+    [
+     "Hoffman",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "W. Johnson",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Creed",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "D. Johnson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Hollinger",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Wiltshire",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "fouls": 15
+  }
+ ]
+}

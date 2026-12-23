@@ -1,0 +1,153 @@
+{
+ "year": 1988,
+ "game": "5th Place",
+ "source": "Wichita Eagle, Jan. 24, 1988 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 69,
+   "quarters": [
+    18,
+    19,
+    13,
+    19
+   ],
+   "fouled_out": [],
+   "totals": [
+    23,
+    14,
+    22,
+    69
+   ],
+   "players": [
+    [
+     "Wes Townsley",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Rhodd",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Brian Dunham",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Thiel",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "David Seaton",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Bailey",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Broadhurst",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Handlin",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "fouls": 17
+  },
+  {
+   "name": "Augusta",
+   "pts": 54,
+   "quarters": [
+    6,
+    15,
+    20,
+    13
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    11,
+    16,
+    54
+   ],
+   "players": [
+    [
+     "Brian Rodriguez",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Wesbrooks",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "McDaniel",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Ron Botterweck",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Towns",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Sims",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "fouls": 17
+  }
+ ]
+}

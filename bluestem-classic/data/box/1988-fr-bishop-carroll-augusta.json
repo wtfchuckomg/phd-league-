@@ -1,0 +1,167 @@
+{
+ "year": 1988,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 23, 1988 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bishop Carroll",
+   "pts": 67,
+   "quarters": [
+    19,
+    12,
+    24,
+    12
+   ],
+   "fouled_out": [],
+   "totals": [
+    16,
+    10,
+    13,
+    67
+   ],
+   "players": [
+    [
+     "Vaughn Bailey",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Jon Whitton",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Mike Pierce",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Bill Hirschler",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Aaron McKee",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Carpenter",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Leitch",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Thimmesch",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hanson",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "fouls": 18
+  },
+  {
+   "name": "Augusta",
+   "pts": 57,
+   "quarters": [
+    11,
+    13,
+    12,
+    21
+   ],
+   "fouled_out": [],
+   "totals": [
+    22,
+    10,
+    19,
+    57
+   ],
+   "players": [
+    [
+     "Ron Botterweck",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Brian Rodriguez",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Eastman",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Towns",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "McDaniel",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Wesbrooks",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Sims",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 12
+  }
+ ]
+}

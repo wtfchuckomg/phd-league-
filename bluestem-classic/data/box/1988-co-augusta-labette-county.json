@@ -1,0 +1,125 @@
+{
+ "year": 1988,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 23, 1988 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 47,
+   "quarters": [
+    11,
+    10,
+    10,
+    16
+   ],
+   "fouled_out": [],
+   "totals": [
+    14,
+    18,
+    25,
+    47
+   ],
+   "players": [
+    [
+     "Sims",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Ron Botterweck",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Brian Rodriguez",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Wesbrooks",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "McDaniel",
+     null,
+     null,
+     null,
+     11
+    ]
+   ],
+   "fouls": 14
+  },
+  {
+   "name": "Labette County",
+   "pts": 46,
+   "quarters": [
+    2,
+    16,
+    16,
+    12
+   ],
+   "fouled_out": [],
+   "totals": [
+    10,
+    2,
+    6,
+    46
+   ],
+   "players": [
+    [
+     "Sloan",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Shane Holtzman",
+     null,
+     null,
+     null,
+     24
+    ],
+    [
+     "Gannaway",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Brecht",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Brad Mullinax",
+     null,
+     null,
+     null,
+     8
+    ]
+   ],
+   "fouls": 19
+  }
+ ]
+}

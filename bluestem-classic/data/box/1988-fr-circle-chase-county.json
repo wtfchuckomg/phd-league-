@@ -1,0 +1,165 @@
+{
+ "year": 1988,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 22, 1988 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 61,
+   "quarters": [
+    27,
+    8,
+    15,
+    11
+   ],
+   "fouled_out": [],
+   "totals": [
+    26,
+    9,
+    16,
+    61
+   ],
+   "players": [
+    [
+     "Hoffman",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "W. Johnson",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Creed",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "D. Johnson",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Hollinger",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Wiltshire",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "West",
+     null,
+     null,
+     null,
+     5
+    ]
+   ]
+  },
+  {
+   "name": "Chase County",
+   "pts": 40,
+   "quarters": [
+    14,
+    7,
+    11,
+    8
+   ],
+   "fouled_out": [],
+   "totals": [
+    15,
+    9,
+    14,
+    40
+   ],
+   "players": [
+    [
+     "Smith",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Hinkson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Shawn Potts",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Griffin",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Burton",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Scott Lawrence",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Larry Soyez",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Carpenter",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  }
+ ]
+}

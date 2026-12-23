@@ -1,0 +1,146 @@
+{
+ "year": 1988,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 22, 1988 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 48,
+   "quarters": [
+    11,
+    10,
+    5,
+    22
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    12,
+    17,
+    48
+   ],
+   "players": [
+    [
+     "Brockway",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Doug Chatman",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Overly",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Bengie West",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Jon Mikel",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Kevin Mears",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Wilbur",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "fouls": 13
+  },
+  {
+   "name": "Labette County",
+   "pts": 45,
+   "quarters": [
+    11,
+    19,
+    6,
+    9
+   ],
+   "fouled_out": [],
+   "totals": [
+    15,
+    10,
+    15,
+    45
+   ],
+   "players": [
+    [
+     "Russell",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Thomas",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Shane Holtzman",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Schettler",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Gannaway",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Brad Mullinax",
+     null,
+     null,
+     null,
+     7
+    ]
+   ],
+   "fouls": 18
+  }
+ ]
+}

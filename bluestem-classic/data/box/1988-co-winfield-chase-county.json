@@ -1,0 +1,153 @@
+{
+ "year": 1988,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 23, 1988 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 48,
+   "quarters": [
+    11,
+    17,
+    13,
+    7
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    8,
+    13,
+    48
+   ],
+   "players": [
+    [
+     "Wes Townsley",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Broadhurst",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Thiel",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Brian Dunham",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Rhodd",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Bailey",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "David Seaton",
+     null,
+     null,
+     null,
+     11
+    ]
+   ],
+   "fouls": 18
+  },
+  {
+   "name": "Chase County",
+   "pts": 47,
+   "quarters": [
+    11,
+    14,
+    5,
+    17
+   ],
+   "fouled_out": [],
+   "totals": [
+    16,
+    12,
+    22,
+    47
+   ],
+   "players": [
+    [
+     "Shawn Potts",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Scott Lawrence",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Larry Soyez",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Carpenter",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hinkson",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Griffin",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 13
+  }
+ ]
+}

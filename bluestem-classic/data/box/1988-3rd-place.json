@@ -1,0 +1,160 @@
+{
+ "year": 1988,
+ "game": "3rd Place",
+ "source": "Wichita Eagle, Jan. 24, 1988 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bishop Carroll",
+   "pts": 66,
+   "quarters": [
+    11,
+    26,
+    16,
+    13
+   ],
+   "fouled_out": [],
+   "totals": [
+    22,
+    13,
+    17,
+    66
+   ],
+   "players": [
+    [
+     "Brent Youngers",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Daley",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Jon Whitton",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Mike Pierce",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Bill Hirschler",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Carpenter",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Hanson",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Thimmesch",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 18
+  },
+  {
+   "name": "Rose Hill",
+   "pts": 56,
+   "quarters": [
+    18,
+    13,
+    12,
+    13
+   ],
+   "fouled_out": [],
+   "totals": [
+    18,
+    14,
+    20,
+    56
+   ],
+   "players": [
+    [
+     "Herndon",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Nelson",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Dennis",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Joachims",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Abbott",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Liby",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Dye",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "fouls": 16
+  }
+ ]
+}

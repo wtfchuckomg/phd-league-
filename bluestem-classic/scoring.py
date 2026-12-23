@@ -52,3 +52,12 @@ games_page("single-game", "Single-Game Scoring", [x for x in LINES if x[0] >= 15
 games_page("25-points", "25-Point Games", [x for x in LINES if x[0] >= 25])
 games_page("20-points", "20-Point Games", [x for x in LINES if x[0] >= 20])
 print("scoring:", len(LINES), "player games,", sum(x[0] > 0 for x in LINES), "shown,", len(CAR), "players,", sum(x[0] >= 20 for x in LINES), "20+,", sum(x[0] >= 25 for x in LINES), "25+")
+# Private copies (not on the site): every player game and every player's totals, kept next to the box data.
+import csv
+PRIV = os.path.join(HERE, "..", "..", "bluestem-data", "private"); os.makedirs(PRIV, exist_ok=True)
+with open(os.path.join(PRIV, "all-player-games.csv"), "w", newline="") as fh:
+    w = csv.writer(fh); w.writerow(["year", "player", "school", "pts", "opponent", "box"])
+    for pts, y, n, s, o, u in sorted(LINES, key=lambda x: (-x[0], x[1], x[2])): w.writerow([y, n, s, pts, o, u])
+with open(os.path.join(PRIV, "all-player-totals.csv"), "w", newline="") as fh:
+    w = csv.writer(fh); w.writerow(["player", "school", "gp", "pts", "ppg"])
+    for (n, s), (gp, pts) in sorted(CAR.items(), key=lambda kv: (-kv[1][1], kv[0][0])): w.writerow([n, s, gp, pts, f"{pts / gp:.1f}"])

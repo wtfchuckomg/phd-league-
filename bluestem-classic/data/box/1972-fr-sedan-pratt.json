@@ -1,0 +1,152 @@
+{
+ "year": 1972,
+ "game": "First Round",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Sedan",
+   "pts": 76,
+   "quarters": [
+    18,
+    25,
+    19,
+    14
+   ],
+   "fouls": 26,
+   "fouled_out": [],
+   "totals": [
+    29,
+    18,
+    null,
+    76
+   ],
+   "players": [
+    [
+     "Rick Borchers",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Terry Davidson",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Cora",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Diekens",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Stephenson",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Burns",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Pape",
+     null,
+     null,
+     null,
+     9
+    ]
+   ]
+  },
+  {
+   "name": "Pratt",
+   "pts": 60,
+   "quarters": [
+    11,
+    9,
+    15,
+    25
+   ],
+   "fouls": 27,
+   "fouled_out": [],
+   "totals": [
+    25,
+    10,
+    null,
+    60
+   ],
+   "players": [
+    [
+     "Doubek",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Minnis",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Holzer",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Winningham",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Blasi",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Oiley",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Gay",
+     null,
+     null,
+     null,
+     19
+    ]
+   ]
+  }
+ ]
+}

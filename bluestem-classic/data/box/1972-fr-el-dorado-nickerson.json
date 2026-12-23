@@ -1,0 +1,159 @@
+{
+ "year": 1972,
+ "game": "First Round",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 83,
+   "quarters": [
+    19,
+    30,
+    24,
+    10
+   ],
+   "fouls": 18,
+   "fouled_out": [],
+   "totals": [
+    34,
+    15,
+    null,
+    83
+   ],
+   "players": [
+    [
+     "Joe Spellman",
+     null,
+     null,
+     null,
+     26
+    ],
+    [
+     "Duane McCracken",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Fagg",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Cross",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Dave Livingston",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Watts",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Gillies",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Carmichael",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Long",
+     null,
+     null,
+     null,
+     7
+    ]
+   ]
+  },
+  {
+   "name": "Nickerson",
+   "pts": 59,
+   "quarters": [
+    18,
+    8,
+    15,
+    18
+   ],
+   "fouls": 17,
+   "fouled_out": [],
+   "totals": [
+    19,
+    21,
+    null,
+    59
+   ],
+   "players": [
+    [
+     "Walsten",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Richardson",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Givens",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Ankerholz",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Karlin",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Engelland",
+     null,
+     null,
+     null,
+     10
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "year": 1969,
+ "game": "Semifinals",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "teams": [
+  {
+   "name": "Newton",
+   "pts": 54,
+   "quarters": [
+    11,
+    21,
+    10,
+    12
+   ],
+   "fouls": 18,
+   "fouled_out": [
+    "Penner"
+   ],
+   "players": [
+    [
+     "David Gates",
+     5,
+     6,
+     9,
+     16
+    ],
+    [
+     "Ron Schmidt",
+     4,
+     6,
+     9,
+     14
+    ],
+    [
+     "Staley",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Koehn",
+     3,
+     1,
+     2,
+     7
+    ],
+    [
+     "Sacks",
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     "Lindel Penner",
+     4,
+     0,
+     0,
+     8
+    ],
+    [
+     "Morton",
+     2,
+     2,
+     4,
+     6
+    ],
+    [
+     "Whitfield",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Wilkey",
+     0,
+     1,
+     3,
+     1
+    ],
+    [
+     "Frey",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    19,
+    16,
+    28,
+    54
+   ]
+  },
+  {
+   "name": "Chanute",
+   "pts": 42,
+   "quarters": [
+    8,
+    13,
+    8,
+    13
+   ],
+   "fouls": 21,
+   "fouled_out": [
+    "David Holloway",
+    "Tom Kirkwood"
+   ],
+   "players": [
+    [
+     "David Holloway",
+     5,
+     1,
+     4,
+     11
+    ],
+    [
+     "Mark Childers",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Tom Kirkwood",
+     2,
+     5,
+     9,
+     9
+    ],
+    [
+     "Larry Barnhart",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "John McMeekin",
+     3,
+     2,
+     3,
+     8
+    ],
+    [
+     "Seger",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Mitchell",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Barnow",
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     "Sandage",
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     "Smith",
+     2,
+     3,
+     5,
+     7
+    ]
+   ],
+   "totals": [
+    14,
+    14,
+    26,
+    42
+   ]
+  }
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "fixes": [
+  "results and story said Chanute 52; every player line and the quarters add to 42, so 54-42 (Chuck: always trust the math)"
+ ]
+}

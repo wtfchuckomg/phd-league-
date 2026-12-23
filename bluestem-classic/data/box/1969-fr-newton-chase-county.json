@@ -1,34 +1,44 @@
 {
  "year": 1969,
  "game": "First Round",
- "source": "newspaper clipping Chuck sent 2026-12-22",
- "note": "printed with FT made only (no attempts) and personal fouls; no quarter scores. Chase County PF adds to 13, total line prints 12 (Chuck: whatever's more accurate; used the players' sum, 13).",
+ "source": "newspaper clipping Chuck sent 2026-12-22 (replaces an earlier clipping from a less reliable paper)",
+ "fixes": [
+  "Samples' FT made prints like 1; 8 is what adds up to his 10 points and Chase County's 21"
+ ],
  "columns": [
   "name",
   "fg",
   "ftm",
-  "pf",
+  "fta",
   "pts"
  ],
  "teams": [
   {
    "name": "Newton",
    "pts": 51,
-   "quarters": [],
+   "quarters": [
+    13,
+    18,
+    9,
+    11
+   ],
+   "fouls": 21,
+   "fouled_out": [
+    "David Gates"
+   ],
+   "totals": [
+    22,
+    7,
+    15,
+    51
+   ],
    "players": [
     [
      "David Gates",
      5,
      4,
-     5,
+     7,
      14
-    ],
-    [
-     "Lindel Penner",
-     5,
-     0,
-     4,
-     10
     ],
     [
      "Ron Schmidt",
@@ -41,70 +51,77 @@
      "Staley",
      1,
      0,
-     4,
+     0,
      2
     ],
     [
      "Koehn",
      3,
      1,
-     2,
+     1,
      7
     ],
     [
      "Sacks",
      0,
      0,
-     3,
+     0,
      0
+    ],
+    [
+     "Lindel Penner",
+     5,
+     0,
+     2,
+     10
     ],
     [
      "Morton",
      4,
      2,
-     1,
+     3,
      10
     ]
-   ],
-   "totals": [
-    22,
-    7,
-    21,
-    51
    ]
   },
   {
    "name": "Chase County",
    "pts": 45,
-   "quarters": [],
+   "quarters": [
+    11,
+    12,
+    13,
+    9
+   ],
+   "fouls": 12,
+   "fouled_out": [],
+   "totals": [
+    12,
+    21,
+    32,
+    45
+   ],
    "players": [
-    [
-     "Wayne Samples",
-     1,
-     8,
-     3,
-     10
-    ],
     [
      "Giger",
      0,
-     3,
      1,
-     3
-    ],
-    [
-     "Phillips",
-     3,
-     0,
-     3,
-     6
+     2,
+     1
     ],
     [
      "Richard Griffen",
      6,
      8,
-     3,
+     9,
      20
+    ],
+    [
+     "Phillips",
+     3,
+     0,
+     2,
+     6
     ],
     [
      "J.P. Ringler",
@@ -112,13 +129,28 @@
      2,
      3,
      6
+    ],
+    [
+     "Wayne Samples",
+     1,
+     8,
+     12,
+     10
+    ],
+    [
+     "Burton",
+     0,
+     2,
+     4,
+     2
+    ],
+    [
+     "Kline",
+     0,
+     0,
+     0,
+     0
     ]
-   ],
-   "totals": [
-    12,
-    21,
-    13,
-    45
    ]
   }
  ]

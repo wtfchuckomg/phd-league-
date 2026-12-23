@@ -1,0 +1,181 @@
+{
+ "year": 1993,
+ "game": "7th Place",
+ "source": "Wichita Eagle, Jan. 24, 1993 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 77,
+   "quarters": [
+    20,
+    18,
+    14,
+    25
+   ],
+   "fouled_out": [],
+   "totals": [
+    27,
+    13,
+    22,
+    77
+   ],
+   "players": [
+    [
+     "Grimsley",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Keller",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Rapp",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Jeff Knudson",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Sobba",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ridder",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Brian Lewis",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Burrus",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Brian Welch",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Wessling",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "fouls": 21
+  },
+  {
+   "name": "Pittsburg",
+   "pts": 42,
+   "quarters": [
+    6,
+    9,
+    12,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    16,
+    9,
+    20,
+    42
+   ],
+   "players": [
+    [
+     "Dockery",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Wilson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Shorten",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Dawson",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Forth",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Casper",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Close",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Beezley",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 18
+  }
+ ]
+}

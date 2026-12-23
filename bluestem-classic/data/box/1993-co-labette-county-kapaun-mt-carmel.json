@@ -1,0 +1,202 @@
+{
+ "year": 1993,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 23, 1993 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Labette County",
+   "pts": 55,
+   "quarters": [
+    9,
+    10,
+    15,
+    21
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    13,
+    16,
+    55
+   ],
+   "players": [
+    [
+     "Mike Raschen",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Jake Baird",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "James McCarty",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Graves",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "O'Brien",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Jefferson",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Oxford",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Decker",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hornback",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "R. Butler",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Yockey",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Davis",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 19
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 41,
+   "quarters": [
+    5,
+    7,
+    14,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    10,
+    15,
+    22,
+    41
+   ],
+   "players": [
+    [
+     "Rapp",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Jeff Knudson",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Keller",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Sobba",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Ridder",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Brian Lewis",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Burrus",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Grimsley",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Wessling",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 17
+  }
+ ]
+}

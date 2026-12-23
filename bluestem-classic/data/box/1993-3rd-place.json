@@ -1,0 +1,181 @@
+{
+ "year": 1993,
+ "game": "3rd Place",
+ "source": "Wichita Eagle, Jan. 24, 1993 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 52,
+   "quarters": [
+    16,
+    13,
+    7,
+    16
+   ],
+   "fouled_out": [],
+   "totals": [
+    15,
+    19,
+    32,
+    52
+   ],
+   "players": [
+    [
+     "Jeff Herlocker",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Brady Hanes",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Scott Lowe",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Ty Rhodes",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Brian Horner",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Yount",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Metz",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Snyder",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 18
+  },
+  {
+   "name": "Maize",
+   "pts": 47,
+   "quarters": [
+    11,
+    6,
+    18,
+    12
+   ],
+   "fouled_out": [],
+   "totals": [
+    18,
+    9,
+    17,
+    47
+   ],
+   "players": [
+    [
+     "Friess",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ryan Seals",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Beggs",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Phillips",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Brad Gregory",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Hagman",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Butler",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Dart",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Kidwell",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Elliot",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 24
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "year": 1993,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 23, 1993 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 58,
+   "quarters": [
+    10,
+    14,
+    10,
+    16,
+    8
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    13,
+    16,
+    58
+   ],
+   "players": [
+    [
+     "Todd Hinnenkamp",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Nichols",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Brian McLaren",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Mike Reynolds",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Balman",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Doile",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Dick",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 19
+  },
+  {
+   "name": "Winfield",
+   "pts": 57,
+   "quarters": [
+    13,
+    6,
+    13,
+    18,
+    7
+   ],
+   "fouled_out": [],
+   "totals": [
+    22,
+    9,
+    14,
+    57
+   ],
+   "players": [
+    [
+     "Jeff Herlocker",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Brady Hanes",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Scott Lowe",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Ty Rhodes",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Brian Horner",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Yount",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Metz",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Snyder",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 18
+  }
+ ]
+}

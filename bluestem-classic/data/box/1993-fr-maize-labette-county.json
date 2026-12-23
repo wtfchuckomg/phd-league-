@@ -1,0 +1,202 @@
+{
+ "year": 1993,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 22, 1993 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Maize",
+   "pts": 61,
+   "quarters": [
+    25,
+    14,
+    11,
+    11
+   ],
+   "fouled_out": [],
+   "totals": [
+    27,
+    3,
+    7,
+    61
+   ],
+   "players": [
+    [
+     "Hagman",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Friess",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Ryan Seals",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Hull",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "M. Butler",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Beggs",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Dart",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Phillips",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Brad Gregory",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Kidwell",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Elliot",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 22
+  },
+  {
+   "name": "Labette County",
+   "pts": 60,
+   "quarters": [
+    14,
+    20,
+    15,
+    11
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    16,
+    22,
+    60
+   ],
+   "players": [
+    [
+     "Graves",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "O'Brien",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hornback",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Jake Baird",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "R. Butler",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Jefferson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Mike Raschen",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "James McCarty",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Yockey",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Oxford",
+     null,
+     null,
+     null,
+     13
+    ]
+   ],
+   "fouls": 14
+  }
+ ]
+}

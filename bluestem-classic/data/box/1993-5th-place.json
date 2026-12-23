@@ -1,0 +1,202 @@
+{
+ "year": 1993,
+ "game": "5th Place",
+ "source": "Wichita Eagle, Jan. 24, 1993 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Labette County",
+   "pts": 53,
+   "quarters": [
+    12,
+    7,
+    12,
+    22
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    9,
+    14,
+    53
+   ],
+   "players": [
+    [
+     "Jefferson",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Mike Raschen",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "James McCarty",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Graves",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Jake Baird",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Yockey",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "O'Brien",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Decker",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hornback",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Davis",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "R. Butler",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Oxford",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 17
+  },
+  {
+   "name": "Augusta",
+   "pts": 52,
+   "quarters": [
+    11,
+    10,
+    21,
+    10
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    9,
+    15,
+    52
+   ],
+   "players": [
+    [
+     "Rawlings",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Chris Grill",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Miller",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Shane Duncan",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Goeken",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Kyle Hirschfeld",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Van Meter",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Hawkins",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Brock Kappelman",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "fouls": 20
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "year": 1993,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 23, 1993 (newspapers.com); box cut off in print",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wellington",
+   "pts": 64,
+   "quarters": [
+    15,
+    16,
+    11,
+    22
+   ],
+   "fouled_out": [],
+   "totals": [
+    null,
+    null,
+    null,
+    64
+   ],
+   "players": []
+  },
+  {
+   "name": "Maize",
+   "pts": 48,
+   "quarters": [
+    6,
+    14,
+    17,
+    11
+   ],
+   "fouled_out": [],
+   "totals": [
+    null,
+    null,
+    null,
+    48
+   ],
+   "players": []
+  }
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "year": 1993,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 22, 1993 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 57,
+   "quarters": [
+    13,
+    13,
+    14,
+    17
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    12,
+    14,
+    57
+   ],
+   "players": [
+    [
+     "Todd Hinnenkamp",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Nichols",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Brian McLaren",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Morgan",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Mike Reynolds",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Doile",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Blaine",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Botts",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Balman",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Dick",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "M. McLaren",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "McCurry",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Greenfield",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 16
+  },
+  {
+   "name": "Augusta",
+   "pts": 43,
+   "quarters": [
+    11,
+    12,
+    12,
+    8
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    9,
+    16,
+    43
+   ],
+   "players": [
+    [
+     "Shane Duncan",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Goeken",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Rawlings",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Kyle Hirschfeld",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Chris Grill",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Brock Kappelman",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hawkins",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Miller",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Van Meter",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "fouls": 16
+  }
+ ]
+}

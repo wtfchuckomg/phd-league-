@@ -1,0 +1,202 @@
+{
+ "year": 1993,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 23, 1993 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 70,
+   "quarters": [
+    16,
+    11,
+    15,
+    28
+   ],
+   "fouled_out": [],
+   "totals": [
+    30,
+    7,
+    14,
+    70
+   ],
+   "players": [
+    [
+     "Miller",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Chris Grill",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Rawlings",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Goeken",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Shane Duncan",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Nesler",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Brock Kappelman",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hawkins",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Kyle Hirschfeld",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Van Meter",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Kufahl",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Garst",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 17
+  },
+  {
+   "name": "Pittsburg",
+   "pts": 37,
+   "quarters": [
+    6,
+    14,
+    9,
+    8
+   ],
+   "fouled_out": [],
+   "totals": [
+    13,
+    9,
+    16,
+    37
+   ],
+   "players": [
+    [
+     "Wilson",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Dockery",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Shorten",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Forth",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Dawson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Beezley",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Close",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Huebner",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Casper",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 20
+  }
+ ]
+}

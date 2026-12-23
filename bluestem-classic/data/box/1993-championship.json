@@ -1,0 +1,230 @@
+{
+ "year": 1993,
+ "game": "Championship",
+ "source": "Wichita Eagle, Jan. 24, 1993 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 77,
+   "quarters": [
+    17,
+    31,
+    14,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    29,
+    12,
+    15,
+    77
+   ],
+   "players": [
+    [
+     "Nichols",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Morgan",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Mike Reynolds",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Brian McLaren",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Todd Hinnenkamp",
+     null,
+     null,
+     null,
+     24
+    ],
+    [
+     "Doile",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Balman",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Blaine",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Botts",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Dick",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "M. McLaren",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "McCurry",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Greenfield",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 12
+  },
+  {
+   "name": "Wellington",
+   "pts": 66,
+   "quarters": [
+    22,
+    19,
+    15,
+    10
+   ],
+   "fouled_out": [],
+   "totals": [
+    27,
+    6,
+    8,
+    66
+   ],
+   "players": [
+    [
+     "Thatcher",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Russell",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Darin Miller",
+     null,
+     null,
+     null,
+     24
+    ],
+    [
+     "Cornejo",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Jeremy Troutman",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Kimball",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Ybarra",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Lewis",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Leftwich",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Costello",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Tracy",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Darby",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 19
+  }
+ ]
+}

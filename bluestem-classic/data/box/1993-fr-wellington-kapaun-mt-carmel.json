@@ -1,0 +1,181 @@
+{
+ "year": 1993,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 22, 1993 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wellington",
+   "pts": 62,
+   "quarters": [
+    13,
+    16,
+    17,
+    16
+   ],
+   "fouled_out": [],
+   "totals": [
+    22,
+    12,
+    20,
+    62
+   ],
+   "players": [
+    [
+     "Russell",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Cornejo",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Jeremy Troutman",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Thatcher",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Darin Miller",
+     null,
+     null,
+     null,
+     27
+    ],
+    [
+     "Kimball",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Tracy",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Ybarra",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Darby",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 17
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 57,
+   "quarters": [
+    17,
+    17,
+    8,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    10,
+    15,
+    57
+   ],
+   "players": [
+    [
+     "Ridder",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Burrus",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Rapp",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Keller",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Brian Welch",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Sobba",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Jeff Knudson",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Brian Lewis",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Grimsley",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 23
+  }
+ ]
+}

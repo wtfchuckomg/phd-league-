@@ -1,0 +1,139 @@
+{
+ "year": 1993,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 22, 1993 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 67,
+   "quarters": [
+    13,
+    17,
+    19,
+    18
+   ],
+   "fouled_out": [],
+   "totals": [
+    30,
+    5,
+    10,
+    67
+   ],
+   "players": [
+    [
+     "Metz",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Jeff Herlocker",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Snyder",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Brady Hanes",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Scott Lowe",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Ty Rhodes",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Brian Horner",
+     null,
+     null,
+     null,
+     20
+    ]
+   ],
+   "fouls": 16
+  },
+  {
+   "name": "Pittsburg",
+   "pts": 31,
+   "quarters": [
+    8,
+    6,
+    4,
+    13
+   ],
+   "fouled_out": [],
+   "totals": [
+    14,
+    2,
+    8,
+    31
+   ],
+   "players": [
+    [
+     "Dawson",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Close",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Dockery",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Shorten",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Casper",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 17
+  }
+ ]
+}

@@ -97,8 +97,14 @@ for t, gs in SEQ.items():
 STREAKS.sort(key=lambda s: (-s[0], -s[3], s[1]))
 cut = STREAKS[9][0] if len(STREAKS) >= 10 else 0
 WTOP = [s for s in STREAKS if s[0] >= cut]          # top 10, plus any tied with 10th
+def tied(vals):   # rank labels with ties shared: 1, T2, T2, 4 ...
+    out = []
+    for i, v in enumerate(vals):
+        r = vals.index(v) + 1
+        out.append(f"T{r}" if vals.count(v) > 1 else str(r))
+    return out
 def span(a, b): return ylink(a) if a == b else f"{ylink(a)}–{ylink(b)}"
-top_rows = [f'<tr><td class="rk">{i}</td><td>{tm(t)}</td><td class="n"><b>{n}</b></td><td class="yl">{span(a, b)}</td></tr>' for i, (n, t, a, b, act) in enumerate(WTOP, 1)]
+top_rows = [f'<tr><td class="rk">{i}</td><td>{tm(t)}</td><td class="n"><b>{n}</b></td><td class="yl">{span(a, b)}</td></tr>' for i, (n, t, a, b, act) in zip(tied([w[0] for w in WTOP]), WTOP)]
 def cur_streak(t):   # the 2027 field's streak going in: (+wins or -losses, first year, last year)
     gs = SEQ.get(t, [])
     if not gs: return (0, None, None)
@@ -110,7 +116,7 @@ def cur_streak(t):   # the 2027 field's streak going in: (+wins or -losses, firs
 CURF = {name: cur_streak(name) for name, *_ in FIELD}
 assert all(CURF[t][0] for t in CURF), [t for t in CURF if not CURF[t][0]]
 cur_order = sorted(CURF, key=lambda t: (-CURF[t][0], t))
-cur_rows = [f'<tr><td class="rk">{i}</td><td>{tm(t)}</td><td class="n"><b>{"W" if CURF[t][0] > 0 else "L"}{abs(CURF[t][0])}</b></td><td class="yl">{span(CURF[t][1], CURF[t][2])}</td></tr>' for i, t in enumerate(cur_order, 1)]
+cur_rows = [f'<tr><td class="rk">{i}</td><td>{tm(t)}</td><td class="n"><b>{"W" if CURF[t][0] > 0 else "L"}{abs(CURF[t][0])}</b></td><td class="yl">{span(CURF[t][1], CURF[t][2])}</td></tr>' for i, t in zip(tied([CURF[t][0] for t in cur_order]), cur_order)]
 body = ('<div class="at"><h1 class="hx-h1">Win Streaks</h1>'
         '<div class="card"><div class="hd">Longest Win Streaks</div><table class="ch"><thead><tr><th></th><th>Team</th><th class="n">W</th><th>Years</th></tr></thead>'
         f'<tbody>{"".join(top_rows)}</tbody></table></div>'

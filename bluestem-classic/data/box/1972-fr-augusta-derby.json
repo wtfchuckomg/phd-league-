@@ -1,0 +1,159 @@
+{
+ "year": 1972,
+ "game": "First Round",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 69,
+   "quarters": [
+    17,
+    14,
+    17,
+    21
+   ],
+   "fouls": 12,
+   "fouled_out": [],
+   "totals": [
+    26,
+    17,
+    null,
+    69
+   ],
+   "players": [
+    [
+     "Mike Shryock",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Dole",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "D. Roberts",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "L. Roberts",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Ray",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Firebaugh",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Watkins",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Huddleston",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Markley",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     9
+    ]
+   ]
+  },
+  {
+   "name": "Derby",
+   "pts": 56,
+   "quarters": [
+    7,
+    13,
+    9,
+    27
+   ],
+   "fouls": 16,
+   "fouled_out": [],
+   "totals": [
+    23,
+    10,
+    null,
+    56
+   ],
+   "players": [
+    [
+     "Gifford",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Baber",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Flattery",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Greg Caldwell",
+     null,
+     null,
+     null,
+     20
+    ]
+   ]
+  }
+ ]
+}

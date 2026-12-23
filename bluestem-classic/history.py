@@ -46,7 +46,7 @@ CSS = """<style>
 .mvp b{font-weight:700;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.04em;margin-right:8px}
 .note{margin:0 16px;padding:10px 0;border-top:1px solid var(--line);font:400 13px/1.45 var(--sans);color:var(--ink)}
 .rd{margin-top:14px}
-.rd .hd{margin:0 12px}
+.rd .hd{margin:0 12px}.rdt{font-weight:400;color:#6c6d6f;text-transform:none;letter-spacing:0}
 .gms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;padding:4px 12px 6px}
 .gm{padding:9px 0;border-bottom:1px solid var(--line)}
 .gm .st{display:flex;justify-content:space-between;font:600 11px var(--sans);color:var(--ink);margin-bottom:4px}
@@ -99,8 +99,9 @@ def game(g, label):
     bl = f'<a class="bxl" href="{g["box"]}">Box Score</a>' if g.get("box") else ""
     return f'<div class="gm"><div class="st">{st}<span>{e(label)}</span></div>{rows}{bl}</div>'
 
-def round_card(name, games):
-    return f'<div class="card rd"><div class="hd">{e(name)}</div><div class="gms">{"".join(games)}</div></div>'
+RDATES = {1978: {"First Round": "Jan. 31", "Second Round": "Feb. 2", "Medal Round": "Feb. 4"}}   # years without a bracket (Chuck)
+def round_card(name, games, when=""):
+    return f'<div class="card rd"><div class="hd">{e(name)}' + (f' <span class="rdt">· {e(when)}</span>' if when else "") + f'</div><div class="gms">{"".join(games)}</div></div>'
 
 SLUG = {"Championship": (1, "championship"), "3rd Place": (3, "3rd-place"), "5th Place": (5, "5th-place"), "7th Place": (7, "7th-place")}
 BOXES = []
@@ -127,7 +128,7 @@ for i, Y in enumerate(years):
     head += "".join(f'<div class="note">{e(n)}</div>' for n in Y["notes"]) + "</div>"
     cards = []
     if Y["medal"]:
-        cards.append(round_card("Medal Round", [game(g, PLACE.get(g["place"], ordinal(g["place"]) + " Place")) for g in sorted(Y["medal"], key=lambda g: g["place"])]))
+        cards.append(round_card("Medal Round", [game(g, PLACE.get(g["place"], ordinal(g["place"]) + " Place")) for g in sorted(Y["medal"], key=lambda g: g["place"])], RDATES.get(y, {}).get("Medal Round", "")))
     rounds = Y["rounds"]
     named = [r for r in rounds if r["name"] in ROUND_ORDER]
     if len(named) == len(rounds):
@@ -135,7 +136,7 @@ for i, Y in enumerate(years):
     else:
         rounds = list(reversed(rounds))      # 2021/2022 rounds are dates: newest first, like the medal round
     for r in rounds:
-        cards.append(round_card(r["name"], [game(g, "") for g in r["games"]]))
+        cards.append(round_card(r["name"], [game(g, "") for g in r["games"]], RDATES.get(y, {}).get(r["name"], "")))
     prev = f'<a href="/bluestem-classic/history/{years[i-1]["year"]}/">‹ {years[i-1]["year"]}</a>' if i else "<span></span>"
     nxt = f'<a href="/bluestem-classic/history/{years[i+1]["year"]}/">{years[i+1]["year"]} ›</a>' if i + 1 < len(years) else "<span></span>"
     yrs = f'<div class="yrs">{prev}<a href="/bluestem-classic/history/">All Years</a>{nxt}</div>'

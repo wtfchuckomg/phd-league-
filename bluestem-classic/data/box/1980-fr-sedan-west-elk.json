@@ -1,0 +1,153 @@
+{
+ "year": 1980,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 22, 1980 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Sedan",
+   "pts": 67,
+   "quarters": [
+    18,
+    14,
+    23,
+    12
+   ],
+   "fouled_out": [],
+   "totals": [
+    32,
+    3,
+    7,
+    67
+   ],
+   "players": [
+    [
+     "Potter",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Davis",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "McAlister",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Dickens",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Carpenter",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Loyd",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Brewster",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Farris",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "fouls": 11
+  },
+  {
+   "name": "West Elk",
+   "pts": 23,
+   "quarters": [
+    4,
+    4,
+    5,
+    10
+   ],
+   "fouled_out": [],
+   "totals": [
+    11,
+    1,
+    9,
+    23
+   ],
+   "players": [
+    [
+     "Lanning",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Lieurance",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "McCarty",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Meisch",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Clyde",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Cuevas",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 11
+  }
+ ]
+}

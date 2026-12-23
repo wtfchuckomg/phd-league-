@@ -1,0 +1,167 @@
+{
+ "year": 1995,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 21, 1995 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Blue Valley Northwest",
+   "pts": 74,
+   "quarters": [
+    18,
+    12,
+    20,
+    24
+   ],
+   "fouled_out": [],
+   "totals": [
+    32,
+    9,
+    10,
+    74
+   ],
+   "players": [
+    [
+     "Wonderly",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Beasley",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Wellinghoff",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Dan Mudge",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Cadwell",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Mike Jackson",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Tom Lund",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Eric Peete",
+     null,
+     null,
+     null,
+     8
+    ]
+   ],
+   "fouls": 18
+  },
+  {
+   "name": "Chapman",
+   "pts": 55,
+   "quarters": [
+    13,
+    14,
+    18,
+    10
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    11,
+    17,
+    55
+   ],
+   "players": [
+    [
+     "Mike Pfannenstiel",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Hines",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Edwards",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Will",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ferguson",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Hess",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Paul",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Van DeCreek",
+     null,
+     null,
+     null,
+     10
+    ]
+   ],
+   "fouls": 15
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "year": 1995,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 20, 1995 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 72,
+   "quarters": [
+    21,
+    15,
+    23,
+    13
+   ],
+   "fouled_out": [],
+   "totals": [
+    26,
+    14,
+    22,
+    72
+   ],
+   "players": [
+    [
+     "John Rapp",
+     null,
+     null,
+     null,
+     27
+    ],
+    [
+     "Keller",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Brent Welch",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Troy Dusenberry",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Dan Peters",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Small",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Austerman",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Findlay",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Watson",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 12
+  },
+  {
+   "name": "El Dorado",
+   "pts": 62,
+   "quarters": [
+    14,
+    21,
+    12,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    28,
+    4,
+    6,
+    62
+   ],
+   "players": [
+    [
+     "Barrett Long",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Briggs",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Donald Langley",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Washburn",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "M. McLaren",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Funk",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Hinnenkamp",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Hutson",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Smith",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Taylor",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 19
+  }
+ ]
+}

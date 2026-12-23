@@ -1,0 +1,160 @@
+{
+ "year": 1995,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 20, 1995 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 74,
+   "quarters": [
+    18,
+    23,
+    10,
+    23
+   ],
+   "fouled_out": [],
+   "totals": [
+    28,
+    15,
+    17,
+    74
+   ],
+   "players": [
+    [
+     "Jed Bond",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "DeAngelo Evans",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Maurice Evans",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Anderson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jablonski",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Rheem",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Santos",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Hill",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Talbot",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "fouls": 19
+  },
+  {
+   "name": "Wellington",
+   "pts": 46,
+   "quarters": [
+    8,
+    13,
+    17,
+    8
+   ],
+   "fouled_out": [],
+   "totals": [
+    16,
+    11,
+    17,
+    46
+   ],
+   "players": [
+    [
+     "Boster",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jesse Cornejo",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Biles",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Hinshaw",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Teague",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Joel Leftwich",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "fouls": 18
+  }
+ ]
+}

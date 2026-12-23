@@ -1,0 +1,153 @@
+{
+ "year": 1995,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 21, 1995 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 64,
+   "quarters": [
+    12,
+    22,
+    15,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    27,
+    6,
+    9,
+    64
+   ],
+   "players": [
+    [
+     "John Rapp",
+     null,
+     null,
+     null,
+     25
+    ],
+    [
+     "Keller",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Brent Welch",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Troy Dusenberry",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Dan Peters",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Watson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Austerman",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 13
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 45,
+   "quarters": [
+    12,
+    15,
+    7,
+    11
+   ],
+   "fouled_out": [],
+   "totals": [
+    16,
+    8,
+    13,
+    45
+   ],
+   "players": [
+    [
+     "Anderson",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Maurice Evans",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Francisco",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "DeAngelo Evans",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Jed Bond",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Jablonski",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Alexander",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "fouls": 17
+  }
+ ]
+}

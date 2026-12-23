@@ -1,0 +1,181 @@
+{
+ "year": 1995,
+ "game": "5th Place",
+ "source": "Wichita Eagle, Jan. 22, 1995 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Blue Valley Northwest",
+   "pts": 90,
+   "quarters": [
+    27,
+    20,
+    22,
+    21
+   ],
+   "fouled_out": [],
+   "totals": [
+    36,
+    15,
+    29,
+    90
+   ],
+   "players": [
+    [
+     "Dan Mudge",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Wellinghoff",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Tom Lund",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Eric Peete",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "J. Mudge",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Beasley",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Cadwell",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Mike Jackson",
+     null,
+     null,
+     null,
+     7
+    ]
+   ],
+   "fouls": 22
+  },
+  {
+   "name": "El Dorado",
+   "pts": 59,
+   "quarters": [
+    8,
+    16,
+    17,
+    18
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    14,
+    27,
+    59
+   ],
+   "players": [
+    [
+     "Briggs",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Barrett Long",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Donald Langley",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "M. McLaren",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Hutson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Sundgren",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Funk",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Taylor",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Smith",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Hinnenkamp",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "fouls": 23
+  }
+ ]
+}

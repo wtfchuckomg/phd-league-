@@ -1,0 +1,153 @@
+{
+ "year": 1995,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 20, 1995 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 73,
+   "quarters": [
+    12,
+    21,
+    17,
+    23
+   ],
+   "fouled_out": [],
+   "totals": [
+    26,
+    15,
+    30,
+    73
+   ],
+   "players": [
+    [
+     "Wheatcroft",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Helmer",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Maier",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Hutto",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Steve Taylor",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Dustin Hundley",
+     null,
+     null,
+     null,
+     10
+    ]
+   ],
+   "fouls": 11
+  },
+  {
+   "name": "Blue Valley Northwest",
+   "pts": 70,
+   "quarters": [
+    8,
+    10,
+    18,
+    34
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    9,
+    11,
+    70
+   ],
+   "players": [
+    [
+     "Wonderly",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Wellinghoff",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Eric Peete",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Dan Mudge",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Tom Lund",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "J. Mudge",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Mike Jackson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Dohlgren",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "fouls": 30
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "year": 1995,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 21, 1995 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Maize",
+   "pts": 58,
+   "quarters": [
+    17,
+    13,
+    15,
+    13
+   ],
+   "fouled_out": [],
+   "totals": [
+    18,
+    15,
+    17,
+    58
+   ],
+   "players": [
+    [
+     "Heath Elliott",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Hensler",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Welsh",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Robertson",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Schneiter",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "fouls": 20
+  },
+  {
+   "name": "Winfield",
+   "pts": 53,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "fouled_out": [],
+   "totals": [
+    15,
+    14,
+    23,
+    53
+   ],
+   "players": [
+    [
+     "Wheatcroft",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Helmer",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Maier",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Hutto",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Steve Taylor",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Dustin Hundley",
+     null,
+     null,
+     null,
+     15
+    ]
+   ],
+   "fouls": 14
+  }
+ ]
+}

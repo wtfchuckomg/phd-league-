@@ -1,0 +1,162 @@
+{
+ "year": 1995,
+ "game": "Championship",
+ "source": "Wichita Eagle, Jan. 22, 1995 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Maize",
+   "pts": 59,
+   "quarters": [
+    13,
+    21,
+    5,
+    11,
+    9
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    11,
+    15,
+    59
+   ],
+   "players": [
+    [
+     "Welsh",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Robertson",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Wolff",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Barton",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Heath Elliott",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Schneiter",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hensler",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "fouls": 13
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 56,
+   "quarters": [
+    13,
+    12,
+    14,
+    11,
+    6
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    7,
+    10,
+    56
+   ],
+   "players": [
+    [
+     "Keller",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "John Rapp",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Brent Welch",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Troy Dusenberry",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Dan Peters",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Findlay",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Small",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Watson",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 16
+  }
+ ]
+}

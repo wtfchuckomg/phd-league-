@@ -1,0 +1,160 @@
+{
+ "year": 1995,
+ "game": "7th Place",
+ "source": "Wichita Eagle, Jan. 22, 1995 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wellington",
+   "pts": 58,
+   "quarters": [
+    17,
+    16,
+    7,
+    18
+   ],
+   "fouled_out": [],
+   "totals": [
+    25,
+    8,
+    13,
+    58
+   ],
+   "players": [
+    [
+     "Boster",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jesse Cornejo",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Hinshaw",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Teague",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Weber",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "C. Farley",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "D. Farley",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Burnett",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "fouls": 19
+  },
+  {
+   "name": "Chapman",
+   "pts": 36,
+   "quarters": [
+    9,
+    10,
+    4,
+    13
+   ],
+   "fouled_out": [],
+   "totals": [
+    13,
+    10,
+    16,
+    36
+   ],
+   "players": [
+    [
+     "Frey",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Mike Pfannenstiel",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hines",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ferguson",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Hess",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Paul",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Van DeCreek",
+     null,
+     null,
+     null,
+     16
+    ]
+   ],
+   "fouls": 16
+  }
+ ]
+}

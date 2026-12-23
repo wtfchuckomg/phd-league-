@@ -1,0 +1,167 @@
+{
+ "year": 1995,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 21, 1995 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 77,
+   "quarters": [
+    16,
+    17,
+    14,
+    30
+   ],
+   "fouled_out": [],
+   "totals": [
+    27,
+    20,
+    32,
+    77
+   ],
+   "players": [
+    [
+     "Funk",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "M. McLaren",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Smith",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Washburn",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Hutson",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Hinnenkamp",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Barrett Long",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Briggs",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Donald Langley",
+     null,
+     null,
+     null,
+     17
+    ]
+   ],
+   "fouls": 13
+  },
+  {
+   "name": "Wellington",
+   "pts": 62,
+   "quarters": [
+    8,
+    12,
+    17,
+    25
+   ],
+   "fouled_out": [],
+   "totals": [
+    23,
+    12,
+    15,
+    62
+   ],
+   "players": [
+    [
+     "Boster",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jesse Cornejo",
+     null,
+     null,
+     null,
+     24
+    ],
+    [
+     "Biles",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Hinshaw",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Teague",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Weber",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Gough",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "fouls": 27
+  }
+ ]
+}

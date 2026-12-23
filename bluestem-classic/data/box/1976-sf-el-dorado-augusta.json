@@ -1,0 +1,152 @@
+{
+ "year": 1976,
+ "game": "Semifinals",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 62,
+   "quarters": [
+    11,
+    20,
+    19,
+    12
+   ],
+   "fouls": 7,
+   "fouled_out": [],
+   "totals": [
+    27,
+    8,
+    14,
+    62
+   ],
+   "players": [
+    [
+     "Cook",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Leach",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Charlie Silver",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Anderson",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Taylor",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Leiker",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Garland",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Gray",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "Augusta",
+   "pts": 49,
+   "quarters": [
+    12,
+    10,
+    10,
+    17
+   ],
+   "fouls": 10,
+   "fouled_out": [],
+   "totals": [
+    23,
+    3,
+    4,
+    49
+   ],
+   "players": [
+    [
+     "John Freeman",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Luper",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Stewart",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Grimm",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Sanfort",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Alfaro",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "year": 1976,
+ "game": "7th Place",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Mulvane",
+   "pts": 70,
+   "quarters": [
+    null,
+    14,
+    null,
+    20
+   ],
+   "fouls": 23,
+   "fouled_out": [],
+   "totals": [
+    28,
+    14,
+    23,
+    70
+   ],
+   "players": [
+    [
+     "Turner",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Sorenson",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Kent Hughes",
+     null,
+     null,
+     null,
+     26
+    ],
+    [
+     "Butts",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Fry",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Crawford",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Stunkel",
+     null,
+     null,
+     null,
+     13
+    ]
+   ]
+  },
+  {
+   "name": "Remington",
+   "pts": 56,
+   "quarters": [
+    15,
+    15,
+    13,
+    13
+   ],
+   "fouls": 19,
+   "fouled_out": [],
+   "totals": [
+    18,
+    20,
+    35,
+    56
+   ],
+   "players": [
+    [
+     "Mann",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Frerking",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Patterson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "James Eicher",
+     null,
+     null,
+     null,
+     25
+    ],
+    [
+     "Regier",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Augustine",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Smith",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Kristewirth",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  }
+ ],
+ "fixes": [
+  "Mulvane's 1st and 3rd quarters unreadable (printed total 40); they come to 36 together"
+ ]
+}

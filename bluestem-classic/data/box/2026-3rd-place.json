@@ -3,7 +3,7 @@
  "game": "3rd Place",
  "source": "Quarters and points Chuck sent 2026-12-23",
  "fixes": [
-  "4th quarter printed Emporia 15, CHIEF 15; the 58-47 final makes it 17-13"
+  "3rd quarter from the story: Emporia led 43-32 after three"
  ],
  "columns": [
   "name",
@@ -19,8 +19,8 @@
    "quarters": [
     16,
     11,
-    7,
-    13
+    5,
+    15
    ],
    "players": [
     [
@@ -80,8 +80,8 @@
    "quarters": [
     9,
     16,
-    16,
-    17
+    18,
+    15
    ],
    "players": [
     [

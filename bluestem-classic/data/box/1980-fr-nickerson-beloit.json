@@ -1,0 +1,159 @@
+{
+ "year": 1980,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 23, 1980 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Nickerson",
+   "pts": 60,
+   "quarters": [
+    18,
+    18,
+    14,
+    10
+   ],
+   "fouled_out": [],
+   "totals": [
+    29,
+    2,
+    7,
+    60
+   ],
+   "players": [
+    [
+     "Randy Stange",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Jerry Neufeld",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Mike Dirks",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Wayne Ziegler",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Ullom",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Murray",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Daniels",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Osborne",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 18
+  },
+  {
+   "name": "Beloit",
+   "pts": 40,
+   "quarters": [
+    0,
+    10,
+    18,
+    12
+   ],
+   "fouled_out": [],
+   "totals": [
+    16,
+    8,
+    16,
+    40
+   ],
+   "players": [
+    [
+     "Troy Hawk",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Fulhage",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Murray",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Bice",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Alexander",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Heiman",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Plymire",
+     null,
+     null,
+     null,
+     3
+    ]
+   ]
+  }
+ ]
+}

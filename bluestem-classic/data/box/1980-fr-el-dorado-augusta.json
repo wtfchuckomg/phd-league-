@@ -1,0 +1,160 @@
+{
+ "year": 1980,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 23, 1980 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 66,
+   "quarters": [
+    19,
+    18,
+    10,
+    19
+   ],
+   "fouled_out": [],
+   "totals": [
+    28,
+    10,
+    15,
+    66
+   ],
+   "players": [
+    [
+     "Mike McCluskey",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Eric Cooper",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Orndorff",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Andrews",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Meyer",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Arbuckle",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Gorman",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Boardman",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Balzer",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "fouls": 13
+  },
+  {
+   "name": "Augusta",
+   "pts": 42,
+   "quarters": [
+    6,
+    12,
+    16,
+    8
+   ],
+   "fouled_out": [],
+   "totals": [
+    18,
+    6,
+    10,
+    42
+   ],
+   "players": [
+    [
+     "Russell Gibson",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Eric Grooms",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Hess",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Patterson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Gosch",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Zinn",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 9
+  }
+ ]
+}

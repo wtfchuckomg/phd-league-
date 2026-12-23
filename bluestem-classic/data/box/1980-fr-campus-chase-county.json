@@ -1,0 +1,181 @@
+{
+ "year": 1980,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 22, 1980 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Campus",
+   "pts": 84,
+   "quarters": [
+    20,
+    25,
+    19,
+    20
+   ],
+   "fouled_out": [],
+   "totals": [
+    35,
+    14,
+    22,
+    84
+   ],
+   "players": [
+    [
+     "Darryl Wiesner",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Kirtley",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Haywood",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Stroud",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Slay",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Barton",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Schreiber",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Shepherds",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Sellers",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "George",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Magness",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "fouls": 24
+  },
+  {
+   "name": "Chase County",
+   "pts": 44,
+   "quarters": [
+    8,
+    20,
+    10,
+    6
+   ],
+   "fouled_out": [],
+   "totals": [
+    15,
+    14,
+    25,
+    44
+   ],
+   "players": [
+    [
+     "Jay Redick",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Barr",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Cress",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Bruch",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Osgood",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Sigler",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Cahoone",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "fouls": 19
+  }
+ ]
+}

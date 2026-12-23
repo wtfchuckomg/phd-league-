@@ -1,2 +1,98 @@
-{"1972": {"First Team": [["Steve Armagost","Chase County"],["Rick Borchers","Sedan"],["Mike Fagg","El Dorado"],["Lyn Roberts","Augusta"],["Joe Spellman","El Dorado"]],
-          "Second Team": [["Randy Huddleston","Augusta"],["Ron Karlin","Nickerson"],["Dave Livingston","El Dorado"],["Ken Ohley","Pratt"],["Ken Parker","Wichita South"]]}}
+{
+ "1972": {
+  "First Team": [
+   [
+    "Steve Armagost",
+    "Chase County"
+   ],
+   [
+    "Rick Borchers",
+    "Sedan"
+   ],
+   [
+    "Mike Fagg",
+    "El Dorado"
+   ],
+   [
+    "Lyn Roberts",
+    "Augusta"
+   ],
+   [
+    "Joe Spellman",
+    "El Dorado"
+   ]
+  ],
+  "Second Team": [
+   [
+    "Randy Huddleston",
+    "Augusta"
+   ],
+   [
+    "Ron Karlin",
+    "Nickerson"
+   ],
+   [
+    "Dave Livingston",
+    "El Dorado"
+   ],
+   [
+    "Ken Ohley",
+    "Pratt"
+   ],
+   [
+    "Ken Parker",
+    "Wichita South"
+   ]
+  ]
+ },
+ "1973": {
+  "First Team": [
+   [
+    "Steve Armagost",
+    "Chase County"
+   ],
+   [
+    "Larry Firebaugh",
+    "Augusta"
+   ],
+   [
+    "Rick Borchers",
+    "Sedan"
+   ],
+   [
+    "Ron Parker",
+    "El Dorado"
+   ],
+   [
+    "Mike Watts",
+    "El Dorado"
+   ]
+  ],
+  "Second Team": [
+   [
+    "Dave McCarty",
+    "Wichita South"
+   ],
+   [
+    "Blake Schreck",
+    "Wichita South"
+   ],
+   [
+    "Wayne Gifford",
+    "Derby"
+   ],
+   [
+    "Steve Gillies",
+    "El Dorado"
+   ],
+   [
+    "Joe Ayers",
+    "Chase County"
+   ],
+   [
+    "Rodney Dickens",
+    "Sedan"
+   ]
+  ]
+ }
+}

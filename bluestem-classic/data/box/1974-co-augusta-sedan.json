@@ -1,0 +1,169 @@
+{
+ "year": 1974,
+ "game": "Consolation",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 57,
+   "quarters": [
+    10,
+    10,
+    15,
+    22
+   ],
+   "fouls": 15,
+   "fouled_out": [],
+   "totals": [
+    22,
+    13,
+    null,
+    57
+   ],
+   "players": [
+    [
+     "Critchfield",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "John Freeman",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Sonny Simon",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Dennis Roberts",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Suther",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mike Lytle",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Ruggles",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mannes",
+     null,
+     null,
+     null,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "Sedan",
+   "pts": 46,
+   "quarters": [
+    8,
+    13,
+    17,
+    8
+   ],
+   "fouls": 16,
+   "fouled_out": [],
+   "totals": [
+    19,
+    8,
+    null,
+    46
+   ],
+   "players": [
+    [
+     "Hills",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Scott Gray",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Carra",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Stephenson",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Mark Davis",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "McAlister",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Bruner",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Bill Uhls",
+     null,
+     null,
+     null,
+     9
+    ]
+   ]
+  }
+ ],
+ "fixes": [
+  "Augusta's lines add to 59; 57 (22 FG, 13 FT) and the quarters say 57. Mannes' 2 taken off"
+ ]
+}

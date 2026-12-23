@@ -1,0 +1,134 @@
+{
+ "year": 1974,
+ "game": "Consolation",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Nickerson",
+   "pts": 65,
+   "quarters": [
+    18,
+    17,
+    15,
+    15
+   ],
+   "fouls": 11,
+   "fouled_out": [],
+   "totals": [
+    28,
+    9,
+    null,
+    65
+   ],
+   "players": [
+    [
+     "Gary Schmitt",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Davis",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Randy Mathias",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Roger Hoffman",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Bob Turner",
+     null,
+     null,
+     null,
+     20
+    ]
+   ]
+  },
+  {
+   "name": "Chase County",
+   "pts": 40,
+   "quarters": [
+    14,
+    8,
+    10,
+    8
+   ],
+   "fouls": 12,
+   "fouled_out": [],
+   "totals": [
+    18,
+    4,
+    null,
+    40
+   ],
+   "players": [
+    [
+     "Shumate",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Commons",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ringler",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Houser",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Doug Cahoone",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Wilson",
+     null,
+     null,
+     null,
+     10
+    ]
+   ]
+  }
+ ],
+ "fixes": [
+  "Nickerson's lines add to 62; 65 (28 FG, 9 FT) and the quarters say 65, so 3 points aren't on any line"
+ ]
+}

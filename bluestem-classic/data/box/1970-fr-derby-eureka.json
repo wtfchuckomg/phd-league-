@@ -1,0 +1,226 @@
+{
+ "year": 1970,
+ "game": "First Round",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "names": "first names carried from the 1969 Derby yearbook list; 1970 story (B.F. Pringle Jr.): Terry Cloud, Lee Ayers, Rod Degarmo, Larry Johnson, Jeff Deschaine",
+ "columns": [
+  "name",
+  "fg",
+  "fga",
+  "ftm",
+  "fta",
+  "reb",
+  "pf",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Derby",
+   "pts": 59,
+   "quarters": [
+    11,
+    17,
+    13,
+    18
+   ],
+   "team_reb": 4,
+   "totals": [
+    16,
+    45,
+    27,
+    34,
+    35,
+    19,
+    59
+   ],
+   "players": [
+    [
+     "Larry Johnson",
+     3,
+     7,
+     9,
+     10,
+     2,
+     3,
+     15
+    ],
+    [
+     "Lester Udden",
+     5,
+     6,
+     5,
+     7,
+     6,
+     4,
+     15
+    ],
+    [
+     "Hermreck",
+     0,
+     1,
+     2,
+     3,
+     6,
+     2,
+     2
+    ],
+    [
+     "Kevin Hoesch",
+     5,
+     16,
+     9,
+     11,
+     11,
+     0,
+     19
+    ],
+    [
+     "Boggs",
+     1,
+     2,
+     0,
+     0,
+     1,
+     1,
+     2
+    ],
+    [
+     "Rightman",
+     1,
+     1,
+     1,
+     2,
+     1,
+     4,
+     3
+    ],
+    [
+     "Bill Townsley",
+     1,
+     3,
+     1,
+     1,
+     2,
+     4,
+     3
+    ],
+    [
+     "Greg Swalwell",
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Jimmy Martinez",
+     0,
+     6,
+     0,
+     0,
+     2,
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "Eureka",
+   "pts": 56,
+   "quarters": [
+    14,
+    12,
+    15,
+    15
+   ],
+   "team_reb": 5,
+   "totals": [
+    21,
+    46,
+    14,
+    28,
+    30,
+    20,
+    56
+   ],
+   "players": [
+    [
+     "Roger Bilson",
+     9,
+     12,
+     1,
+     2,
+     5,
+     5,
+     19
+    ],
+    [
+     "Bediorew",
+     2,
+     8,
+     2,
+     2,
+     3,
+     2,
+     6
+    ],
+    [
+     "Ron Hawthorne",
+     4,
+     8,
+     0,
+     2,
+     1,
+     3,
+     8
+    ],
+    [
+     "Duke Coulter",
+     3,
+     7,
+     5,
+     11,
+     4,
+     2,
+     11
+    ],
+    [
+     "Wilson",
+     0,
+     4,
+     4,
+     8,
+     8,
+     4,
+     4
+    ],
+    [
+     "Starkey",
+     3,
+     4,
+     2,
+     2,
+     2,
+     1,
+     8
+    ],
+    [
+     "Chilcott",
+     0,
+     3,
+     0,
+     1,
+     2,
+     3,
+     0
+    ]
+   ]
+  }
+ ],
+ "fixes": [
+  "Eureka FG attempts total prints 36 (58.3%); the player lines add to 46, used 46",
+  "Eureka rebounds total prints 25 = players only; with the 5 team rebounds it is 30"
+ ]
+}

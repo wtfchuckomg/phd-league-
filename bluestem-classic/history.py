@@ -198,8 +198,16 @@ for B, g, Y in BOXES:
     sb = (f'<div class="card sb">{side(A, "")}<div class="mid"><div class="fin">Final{"/" + g["ot"] if g["ot"] else ""}</div>'
           f'{lst}</div>{side(H, "h l")}</div>')
     PF = B.get("columns", [])[3:4] == ["pf"]   # older layout: FT made only, plus each player's fouls
+    FULL = B.get("columns", [])[2:3] == ["fga"]   # name,fg,fga,ftm,fta,reb,pf,pts: shot attempts, rebounds, fouls
     def team_table(t):
-        if PF:
+        if FULL:
+            def r6(c, p): return (f'<td class="n">{ft(p[1], p[2])}</td><td class="n">{ft(p[3], p[4])}</td><td class="n">{dv(p[5])}</td>'
+                                  f'<td class="n">{dv(p[6])}</td><td class="n">{dv(p[7])}</td>')
+            rows = "".join(f'<tr><td>{e(p[0])}</td>{r6(0, p)}</tr>' for p in t["players"])
+            if t.get("team_reb") is not None: rows += f'<tr><td>Team</td><td></td><td></td><td class="n">{t["team_reb"]}</td><td></td><td></td></tr>'
+            rows += f'<tr class="tot"><td>Totals</td>{r6(0, [None] + t["totals"])}</tr>'
+            hd = '<th>Player</th><th class="n">FG</th><th class="n">FT</th><th class="n">REB</th><th class="n">PF</th><th class="n">PTS</th>'
+        elif PF:
             rows = "".join(f'<tr><td>{e(p[0])}</td><td class="n">{p[1]}</td><td class="n">{p[2]}</td><td class="n">{p[3]}</td><td class="n">{p[4]}</td></tr>' for p in t["players"])
             rows += '<tr class="tot"><td>Totals</td>' + "".join(f'<td class="n">{v}</td>' for v in t["totals"]) + '</tr>'
             hd = '<th>Player</th><th class="n">FG</th><th class="n">FT</th><th class="n">PF</th><th class="n">PTS</th>'

@@ -1,0 +1,167 @@
+{
+ "year": 2010,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 23, 2010 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 54,
+   "quarters": [
+    12,
+    8,
+    17,
+    11,
+    6
+   ],
+   "players": [
+    [
+     "Tunnell",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Kinder",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Gardiner",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Shephard",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Phillips",
+     null,
+     null,
+     null,
+     26
+    ],
+    [
+     "Warren",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Kirkpatrick",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    54
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Newton",
+   "pts": 56,
+   "quarters": [
+    9,
+    13,
+    9,
+    17,
+    8
+   ],
+   "players": [
+    [
+     "Preston",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Rambo",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Al. Vermillion",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Au. Vermillion",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Moreland",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Harms",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Denno",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Dorrell",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Alexander",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    56
+   ],
+   "fouled_out": []
+  }
+ ]
+}

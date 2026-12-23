@@ -1,0 +1,216 @@
+{
+ "year": 2010,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 23, 2010 (newspapers.com)",
+ "fixes": [
+  "LeMaster's points are cut off in print; his 4 baskets and 1 free throw make 9, and the totals make 70"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 61,
+   "quarters": [
+    14,
+    16,
+    20,
+    11
+   ],
+   "players": [
+    [
+     "Keaton Lewis",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Knox",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Martin",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Small",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Reynolds",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Laveist",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Boswell",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Floyd",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Rasmussen",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Knott",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Griffith",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Washington",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    61
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 70,
+   "quarters": [
+    13,
+    16,
+    17,
+    24
+   ],
+   "players": [
+    [
+     "Cornejo",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Fiegel",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Jablonski",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "LeMaster",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Bailey",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Richardson",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Taylor",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Phox",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Burton",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Clark",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Tisdale",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    70
+   ],
+   "fouled_out": []
+  }
+ ]
+}

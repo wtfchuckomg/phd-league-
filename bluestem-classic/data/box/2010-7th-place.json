@@ -1,0 +1,137 @@
+{
+ "year": 2010,
+ "game": "7th Place",
+ "source": "Wichita Eagle, Jan. 24, 2010 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 44,
+   "quarters": [
+    8,
+    14,
+    10,
+    12
+   ],
+   "players": [
+    [
+     "Shephard",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Kinder",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Gardiner",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Phillips",
+     null,
+     null,
+     null,
+     20
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    44
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Trinity",
+   "pts": 48,
+   "quarters": [
+    19,
+    6,
+    10,
+    13
+   ],
+   "players": [
+    [
+     "Billings",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Brewer",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Dohm",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Kempin",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Netherton",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Ziesch",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Kessinger",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Burns",
+     null,
+     null,
+     null,
+     16
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    48
+   ],
+   "fouled_out": []
+  }
+ ]
+}

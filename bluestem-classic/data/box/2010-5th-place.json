@@ -1,0 +1,165 @@
+{
+ "year": 2010,
+ "game": "5th Place",
+ "source": "Wichita Eagle, Jan. 24, 2010 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Newton",
+   "pts": 31,
+   "quarters": [
+    8,
+    8,
+    6,
+    9
+   ],
+   "players": [
+    [
+     "Al. Vermillion",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Au. Vermillion",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Denno",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Preston",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Harms",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Rambo",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Dorrell",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Moreland",
+     null,
+     null,
+     null,
+     7
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    31
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Campus",
+   "pts": 57,
+   "quarters": [
+    18,
+    13,
+    15,
+    11
+   ],
+   "players": [
+    [
+     "Blaha",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Brown",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Brundige",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Charles",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Schuelke",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Meier",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Brett Thomas",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Flax",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    57
+   ],
+   "fouled_out": []
+  }
+ ]
+}

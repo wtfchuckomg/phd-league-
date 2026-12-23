@@ -1,0 +1,158 @@
+{
+ "year": 2010,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 22, 2010 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Campus",
+   "pts": 44,
+   "quarters": [
+    8,
+    10,
+    18,
+    9
+   ],
+   "players": [
+    [
+     "Brown",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Charles",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Schuelke",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Meier",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Brett Thomas",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Flax",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    44
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Great Bend",
+   "pts": 57,
+   "quarters": [
+    14,
+    19,
+    15,
+    9
+   ],
+   "players": [
+    [
+     "Basye",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Hildebrand",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Marshall",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Gray",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Ellis",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Zamarripa",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Bowman",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Casey",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Their",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    57
+   ],
+   "fouled_out": []
+  }
+ ]
+}

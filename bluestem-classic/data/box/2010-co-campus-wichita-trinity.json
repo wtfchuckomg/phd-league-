@@ -1,0 +1,172 @@
+{
+ "year": 2010,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 23, 2010 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Trinity",
+   "pts": 46,
+   "quarters": [
+    12,
+    7,
+    15,
+    12
+   ],
+   "players": [
+    [
+     "Billings",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Burns",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Kempin",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Netherton",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Kessinger",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Dohm",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Ziesch",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Meisch",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Brewer",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    46
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Campus",
+   "pts": 53,
+   "quarters": [
+    13,
+    10,
+    13,
+    17
+   ],
+   "players": [
+    [
+     "Schuelke",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Brown",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Meier",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Charles",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Brett Thomas",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Brundige",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Flax",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Blaha",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    53
+   ],
+   "fouled_out": []
+  }
+ ]
+}

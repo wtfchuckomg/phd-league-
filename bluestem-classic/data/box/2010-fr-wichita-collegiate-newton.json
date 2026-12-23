@@ -1,0 +1,179 @@
+{
+ "year": 2010,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 22, 2010 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Newton",
+   "pts": 36,
+   "quarters": [
+    13,
+    7,
+    5,
+    11
+   ],
+   "players": [
+    [
+     "Al. Vermillion",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Au. Vermillion",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Denno",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Preston",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Harms",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Dorrell",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Rambo",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Lawrence",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    36
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 72,
+   "quarters": [
+    28,
+    11,
+    23,
+    10
+   ],
+   "players": [
+    [
+     "Cornejo",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Richardson",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Fiegel",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Tisdale",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "LeMaster",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Burton",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Jablonski",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Phox",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Bailey",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Clark",
+     null,
+     null,
+     null,
+     15
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    72
+   ],
+   "fouled_out": []
+  }
+ ]
+}

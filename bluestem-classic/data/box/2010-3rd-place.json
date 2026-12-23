@@ -1,0 +1,186 @@
+{
+ "year": 2010,
+ "game": "3rd Place",
+ "source": "Wichita Eagle, Jan. 24, 2010 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 50,
+   "quarters": [
+    12,
+    17,
+    13,
+    8
+   ],
+   "players": [
+    [
+     "Just",
+     null,
+     null,
+     null,
+     24
+    ],
+    [
+     "Clites",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Bookout",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Jensen",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Christian Locke",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Payne",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Brown",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Hastin",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    50
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 59,
+   "quarters": [
+    14,
+    13,
+    15,
+    17
+   ],
+   "players": [
+    [
+     "Martin",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Reynolds",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Small",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Knox",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Keaton Lewis",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Boswell",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Laveist",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Knott",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Rasmussen",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Floyd",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Griffith",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    59
+   ],
+   "fouled_out": []
+  }
+ ]
+}

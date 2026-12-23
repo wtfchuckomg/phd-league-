@@ -1,0 +1,172 @@
+{
+ "year": 2010,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 23, 2010 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 32,
+   "quarters": [
+    8,
+    7,
+    9,
+    8
+   ],
+   "players": [
+    [
+     "Christian Locke",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Jensen",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Just",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Bookout",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Clites",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Brown",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hastin",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Payne",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    32
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Great Bend",
+   "pts": 47,
+   "quarters": [
+    16,
+    10,
+    8,
+    13
+   ],
+   "players": [
+    [
+     "Basye",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hildebrand",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Their",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Marshall",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Zamarripa",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Ellis",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Gray",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Bowman",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Casey",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    47
+   ],
+   "fouled_out": []
+  }
+ ]
+}

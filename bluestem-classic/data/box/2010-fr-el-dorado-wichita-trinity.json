@@ -1,0 +1,158 @@
+{
+ "year": 2010,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 22, 2010 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Trinity",
+   "pts": 53,
+   "quarters": [
+    13,
+    11,
+    10,
+    19
+   ],
+   "players": [
+    [
+     "Billings",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Dohm",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Kempin",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Netherton",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Ziesch",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Kessinger",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Burns",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Meisch",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    53
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 56,
+   "quarters": [
+    15,
+    14,
+    9,
+    18
+   ],
+   "players": [
+    [
+     "Payne",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Christian Locke",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Just",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Jensen",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Bookout",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Clites",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Brown",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    56
+   ],
+   "fouled_out": []
+  }
+ ]
+}

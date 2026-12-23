@@ -1,0 +1,172 @@
+{
+ "year": 2010,
+ "game": "Championship",
+ "source": "Wichita Eagle, Jan. 24, 2010 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 53,
+   "quarters": [
+    10,
+    10,
+    19,
+    14
+   ],
+   "players": [
+    [
+     "LeMaster",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Jablonski",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Bailey",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Fiegel",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Cornejo",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Clark",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Taylor",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Burton",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Phox",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Richardson",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    53
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Great Bend",
+   "pts": 58,
+   "quarters": [
+    14,
+    19,
+    7,
+    18
+   ],
+   "players": [
+    [
+     "Marshall",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Their",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Zamarripa",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Basye",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Gray",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Ellis",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Casey",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    58
+   ],
+   "fouled_out": []
+  }
+ ]
+}

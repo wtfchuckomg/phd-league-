@@ -1,0 +1,156 @@
+{
+ "year": 1975,
+ "game": "First Round",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "fixes": [
+  "Chase County 'Doolittle 1, 16' read as Doolittle 15 (what makes 81)",
+  "Derby lines add to 56; 57 (24 FG, 9 FT) and quarters say 57, so 1 point isn't on any line"
+ ],
+ "teams": [
+  {
+   "name": "Chase County",
+   "pts": 81,
+   "quarters": [
+    19,
+    17,
+    17,
+    28
+   ],
+   "fouls": 16,
+   "fouled_out": [],
+   "totals": [
+    32,
+    17,
+    null,
+    81
+   ],
+   "players": [
+    [
+     "Ramsey",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Potter",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Doolittle",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Ringler",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Stubenhofer",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Soyer",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Thompson",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "Derby",
+   "pts": 57,
+   "quarters": [
+    13,
+    17,
+    18,
+    9
+   ],
+   "fouls": 22,
+   "fouled_out": [],
+   "totals": [
+    24,
+    9,
+    null,
+    57
+   ],
+   "players": [
+    [
+     "Osborn",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Lang",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Griffith",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Kersting",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Thompson",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Howard",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Buck",
+     null,
+     null,
+     null,
+     1
+    ]
+   ]
+  }
+ ]
+}

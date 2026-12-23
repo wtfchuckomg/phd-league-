@@ -1,0 +1,165 @@
+{
+ "year": 1999,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 23, 1999 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Chapman",
+   "pts": 64,
+   "quarters": [
+    17,
+    17,
+    13,
+    17
+   ],
+   "fouled_out": [],
+   "totals": [
+    23,
+    15,
+    22,
+    64
+   ],
+   "players": [
+    [
+     "Heller",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Owen",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Kluesner",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Zook",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Fisher",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Crump",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Toms",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Ricard",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Bathurst",
+     null,
+     null,
+     null,
+     11
+    ]
+   ]
+  },
+  {
+   "name": "Bluestem",
+   "pts": 37,
+   "quarters": [
+    10,
+    6,
+    5,
+    16
+   ],
+   "fouled_out": [],
+   "totals": [
+    13,
+    11,
+    14,
+    37
+   ],
+   "players": [
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Carson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Thompson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Swagger",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Watkins",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Basquez",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Krebs",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  }
+ ]
+}

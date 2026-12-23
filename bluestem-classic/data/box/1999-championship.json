@@ -1,0 +1,172 @@
+{
+ "year": 1999,
+ "game": "Championship",
+ "source": "Wichita Eagle, Jan. 24, 1999 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 64,
+   "quarters": [
+    12,
+    10,
+    19,
+    23
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    19,
+    26,
+    64
+   ],
+   "players": [
+    [
+     "Chad Lang",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Charlie Myers",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Spencer Stewart",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Ryan Wilbanks",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Nathan Hiebert",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Casey McBride",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Kellen Huggins",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Jamie Copeland",
+     null,
+     null,
+     null,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 56,
+   "quarters": [
+    14,
+    14,
+    9,
+    19
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    7,
+    15,
+    56
+   ],
+   "players": [
+    [
+     "Kurt Cornejo",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Brett Begnoche",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Matt Rohr",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Mike Mileusnic",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Chris Shanks",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Matt Peters",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Robbie Wilkins",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Micale Habtermariam",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Stratton Sigler",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  }
+ ]
+}

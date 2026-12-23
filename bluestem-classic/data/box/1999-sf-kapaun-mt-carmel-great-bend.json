@@ -1,0 +1,216 @@
+{
+ "year": 1999,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 23, 1999 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 66,
+   "quarters": [
+    17,
+    11,
+    14,
+    24
+   ],
+   "fouled_out": [],
+   "totals": [
+    22,
+    16,
+    21,
+    66
+   ],
+   "players": [
+    [
+     "Kurt Cornejo",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Matt Rohr",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Mike Mileusnic",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Chris Shanks",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Matt Peters",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Wilkins",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Micale Habtermariam",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "A. Powers",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Stratton Sigler",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Josh Schoenhofer",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Pickert",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "R. Powers",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 18
+  },
+  {
+   "name": "Great Bend",
+   "pts": 55,
+   "quarters": [
+    13,
+    10,
+    14,
+    18
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    11,
+    15,
+    55
+   ],
+   "players": [
+    [
+     "Keeley",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Guthrie",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Miller",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Fanshier",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mazouch",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Ramirez",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Snyder",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Crane",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Noffsinger",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Beahm",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Chambers",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 19
+  }
+ ]
+}

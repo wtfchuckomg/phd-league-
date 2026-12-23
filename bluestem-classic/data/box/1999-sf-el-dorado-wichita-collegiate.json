@@ -1,0 +1,165 @@
+{
+ "year": 1999,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 23, 1999 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 57,
+   "quarters": [
+    10,
+    19,
+    17,
+    11
+   ],
+   "fouled_out": [],
+   "totals": [
+    23,
+    6,
+    7,
+    57
+   ],
+   "players": [
+    [
+     "Chad Lang",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Charlie Myers",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Spencer Stewart",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Ryan Wilbanks",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Nathan Hiebert",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Kellen Huggins",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Jamie Copeland",
+     null,
+     null,
+     null,
+     6
+    ]
+   ]
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 37,
+   "quarters": [
+    7,
+    9,
+    7,
+    14
+   ],
+   "fouled_out": [],
+   "totals": [
+    13,
+    6,
+    10,
+    37
+   ],
+   "players": [
+    [
+     "Elkouri",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Jost",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Williams",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Morse",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Freeman",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Brett Sweeney",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Kater",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Peterson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Alexander",
+     null,
+     null,
+     null,
+     3
+    ]
+   ]
+  }
+ ]
+}

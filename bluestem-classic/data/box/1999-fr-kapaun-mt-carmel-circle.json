@@ -1,0 +1,172 @@
+{
+ "year": 1999,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 22, 1999 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 50,
+   "quarters": [
+    15,
+    11,
+    8,
+    16
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    9,
+    11,
+    50
+   ],
+   "players": [
+    [
+     "Kurt Cornejo",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Matt Rohr",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Mike Mileusnic",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Chris Shanks",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Matt Peters",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Micale Habtermariam",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Stratton Sigler",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Josh Schoenhofer",
+     null,
+     null,
+     null,
+     8
+    ]
+   ]
+  },
+  {
+   "name": "Circle",
+   "pts": 48,
+   "quarters": [
+    9,
+    12,
+    16,
+    11
+   ],
+   "fouled_out": [],
+   "totals": [
+    15,
+    16,
+    22,
+    48
+   ],
+   "players": [
+    [
+     "Tyler Ryan",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Mike Hodges",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jeremy Hayes",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Brandon Hendrix",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Mark Prilliman",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Toby White",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Travis Brundege",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Jake Myers",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Ryan Murphy",
+     null,
+     null,
+     null,
+     24
+    ]
+   ]
+  }
+ ]
+}

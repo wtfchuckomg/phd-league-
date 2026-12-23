@@ -1,0 +1,172 @@
+{
+ "year": 1999,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 23, 1999 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 65,
+   "quarters": [
+    9,
+    16,
+    16,
+    24
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    30,
+    37,
+    65
+   ],
+   "players": [
+    [
+     "Tyler Ryan",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Mike Hodges",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Jeremy Hayes",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Brandon Hendrix",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Mark Prilliman",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Toby White",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Travis Brundege",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jake Myers",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ryan Murphy",
+     null,
+     null,
+     null,
+     21
+    ]
+   ]
+  },
+  {
+   "name": "Winfield",
+   "pts": 44,
+   "quarters": [
+    9,
+    16,
+    8,
+    11
+   ],
+   "fouled_out": [],
+   "totals": [
+    18,
+    7,
+    14,
+    44
+   ],
+   "players": [
+    [
+     "Wheatcroft",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Ramirez",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jason Mettling",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Snyder",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ben Vargas",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Josh Mettling",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Nathan Vargas",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Nick Biby",
+     null,
+     null,
+     null,
+     25
+    ]
+   ]
+  }
+ ]
+}

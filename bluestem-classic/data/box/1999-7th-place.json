@@ -1,0 +1,151 @@
+{
+ "year": 1999,
+ "game": "7th Place",
+ "source": "Wichita Eagle, Jan. 24, 1999 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 91,
+   "quarters": [
+    24,
+    16,
+    25,
+    26
+   ],
+   "fouled_out": [],
+   "totals": [
+    30,
+    26,
+    36,
+    91
+   ],
+   "players": [
+    [
+     "Wheatcroft",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Ramirez",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Jason Mettling",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Davis",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Josh Mettling",
+     null,
+     null,
+     null,
+     31
+    ],
+    [
+     "Nick Biby",
+     null,
+     null,
+     null,
+     30
+    ]
+   ]
+  },
+  {
+   "name": "Bluestem",
+   "pts": 51,
+   "quarters": [
+    13,
+    16,
+    14,
+    8
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    12,
+    24,
+    51
+   ],
+   "players": [
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Carson",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Graves",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Thompson",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Swagger",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Watkins",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Basquez",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Krebs",
+     null,
+     null,
+     null,
+     8
+    ]
+   ]
+  }
+ ]
+}

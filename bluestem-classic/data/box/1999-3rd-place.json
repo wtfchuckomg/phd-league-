@@ -1,0 +1,139 @@
+{
+ "year": 1999,
+ "game": "3rd Place",
+ "source": "Wichita Eagle, Jan. 24, 1999 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 43,
+   "quarters": [
+    9,
+    11,
+    9,
+    6,
+    8
+   ],
+   "fouled_out": [],
+   "totals": [
+    15,
+    11,
+    15,
+    43
+   ],
+   "players": [
+    [
+     "Williams",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Morse",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Freeman",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Brett Sweeney",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Alexander",
+     null,
+     null,
+     null,
+     6
+    ]
+   ]
+  },
+  {
+   "name": "Great Bend",
+   "pts": 38,
+   "quarters": [
+    6,
+    15,
+    7,
+    7,
+    3
+   ],
+   "fouled_out": [],
+   "totals": [
+    13,
+    6,
+    7,
+    38
+   ],
+   "players": [
+    [
+     "Keeley",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Miller",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Fanshier",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mazouch",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Snyder",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Crane",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Beahm",
+     null,
+     null,
+     null,
+     6
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "year": 1999,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 22, 1999 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 74,
+   "quarters": [
+    20,
+    19,
+    22,
+    13
+   ],
+   "fouled_out": [],
+   "totals": [
+    28,
+    14,
+    18,
+    74
+   ],
+   "players": [
+    [
+     "Elkouri",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Jost",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Williams",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Morse",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Freeman",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Brett Sweeney",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Kater",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Peterson",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Overstake",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Alexander",
+     null,
+     null,
+     null,
+     6
+    ]
+   ]
+  },
+  {
+   "name": "Bluestem",
+   "pts": 46,
+   "quarters": [
+    6,
+    11,
+    9,
+    20
+   ],
+   "fouled_out": [],
+   "totals": [
+    14,
+    15,
+    27,
+    46
+   ],
+   "players": [
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Carson",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "C. Thompson",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "M. Thompson",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Watkins",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Basquez",
+     null,
+     null,
+     null,
+     6
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "year": 1999,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 22, 1999 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Great Bend",
+   "pts": 70,
+   "quarters": [
+    17,
+    10,
+    21,
+    22
+   ],
+   "fouled_out": [],
+   "totals": [
+    26,
+    16,
+    27,
+    70
+   ],
+   "players": [
+    [
+     "Guthrie",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Miller",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Fanshier",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mazouch",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Ramirez",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Snyder",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Crane",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Beahm",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Chambers",
+     null,
+     null,
+     null,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "Winfield",
+   "pts": 52,
+   "quarters": [
+    7,
+    13,
+    13,
+    19
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    13,
+    27,
+    52
+   ],
+   "players": [
+    [
+     "Wheatcroft",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Manga",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Jason Mettling",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Davis",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Josh Mettling",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Nick Biby",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Ramirez",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Ben Vargas",
+     null,
+     null,
+     null,
+     3
+    ]
+   ]
+  }
+ ]
+}

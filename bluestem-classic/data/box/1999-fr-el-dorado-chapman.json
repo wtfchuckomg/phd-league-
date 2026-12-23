@@ -1,0 +1,165 @@
+{
+ "year": 1999,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 22, 1999 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 62,
+   "quarters": [
+    17,
+    20,
+    9,
+    16
+   ],
+   "fouled_out": [],
+   "totals": [
+    24,
+    11,
+    17,
+    62
+   ],
+   "players": [
+    [
+     "Chad Lang",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Charlie Myers",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Spencer Stewart",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Ryan Wilbanks",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Nathan Hiebert",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Casey McBride",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Kellen Huggins",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Jamie Copeland",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Cost",
+     null,
+     null,
+     null,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "Chapman",
+   "pts": 49,
+   "quarters": [
+    15,
+    7,
+    10,
+    17
+   ],
+   "fouled_out": [],
+   "totals": [
+    14,
+    18,
+    26,
+    49
+   ],
+   "players": [
+    [
+     "Owen",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Kluesner",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Zook",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Fisher",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Crump",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Toms",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Bathurst",
+     null,
+     null,
+     null,
+     8
+    ]
+   ]
+  }
+ ]
+}

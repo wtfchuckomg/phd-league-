@@ -1,0 +1,172 @@
+{
+ "year": 1999,
+ "game": "5th Place",
+ "source": "Wichita Eagle, Jan. 24, 1999 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 70,
+   "quarters": [
+    12,
+    12,
+    23,
+    23
+   ],
+   "fouled_out": [],
+   "totals": [
+    27,
+    14,
+    19,
+    70
+   ],
+   "players": [
+    [
+     "Tyler Ryan",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Mike Hodges",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Jeremy Hayes",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Brandon Hendrix",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Mark Prilliman",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Toby White",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Travis Brundege",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jake Myers",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Ryan Murphy",
+     null,
+     null,
+     null,
+     20
+    ]
+   ]
+  },
+  {
+   "name": "Chapman",
+   "pts": 51,
+   "quarters": [
+    17,
+    5,
+    11,
+    18
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    14,
+    24,
+    51
+   ],
+   "players": [
+    [
+     "Boltz",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Owen",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Moore",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Kluesner",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Zook",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Crump",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Toms",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Bathurst",
+     null,
+     null,
+     null,
+     9
+    ]
+   ]
+  }
+ ]
+}

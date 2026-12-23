@@ -35,7 +35,7 @@ def sc_page(slug, title, head, rows, js=""):
     d = os.path.join(HERE, "scoring", slug); os.makedirs(d, exist_ok=True)
     open(os.path.join(d, "index.html"), "w").write(p)
 
-order = sorted(CAR, key=lambda k: (-CAR[k][1], k[0].split()[-1], k[0]))
+order = sorted([k for k in CAR if CAR[k][1] > 0], key=lambda k: (-CAR[k][1], k[0].split()[-1], k[0]))
 sc_page("all-time", "All-Time Scoring",
         '<th></th><th>Player</th><th>School</th><th class="n so" data-c="3">GP</th><th class="n so on" data-c="4">PTS</th><th class="n so" data-c="5">PPG</th>',
         [f'<tr data-n="{e(n)}"><td class="rk">{i}</td><td class="pn">{e(n)}</td><td>{tm2(s)}</td><td class="n" data-v="{CAR[(n, s)][0]}">{CAR[(n, s)][0]}</td>'
@@ -47,7 +47,7 @@ def games_page(slug, title, lines):
     sc_page(slug, title, '<th></th><th>Player</th><th>School</th><th class="n">PTS</th><th>Opponent</th><th class="n">Year</th>',
             [f'<tr><td class="rk">{i}</td><td class="pn">{e(n)}</td><td>{tm2(s)}</td><td class="n"><b>{pts}</b></td><td>{tm2(o)}</td>'
              f'<td class="n yl"><a href="{u}">{y}</a></td></tr>' for i, (pts, y, n, s, o, u) in enumerate(lines, 1)])
-games_page("single-game", "Single-Game Scoring", LINES)
+games_page("single-game", "Single-Game Scoring", [x for x in LINES if x[0] > 0])   # no scoreless games shown
 games_page("25-points", "25-Point Games", [x for x in LINES if x[0] >= 25])
 games_page("20-points", "20-Point Games", [x for x in LINES if x[0] >= 20])
-print("scoring:", len(LINES), "player games,", len(CAR), "players,", sum(x[0] >= 20 for x in LINES), "20+,", sum(x[0] >= 25 for x in LINES), "25+")
+print("scoring:", len(LINES), "player games,", sum(x[0] > 0 for x in LINES), "shown,", len(CAR), "players,", sum(x[0] >= 20 for x in LINES), "20+,", sum(x[0] >= 25 for x in LINES), "25+")

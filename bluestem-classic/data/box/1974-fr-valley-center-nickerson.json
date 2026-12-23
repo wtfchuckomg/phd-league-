@@ -1,0 +1,133 @@
+{
+ "year": 1974,
+ "game": "First Round",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Valley Center",
+   "pts": 53,
+   "quarters": [
+    12,
+    11,
+    9,
+    17,
+    4
+   ],
+   "fouls": 14,
+   "fouled_out": [],
+   "totals": [
+    25,
+    3,
+    null,
+    53
+   ],
+   "players": [
+    [
+     "Stanley Carter",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Terry Hunsinger",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Gerald Lawrence",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Kelly Minerd",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Jim Dawson",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Mike Mollohan",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "Nickerson",
+   "pts": 51,
+   "quarters": [
+    8,
+    13,
+    15,
+    13,
+    2
+   ],
+   "fouls": 11,
+   "fouled_out": [],
+   "totals": [
+    20,
+    11,
+    null,
+    51
+   ],
+   "players": [
+    [
+     "Gary Schmitt",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Davis",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Mathias",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Roger Hoffman",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Bob Turner",
+     null,
+     null,
+     null,
+     20
+    ]
+   ]
+  }
+ ]
+}

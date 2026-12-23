@@ -1,0 +1,166 @@
+{
+ "year": 1974,
+ "game": "First Round",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 90,
+   "quarters": [
+    16,
+    22,
+    26,
+    26
+   ],
+   "fouls": 19,
+   "fouled_out": [],
+   "totals": [
+    40,
+    10,
+    null,
+    90
+   ],
+   "players": [
+    [
+     "Mike Watts",
+     null,
+     null,
+     null,
+     26
+    ],
+    [
+     "Steve Gillies",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Tennyson",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Burns",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Dennis Whaley",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Parker",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Butler",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Reynolds",
+     null,
+     null,
+     null,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "Chase County",
+   "pts": 48,
+   "quarters": [
+    12,
+    8,
+    10,
+    18
+   ],
+   "fouls": 14,
+   "fouled_out": [],
+   "totals": [
+    17,
+    14,
+    null,
+    48
+   ],
+   "players": [
+    [
+     "Ayers",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Ringler",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Fankhouser",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Doug Cahoone",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Wilson",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Grokett",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Williams",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Thompson",
+     null,
+     null,
+     null,
+     1
+    ]
+   ]
+  }
+ ]
+}

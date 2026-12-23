@@ -1,0 +1,172 @@
+{
+ "year": 2014,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 24, 2014 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Newton",
+   "pts": 53,
+   "quarters": [
+    8,
+    12,
+    21,
+    12
+   ],
+   "players": [
+    [
+     "J. Kingsley",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Tevin Berry",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Downey",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Robinson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "R. Kingsley",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Carlgren",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Sam Lehman",
+     null,
+     null,
+     null,
+     22
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    53
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 60,
+   "quarters": [
+    17,
+    15,
+    10,
+    18
+   ],
+   "players": [
+    [
+     "Chugg",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Christian",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Jack Larsen",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Root",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Copher",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Austin Waddell",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Dick",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Adams",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Moxley",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Kendall Reed",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    60
+   ],
+   "fouled_out": []
+  }
+ ]
+}

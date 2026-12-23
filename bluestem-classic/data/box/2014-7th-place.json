@@ -1,0 +1,173 @@
+{
+ "year": 2014,
+ "game": "7th Place",
+ "source": "Wichita Eagle, Jan. 26, 2014 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Campus",
+   "pts": 30,
+   "quarters": [
+    6,
+    6,
+    5,
+    13
+   ],
+   "players": [
+    [
+     "Cody Nicks",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Schutt",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Moody",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Travon Moore",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Hyde",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Caleb Parker",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Chavez",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Leeper",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Howard",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    30
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Great Bend",
+   "pts": 51,
+   "quarters": [
+    8,
+    10,
+    16,
+    17
+   ],
+   "players": [
+    [
+     "Kody Crosby",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Bryce Beck",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Sullivan",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Reiser",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Nick Warren",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Bryant",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ibarra",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Westhoff",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    51
+   ],
+   "fouled_out": [],
+   "others": 1
+  }
+ ]
+}

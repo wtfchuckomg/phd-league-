@@ -1,0 +1,158 @@
+{
+ "year": 2014,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 25, 2014 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 64,
+   "quarters": [
+    12,
+    11,
+    17,
+    24
+   ],
+   "players": [
+    [
+     "Wes Haines",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Travis House",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Alec Hildreth",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Jared Haury",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Isaac Johnson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Howland",
+     null,
+     null,
+     null,
+     8
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    64
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 72,
+   "quarters": [
+    14,
+    19,
+    20,
+    19
+   ],
+   "players": [
+    [
+     "Chugg",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Cameron Christian",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Jack Larsen",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Root",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Copher",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Adams",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Austin Waddell",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Kendall Reed",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Dick",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    72
+   ],
+   "fouled_out": []
+  }
+ ]
+}

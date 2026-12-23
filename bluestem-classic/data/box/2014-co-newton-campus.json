@@ -1,0 +1,158 @@
+{
+ "year": 2014,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 25, 2014 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Campus",
+   "pts": 37,
+   "quarters": [
+    4,
+    9,
+    16,
+    8
+   ],
+   "players": [
+    [
+     "Cody Nicks",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Walker",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Moore",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Moody",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Leeper",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Chavez",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Taylor",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    37
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Newton",
+   "pts": 50,
+   "quarters": [
+    12,
+    15,
+    4,
+    19
+   ],
+   "players": [
+    [
+     "J. Kingsley",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Drinnen",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Tevin Berry",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Robinson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Sam Lehman",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "R. Kingsley",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Downey",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Carlgren",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    50
+   ],
+   "fouled_out": []
+  }
+ ]
+}

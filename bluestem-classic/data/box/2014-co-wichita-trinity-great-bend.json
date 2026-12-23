@@ -1,0 +1,144 @@
+{
+ "year": 2014,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 25, 2014 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Great Bend",
+   "pts": 46,
+   "quarters": [
+    9,
+    10,
+    14,
+    13
+   ],
+   "players": [
+    [
+     "Kody Crosby",
+     null,
+     null,
+     null,
+     25
+    ],
+    [
+     "Bryce Beck",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Reiser",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Bryant",
+     null,
+     null,
+     null,
+     8
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    46
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Trinity",
+   "pts": 66,
+   "quarters": [
+    10,
+    17,
+    19,
+    20
+   ],
+   "players": [
+    [
+     "Alex Carro",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Mosley",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Miller",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Loon",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Jacob Johnson",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Austin Shanks",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Burns",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "List",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    66
+   ],
+   "fouled_out": []
+  }
+ ]
+}

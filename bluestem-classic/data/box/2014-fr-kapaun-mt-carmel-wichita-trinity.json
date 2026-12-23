@@ -1,0 +1,179 @@
+{
+ "year": 2014,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 24, 2014 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Trinity",
+   "pts": 53,
+   "quarters": [
+    19,
+    11,
+    15,
+    8
+   ],
+   "players": [
+    [
+     "Alex Carro",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Miller",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Loon",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Mosley",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Jacob Johnson",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Austin Shanks",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Burns",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "List",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    53
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 55,
+   "quarters": [
+    18,
+    20,
+    8,
+    9
+   ],
+   "players": [
+    [
+     "Ewers",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Thomas O'Connor",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Nick Auer",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Monty",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Atir Cherne",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Hickerson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Sheets",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Michael Lickteig",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Patton",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    55
+   ],
+   "fouled_out": []
+  }
+ ]
+}

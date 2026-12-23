@@ -1,0 +1,151 @@
+{
+ "year": 2014,
+ "game": "3rd Place",
+ "source": "Wichita Eagle, Jan. 26, 2014 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 44,
+   "quarters": [
+    13,
+    11,
+    10,
+    10
+   ],
+   "players": [
+    [
+     "Kirkpatrick",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Cannon",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Smith",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Paul Richard",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Justin Wright",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Fowler",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Horyna",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Davis",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    44
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 58,
+   "quarters": [
+    13,
+    13,
+    13,
+    19
+   ],
+   "players": [
+    [
+     "Wes Haines",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Travis House",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Jared Haury",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Isaac Johnson",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "D. Hildreth",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Howland",
+     null,
+     null,
+     null,
+     7
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    58
+   ],
+   "fouled_out": []
+  }
+ ]
+}

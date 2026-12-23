@@ -1,0 +1,193 @@
+{
+ "year": 2014,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 24, 2014 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Campus",
+   "pts": 52,
+   "quarters": [
+    5,
+    8,
+    16,
+    23
+   ],
+   "players": [
+    [
+     "Cody Nicks",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Schutt",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Moody",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Leeper",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Caleb Parker",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Taylor",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Travon Moore",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Chavez",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Howard",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Walker",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    52
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 68,
+   "quarters": [
+    17,
+    22,
+    17,
+    12
+   ],
+   "players": [
+    [
+     "Wes Haines",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Travis House",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Alec Hildreth",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Jared Haury",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Isaac Johnson",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "McAdoo",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Cuskelly",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Howland",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ladson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "D. Hildreth",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    68
+   ],
+   "fouled_out": []
+  }
+ ]
+}

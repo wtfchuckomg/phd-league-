@@ -1,0 +1,193 @@
+{
+ "year": 2014,
+ "game": "Championship",
+ "source": "Wichita Eagle, Jan. 26, 2014 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 45,
+   "quarters": [
+    11,
+    13,
+    6,
+    15
+   ],
+   "players": [
+    [
+     "Chugg",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Cameron Christian",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Jack Larsen",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Root",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Copher",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Adams",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Austin Waddell",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Kendall Reed",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Dick",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Moxley",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    45
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 62,
+   "quarters": [
+    13,
+    13,
+    20,
+    16
+   ],
+   "players": [
+    [
+     "Ewers",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Thomas O'Connor",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Nick Auer",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Monty",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Atir Cherne",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Patton",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Hickerson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Sheets",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Cody Hope",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Michael Lickteig",
+     null,
+     null,
+     null,
+     7
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    62
+   ],
+   "fouled_out": []
+  }
+ ]
+}

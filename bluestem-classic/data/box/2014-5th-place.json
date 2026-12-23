@@ -1,0 +1,158 @@
+{
+ "year": 2014,
+ "game": "5th Place",
+ "source": "Wichita Eagle, Jan. 26, 2014 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Trinity",
+   "pts": 34,
+   "quarters": [
+    1,
+    11,
+    12,
+    10
+   ],
+   "players": [
+    [
+     "Alex Carro",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Mosley",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Miller",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Jacob Johnson",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Burns",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "List",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    34
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Newton",
+   "pts": 53,
+   "quarters": [
+    13,
+    10,
+    16,
+    14
+   ],
+   "players": [
+    [
+     "J. Kingsley",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Drinnen",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Tevin Berry",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Robinson",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Sam Lehman",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Downey",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "R. Kingsley",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Carlgren",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    53
+   ],
+   "fouled_out": []
+  }
+ ]
+}

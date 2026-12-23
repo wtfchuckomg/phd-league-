@@ -1,0 +1,179 @@
+{
+ "year": 2014,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 25, 2014 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 45,
+   "quarters": [
+    8,
+    11,
+    8,
+    18
+   ],
+   "players": [
+    [
+     "Kirkpatrick",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Dylan Driver",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Cannon",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Smith",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Paul Richard",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Horyna",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Justin Wright",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Fowler",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Oshakuade",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    45
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 49,
+   "quarters": [
+    17,
+    7,
+    3,
+    22
+   ],
+   "players": [
+    [
+     "Ewers",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Thomas O'Connor",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Nick Auer",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Monty",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Atir Cherne",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Patton",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Hickerson",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Sheets",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Michael Lickteig",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    49
+   ],
+   "fouled_out": []
+  }
+ ]
+}

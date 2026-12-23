@@ -1,0 +1,151 @@
+{
+ "year": 2014,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 24, 2014 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Great Bend",
+   "pts": 59,
+   "quarters": [
+    18,
+    14,
+    8,
+    19
+   ],
+   "players": [
+    [
+     "Kody Crosby",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Bryce Beck",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Sullivan",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Reiser",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Nick Warren",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Bryant",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Westhoff",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    59
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Circle",
+   "pts": 67,
+   "quarters": [
+    17,
+    14,
+    18,
+    18
+   ],
+   "players": [
+    [
+     "Kirkpatrick",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Dylan Driver",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Cannon",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Paul Richard",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Fowler",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Horyna",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Justin Wright",
+     null,
+     null,
+     null,
+     14
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    67
+   ],
+   "fouled_out": []
+  }
+ ]
+}

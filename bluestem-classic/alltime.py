@@ -125,6 +125,56 @@ body = ('<div class="at"><h1 class="hx-h1">Win Streaks</h1>'
 p_ = page("Win Streaks", "all-time/win-streaks/", body, ACSS + "<style>.at .card .hd{margin:0 12px}</style>")
 p_ = p_.replace('<li class="has-drop"><button class="on"', '<li class="has-drop"><button', 1).replace('<li class="has-drop" id="m-at"><button', '<li class="has-drop" id="m-at"><button class="on"', 1)
 os.makedirs(os.path.join(HERE, "all-time", "win-streaks"), exist_ok=True); open(os.path.join(HERE, "all-time", "win-streaks", "index.html"), "w").write(p_)
+
+# Team Records: game totals from every result; halves and quarters from box scores that print them.
+PLN = {1: "Championship", 3: "3rd Place", 5: "5th Place", 7: "7th Place"}
+GAMES = []   # (year, round label, game)
+for Y in years:
+    for r in Y["rounds"]:
+        for g in r["games"]:
+            if not g.get("cancelled"): GAMES.append((Y["year"], r["name"], g))
+    for g in Y["medal"]:
+        if not g.get("cancelled"): GAMES.append((Y["year"], PLN.get(g["place"], f'{g["place"]}th Place'), g))
+def glink(y, g): return f'<a href="{g["box"]}">{y}</a>' if g.get("box") else ylink(y)
+TEAMG = [(g["ws"], g["w"], g["l"], y, rd, g) for y, rd, g in GAMES] + [(g["ls"], g["l"], g["w"], y, rd, g) for y, rd, g in GAMES]
+QS, HS = [], []
+for B, g, Y in BOXES:
+    T = B["teams"]
+    for i, t in enumerate(T):
+        q = t.get("quarters") or []; opp = T[1 - i]["name"]
+        for k in range(min(4, len(q))):
+            if q[k] is not None: QS.append((q[k], t["name"], opp, B["year"], ["1st", "2nd", "3rd", "4th"][k] + " Qtr", g))
+        for k, nm in ((0, "1st Half"), (2, "2nd Half")):
+            if len(q) > k + 1 and q[k] is not None and q[k + 1] is not None: HS.append((q[k] + q[k + 1], t["name"], opp, B["year"], nm, g))
+def topn(rows, high, n=10):
+    rows = sorted(rows, key=lambda r: ((-r[0] if high else r[0]), r[3], r[1]))
+    if len(rows) > n: rows = [r for r in rows if (r[0] >= rows[n - 1][0] if high else r[0] <= rows[n - 1][0])]
+    return rows
+def rec_card(title, rows, what):
+    trs = "".join(f'<tr><td class="rk">{i}</td><td>{tm(t)}</td><td class="n"><b>{v}</b></td><td>{tm(o)}</td><td class="yl">{glink(y, g)}</td><td class="yl">{e(w)}</td></tr>'
+                  for i, (v, t, o, y, w, g) in zip(tied([r[0] for r in rows]), rows))
+    return (f'<div class="card"><div class="hd">{e(title)}</div><table class="ch"><thead><tr><th></th><th>Team</th><th class="n">PTS</th><th>Opponent</th><th>Year</th><th>{what}</th></tr></thead>'
+            f'<tbody>{trs}</tbody></table></div>')
+COMB = [(g["ws"] + g["ls"], g["w"], g["l"], y, rd, g) for y, rd, g in GAMES]
+MARG = [(g["ws"] - g["ls"], g["w"], g["l"], y, rd, g) for y, rd, g in GAMES]
+def comb_card(title, rows, col):
+    trs = "".join(f'<tr><td class="rk">{i}</td><td>{tm(t)}</td><td class="n"><b>{v}</b></td><td class="n sc">{g["ws"]}-{g["ls"]}</td><td>{tm(o)}</td><td class="yl">{glink(y, g)}</td><td class="yl">{e(w)}</td></tr>'
+                  for i, (v, t, o, y, w, g) in zip(tied([r[0] for r in rows]), rows))
+    return (f'<div class="card"><div class="hd">{e(title)}</div><table class="ch"><thead><tr><th></th><th>Winner</th><th class="n">{col}</th><th class="n">Score</th><th>Loser</th><th>Year</th><th>Round</th></tr></thead>'
+            f'<tbody>{trs}</tbody></table></div>')
+sec = lambda t: f'<h2 class="tr-h">{e(t)}</h2>'
+body = ('<div class="at"><h1 class="hx-h1">Team Records</h1>'
+        + sec("Game") + rec_card("Most Points", topn(TEAMG, True), "Round") + rec_card("Fewest Points", topn(TEAMG, False), "Round")
+        + comb_card("Most Points, Both Teams", topn(COMB, True), "PTS") + comb_card("Fewest Points, Both Teams", topn(COMB, False), "PTS")
+        + comb_card("Largest Margin", topn(MARG, True), "MARGIN")
+        + sec("Half") + rec_card("Most Points", topn(HS, True), "Half") + rec_card("Fewest Points", topn(HS, False), "Half")
+        + sec("Quarter") + rec_card("Most Points", topn(QS, True), "Quarter") + rec_card("Fewest Points", topn(QS, False), "Quarter")
+        + '</div>\n')
+TRCSS = "<style>.at .card .hd{margin:0 12px}.at .card+.card{margin-top:14px}.tr-h{font-size:18px;font-weight:800;margin:26px 2px 10px}.tr-h:first-of-type{margin-top:6px}.ch td.sc{color:var(--muted);width:64px}@media(max-width:720px){.ch td.yl:last-child,.ch th:last-child{display:none}.ch td.sc,.ch th.n+th.n{display:none}}</style>"
+p_ = page("Team Records", "all-time/team-records/", body, ACSS + TRCSS)
+p_ = p_.replace('<li class="has-drop"><button class="on"', '<li class="has-drop"><button', 1).replace('<li class="has-drop" id="m-at"><button', '<li class="has-drop" id="m-at"><button class="on"', 1)
+os.makedirs(os.path.join(HERE, "all-time", "team-records"), exist_ok=True); open(os.path.join(HERE, "all-time", "team-records", "index.html"), "w").write(p_)
+print("team records:", len(TEAMG), "team games,", len(HS), "halves,", len(QS), "quarters; top", topn(TEAMG, True)[0][:4], "low", topn(TEAMG, False)[0][:4], "qtr", topn(QS, True)[0][:5], topn(QS, False)[0][:5])
 print("win streaks top:", [(n, t, a, b) for n, t, a, b, _ in WTOP]); print("current:", [(t, CURF[t]) for t in cur_order])
 print("overtime games:", len(OTG), [(y, g["w"], g["ws"], g["l"], g["ls"], g["ot"]) for y, _, g in OTG])
 print("all-time:", len(TITLES), "champions,", len(APPS), "teams,", sum(w for w, l in WL.values()), "games counted")

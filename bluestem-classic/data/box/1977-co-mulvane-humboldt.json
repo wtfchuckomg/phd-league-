@@ -1,0 +1,151 @@
+{
+ "year": 1977,
+ "game": "Consolation",
+ "source": "newspapers.com (Wichita Eagle, Herington Times, Iola Register), 2026-12-23",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Mulvane",
+   "pts": 64,
+   "quarters": [
+    11,
+    12,
+    20,
+    21
+   ],
+   "fouled_out": [],
+   "totals": [
+    28,
+    8,
+    null,
+    64
+   ],
+   "players": [
+    [
+     "Steadman",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Fry",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Butts",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Caldwell",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Elston",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "L. Craig",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Moon",
+     null,
+     null,
+     null,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "Humboldt",
+   "pts": 46,
+   "quarters": [
+    10,
+    10,
+    10,
+    16
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    4,
+    null,
+    46
+   ],
+   "players": [
+    [
+     "Mueller",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Alpers",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Card",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Bill Griffith",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "John Hart",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Works",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "year": 1977,
+ "game": "First Round",
+ "source": "newspapers.com (Wichita Eagle, Herington Times, Iola Register), 2026-12-23",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 49,
+   "quarters": [
+    10,
+    12,
+    10,
+    13,
+    4
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    7,
+    9,
+    49
+   ],
+   "players": [
+    [
+     "Rick McKinney",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Mike Fuller",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Becker",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Simpson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Tipton",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Patterson",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Morgan",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "Herington",
+   "pts": 47,
+   "quarters": [
+    12,
+    16,
+    7,
+    10,
+    2
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    9,
+    18,
+    47
+   ],
+   "players": [
+    [
+     "John Sherman",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Mark Drazic",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Riffel",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Merl Page",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Kris Ekart",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Scott Piper",
+     null,
+     null,
+     null,
+     20
+    ]
+   ]
+  }
+ ]
+}

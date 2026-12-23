@@ -966,7 +966,7 @@
        "ws": 49,
        "l": "Herington",
        "ls": 47,
-       "ot": ""
+       "ot": "OT"
       },
       {
        "w": "Remington",
@@ -1035,7 +1035,7 @@
     {
      "place": 3,
      "w": "Augusta",
-     "ws": 45,
+     "ws": 46,
      "l": "Remington",
      "ls": 39,
      "ot": ""

@@ -1,0 +1,167 @@
+{
+ "year": 1977,
+ "game": "3rd Place",
+ "source": "newspapers.com (Wichita Eagle, Herington Times, Iola Register), 2026-12-23",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 46,
+   "quarters": [
+    20,
+    10,
+    4,
+    12
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    12,
+    24,
+    46
+   ],
+   "players": [
+    [
+     "David Alfaro",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Rick McKinney",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Mike Fuller",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Becker",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Simpson",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Tipton",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Morgan",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 24
+  },
+  {
+   "name": "Remington",
+   "pts": 39,
+   "quarters": [
+    6,
+    13,
+    10,
+    10
+   ],
+   "fouled_out": [],
+   "totals": [
+    16,
+    7,
+    21,
+    39
+   ],
+   "players": [
+    [
+     "Mann",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "D. Sprecker",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Carter",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Staats",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Gary Haas",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "T. Sprecker",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Frerking",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Smith",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Harms",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 22
+  }
+ ]
+}

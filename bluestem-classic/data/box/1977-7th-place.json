@@ -1,0 +1,66 @@
+{
+ "year": 1977,
+ "game": "7th Place",
+ "source": "Iola Register story, Jan. 29, 1977 (no box score printed)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Chase County",
+   "pts": 51,
+   "quarters": [
+    null,
+    null,
+    12,
+    13
+   ],
+   "fouled_out": [],
+   "totals": [
+    null,
+    null,
+    null,
+    51
+   ],
+   "players": []
+  },
+  {
+   "name": "Humboldt",
+   "pts": 49,
+   "quarters": [
+    null,
+    null,
+    16,
+    12
+   ],
+   "fouled_out": [],
+   "totals": [
+    null,
+    null,
+    null,
+    49
+   ],
+   "players": [
+    [
+     "Bill Griffith",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "John Hart",
+     null,
+     null,
+     null,
+     12
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "year": 1977,
+ "game": "Semifinals",
+ "source": "newspapers.com (Wichita Eagle, Herington Times, Iola Register), 2026-12-23",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Iola",
+   "pts": 64,
+   "quarters": [
+    10,
+    20,
+    16,
+    18
+   ],
+   "fouled_out": [],
+   "totals": [
+    24,
+    16,
+    19,
+    64
+   ],
+   "players": [
+    [
+     "Kyle McCammon",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Nate Graham",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Clay Beshore",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Rich Wallace",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Dave Lind",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Rob Martin",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Robb",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "Augusta",
+   "pts": 45,
+   "quarters": [
+    10,
+    11,
+    10,
+    14
+   ],
+   "fouled_out": [],
+   "totals": [
+    16,
+    13,
+    24,
+    45
+   ],
+   "players": [
+    [
+     "Simpson",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Mike Fuller",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Patterson",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Tipton",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Rick McKinney",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Morgan",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "David Alfaro",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Becker",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Epp",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "year": 1977,
+ "game": "First Round",
+ "source": "newspapers.com (Wichita Eagle, Herington Times, Iola Register), 2026-12-23",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Iola",
+   "pts": 79,
+   "quarters": [
+    23,
+    23,
+    15,
+    18
+   ],
+   "fouled_out": [],
+   "totals": [
+    35,
+    9,
+    20,
+    79
+   ],
+   "players": [
+    [
+     "Nate Graham",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Kyle McCammon",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Platt",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Dave Lind",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Rich Wallace",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Clay Beshore",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Rob Martin",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Sarver",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Richard Regehr",
+     null,
+     null,
+     null,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "Chase County",
+   "pts": 48,
+   "quarters": [
+    11,
+    4,
+    18,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    18,
+    12,
+    20,
+    48
+   ],
+   "players": [
+    [
+     "Tim Dierker",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Potter",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Soyez",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Glanville",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Cahoone",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Stubenhofer",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hovey",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Mann",
+     null,
+     null,
+     null,
+     7
+    ]
+   ]
+  }
+ ]
+}

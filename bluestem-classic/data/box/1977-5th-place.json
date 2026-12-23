@@ -1,0 +1,174 @@
+{
+ "year": 1977,
+ "game": "5th Place",
+ "source": "Herington Times, Feb. 3, 1977 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "pf",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Herington",
+   "pts": 53,
+   "quarters": [
+    10,
+    16,
+    12,
+    15
+   ],
+   "fouled_out": [],
+   "fouls": 19,
+   "totals": [
+    23,
+    7,
+    19,
+    53
+   ],
+   "players": [
+    [
+     "Scott Piper",
+     5,
+     2,
+     1,
+     12
+    ],
+    [
+     "Mark Drazic",
+     1,
+     2,
+     4,
+     4
+    ],
+    [
+     "Kris Ekart",
+     7,
+     0,
+     3,
+     14
+    ],
+    [
+     "John Sherman",
+     3,
+     3,
+     3,
+     9
+    ],
+    [
+     "Merl Page",
+     2,
+     0,
+     4,
+     4
+    ],
+    [
+     "Alan Mitchell",
+     3,
+     0,
+     2,
+     6
+    ],
+    [
+     "Riffel",
+     1,
+     0,
+     1,
+     2
+    ],
+    [
+     "Granzow",
+     1,
+     0,
+     1,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "Mulvane",
+   "pts": 51,
+   "quarters": [
+    13,
+    14,
+    10,
+    14
+   ],
+   "fouled_out": [],
+   "fouls": 14,
+   "totals": [
+    17,
+    17,
+    14,
+    51
+   ],
+   "players": [
+    [
+     "Steadman",
+     1,
+     0,
+     1,
+     2
+    ],
+    [
+     "Fry",
+     4,
+     6,
+     1,
+     14
+    ],
+    [
+     "Butts",
+     7,
+     5,
+     2,
+     19
+    ],
+    [
+     "Caldwell",
+     3,
+     0,
+     5,
+     6
+    ],
+    [
+     "Elston",
+     0,
+     2,
+     1,
+     2
+    ],
+    [
+     "Craig",
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     "Moon",
+     2,
+     2,
+     3,
+     6
+    ],
+    [
+     "Simon",
+     0,
+     2,
+     0,
+     2
+    ],
+    [
+     "Techune",
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "year": 1977,
+ "game": "Semifinals",
+ "source": "newspapers.com (Wichita Eagle, Herington Times, Iola Register), 2026-12-23",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 74,
+   "quarters": [
+    18,
+    19,
+    21,
+    16
+   ],
+   "fouled_out": [],
+   "totals": [
+    null,
+    null,
+    null,
+    74
+   ],
+   "players": [
+    [
+     "Marc Anderson",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Haynes",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Wayne Leiker",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Rocky Parker",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Trent",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Vestring",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Mike Worley",
+     null,
+     null,
+     null,
+     21
+    ]
+   ]
+  },
+  {
+   "name": "Remington",
+   "pts": 35,
+   "quarters": [
+    6,
+    8,
+    10,
+    11
+   ],
+   "fouled_out": [],
+   "totals": [
+    null,
+    null,
+    null,
+    35
+   ],
+   "players": [
+    [
+     "Mann",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Carter",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Gary Haas",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Sommers",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Sprecker",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Frerking",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Smith",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Harms",
+     null,
+     null,
+     null,
+     4
+    ]
+   ]
+  }
+ ]
+}

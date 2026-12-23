@@ -1,0 +1,160 @@
+{
+ "year": 1977,
+ "game": "Championship",
+ "source": "newspapers.com (Wichita Eagle, Herington Times, Iola Register), 2026-12-23",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 75,
+   "quarters": [
+    15,
+    21,
+    25,
+    14
+   ],
+   "fouled_out": [],
+   "totals": [
+    23,
+    29,
+    38,
+    75
+   ],
+   "players": [
+    [
+     "Marc Anderson",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Haynes",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Wayne Leiker",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Livingston",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Rocky Parker",
+     null,
+     null,
+     null,
+     36
+    ],
+    [
+     "Trent",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Marshall",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mike Worley",
+     null,
+     null,
+     null,
+     12
+    ]
+   ],
+   "fouls": 24
+  },
+  {
+   "name": "Iola",
+   "pts": 56,
+   "quarters": [
+    10,
+    16,
+    14,
+    16
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    15,
+    31,
+    56
+   ],
+   "players": [
+    [
+     "Nate Graham",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Kyle McCammon",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Dave Lind",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Rich Wallace",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Clay Beshore",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Rob Martin",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Richard Regehr",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 25
+  }
+ ]
+}

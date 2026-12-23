@@ -1,0 +1,153 @@
+{
+ "year": 1977,
+ "game": "Consolation",
+ "source": "Herington Times, Feb. 3, 1977 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "pf",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Herington",
+   "pts": 45,
+   "quarters": [
+    16,
+    12,
+    6,
+    11
+   ],
+   "fouled_out": [],
+   "fouls": 17,
+   "totals": [
+    19,
+    7,
+    17,
+    45
+   ],
+   "players": [
+    [
+     "Scott Piper",
+     2,
+     0,
+     4,
+     4
+    ],
+    [
+     "Mark Drazic",
+     2,
+     1,
+     4,
+     5
+    ],
+    [
+     "Kris Ekart",
+     2,
+     2,
+     3,
+     6
+    ],
+    [
+     "John Sherman",
+     2,
+     0,
+     2,
+     4
+    ],
+    [
+     "Merl Page",
+     7,
+     1,
+     4,
+     15
+    ],
+    [
+     "Alan Mitchell",
+     4,
+     3,
+     0,
+     11
+    ],
+    [
+     "Riffel",
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "Chase County",
+   "pts": 43,
+   "quarters": [
+    8,
+    11,
+    16,
+    8
+   ],
+   "fouled_out": [],
+   "fouls": 15,
+   "totals": [
+    17,
+    9,
+    15,
+    43
+   ],
+   "players": [
+    [
+     "Tim Dierker",
+     8,
+     4,
+     4,
+     20
+    ],
+    [
+     "Potter",
+     3,
+     0,
+     2,
+     6
+    ],
+    [
+     "Soyez",
+     2,
+     2,
+     3,
+     6
+    ],
+    [
+     "Cahoone",
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     "Stubenhofer",
+     1,
+     0,
+     2,
+     2
+    ],
+    [
+     "Hovey",
+     2,
+     1,
+     0,
+     5
+    ],
+    [
+     "Mann",
+     1,
+     0,
+     2,
+     2
+    ]
+   ]
+  }
+ ]
+}

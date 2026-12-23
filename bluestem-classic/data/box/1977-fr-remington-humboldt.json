@@ -1,0 +1,139 @@
+{
+ "year": 1977,
+ "game": "First Round",
+ "source": "newspapers.com (Wichita Eagle, Herington Times, Iola Register), 2026-12-23",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Remington",
+   "pts": 49,
+   "quarters": [
+    13,
+    13,
+    8,
+    10,
+    5
+   ],
+   "fouled_out": [],
+   "totals": [
+    22,
+    5,
+    null,
+    49
+   ],
+   "players": [
+    [
+     "Mann",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Smith",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Sprecker",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Frerking",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Gary Haas",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Sommers",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "D. Sprecker",
+     null,
+     null,
+     null,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "Humboldt",
+   "pts": 46,
+   "quarters": [
+    6,
+    10,
+    13,
+    15,
+    2
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    8,
+    null,
+    46
+   ],
+   "players": [
+    [
+     "Mueller",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Bill Griffith",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "John Hart",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Garcia",
+     null,
+     null,
+     null,
+     4
+    ]
+   ]
+  }
+ ]
+}

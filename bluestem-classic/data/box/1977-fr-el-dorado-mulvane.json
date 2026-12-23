@@ -1,0 +1,158 @@
+{
+ "year": 1977,
+ "game": "First Round",
+ "source": "newspapers.com (Wichita Eagle, Herington Times, Iola Register), 2026-12-23",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 60,
+   "quarters": [
+    8,
+    12,
+    20,
+    20
+   ],
+   "fouled_out": [],
+   "totals": [
+    28,
+    4,
+    null,
+    60
+   ],
+   "players": [
+    [
+     "Vestring",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Garcia",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Livingston",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Wayne Leiker",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Trent",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mike Worley",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Rocky Parker",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Marc Anderson",
+     null,
+     null,
+     null,
+     22
+    ]
+   ]
+  },
+  {
+   "name": "Mulvane",
+   "pts": 41,
+   "quarters": [
+    8,
+    6,
+    12,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    16,
+    9,
+    null,
+    41
+   ],
+   "players": [
+    [
+     "Steadman",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Fry",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Butts",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Caldwell",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Elston",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Simon",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Arroyo",
+     null,
+     null,
+     null,
+     4
+    ]
+   ]
+  }
+ ]
+}

@@ -17,7 +17,7 @@ SCJS = ("<script>(function(){var t=document.querySelector('.ch'),hs=t.querySelec
         "hs.forEach(function(x){x.classList.remove('on');delete x.dataset.d});h.classList.add('on');h.dataset.d=d;"
         "var r=[].slice.call(b.rows);r.sort(function(a,z){var va=+a.cells[c].dataset.v,vz=+z.cells[c].dataset.v;if(va!==vz)return d==='desc'?vz-va:va-vz;"
         "return (z.cells[4].dataset.v-a.cells[4].dataset.v)||a.dataset.n.localeCompare(z.dataset.n)});"
-        "r.forEach(function(x,i){x.cells[0].textContent=i+1;b.appendChild(x)})})})})()</script>\n")
+        "var v=r.map(function(x){return x.cells[c].dataset.v});r.forEach(function(x,i){var k=v.indexOf(v[i]),t=v.lastIndexOf(v[i])>k;x.cells[0].textContent=(t?'T':'')+(k+1);b.appendChild(x)})})})})()</script>\n")
 SCSS = """<style>
 .ch td.pn{font-weight:600}
 .at .card{overflow-x:auto}
@@ -40,13 +40,13 @@ sc_page("all-time", "All-Time Scoring",
         '<th></th><th>Player</th><th>School</th><th class="n so" data-c="3">GP</th><th class="n so on" data-c="4">PTS</th><th class="n so" data-c="5">PPG</th>',
         [f'<tr data-n="{e(n)}"><td class="rk">{i}</td><td class="pn">{e(n)}</td><td>{tm2(s)}</td><td class="n" data-v="{CAR[(n, s)][0]}">{CAR[(n, s)][0]}</td>'
          f'<td class="n" data-v="{CAR[(n, s)][1]}"><b>{CAR[(n, s)][1]}</b></td><td class="n" data-v="{CAR[(n, s)][1] / CAR[(n, s)][0]:.4f}">{CAR[(n, s)][1] / CAR[(n, s)][0]:.1f}</td></tr>'
-         for i, (n, s) in enumerate(order, 1)], SCJS)
+         for i, (n, s) in zip(tied([CAR[k][1] for k in order]), order)], SCJS)
 
 def games_page(slug, title, lines):
     lines = sorted(lines, key=lambda x: (-x[0], x[1], x[2].split()[-1], x[2]))
     sc_page(slug, title, '<th></th><th>Player</th><th>School</th><th class="n">PTS</th><th>Opponent</th><th class="n">Year</th>',
             [f'<tr><td class="rk">{i}</td><td class="pn">{e(n)}</td><td>{tm2(s)}</td><td class="n"><b>{pts}</b></td><td>{tm2(o)}</td>'
-             f'<td class="n yl"><a href="{u}">{y}</a></td></tr>' for i, (pts, y, n, s, o, u) in enumerate(lines, 1)])
+             f'<td class="n yl"><a href="{u}">{y}</a></td></tr>' for i, (pts, y, n, s, o, u) in zip(tied([x[0] for x in lines]), lines)])
 games_page("single-game", "Single-Game Scoring", [x for x in LINES if x[0] > 0])   # no scoreless games shown
 games_page("25-points", "25-Point Games", [x for x in LINES if x[0] >= 25])
 games_page("20-points", "20-Point Games", [x for x in LINES if x[0] >= 20])

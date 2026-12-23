@@ -12,6 +12,12 @@ for Y in years:
         if g["ws"] == g["ls"]: continue
         WL[g["w"]][0] += 1; WL[g["l"]][1] += 1
 
+def tied(vals):   # rank labels with ties shared: 1, T2, T2, 4 ...
+    out = []
+    for i, v in enumerate(vals):
+        r = vals.index(v) + 1
+        out.append(f"T{r}" if vals.count(v) > 1 else str(r))
+    return out
 def ylink(y): return f'<a href="/bluestem-classic/history/{y}/">{y}</a>'
 def ranges(ys):
     ys = sorted(ys); out = []; i = 0
@@ -32,7 +38,7 @@ ACSS = """<style>
 .ch tbody tr{cursor:default}.ch tbody tr:hover td{background:none}
 @media(max-width:720px){.at{padding:0 8px}.ch td.yl{font-size:12px}.ch td.n,.ch th.n{width:40px}}
 </style>"""
-SORTJS = "<script>(function(){var t=document.querySelector('.ch');if(!t)return;var hs=t.querySelectorAll('th.so'),b=t.tBodies[0];\nhs.forEach(function(h){h.addEventListener('click',function(){var c=+h.dataset.c,d=h.classList.contains('on')&&h.dataset.d!=='asc'?'asc':'desc';\nhs.forEach(function(x){x.classList.remove('on');delete x.dataset.d});h.classList.add('on');h.dataset.d=d;\nvar r=[].slice.call(b.rows);r.sort(function(a,z){var va=+a.cells[c].dataset.v,vz=+z.cells[c].dataset.v;if(va!==vz)return d==='desc'?vz-va:va-vz;\nvar w=z.cells[2].dataset.v-a.cells[2].dataset.v;return w||a.dataset.n.localeCompare(z.dataset.n)});\nr.forEach(function(x,i){x.cells[0].textContent=i+1;b.appendChild(x)})})})})()</script>\n"
+SORTJS = "<script>(function(){var t=document.querySelector('.ch');if(!t)return;var hs=t.querySelectorAll('th.so'),b=t.tBodies[0];\nhs.forEach(function(h){h.addEventListener('click',function(){var c=+h.dataset.c,d=h.classList.contains('on')&&h.dataset.d!=='asc'?'asc':'desc';\nhs.forEach(function(x){x.classList.remove('on');delete x.dataset.d});h.classList.add('on');h.dataset.d=d;\nvar r=[].slice.call(b.rows);r.sort(function(a,z){var va=+a.cells[c].dataset.v,vz=+z.cells[c].dataset.v;if(va!==vz)return d==='desc'?vz-va:va-vz;\nvar w=z.cells[2].dataset.v-a.cells[2].dataset.v;return w||a.dataset.n.localeCompare(z.dataset.n)});\nvar v=r.map(function(x){return x.cells[c].dataset.v});r.forEach(function(x,i){var k=v.indexOf(v[i]),t=v.lastIndexOf(v[i])>k;x.cells[0].textContent=(t?'T':'')+(k+1);b.appendChild(x)})})})})()</script>\n"
 def at_page(slug, title, head, rows):
     body = (f'<div class="at"><h1 class="hx-h1">{e(title)}</h1><div class="card"><table class="ch"><thead><tr>{head}</tr></thead>'
             f'<tbody>{"".join(rows)}</tbody></table></div></div>\n')
@@ -46,16 +52,16 @@ def at_page(slug, title, head, rows):
 order = sorted(TITLES, key=lambda t: (-len(TITLES[t]), -max(TITLES[t]), t))
 at_page("champions", "All-Time Champions", '<th></th><th>Team</th><th class="n">Titles</th><th>Years</th>',
         [f'<tr><td class="rk">{i}</td><td>{tm(t)}</td><td class="n"><b>{len(TITLES[t])}</b></td><td class="yl">{", ".join(ylink(y) for y in sorted(TITLES[t], reverse=True))}</td></tr>'
-         for i, t in enumerate(order, 1)])
+         for i, t in zip(tied([len(TITLES[t]) for t in order]), order)])
 order = sorted(APPS, key=lambda t: (-len(APPS[t]), t))
 at_page("appearances", "All-Time Appearances", '<th></th><th>Team</th><th class="n">Apps</th><th>Years</th>',
         [f'<tr><td class="rk">{i}</td><td>{tm(t)}</td><td class="n"><b>{len(APPS[t])}</b></td><td class="yl">{ranges(APPS[t])}</td></tr>'
-         for i, t in enumerate(order, 1)])
+         for i, t in zip(tied([len(APPS[t]) for t in order]), order)])
 def pct(w, l): return "—" if not w + l else ("1.000" if w and not l else f"{w / (w + l):.3f}"[1:])
 order = sorted(APPS, key=lambda t: (-WL[t][0], -(WL[t][0] / max(1, sum(WL[t]))), t))
 at_page("win-loss", "All-Time Win-Loss", '<th></th><th>Team</th><th class="n so on" data-c="2">W</th><th class="n so" data-c="3">L</th><th class="n so" data-c="4">PCT</th><th class="n hide">Apps</th><th class="n hide">Titles</th>',
         [f'<tr data-n="{e(t)}"><td class="rk">{i}</td><td>{tm(t)}</td><td class="n" data-v="{WL[t][0]}"><b>{WL[t][0]}</b></td><td class="n" data-v="{WL[t][1]}">{WL[t][1]}</td><td class="n" data-v="{WL[t][0] / max(1, sum(WL[t])):.6f}">{pct(*WL[t])}</td>'
-         f'<td class="n hide">{len(APPS[t])}</td><td class="n hide">{len(TITLES.get(t, []))}</td></tr>' for i, t in enumerate(order, 1)])
+         f'<td class="n hide">{len(APPS[t])}</td><td class="n hide">{len(TITLES.get(t, []))}</td></tr>' for i, t in zip(tied([WL[t][0] for t in order]), order)])
 OTG = []; OTWL = defaultdict(lambda: [0, 0])
 PL = {1: "Championship", 3: "3rd Place", 5: "5th Place", 7: "7th Place"}
 for Y in years:
@@ -65,7 +71,7 @@ for Y in years:
 games_rows = [f'<tr><td class="y">{ylink(y)}</td><td class="hide">{e(lab)}</td><td>{tm(g["w"])}</td><td class="sc">{g["ws"]}-{g["ls"]} <span class="ot">{g["ot"]}</span></td><td>{tm(g["l"])}</td></tr>'
               for y, lab, g in sorted(OTG, key=lambda x: -x[0])]
 ot_order = sorted(OTWL, key=lambda t: (-OTWL[t][0], OTWL[t][1], t))
-rec_rows = [f'<tr><td class="rk">{i}</td><td>{tm(t)}</td><td class="n"><b>{OTWL[t][0]}</b></td><td class="n">{OTWL[t][1]}</td><td class="n">{pct(*OTWL[t])}</td></tr>' for i, t in enumerate(ot_order, 1)]
+rec_rows = [f'<tr><td class="rk">{i}</td><td>{tm(t)}</td><td class="n"><b>{OTWL[t][0]}</b></td><td class="n">{OTWL[t][1]}</td><td class="n">{pct(*OTWL[t])}</td></tr>' for i, t in zip(tied([tuple(OTWL[t]) for t in ot_order]), ot_order)]
 body = ('<div class="at"><h1 class="hx-h1">Overtime</h1>'
         '<div class="card"><div class="hd">Overtime Games</div><table class="ch"><thead><tr><th>Year</th><th class="hide">Round</th><th>Winner</th><th>Score</th><th>Loser</th></tr></thead>'
         f'<tbody>{"".join(games_rows)}</tbody></table></div>'
@@ -97,12 +103,6 @@ for t, gs in SEQ.items():
 STREAKS.sort(key=lambda s: (-s[0], -s[3], s[1]))
 cut = STREAKS[9][0] if len(STREAKS) >= 10 else 0
 WTOP = [s for s in STREAKS if s[0] >= cut]          # top 10, plus any tied with 10th
-def tied(vals):   # rank labels with ties shared: 1, T2, T2, 4 ...
-    out = []
-    for i, v in enumerate(vals):
-        r = vals.index(v) + 1
-        out.append(f"T{r}" if vals.count(v) > 1 else str(r))
-    return out
 def span(a, b): return ylink(a) if a == b else f"{ylink(a)}–{ylink(b)}"
 top_rows = [f'<tr><td class="rk">{i}</td><td>{tm(t)}</td><td class="n"><b>{n}</b></td><td class="yl">{span(a, b)}</td></tr>' for i, (n, t, a, b, act) in zip(tied([w[0] for w in WTOP]), WTOP)]
 def cur_streak(t):   # the 2027 field's streak going in: (+wins or -losses, first year, last year)

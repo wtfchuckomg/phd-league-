@@ -1,0 +1,179 @@
+{
+ "year": 1978,
+ "game": "First Round",
+ "source": "Wichita Eagle (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 70,
+   "quarters": [
+    18,
+    18,
+    17,
+    17
+   ],
+   "fouled_out": [],
+   "totals": [
+    31,
+    8,
+    null,
+    70
+   ],
+   "players": [
+    [
+     "Shimpaugh",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Murray",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Cooper",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mark Redfern",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Fagg",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Tim Trent",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Rocky Parker",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Frazier",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Roger Marshall",
+     null,
+     null,
+     null,
+     22
+    ]
+   ]
+  },
+  {
+   "name": "Herington",
+   "pts": 43,
+   "quarters": [
+    10,
+    7,
+    10,
+    16
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    5,
+    null,
+    43
+   ],
+   "players": [
+    [
+     "Rob Garver",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Craig Granzow",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Rigg",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Bayes",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Tim Schlesener",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Catlin",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Plank",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hastings",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Pelter",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  }
+ ]
+}

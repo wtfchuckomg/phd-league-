@@ -1,0 +1,165 @@
+{
+ "year": 1978,
+ "game": "Second Round",
+ "source": "Wichita Eagle (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Goddard",
+   "pts": 66,
+   "quarters": [
+    16,
+    22,
+    12,
+    16
+   ],
+   "fouled_out": [],
+   "totals": [
+    22,
+    22,
+    35,
+    66
+   ],
+   "players": [
+    [
+     "Morgan",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Weber",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "McCullough",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Perkins",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Bill Ferguson",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "David Sage",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Blackwell",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Taliaferro",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Greenwood",
+     null,
+     null,
+     null,
+     8
+    ]
+   ]
+  },
+  {
+   "name": "Mulvane",
+   "pts": 44,
+   "quarters": [
+    8,
+    12,
+    14,
+    10
+   ],
+   "fouled_out": [],
+   "totals": [
+    15,
+    14,
+    23,
+    44
+   ],
+   "players": [
+    [
+     "Arroyo",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Gammon",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Dale Walker",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Scott",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Perry Caldwell",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Brad Butts",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Fortner",
+     null,
+     null,
+     null,
+     5
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "year": 1978,
+ "game": "Championship",
+ "source": "Wichita Eagle (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Goddard",
+   "pts": 63,
+   "quarters": [
+    12,
+    11,
+    14,
+    26
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    25,
+    null,
+    63
+   ],
+   "players": [
+    [
+     "Weber",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "McCullough",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Perkins",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Bill Ferguson",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "David Sage",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Blackwell",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Taliaferro",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Greenwood",
+     null,
+     null,
+     null,
+     8
+    ]
+   ]
+  },
+  {
+   "name": "El Dorado",
+   "pts": 49,
+   "quarters": [
+    8,
+    9,
+    9,
+    23
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    15,
+    null,
+    49
+   ],
+   "players": [
+    [
+     "Murray",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Cooper",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mark Redfern",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Fagg",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Tim Trent",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Rocky Parker",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Frazier",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Roger Marshall",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Fowler",
+     null,
+     null,
+     null,
+     5
+    ]
+   ]
+  }
+ ]
+}

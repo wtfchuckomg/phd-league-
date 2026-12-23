@@ -1,0 +1,144 @@
+{
+ "year": 1978,
+ "game": "Second Round",
+ "source": "Wichita Eagle (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 65,
+   "quarters": [
+    15,
+    21,
+    11,
+    18
+   ],
+   "fouled_out": [],
+   "totals": [
+    25,
+    15,
+    29,
+    65
+   ],
+   "players": [
+    [
+     "Mark Redfern",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Sagg",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Tim Trent",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Rocky Parker",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Frazier",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Roger Marshall",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Fowler",
+     null,
+     null,
+     null,
+     7
+    ]
+   ]
+  },
+  {
+   "name": "Remington",
+   "pts": 62,
+   "quarters": [
+    12,
+    19,
+    17,
+    14
+   ],
+   "fouled_out": [],
+   "totals": [
+    23,
+    16,
+    31,
+    62
+   ],
+   "players": [
+    [
+     "Sprecker",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Carter",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Staats",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Gary Haas",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Sommers",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Harms",
+     null,
+     null,
+     null,
+     13
+    ]
+   ]
+  }
+ ]
+}

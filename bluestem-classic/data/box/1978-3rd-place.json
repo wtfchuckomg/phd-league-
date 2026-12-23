@@ -1,0 +1,139 @@
+{
+ "year": 1978,
+ "game": "3rd Place",
+ "source": "Wichita Eagle (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Mulvane",
+   "pts": 60,
+   "quarters": [
+    13,
+    11,
+    16,
+    14,
+    6
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    20,
+    null,
+    60
+   ],
+   "players": [
+    [
+     "Arroyo",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Gammon",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Dale Walker",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Perry Caldwell",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Brad Butts",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Fortner",
+     null,
+     null,
+     null,
+     11
+    ]
+   ]
+  },
+  {
+   "name": "Remington",
+   "pts": 56,
+   "quarters": [
+    14,
+    12,
+    14,
+    14,
+    2
+   ],
+   "fouled_out": [],
+   "totals": [
+    22,
+    12,
+    null,
+    56
+   ],
+   "players": [
+    [
+     "Sprecker",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Carter",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Staats",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Gary Haas",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Sommers",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Harms",
+     null,
+     null,
+     null,
+     15
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "year": 1978,
+ "game": "5th Place",
+ "source": "Herington Times, Feb. 9, 1978 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "pf",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Chase County",
+   "pts": 61,
+   "quarters": [
+    10,
+    16,
+    18,
+    17
+   ],
+   "fouled_out": [],
+   "fouls": 11,
+   "totals": [
+    20,
+    21,
+    11,
+    61
+   ],
+   "players": [
+    [
+     "R. Cahoone",
+     2,
+     2,
+     0,
+     6
+    ],
+    [
+     "Lake",
+     1,
+     0,
+     1,
+     2
+    ],
+    [
+     "Stubenhofer",
+     1,
+     3,
+     2,
+     5
+    ],
+    [
+     "Tim Dierker",
+     2,
+     7,
+     3,
+     11
+    ],
+    [
+     "Mann",
+     1,
+     2,
+     0,
+     4
+    ],
+    [
+     "Mark Cahoone",
+     5,
+     2,
+     2,
+     12
+    ],
+    [
+     "John Soyez",
+     8,
+     5,
+     3,
+     21
+    ]
+   ]
+  },
+  {
+   "name": "Herington",
+   "pts": 50,
+   "quarters": [
+    11,
+    13,
+    15,
+    11
+   ],
+   "fouled_out": [],
+   "fouls": 22,
+   "totals": [
+    22,
+    6,
+    22,
+    50
+   ],
+   "players": [
+    [
+     "Tim Schlesener",
+     6,
+     2,
+     3,
+     14
+    ],
+    [
+     "Humbarger",
+     0,
+     0,
+     5,
+     0
+    ],
+    [
+     "Rigg",
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     "Craig Granzow",
+     8,
+     1,
+     2,
+     17
+    ],
+    [
+     "Hastings",
+     3,
+     1,
+     2,
+     7
+    ],
+    [
+     "Rob Garver",
+     5,
+     1,
+     3,
+     11
+    ],
+    [
+     "Bayes",
+     0,
+     1,
+     4,
+     1
+    ],
+    [
+     "Plank",
+     0,
+     0,
+     1,
+     0
+    ]
+   ]
+  }
+ ]
+}

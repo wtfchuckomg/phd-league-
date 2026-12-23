@@ -1,0 +1,81 @@
+{
+ "year": 1978,
+ "game": "First Round",
+ "source": "Wichita Eagle story, Feb. 1, 1978 (no box printed)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Mulvane",
+   "pts": 66,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "fouled_out": [],
+   "totals": [
+    null,
+    null,
+    null,
+    66
+   ],
+   "players": [
+    [
+     "Perry Caldwell",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Brad Butts",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Dale Walker",
+     null,
+     null,
+     null,
+     15
+    ]
+   ]
+  },
+  {
+   "name": "Chase County",
+   "pts": 43,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "fouled_out": [],
+   "totals": [
+    null,
+    null,
+    null,
+    43
+   ],
+   "players": [
+    [
+     "Tim Dierker",
+     null,
+     null,
+     null,
+     13
+    ]
+   ]
+  }
+ ]
+}

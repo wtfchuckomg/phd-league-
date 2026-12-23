@@ -14,7 +14,7 @@ FIELD = [
     ("Arkansas City",      "arkansas-city",      0, 6),
     ("El Dorado",          "el-dorado",          2, 4),
     ("Emporia",            "emporia",            7, 0),
-    ("Circle",             "circle",             6, 1),   # replaced Manhattan CHIEF in the 2027 field (Chuck, 2026-12-22)
+    ("Circle",             "circle",             6, 2),   # replaced Manhattan CHIEF in the 2027 field (Chuck, 2026-12-22)
 ]
 
 def order(t):

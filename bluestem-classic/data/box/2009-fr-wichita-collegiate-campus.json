@@ -1,0 +1,179 @@
+{
+ "year": 2009,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 23, 2009 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Campus",
+   "pts": 54,
+   "quarters": [
+    15,
+    8,
+    11,
+    20
+   ],
+   "players": [
+    [
+     "Manuel",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Charles",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Reinhard",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Brown",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Schuelke",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hyde",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Tre Doherty",
+     null,
+     null,
+     null,
+     15
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    54
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 62,
+   "quarters": [
+    15,
+    14,
+    16,
+    17
+   ],
+   "players": [
+    [
+     "McGuire",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Hourani",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Massey",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Blake Jablonski",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Bailey",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Cornejo",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Fiegel",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "LeMaster",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Clark",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Burton",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    62
+   ],
+   "fouled_out": []
+  }
+ ]
+}

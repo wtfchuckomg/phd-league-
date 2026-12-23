@@ -1,0 +1,186 @@
+{
+ "year": 2009,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 24, 2009 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita North",
+   "pts": 56,
+   "quarters": [
+    16,
+    19,
+    12,
+    9
+   ],
+   "players": [
+    [
+     "Briston White",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Brison White",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Tolliver",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Chekiel Wright",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Robertson",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Keller",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Oldenburg",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Brock Caldwell",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Brook Caldwell",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    56
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 60,
+   "quarters": [
+    26,
+    12,
+    13,
+    9
+   ],
+   "players": [
+    [
+     "McGuire",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Hourani",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Massey",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Blake Jablonski",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Bailey",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Fiegel",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Cornejo",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Burton",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Clark",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "LeMaster",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    60
+   ],
+   "fouled_out": []
+  }
+ ]
+}

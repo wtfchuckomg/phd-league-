@@ -1,0 +1,158 @@
+{
+ "year": 2009,
+ "game": "7th Place",
+ "source": "Wichita Eagle, Jan. 25, 2009 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 45,
+   "quarters": [
+    11,
+    9,
+    13,
+    12
+   ],
+   "players": [
+    [
+     "West",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Smith",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Christian Locke",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Just",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Tyler Barnes",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Jensen",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Clites",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    45
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Campus",
+   "pts": 51,
+   "quarters": [
+    7,
+    18,
+    10,
+    16
+   ],
+   "players": [
+    [
+     "Manuel",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Charles",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Brundige",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Reinhard",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Brown",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hyde",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Tre Doherty",
+     null,
+     null,
+     null,
+     8
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    51
+   ],
+   "fouled_out": []
+  }
+ ]
+}

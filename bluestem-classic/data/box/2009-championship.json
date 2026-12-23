@@ -1,0 +1,185 @@
+{
+ "year": 2009,
+ "game": "Championship",
+ "source": "Wichita Eagle, Jan. 25, 2009 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Trinity",
+   "pts": 56,
+   "quarters": [
+    14,
+    8,
+    16,
+    8,
+    5,
+    2,
+    3
+   ],
+   "players": [
+    [
+     "Mi. Swank",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Kempin",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "C. Billings",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ma. Swank",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Henderson",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Kessinger",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Burns",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Netherton",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    56
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 59,
+   "quarters": [
+    16,
+    5,
+    9,
+    16,
+    5,
+    2,
+    6
+   ],
+   "players": [
+    [
+     "Massey",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "McGuire",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hourani",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Blake Jablonski",
+     null,
+     null,
+     null,
+     30
+    ],
+    [
+     "Bailey",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Fiegel",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Cornejo",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "LeMaster",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Clark",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Burton",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    59
+   ],
+   "fouled_out": []
+  }
+ ]
+}

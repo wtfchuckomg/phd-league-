@@ -1,0 +1,158 @@
+{
+ "year": 2009,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 23, 2009 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 43,
+   "quarters": [
+    6,
+    10,
+    14,
+    13
+   ],
+   "players": [
+    [
+     "Jensen",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Christian Locke",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Tyler Barnes",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Just",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Clites",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Banion",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "West",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    43
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Trinity",
+   "pts": 47,
+   "quarters": [
+    12,
+    10,
+    15,
+    10
+   ],
+   "players": [
+    [
+     "Mi. Swank",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Henderson",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Ma. Swank",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "C. Billings",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Kempin",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Kessinger",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Netherton",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Burns",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    47
+   ],
+   "fouled_out": []
+  }
+ ]
+}

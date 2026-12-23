@@ -1,0 +1,174 @@
+{
+ "year": 2009,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 24, 2009 (newspapers.com)",
+ "fixes": [
+  "Langrehr printed 23; the totals (13 baskets, 8 threes, 10 free throws) make 44"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Great Bend",
+   "pts": 44,
+   "quarters": [
+    10,
+    12,
+    9,
+    13
+   ],
+   "players": [
+    [
+     "Marshall",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Holt",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Hildebrand",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Langrehr",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Kutina",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Zamarripa",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Their",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Branham",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Basye",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    44
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Trinity",
+   "pts": 56,
+   "quarters": [
+    11,
+    11,
+    7,
+    27
+   ],
+   "players": [
+    [
+     "Mi. Swank",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Henderson",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "C. Billings",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Kempin",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Ma. Swank",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Netherton",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Kessinger",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Burns",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    56
+   ],
+   "fouled_out": []
+  }
+ ]
+}

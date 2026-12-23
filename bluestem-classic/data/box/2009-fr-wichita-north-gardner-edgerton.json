@@ -1,0 +1,179 @@
+{
+ "year": 2009,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 23, 2009 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Gardner-Edgerton",
+   "pts": 65,
+   "quarters": [
+    20,
+    7,
+    12,
+    26
+   ],
+   "players": [
+    [
+     "Berry",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Rushing",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Ruberry",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Starling",
+     null,
+     null,
+     null,
+     27
+    ],
+    [
+     "Ford",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "N. Mauszycki",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Myers",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Berg",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    65
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita North",
+   "pts": 70,
+   "quarters": [
+    19,
+    15,
+    12,
+    24
+   ],
+   "players": [
+    [
+     "Chekiel Wright",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Briston White",
+     null,
+     null,
+     null,
+     25
+    ],
+    [
+     "Brison White",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Tolliver",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Robertson",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Oldenburg",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Keller",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Brook Caldwell",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Brock Caldwell",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    70
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "year": 2009,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 23, 2009 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 42,
+   "quarters": [
+    18,
+    6,
+    7,
+    11
+   ],
+   "players": [
+    [
+     "Keaton Lewis",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Hagan",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Knox",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Greathouse",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Ma. Martin",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "McDonough",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hope",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "A. Boswell",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "T. Boswell",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    42
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Great Bend",
+   "pts": 55,
+   "quarters": [
+    17,
+    7,
+    12,
+    19
+   ],
+   "players": [
+    [
+     "Hildebrand",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Marshall",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Holt",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Kutina",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Branham",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Zamarripa",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Their",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Langrehr",
+     null,
+     null,
+     null,
+     8
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    55
+   ],
+   "fouled_out": []
+  }
+ ]
+}

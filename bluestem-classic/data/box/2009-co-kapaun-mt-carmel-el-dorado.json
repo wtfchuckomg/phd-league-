@@ -1,0 +1,193 @@
+{
+ "year": 2009,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 24, 2009 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 42,
+   "quarters": [
+    13,
+    13,
+    3,
+    13
+   ],
+   "players": [
+    [
+     "Christian Locke",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Just",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Tyler Barnes",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Jensen",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Clites",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "West",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Briscoe",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Banion",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    42
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 44,
+   "quarters": [
+    11,
+    8,
+    15,
+    10
+   ],
+   "players": [
+    [
+     "McDonough",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Keaton Lewis",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Hagan",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Knox",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Greathouse",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Ma. Martin",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Hope",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Small",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "A. Boswell",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "T. Boswell",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Klenda",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Mi. Martin",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    44
+   ],
+   "fouled_out": []
+  }
+ ]
+}

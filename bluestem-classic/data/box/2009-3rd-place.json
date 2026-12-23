@@ -1,0 +1,172 @@
+{
+ "year": 2009,
+ "game": "3rd Place",
+ "source": "Wichita Eagle, Jan. 25, 2009 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita North",
+   "pts": 38,
+   "quarters": [
+    7,
+    12,
+    11,
+    8
+   ],
+   "players": [
+    [
+     "Briston White",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Brison White",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Chekiel Wright",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Robertson",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Dukes",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Oldenburg",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Brook Caldwell",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Keller",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Brock Caldwell",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    38
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Great Bend",
+   "pts": 49,
+   "quarters": [
+    12,
+    12,
+    10,
+    15
+   ],
+   "players": [
+    [
+     "Hildebrand",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Marshall",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Holt",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Kutina",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Langrehr",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Zamarripa",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Their",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Branham",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    49
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,214 @@
+{
+ "year": 2009,
+ "game": "5th Place",
+ "source": "Wichita Eagle, Jan. 25, 2009 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 51,
+   "quarters": [
+    4,
+    6,
+    18,
+    23
+   ],
+   "players": [
+    [
+     "McDonough",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Keaton Lewis",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Hagan",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Knox",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Greathouse",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Ma. Martin",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hope",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Small",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "A. Boswell",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "T. Boswell",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Klenda",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Griffith",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Mi. Martin",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    51
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Gardner-Edgerton",
+   "pts": 66,
+   "quarters": [
+    17,
+    12,
+    17,
+    20
+   ],
+   "players": [
+    [
+     "Berry",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Starling",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Rushing",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Myers",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Berg",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Fords",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Ruberry",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "N. Mauszycki",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "D. Mauszycki",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    66
+   ],
+   "fouled_out": []
+  }
+ ]
+}

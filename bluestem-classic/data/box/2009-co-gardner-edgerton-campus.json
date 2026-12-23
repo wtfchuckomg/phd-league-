@@ -1,0 +1,172 @@
+{
+ "year": 2009,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 24, 2009 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Campus",
+   "pts": 46,
+   "quarters": [
+    16,
+    10,
+    10,
+    10
+   ],
+   "players": [
+    [
+     "Brown",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Charles",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Tre Doherty",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Hyde",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Manuel",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Reinhard",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Schuelke",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    46
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Gardner-Edgerton",
+   "pts": 59,
+   "quarters": [
+    8,
+    26,
+    4,
+    21
+   ],
+   "players": [
+    [
+     "Berg",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Berry",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "N. Mauszycki",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Myers",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Reed",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Ruberry",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Rushing",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Starling",
+     null,
+     null,
+     null,
+     25
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    59
+   ],
+   "fouled_out": []
+  }
+ ]
+}

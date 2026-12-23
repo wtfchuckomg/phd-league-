@@ -1,0 +1,53 @@
+# Scoring pages (exec'd at the end of history.py after alltime.py; uses BOXES, logo, e, page, ACSS, tm).
+# Every player line in data/box/*.json with known points counts. A player = name + school.
+from collections import defaultdict
+LINES = []   # (pts, year, name, school, opponent, box url)
+for B, g, Y in BOXES:
+    ts = B["teams"]
+    for i, t in enumerate(ts):
+        opp = ts[1 - i]["name"]
+        for p in t["players"]:
+            if p[-1] is not None: LINES.append((p[-1], B["year"], p[0], t["name"], opp, g["box"]))
+CAR = defaultdict(lambda: [0, 0])   # (name, school) -> [games, points]
+for pts, y, n, s, o, u in LINES:
+    CAR[(n, s)][0] += 1; CAR[(n, s)][1] += pts
+
+SCJS = ("<script>(function(){var t=document.querySelector('.ch'),hs=t.querySelectorAll('th.so'),b=t.tBodies[0];"
+        "hs.forEach(function(h){h.addEventListener('click',function(){var c=+h.dataset.c,d=h.classList.contains('on')&&h.dataset.d!=='asc'?'asc':'desc';"
+        "hs.forEach(function(x){x.classList.remove('on');delete x.dataset.d});h.classList.add('on');h.dataset.d=d;"
+        "var r=[].slice.call(b.rows);r.sort(function(a,z){var va=+a.cells[c].dataset.v,vz=+z.cells[c].dataset.v;if(va!==vz)return d==='desc'?vz-va:va-vz;"
+        "return (z.cells[4].dataset.v-a.cells[4].dataset.v)||a.dataset.n.localeCompare(z.dataset.n)});"
+        "r.forEach(function(x,i){x.cells[0].textContent=i+1;b.appendChild(x)})})})})()</script>\n")
+SCSS = """<style>
+.ch td.pn{font-weight:600}
+.at .card{overflow-x:auto}
+@media(max-width:720px){.ch td,.ch th{font-size:12px;padding-left:5px;padding-right:5px}.ch th{font-size:10px}.ch td.rk{width:18px}.ch .tm .tx{display:none}.ch .tm img{width:22px;height:22px}}
+</style>"""
+
+def tm2(t): return f'<span class="tm" title="{e(t)}">{logo(t, 22)}<span class="tx">{e(t)}</span></span>'
+
+def sc_page(slug, title, head, rows, js=""):
+    body = (f'<div class="at"><h1 class="hx-h1">{e(title)}</h1><div class="card"><table class="ch"><thead><tr>{head}</tr></thead>'
+            f'<tbody>{"".join(rows)}</tbody></table></div></div>\n{js}')
+    p = page(title, f"scoring/{slug}/", body, ACSS + SCSS)
+    p = p.replace('<li class="has-drop"><button class="on"', '<li class="has-drop"><button', 1)
+    p = p.replace('<li class="has-drop" id="m-sc"><button', '<li class="has-drop" id="m-sc"><button class="on"', 1)
+    d = os.path.join(HERE, "scoring", slug); os.makedirs(d, exist_ok=True)
+    open(os.path.join(d, "index.html"), "w").write(p)
+
+order = sorted(CAR, key=lambda k: (-CAR[k][1], k[0].split()[-1], k[0]))
+sc_page("all-time", "All-Time Scoring",
+        '<th></th><th>Player</th><th>School</th><th class="n so" data-c="3">GP</th><th class="n so on" data-c="4">PTS</th><th class="n so" data-c="5">PPG</th>',
+        [f'<tr data-n="{e(n)}"><td class="rk">{i}</td><td class="pn">{e(n)}</td><td>{tm2(s)}</td><td class="n" data-v="{CAR[(n, s)][0]}">{CAR[(n, s)][0]}</td>'
+         f'<td class="n" data-v="{CAR[(n, s)][1]}"><b>{CAR[(n, s)][1]}</b></td><td class="n" data-v="{CAR[(n, s)][1] / CAR[(n, s)][0]:.4f}">{CAR[(n, s)][1] / CAR[(n, s)][0]:.1f}</td></tr>'
+         for i, (n, s) in enumerate(order, 1)], SCJS)
+
+def games_page(slug, title, lines):
+    lines = sorted(lines, key=lambda x: (-x[0], x[1], x[2].split()[-1], x[2]))
+    sc_page(slug, title, '<th></th><th>Player</th><th>School</th><th class="n">PTS</th><th>Opponent</th><th class="n">Year</th>',
+            [f'<tr><td class="rk">{i}</td><td class="pn">{e(n)}</td><td>{tm2(s)}</td><td class="n"><b>{pts}</b></td><td>{tm2(o)}</td>'
+             f'<td class="n yl"><a href="{u}">{y}</a></td></tr>' for i, (pts, y, n, s, o, u) in enumerate(lines, 1)])
+games_page("single-game", "Single-Game Scoring", LINES)
+games_page("25-points", "25-Point Games", [x for x in LINES if x[0] >= 25])
+games_page("20-points", "20-Point Games", [x for x in LINES if x[0] >= 20])
+print("scoring:", len(LINES), "player games,", len(CAR), "players,", sum(x[0] >= 20 for x in LINES), "20+,", sum(x[0] >= 25 for x in LINES), "25+")

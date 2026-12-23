@@ -1,10 +1,199 @@
-{"year": 1969, "game": "Consolation", "source": "newspaper clipping Chuck sent 2026-12-22",
- "fixes": ["Derby's first quarter prints like 18; 10 is what adds up to 65"],
+{
+ "year": 1969,
+ "game": "Consolation",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "fixes": [
+  "Derby's first quarter prints like 18; 10 is what adds up to 65"
+ ],
  "teams": [
-  {"name": "Derby", "pts": 65, "quarters": [10, 14, 19, 22], "fouls": 21, "fouled_out": [],
-   "players": [["Loyd Brown",8,1,2,17],["Greg Mitchell",7,1,2,15],["Udden",1,0,1,2],["Guy",0,1,2,1],["Williams",1,0,1,2],["Lynn Klein",5,2,8,12],["Landes",1,0,0,2],["Hoesch",0,1,2,1],["Swalwell",1,0,0,2],["Horner",5,1,3,11]],
-   "totals": [29,7,21,65]},
-  {"name": "Eureka", "pts": 36, "quarters": [5, 12, 11, 8], "fouls": 16, "fouled_out": ["K. Wilson"],
-   "players": [["Hollenb'ck",1,1,3,3],["Connell",0,2,5,2],["K. Wilson",0,3,4,3],["Bilson",3,1,2,7],["McClintick",1,4,6,6],["Ball",0,0,0,0],["Duke Coulter",5,4,5,14],["Black",0,0,1,0],["D. Wilson",0,1,1,1],["Starkey",0,0,0,0]],
-   "totals": [10,16,27,36]}],
- "columns": ["name","fg","ftm","fta","pts"]}
+  {
+   "name": "Derby",
+   "pts": 65,
+   "quarters": [
+    10,
+    14,
+    19,
+    22
+   ],
+   "fouls": 21,
+   "fouled_out": [],
+   "players": [
+    [
+     "Loyd Brown",
+     8,
+     1,
+     2,
+     17
+    ],
+    [
+     "Greg Mitchell",
+     7,
+     1,
+     2,
+     15
+    ],
+    [
+     "Udden",
+     1,
+     0,
+     1,
+     2
+    ],
+    [
+     "Guy",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Williams",
+     1,
+     0,
+     1,
+     2
+    ],
+    [
+     "Lynn Klein",
+     5,
+     2,
+     8,
+     12
+    ],
+    [
+     "Landes",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Hoesch",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Swalwell",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Horner",
+     5,
+     1,
+     3,
+     11
+    ]
+   ],
+   "totals": [
+    29,
+    7,
+    21,
+    65
+   ]
+  },
+  {
+   "name": "Eureka",
+   "pts": 36,
+   "quarters": [
+    5,
+    12,
+    11,
+    8
+   ],
+   "fouls": 16,
+   "fouled_out": [
+    "K. Wilson"
+   ],
+   "players": [
+    [
+     "Hollenbeck",
+     1,
+     1,
+     3,
+     3
+    ],
+    [
+     "Connell",
+     0,
+     2,
+     5,
+     2
+    ],
+    [
+     "K. Wilson",
+     0,
+     3,
+     4,
+     3
+    ],
+    [
+     "Bilson",
+     3,
+     1,
+     2,
+     7
+    ],
+    [
+     "McClintick",
+     1,
+     4,
+     6,
+     6
+    ],
+    [
+     "Ball",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Duke Coulter",
+     5,
+     4,
+     5,
+     14
+    ],
+    [
+     "Black",
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     "D. Wilson",
+     0,
+     1,
+     1,
+     1
+    ],
+    [
+     "Starkey",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    10,
+    16,
+    27,
+    36
+   ]
+  }
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ]
+}

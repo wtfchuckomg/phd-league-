@@ -1,0 +1,186 @@
+{
+ "year": 2005,
+ "game": "3rd Place",
+ "source": "Wichita Eagle, Jan. 23, 2005 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Chapman",
+   "pts": 37,
+   "quarters": [
+    8,
+    7,
+    12,
+    10
+   ],
+   "players": [
+    [
+     "Snider",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Sims",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Burgett",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Dylan Bathurst",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Baier",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Black",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Dill",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Stephens",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Wilson",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    37
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 54,
+   "quarters": [
+    10,
+    9,
+    13,
+    22
+   ],
+   "players": [
+    [
+     "Reinert",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Squires",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Lazzo",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hastings",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Whitney",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Galbert",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Kaiser",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Spahn",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Williams",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Walter",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    54
+   ],
+   "fouled_out": []
+  }
+ ]
+}

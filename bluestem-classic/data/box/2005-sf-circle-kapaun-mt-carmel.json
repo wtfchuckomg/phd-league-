@@ -1,0 +1,172 @@
+{
+ "year": 2005,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 22, 2005 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 59,
+   "quarters": [
+    13,
+    22,
+    14,
+    10
+   ],
+   "players": [
+    [
+     "Reinert",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Lazzo",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Spahn",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Whitney",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Kaiser",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ragan",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Squires",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Hastings",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Williams",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Walter",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    59
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Circle",
+   "pts": 61,
+   "quarters": [
+    15,
+    16,
+    12,
+    18
+   ],
+   "players": [
+    [
+     "Mills",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Duethman",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Pyle",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Wood",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Yener",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Gibson",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Berry",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    61
+   ],
+   "fouled_out": []
+  }
+ ]
+}

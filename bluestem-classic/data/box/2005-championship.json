@@ -1,0 +1,144 @@
+{
+ "year": 2005,
+ "game": "Championship",
+ "source": "Wichita Eagle, Jan. 23, 2005 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 59,
+   "quarters": [
+    14,
+    12,
+    16,
+    17
+   ],
+   "players": [
+    [
+     "Mills",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Duethman",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Pyle",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Wood",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Yener",
+     null,
+     null,
+     null,
+     15
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    59
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Great Bend",
+   "pts": 67,
+   "quarters": [
+    16,
+    20,
+    9,
+    22
+   ],
+   "players": [
+    [
+     "Scott Schneider",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Wells",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Harvey",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "J. Schneider",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Simmons",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Reed",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Conwell",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Pike",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    67
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "year": 2005,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 22, 2005 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Chapman",
+   "pts": 43,
+   "quarters": [
+    10,
+    11,
+    13,
+    9
+   ],
+   "players": [
+    [
+     "Snider",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Burgett",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Dylan Bathurst",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Dill",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Black",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Baier",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    43
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Great Bend",
+   "pts": 63,
+   "quarters": [
+    18,
+    19,
+    12,
+    14
+   ],
+   "players": [
+    [
+     "J. Schneider",
+     null,
+     null,
+     null,
+     28
+    ],
+    [
+     "Scott Schneider",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Conwell",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Harvey",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Scott",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Swafford",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Munz",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Simmons",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Reed",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    63
+   ],
+   "fouled_out": []
+  }
+ ]
+}

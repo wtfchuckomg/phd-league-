@@ -1,0 +1,165 @@
+{
+ "year": 2005,
+ "game": "5th Place",
+ "source": "Wichita Eagle, Jan. 23, 2005 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bluestem",
+   "pts": 51,
+   "quarters": [
+    10,
+    11,
+    8,
+    22
+   ],
+   "players": [
+    [
+     "Starkel",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Carson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Tyson Kohls",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "LeClef",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Josh Hawley",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Allen",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Cody Arnold",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Rader",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    51
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 58,
+   "quarters": [
+    11,
+    17,
+    7,
+    23
+   ],
+   "players": [
+    [
+     "Bryan",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Brian Campbell",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Ward",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Currier",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Mathews",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Fleener",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Nightengale",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Ingalls",
+     null,
+     null,
+     null,
+     15
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    58
+   ],
+   "fouled_out": []
+  }
+ ]
+}

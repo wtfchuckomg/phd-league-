@@ -1,0 +1,151 @@
+{
+ "year": 2005,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 21, 2005 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wellington",
+   "pts": 30,
+   "quarters": [
+    3,
+    3,
+    17,
+    7
+   ],
+   "players": [
+    [
+     "Lira",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "White",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Hefley",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Heath",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Cody",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ybarra",
+     null,
+     null,
+     null,
+     8
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    30
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Chapman",
+   "pts": 53,
+   "quarters": [
+    16,
+    8,
+    18,
+    11
+   ],
+   "players": [
+    [
+     "Dylan Bathurst",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Snider",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Sims",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Baier",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Black",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Burgett",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Dill",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Wilson",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    53
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "year": 2005,
+ "game": "7th Place",
+ "source": "Wichita Eagle, Jan. 23, 2005 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wellington",
+   "pts": 59,
+   "quarters": [
+    10,
+    16,
+    18,
+    15
+   ],
+   "players": [
+    [
+     "Heath",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Lira",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "White",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Hefley",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Ybarra",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Riggs",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Starling",
+     null,
+     null,
+     null,
+     10
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    59
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Campus",
+   "pts": 73,
+   "quarters": [
+    24,
+    17,
+    18,
+    14
+   ],
+   "players": [
+    [
+     "Marshall",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Haywood",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Moore",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Miller",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Cooper",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Bruner",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    73
+   ],
+   "fouled_out": []
+  }
+ ]
+}

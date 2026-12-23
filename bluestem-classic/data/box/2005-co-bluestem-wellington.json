@@ -1,0 +1,151 @@
+{
+ "year": 2005,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 22, 2005 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wellington",
+   "pts": 53,
+   "quarters": [
+    11,
+    10,
+    13,
+    19
+   ],
+   "players": [
+    [
+     "Heath",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Lira",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Cody",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "White",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Hefley",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Riggs",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    53
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Bluestem",
+   "pts": 55,
+   "quarters": [
+    6,
+    14,
+    16,
+    19
+   ],
+   "players": [
+    [
+     "Starkel",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "LeClef",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Carson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Tyson Kohls",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Josh Hawley",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Rader",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Cody Arnold",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Allen",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    55
+   ],
+   "fouled_out": []
+  }
+ ]
+}

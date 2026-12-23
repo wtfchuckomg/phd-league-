@@ -1,0 +1,207 @@
+{
+ "year": 2005,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 21, 2005 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Campus",
+   "pts": 58,
+   "quarters": [
+    12,
+    17,
+    18,
+    11
+   ],
+   "players": [
+    [
+     "Hageman",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Marshall",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Moore",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Miller",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Haywood",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Cooper",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Bruner",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Crossman",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Ormiston",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    58
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 78,
+   "quarters": [
+    26,
+    14,
+    16,
+    22
+   ],
+   "players": [
+    [
+     "Reinert",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Lazzo",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Hastings",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Whitney",
+     null,
+     null,
+     null,
+     24
+    ],
+    [
+     "Ragan",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Spahn",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Squires",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Galbert",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Kaiser",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Williams",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Hotze",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Walter",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    78
+   ],
+   "fouled_out": []
+  }
+ ]
+}

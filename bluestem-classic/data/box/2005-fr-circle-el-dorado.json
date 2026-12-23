@@ -1,0 +1,151 @@
+{
+ "year": 2005,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 21, 2005 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 30,
+   "quarters": [
+    13,
+    6,
+    4,
+    7
+   ],
+   "players": [
+    [
+     "Bryan",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Nightengale",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Brian Campbell",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Ingalls",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Ward",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Currier",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Mathews",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    30
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Circle",
+   "pts": 56,
+   "quarters": [
+    8,
+    16,
+    13,
+    19
+   ],
+   "players": [
+    [
+     "Mills",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Duethman",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Pyle",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Wood",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Yener",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Gibson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Tucker",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    56
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+{
+ "year": 2005,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 21, 2005 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bluestem",
+   "pts": 48,
+   "quarters": [
+    15,
+    9,
+    16,
+    8
+   ],
+   "players": [
+    [
+     "Josh Hawley",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Cody Arnold",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Starkel",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "LeClef",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Allen",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Heide",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Carson",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Tyson Kohls",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Rader",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Schilling",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    48
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Great Bend",
+   "pts": 109,
+   "quarters": [
+    22,
+    27,
+    27,
+    33
+   ],
+   "players": [
+    [
+     "Scott Schneider",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Bry. Wells",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Bran. Wells",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Conwell",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Harvey",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Scott",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Swafford",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Munz",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Reed",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Pike",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Simmons",
+     null,
+     null,
+     null,
+     14
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    109
+   ],
+   "fouled_out": []
+  }
+ ]
+}

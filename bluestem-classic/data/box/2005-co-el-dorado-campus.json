@@ -1,0 +1,165 @@
+{
+ "year": 2005,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 22, 2005 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Campus",
+   "pts": 48,
+   "quarters": [
+    8,
+    10,
+    14,
+    16
+   ],
+   "players": [
+    [
+     "Hageman",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Marshall",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Moore",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Miller",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Cooper",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Bruner",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Haywood",
+     null,
+     null,
+     null,
+     11
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    48
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 55,
+   "quarters": [
+    7,
+    18,
+    9,
+    21
+   ],
+   "players": [
+    [
+     "Bryan",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Brian Campbell",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Ward",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Ingalls",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Currier",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mathews",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Funk",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Moore",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    55
+   ],
+   "fouled_out": []
+  }
+ ]
+}

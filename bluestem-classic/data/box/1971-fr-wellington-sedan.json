@@ -1,0 +1,155 @@
+{
+ "year": 1971,
+ "game": "First Round",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "pf",
+  "pts"
+ ],
+ "fixes": [
+  "Wellington's quarters print 14-14-8-15 = 51, not 47; the first half (28) fits the story, the second half doesn't, so the 3rd and 4th are dashes"
+ ],
+ "teams": [
+  {
+   "name": "Wellington",
+   "pts": 47,
+   "quarters": [
+    14,
+    14,
+    null,
+    null
+   ],
+   "fouls": 14,
+   "fouled_out": [],
+   "totals": [
+    21,
+    5,
+    14,
+    47
+   ],
+   "players": [
+    [
+     "Jeff Deschaine",
+     6,
+     1,
+     1,
+     13
+    ],
+    [
+     "Steve Meeker",
+     1,
+     1,
+     1,
+     3
+    ],
+    [
+     "Jeff Davis",
+     5,
+     0,
+     4,
+     10
+    ],
+    [
+     "Strader",
+     2,
+     0,
+     1,
+     4
+    ],
+    [
+     "Chad Renn",
+     1,
+     3,
+     3,
+     5
+    ],
+    [
+     "Daryl Heasty",
+     2,
+     0,
+     2,
+     4
+    ],
+    [
+     "Roger Stallbaumer",
+     1,
+     0,
+     1,
+     2
+    ],
+    [
+     "Randy Walker",
+     3,
+     0,
+     1,
+     6
+    ]
+   ]
+  },
+  {
+   "name": "Sedan",
+   "pts": 43,
+   "quarters": [
+    15,
+    14,
+    5,
+    9
+   ],
+   "fouls": 8,
+   "fouled_out": [],
+   "totals": [
+    15,
+    13,
+    8,
+    43
+   ],
+   "players": [
+    [
+     "Darnell",
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     "Wilson",
+     0,
+     1,
+     3,
+     1
+    ],
+    [
+     "Borchers",
+     5,
+     2,
+     1,
+     12
+    ],
+    [
+     "Brown",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Jeffrey",
+     3,
+     3,
+     4,
+     9
+    ],
+    [
+     "Davidson",
+     7,
+     6,
+     0,
+     20
+    ]
+   ]
+  }
+ ]
+}

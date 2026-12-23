@@ -236,7 +236,7 @@ for B, g, Y in BOXES:
     title = f'<div class="bk-nav"><span class="pv">{back}</span><div><p class="hx-k">{y} Bluestem Classic · {e(B["game"])}</p><h1 class="hx-h1">{e(A["name"])} {A["pts"]}, {e(H["name"])} {H["pts"]}</h1></div><span class="nx"></span></div>'
     clips = "".join(f'<a href="/bluestem-classic/{c}" target="_blank" rel="noopener"><img src="/bluestem-classic/{c}" alt="Newspaper clipping" loading="lazy"></a>' for c in B.get("clips", []))
     clips = f'<div class="card clp"><div class="hd">From the paper</div><div class="clp-in">{clips}</div></div>' if clips else ""
-    body = f'<div class="bxs">{title}{sb}<div class="tms">{team_table(A)}{team_table(H)}</div>{clips}</div>\n'
+    body = f'<div class="bxs">{title}{sb}{"" if not (A["players"] or H["players"]) else f'<div class="tms">{team_table(A)}{team_table(H)}</div>'}{clips}</div>\n'
     d = os.path.join(HERE, g["box"].replace("/bluestem-classic/", "", 1)); os.makedirs(d, exist_ok=True)
     open(os.path.join(d, "index.html"), "w").write(page(f'{y} {B["game"]} Box Score', g["box"].replace("/bluestem-classic/", "", 1), body, BCSS2))
 

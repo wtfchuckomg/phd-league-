@@ -1,0 +1,51 @@
+{
+ "year": 2018,
+ "game": "Championship",
+ "source": "Quarter scores sent by Chuck",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Trinity",
+   "pts": 40,
+   "quarters": [
+    12,
+    8,
+    16,
+    4
+   ],
+   "players": [],
+   "totals": [
+    null,
+    null,
+    null,
+    40
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 49,
+   "quarters": [
+    16,
+    13,
+    9,
+    11
+   ],
+   "players": [],
+   "totals": [
+    null,
+    null,
+    null,
+    49
+   ],
+   "fouled_out": []
+  }
+ ]
+}

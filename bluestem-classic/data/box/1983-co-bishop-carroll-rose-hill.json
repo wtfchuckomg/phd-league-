@@ -1,0 +1,146 @@
+{
+ "year": 1983,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 23, 1983 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bishop Carroll",
+   "pts": 53,
+   "quarters": [
+    12,
+    14,
+    14,
+    13
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    13,
+    17,
+    53
+   ],
+   "players": [
+    [
+     "Jones",
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     "Reed Holbrook",
+     5,
+     3,
+     4,
+     13
+    ],
+    [
+     "Schuckman",
+     4,
+     3,
+     4,
+     11
+    ],
+    [
+     "Lyle",
+     4,
+     1,
+     2,
+     9
+    ],
+    [
+     "Iseman",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Roman",
+     0,
+     6,
+     6,
+     6
+    ],
+    [
+     "Hornung",
+     2,
+     0,
+     0,
+     4
+    ]
+   ],
+   "fouls": 19
+  },
+  {
+   "name": "Rose Hill",
+   "pts": 38,
+   "quarters": [
+    8,
+    8,
+    11,
+    11
+   ],
+   "fouled_out": [],
+   "totals": [
+    14,
+    10,
+    19,
+    38
+   ],
+   "players": [
+    [
+     "Chris Holland",
+     4,
+     3,
+     9,
+     11
+    ],
+    [
+     "MacKay",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Marquardt",
+     3,
+     2,
+     2,
+     8
+    ],
+    [
+     "Bradfield",
+     0,
+     3,
+     4,
+     3
+    ],
+    [
+     "Smith",
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     "Dieker",
+     3,
+     0,
+     1,
+     6
+    ]
+   ],
+   "fouls": 17
+  }
+ ]
+}

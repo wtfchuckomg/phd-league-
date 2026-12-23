@@ -1,0 +1,178 @@
+{
+ "year": 1983,
+ "game": "3rd Place",
+ "source": "Wichita Eagle, Jan. 23, 1983 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 70,
+   "quarters": [
+    16,
+    11,
+    17,
+    26
+   ],
+   "fouled_out": [
+    "Kinder"
+   ],
+   "totals": [
+    23,
+    24,
+    36,
+    70
+   ],
+   "players": [
+    [
+     "Gahagan",
+     1,
+     6,
+     11,
+     8
+    ],
+    [
+     "Kinder",
+     2,
+     5,
+     6,
+     9
+    ],
+    [
+     "Wishart",
+     4,
+     4,
+     6,
+     12
+    ],
+    [
+     "Rich Lee",
+     7,
+     3,
+     4,
+     17
+    ],
+    [
+     "Taylor",
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     "Porter",
+     2,
+     4,
+     4,
+     8
+    ],
+    [
+     "Huggins",
+     5,
+     0,
+     1,
+     10
+    ],
+    [
+     "Hanson",
+     1,
+     0,
+     1,
+     2
+    ]
+   ],
+   "fouls": 23
+  },
+  {
+   "name": "Chase County",
+   "pts": 45,
+   "quarters": [
+    11,
+    10,
+    11,
+    13
+   ],
+   "fouled_out": [
+    "Carpenter"
+   ],
+   "totals": [
+    16,
+    13,
+    25,
+    45
+   ],
+   "players": [
+    [
+     "Nichols",
+     0,
+     2,
+     3,
+     2
+    ],
+    [
+     "Oldham",
+     3,
+     1,
+     2,
+     7
+    ],
+    [
+     "Randy Peterson",
+     4,
+     1,
+     2,
+     9
+    ],
+    [
+     "Myers",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Huth",
+     0,
+     2,
+     3,
+     2
+    ],
+    [
+     "Carpenter",
+     1,
+     3,
+     5,
+     5
+    ],
+    [
+     "Franka",
+     1,
+     0,
+     1,
+     2
+    ],
+    [
+     "Scott",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Ouderkirk",
+     4,
+     4,
+     9,
+     12
+    ]
+   ],
+   "fouls": 25
+  }
+ ]
+}

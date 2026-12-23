@@ -1,0 +1,167 @@
+{
+ "year": 1983,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 23, 1983 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Northwest",
+   "pts": 70,
+   "quarters": [
+    18,
+    20,
+    14,
+    18
+   ],
+   "fouled_out": [],
+   "totals": [
+    27,
+    16,
+    null,
+    70
+   ],
+   "players": [
+    [
+     "Brown",
+     0,
+     2,
+     null,
+     2
+    ],
+    [
+     "David Nave",
+     5,
+     4,
+     null,
+     14
+    ],
+    [
+     "Anderson",
+     0,
+     1,
+     null,
+     1
+    ],
+    [
+     "Eric Love",
+     9,
+     0,
+     null,
+     18
+    ],
+    [
+     "Steve Wynn",
+     5,
+     3,
+     null,
+     13
+    ],
+    [
+     "Fugate",
+     4,
+     2,
+     null,
+     10
+    ],
+    [
+     "Darrin Caw",
+     3,
+     3,
+     null,
+     9
+    ],
+    [
+     "Knox",
+     1,
+     0,
+     null,
+     2
+    ],
+    [
+     "Blevins",
+     0,
+     1,
+     null,
+     1
+    ]
+   ],
+   "fouls": 10
+  },
+  {
+   "name": "El Dorado",
+   "pts": 59,
+   "quarters": [
+    14,
+    15,
+    14,
+    16
+   ],
+   "fouled_out": [],
+   "totals": [
+    27,
+    5,
+    null,
+    59
+   ],
+   "players": [
+    [
+     "Gahagan",
+     3,
+     1,
+     null,
+     7
+    ],
+    [
+     "Kinder",
+     3,
+     0,
+     null,
+     6
+    ],
+    [
+     "Wishart",
+     4,
+     0,
+     null,
+     8
+    ],
+    [
+     "Rich Lee",
+     9,
+     1,
+     null,
+     19
+    ],
+    [
+     "Huggins",
+     6,
+     1,
+     null,
+     13
+    ],
+    [
+     "Porter",
+     1,
+     2,
+     null,
+     4
+    ],
+    [
+     "Theis",
+     1,
+     0,
+     null,
+     2
+    ]
+   ],
+   "fouls": 15
+  }
+ ]
+}

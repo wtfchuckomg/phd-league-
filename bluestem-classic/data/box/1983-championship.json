@@ -1,0 +1,139 @@
+{
+ "year": 1983,
+ "game": "Championship",
+ "source": "Wichita Eagle, Jan. 23, 1983 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 50,
+   "quarters": [
+    12,
+    10,
+    14,
+    14
+   ],
+   "fouled_out": [],
+   "totals": [
+    25,
+    0,
+    5,
+    50
+   ],
+   "players": [
+    [
+     "Steve Barrientos",
+     7,
+     0,
+     2,
+     14
+    ],
+    [
+     "Boushka",
+     3,
+     0,
+     2,
+     6
+    ],
+    [
+     "Smith",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Rineberg",
+     4,
+     0,
+     1,
+     8
+    ],
+    [
+     "Cory Koch",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Gary Niernberger",
+     7,
+     0,
+     0,
+     14
+    ],
+    [
+     "Reed",
+     1,
+     0,
+     0,
+     2
+    ]
+   ],
+   "fouls": 12
+  },
+  {
+   "name": "Wichita Northwest",
+   "pts": 49,
+   "quarters": [
+    12,
+    10,
+    14,
+    13
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    7,
+    8,
+    49
+   ],
+   "players": [
+    [
+     "David Nave",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Eric Love",
+     6,
+     2,
+     2,
+     14
+    ],
+    [
+     "Steve Wynn",
+     4,
+     4,
+     4,
+     12
+    ],
+    [
+     "Fugate",
+     4,
+     0,
+     0,
+     8
+    ],
+    [
+     "Darrin Caw",
+     4,
+     1,
+     2,
+     9
+    ]
+   ],
+   "fouls": 7
+  }
+ ]
+}

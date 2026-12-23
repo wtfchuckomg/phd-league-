@@ -99,7 +99,8 @@ def game(g, label):
     bl = f'<a class="bxl" href="{g["box"]}">Box Score</a>' if g.get("box") else ""
     return f'<div class="gm"><div class="st">{st}<span>{e(label)}</span></div>{rows}{bl}</div>'
 
-RDATES = {1978: {"First Round": "Jan. 31", "Second Round": "Feb. 2", "Medal Round": "Feb. 4"}}   # years without a bracket (Chuck)
+RDATES = {1978: {"First Round": "Jan. 31", "Second Round": "Feb. 2", "Medal Round": "Feb. 4"},
+          1982: {"First Round": "Jan. 21", "Semifinals": "Jan. 22", "Medal Round": "Jan. 23"}}   # years without a bracket (Chuck)
 def round_card(name, games, when=""):
     return f'<div class="card rd"><div class="hd">{e(name)}' + (f' <span class="rdt">· {e(when)}</span>' if when else "") + f'</div><div class="gms">{"".join(games)}</div></div>'
 

@@ -1,0 +1,169 @@
+{
+ "year": 1983,
+ "game": "5th Place",
+ "source": "Wichita Eagle, Jan. 23, 1983 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bishop Carroll",
+   "pts": 57,
+   "quarters": [
+    14,
+    14,
+    14,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    17,
+    27,
+    57
+   ],
+   "players": [
+    [
+     "Jerry Burns",
+     6,
+     2,
+     2,
+     14
+    ],
+    [
+     "Reed Holbrook",
+     4,
+     4,
+     5,
+     12
+    ],
+    [
+     "Lyle",
+     4,
+     1,
+     5,
+     9
+    ],
+    [
+     "Schuckman",
+     2,
+     4,
+     4,
+     8
+    ],
+    [
+     "Hornung",
+     2,
+     2,
+     4,
+     6
+    ],
+    [
+     "Orcutt",
+     0,
+     4,
+     4,
+     4
+    ],
+    [
+     "Schulte",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Carney",
+     1,
+     0,
+     1,
+     2
+    ]
+   ],
+   "fouls": 21
+  },
+  {
+   "name": "Augusta",
+   "pts": 45,
+   "quarters": [
+    12,
+    15,
+    6,
+    12
+   ],
+   "fouled_out": [
+    "Zeke Rash"
+   ],
+   "totals": [
+    18,
+    9,
+    18,
+    45
+   ],
+   "players": [
+    [
+     "Brent Lytton",
+     4,
+     2,
+     2,
+     10
+    ],
+    [
+     "Hallmark",
+     2,
+     1,
+     2,
+     5
+    ],
+    [
+     "Agard",
+     3,
+     1,
+     4,
+     7
+    ],
+    [
+     "Train",
+     2,
+     1,
+     2,
+     5
+    ],
+    [
+     "Zeke Rash",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Danny Helmer",
+     4,
+     0,
+     0,
+     8
+    ],
+    [
+     "Calvert",
+     2,
+     2,
+     3,
+     6
+    ],
+    [
+     "Wilkinson",
+     0,
+     2,
+     3,
+     2
+    ]
+   ],
+   "fouls": 21
+  }
+ ]
+}

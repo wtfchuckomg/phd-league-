@@ -1,0 +1,146 @@
+{
+ "year": 1983,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 23, 1983 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 49,
+   "quarters": [
+    10,
+    13,
+    15,
+    11
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    7,
+    12,
+    49
+   ],
+   "players": [
+    [
+     "Brent Lytton",
+     5,
+     1,
+     3,
+     11
+    ],
+    [
+     "Hallmark",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Train",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Danny Helmer",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Agard",
+     2,
+     0,
+     1,
+     4
+    ],
+    [
+     "Calvert",
+     1,
+     4,
+     4,
+     6
+    ],
+    [
+     "Zeke Rash",
+     9,
+     2,
+     3,
+     20
+    ]
+   ],
+   "fouls": 20
+  },
+  {
+   "name": "Winfield",
+   "pts": 47,
+   "quarters": [
+    12,
+    14,
+    8,
+    13
+   ],
+   "fouled_out": [],
+   "totals": [
+    18,
+    11,
+    17,
+    47
+   ],
+   "players": [
+    [
+     "Perry",
+     2,
+     2,
+     2,
+     6
+    ],
+    [
+     "Anderson",
+     8,
+     2,
+     5,
+     18
+    ],
+    [
+     "Ruggles",
+     0,
+     1,
+     1,
+     1
+    ],
+    [
+     "Wick",
+     2,
+     2,
+     5,
+     6
+    ],
+    [
+     "Soto",
+     5,
+     0,
+     0,
+     10
+    ],
+    [
+     "Bruce",
+     1,
+     3,
+     4,
+     5
+    ]
+   ],
+   "fouls": 15
+  }
+ ]
+}

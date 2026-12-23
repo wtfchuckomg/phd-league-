@@ -1,0 +1,163 @@
+{
+ "year": 1983,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 23, 1983 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 62,
+   "quarters": [
+    11,
+    16,
+    14,
+    21
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    22,
+    41,
+    62
+   ],
+   "players": [
+    [
+     "Steve Barrientos",
+     2,
+     6,
+     9,
+     10
+    ],
+    [
+     "Boushka",
+     5,
+     0,
+     3,
+     10
+    ],
+    [
+     "Smith",
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     "Brian McGreevy",
+     2,
+     4,
+     4,
+     8
+    ],
+    [
+     "Rineberg",
+     2,
+     4,
+     6,
+     8
+    ],
+    [
+     "Cory Koch",
+     4,
+     1,
+     6,
+     9
+    ],
+    [
+     "Gary Niernberger",
+     5,
+     7,
+     11,
+     17
+    ]
+   ],
+   "fouls": 22
+  },
+  {
+   "name": "Chase County",
+   "pts": 54,
+   "quarters": [
+    15,
+    13,
+    16,
+    10
+   ],
+   "fouled_out": [
+    "Huth",
+    "Ouderkirk"
+   ],
+   "totals": [
+    20,
+    14,
+    23,
+    54
+   ],
+   "players": [
+    [
+     "Nichols",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Oldham",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Randy Peterson",
+     8,
+     4,
+     4,
+     20
+    ],
+    [
+     "Meyer",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Huth",
+     1,
+     6,
+     6,
+     8
+    ],
+    [
+     "Carpenter",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Franka",
+     4,
+     2,
+     5,
+     10
+    ],
+    [
+     "Scott",
+     1,
+     0,
+     3,
+     2
+    ]
+   ],
+   "fouls": 29
+  }
+ ]
+}

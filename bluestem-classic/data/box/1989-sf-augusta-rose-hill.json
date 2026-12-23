@@ -1,0 +1,158 @@
+{
+ "year": 1989,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 21, 1989 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 76,
+   "quarters": [
+    24,
+    9,
+    18,
+    25
+   ],
+   "fouled_out": [],
+   "totals": [
+    24,
+    25,
+    35,
+    76
+   ],
+   "players": [
+    [
+     "Chad Westbrook",
+     null,
+     null,
+     null,
+     26
+    ],
+    [
+     "Chad McDaniel",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Sims",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Ralston",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Williams",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Davis",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Shryock",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Browning",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Leedom",
+     null,
+     null,
+     null,
+     5
+    ]
+   ]
+  },
+  {
+   "name": "Rose Hill",
+   "pts": 54,
+   "quarters": [
+    10,
+    13,
+    12,
+    19
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    6,
+    18,
+    54
+   ],
+   "players": [
+    [
+     "Chad Joachims",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Josh Self",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Jackson",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Mitchell",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Bracheen",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Dye",
+     null,
+     null,
+     null,
+     8
+    ]
+   ]
+  }
+ ]
+}

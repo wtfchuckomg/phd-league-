@@ -1,0 +1,153 @@
+{
+ "year": 1989,
+ "game": "3rd Place",
+ "source": "Wichita Eagle, Jan. 23, 1989 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bishop Carroll",
+   "pts": 63,
+   "quarters": [
+    19,
+    10,
+    17,
+    17
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    18,
+    30,
+    63
+   ],
+   "players": [
+    [
+     "Mike Pierce",
+     null,
+     null,
+     null,
+     29
+    ],
+    [
+     "Leitch",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Chris Lefevre",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Thimmesch",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Carpenter",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Brent Youngers",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Burns",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Geist",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "fouls": 18
+  },
+  {
+   "name": "Rose Hill",
+   "pts": 51,
+   "quarters": [
+    9,
+    10,
+    16,
+    16
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    14,
+    22,
+    51
+   ],
+   "players": [
+    [
+     "Chad Joachims",
+     null,
+     null,
+     null,
+     25
+    ],
+    [
+     "Josh Self",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Jackson",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Mitchell",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Carr",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Dye",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "fouls": 24
+  }
+ ]
+}

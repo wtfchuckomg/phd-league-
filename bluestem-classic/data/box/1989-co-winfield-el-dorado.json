@@ -1,0 +1,153 @@
+{
+ "year": 1989,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 21, 1989 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 67,
+   "quarters": [
+    17,
+    22,
+    13,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    18,
+    19,
+    32,
+    67
+   ],
+   "players": [
+    [
+     "Stephens",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Brown",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Broadhurst",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "David Seaton",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Randall",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Brian Dunham",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Thiel",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Rhodd",
+     null,
+     null,
+     null,
+     10
+    ]
+   ],
+   "fouls": 26
+  },
+  {
+   "name": "El Dorado",
+   "pts": 49,
+   "quarters": [
+    4,
+    12,
+    13,
+    20
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    12,
+    20,
+    49
+   ],
+   "players": [
+    [
+     "Jilg",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Bengie West",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Overly",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Duryea",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "McBride",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Rudicel",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "fouls": 22
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "year": 1989,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 20, 1989 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Bishop Carroll",
+   "pts": 50,
+   "quarters": [
+    5,
+    23,
+    7,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    16,
+    11,
+    16,
+    50
+   ],
+   "players": [
+    [
+     "Chris Lefevre",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Carpenter",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Brent Youngers",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Leitch",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mike Pierce",
+     null,
+     null,
+     null,
+     26
+    ],
+    [
+     "Thimmesch",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Geist",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Wesolowsky",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Post",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 13
+  },
+  {
+   "name": "Labette County",
+   "pts": 47,
+   "quarters": [
+    11,
+    13,
+    12,
+    11
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    4,
+    11,
+    47
+   ],
+   "players": [
+    [
+     "Russell",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Sloan",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Thomas",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Gannaway",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mullinax",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Bailey",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hayward",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Dean",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Trent",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Griffin",
+     null,
+     null,
+     null,
+     8
+    ]
+   ],
+   "fouls": 17
+  }
+ ]
+}

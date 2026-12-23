@@ -1,0 +1,160 @@
+{
+ "year": 1989,
+ "game": "Championship",
+ "source": "Wichita Eagle, Jan. 23, 1989 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Ottawa",
+   "pts": 54,
+   "quarters": [
+    16,
+    7,
+    18,
+    13
+   ],
+   "fouled_out": [],
+   "totals": [
+    23,
+    8,
+    13,
+    54
+   ],
+   "players": [
+    [
+     "Ricky Jackson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "David",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Burgoon",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "John Gollier",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Ken Boyer",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Devore",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Ayers",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Wingert",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 12
+  },
+  {
+   "name": "Augusta",
+   "pts": 51,
+   "quarters": [
+    17,
+    8,
+    17,
+    9
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    10,
+    12,
+    51
+   ],
+   "players": [
+    [
+     "Lee",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Chad Westbrook",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Hall",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Chad McDaniel",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Williams",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Browning",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Leedom",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 16
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "year": 1989,
+ "game": "5th Place",
+ "source": "Parsons Sun, Jan. 23, 1989 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Labette County",
+   "pts": 62,
+   "quarters": [
+    16,
+    9,
+    19,
+    18
+   ],
+   "fouled_out": [],
+   "totals": [
+    24,
+    10,
+    null,
+    62
+   ],
+   "players": [
+    [
+     "Eaton",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Russell",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Sloan",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Thomas",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Dean",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Trout",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Gannaway",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Cares",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Griffin",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Mullinax",
+     null,
+     null,
+     null,
+     12
+    ]
+   ],
+   "fouls": 18
+  },
+  {
+   "name": "Winfield",
+   "pts": 44,
+   "quarters": [
+    8,
+    11,
+    5,
+    20
+   ],
+   "fouled_out": [],
+   "totals": [
+    14,
+    12,
+    null,
+    44
+   ],
+   "players": [
+    [
+     "Gibson",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Stephens",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Brown",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Broadhurst",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "David Seaton",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Randall",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Brian Dunham",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Thiel",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Rhodd",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "fouls": 18
+  }
+ ]
+}

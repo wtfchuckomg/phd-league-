@@ -1,0 +1,174 @@
+{
+ "year": 1989,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 21, 1989 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Rose Hill",
+   "pts": 68,
+   "quarters": [
+    19,
+    7,
+    17,
+    25
+   ],
+   "fouled_out": [],
+   "totals": [
+    27,
+    14,
+    23,
+    68
+   ],
+   "players": [
+    [
+     "Josh Self",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Jackson",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Kurimski",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Mitchell",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Carr",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Chad Joachims",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Bracheen",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Dye",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "fouls": 16
+  },
+  {
+   "name": "Winfield",
+   "pts": 53,
+   "quarters": [
+    10,
+    20,
+    8,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    9,
+    17,
+    53
+   ],
+   "players": [
+    [
+     "Stephens",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Brown",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Broadhurst",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "David Seaton",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Randall",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Brian Dunham",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Sterling",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Thiel",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Rhodd",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "fouls": 19
+  }
+ ]
+}

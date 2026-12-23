@@ -1,0 +1,144 @@
+{
+ "year": 1989,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 21, 1989 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Ottawa",
+   "pts": 48,
+   "quarters": [
+    6,
+    14,
+    11,
+    17
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    7,
+    10,
+    48
+   ],
+   "players": [
+    [
+     "Ken Boyer",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Ricky Jackson",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "David",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "John Gollier",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Devore",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Wingert",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Ayers",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Burgoon",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "Bishop Carroll",
+   "pts": 47,
+   "quarters": [
+    7,
+    16,
+    8,
+    16
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    6,
+    11,
+    47
+   ],
+   "players": [
+    [
+     "Mike Pierce",
+     null,
+     null,
+     null,
+     27
+    ],
+    [
+     "Brent Youngers",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Chris Lefevre",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Thimmesch",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Leitch",
+     null,
+     null,
+     null,
+     1
+    ]
+   ]
+  }
+ ]
+}

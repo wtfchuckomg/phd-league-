@@ -1,0 +1,153 @@
+{
+ "year": 1989,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 21, 1989 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Ottawa",
+   "pts": 65,
+   "quarters": [
+    21,
+    18,
+    11,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    25,
+    13,
+    27,
+    65
+   ],
+   "players": [
+    [
+     "John Gollier",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Ken Boyer",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Devore",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Wingert",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Ricky Jackson",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "David",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Burgoon",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 24
+  },
+  {
+   "name": "Circle",
+   "pts": 63,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    20,
+    30,
+    63
+   ],
+   "players": [
+    [
+     "Swan",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Doug Johnson",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Lygrisse",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Wiltshire",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Harris",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Waldorf",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Creed",
+     null,
+     null,
+     null,
+     9
+    ]
+   ],
+   "fouls": 20
+  }
+ ]
+}

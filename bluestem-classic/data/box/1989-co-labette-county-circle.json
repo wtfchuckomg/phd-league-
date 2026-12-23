@@ -1,0 +1,167 @@
+{
+ "year": 1989,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 21, 1989 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Labette County",
+   "pts": 55,
+   "quarters": [
+    18,
+    13,
+    8,
+    16
+   ],
+   "fouled_out": [],
+   "totals": [
+    18,
+    14,
+    22,
+    55
+   ],
+   "players": [
+    [
+     "Hayward",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Russell",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Sloan",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Thomas",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Dean",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Trout",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Gammelway",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Griffin",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Mullinax",
+     null,
+     null,
+     null,
+     8
+    ]
+   ],
+   "fouls": 23
+  },
+  {
+   "name": "Circle",
+   "pts": 51,
+   "quarters": [
+    8,
+    15,
+    13,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    14,
+    22,
+    38,
+    51
+   ],
+   "players": [
+    [
+     "Doug Johnson",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Lygrisse",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Swan",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Wiltshire",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "West",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Waldorf",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Creed",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "fouls": 20
+  }
+ ]
+}

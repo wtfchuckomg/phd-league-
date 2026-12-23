@@ -1,0 +1,173 @@
+{
+ "year": 1975,
+ "game": "First Round",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "pf",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 67,
+   "quarters": [
+    14,
+    14,
+    19,
+    20
+   ],
+   "fouls": 17,
+   "fouled_out": [],
+   "totals": [
+    26,
+    15,
+    17,
+    67
+   ],
+   "players": [
+    [
+     "Cook",
+     8,
+     5,
+     4,
+     21
+    ],
+    [
+     "Parker",
+     7,
+     5,
+     2,
+     19
+    ],
+    [
+     "Walker",
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     "Silver",
+     3,
+     2,
+     2,
+     8
+    ],
+    [
+     "Werli",
+     2,
+     0,
+     2,
+     4
+    ],
+    [
+     "Taylor",
+     5,
+     3,
+     2,
+     13
+    ],
+    [
+     "Howell",
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     "Tomsche",
+     1,
+     0,
+     2,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "Humboldt",
+   "pts": 47,
+   "quarters": [
+    10,
+    16,
+    8,
+    13
+   ],
+   "fouls": 19,
+   "fouled_out": [],
+   "totals": [
+    19,
+    9,
+    19,
+    47
+   ],
+   "players": [
+    [
+     "Richard Clounch",
+     3,
+     2,
+     1,
+     8
+    ],
+    [
+     "Butts",
+     0,
+     2,
+     3,
+     2
+    ],
+    [
+     "Cartwright",
+     2,
+     0,
+     1,
+     4
+    ],
+    [
+     "David Murrill",
+     5,
+     0,
+     0,
+     10
+    ],
+    [
+     "Newman",
+     1,
+     0,
+     1,
+     2
+    ],
+    [
+     "David Peterson",
+     1,
+     2,
+     2,
+     4
+    ],
+    [
+     "Works",
+     1,
+     0,
+     2,
+     2
+    ],
+    [
+     "Autry",
+     2,
+     0,
+     4,
+     4
+    ],
+    [
+     "Rick Hemphill",
+     4,
+     3,
+     5,
+     11
+    ]
+   ]
+  }
+ ]
+}

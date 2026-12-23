@@ -1,0 +1,153 @@
+{
+ "year": 1998,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 24, 1998 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 65,
+   "quarters": [
+    14,
+    24,
+    13,
+    14
+   ],
+   "fouled_out": [],
+   "totals": [
+    26,
+    7,
+    11,
+    65
+   ],
+   "players": [
+    [
+     "Steven Rothwell",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Perkins",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Mike Mileusnic",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Utter",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Jeff Harms",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Chris Schuckman",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Schoenhofer",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Rupp",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "fouls": 22
+  },
+  {
+   "name": "Circle",
+   "pts": 62,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "fouled_out": [],
+   "totals": [
+    26,
+    14,
+    19,
+    62
+   ],
+   "players": [
+    [
+     "Hodgens",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Bacon",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Mike Palmer",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Ryan Murphy",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Cooper",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Hendrix",
+     null,
+     null,
+     null,
+     7
+    ]
+   ],
+   "fouls": 17
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "year": 1998,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 23, 1998 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 67,
+   "quarters": [
+    21,
+    12,
+    12,
+    22
+   ],
+   "fouled_out": [],
+   "totals": [
+    26,
+    11,
+    15,
+    67
+   ],
+   "players": [
+    [
+     "Perkins",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Steven Rothwell",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Jeff Harms",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Utter",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Mike Mileusnic",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Chris Schuckman",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Schoenhofer",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Peters",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Rupp",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Mahoney",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "fouls": 20
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 48,
+   "quarters": [
+    15,
+    13,
+    11,
+    9
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    11,
+    17,
+    48
+   ],
+   "players": [
+    [
+     "Zach Hawley",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Williams",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Wood",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Freeman",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Overstake",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Wymer",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Brett Sweeney",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Martin",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Peterson",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Morse",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Elkouri",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 19
+  }
+ ]
+}

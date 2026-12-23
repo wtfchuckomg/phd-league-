@@ -1,0 +1,151 @@
+{
+ "year": 1998,
+ "game": "7th Place",
+ "source": "Wichita Eagle, Jan. 25, 1998 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 63,
+   "quarters": [
+    17,
+    20,
+    9,
+    17
+   ],
+   "fouled_out": [],
+   "totals": [
+    13,
+    13,
+    18,
+    63
+   ],
+   "players": [
+    [
+     "Zach Hawley",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Morse",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Williams",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Wymer",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Freeman",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Brett Sweeney",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Martin",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Overstake",
+     null,
+     null,
+     null,
+     8
+    ]
+   ]
+  },
+  {
+   "name": "Chapman",
+   "pts": 61,
+   "quarters": [
+    5,
+    22,
+    22,
+    12
+   ],
+   "fouled_out": [],
+   "totals": [
+    18,
+    13,
+    20,
+    61
+   ],
+   "players": [
+    [
+     "Aaron Whaley",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Albrecht",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Moore",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Jameson",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "David Crump",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Paul",
+     null,
+     null,
+     null,
+     11
+    ]
+   ]
+  }
+ ]
+}

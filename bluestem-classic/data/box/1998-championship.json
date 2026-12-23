@@ -1,0 +1,181 @@
+{
+ "year": 1998,
+ "game": "Championship",
+ "source": "Wichita Eagle, Jan. 25, 1998 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Tulsa (OK) Memorial",
+   "pts": 58,
+   "quarters": [
+    12,
+    12,
+    16,
+    18
+   ],
+   "fouled_out": [],
+   "totals": [
+    22,
+    12,
+    20,
+    58
+   ],
+   "players": [
+    [
+     "Jason Parker",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Thompson",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Mike Rainey",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Aric Gaines",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Jay Miller",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Henry",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Larneu",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Robertson",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Sprague",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 14
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 51,
+   "quarters": [
+    15,
+    12,
+    14,
+    10
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    5,
+    8,
+    51
+   ],
+   "players": [
+    [
+     "Perkins",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Steven Rothwell",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Jeff Harms",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Utter",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Mike Mileusnic",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Chris Schuckman",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Schoenhofer",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Rupp",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mahoney",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 16
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "year": 1998,
+ "game": "Semifinals",
+ "source": "score only (box not found)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Tulsa (OK) Memorial",
+   "pts": 79,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "fouled_out": [],
+   "totals": [
+    null,
+    null,
+    null,
+    79
+   ],
+   "players": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 65,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "fouled_out": [],
+   "totals": [
+    null,
+    null,
+    null,
+    65
+   ],
+   "players": []
+  }
+ ]
+}

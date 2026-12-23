@@ -1,0 +1,172 @@
+{
+ "year": 1998,
+ "game": "5th Place",
+ "source": "Wichita Eagle, Jan. 25, 1998 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 60,
+   "quarters": [
+    12,
+    23,
+    10,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    14,
+    20,
+    60
+   ],
+   "players": [
+    [
+     "Wheatcroft",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Nation",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Neal",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Vargas",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Josh Mettling",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Dan Welu",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Hutto",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Nick Biby",
+     null,
+     null,
+     null,
+     22
+    ]
+   ]
+  },
+  {
+   "name": "Kapaun JV",
+   "pts": 45,
+   "quarters": [
+    15,
+    9,
+    7,
+    14
+   ],
+   "fouled_out": [],
+   "totals": [
+    12,
+    6,
+    9,
+    45
+   ],
+   "players": [
+    [
+     "Rohr",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Shanks",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Wilkins",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Habtemerion",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "A. Powers",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Carvahlo",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Vinzant",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Cornejo",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "R. Powers",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  }
+ ]
+}

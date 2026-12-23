@@ -1,0 +1,158 @@
+{
+ "year": 1998,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 23, 1998 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Tulsa (OK) Memorial",
+   "pts": 80,
+   "quarters": [
+    20,
+    19,
+    21,
+    20
+   ],
+   "fouled_out": [],
+   "totals": [
+    33,
+    12,
+    20,
+    80
+   ],
+   "players": [
+    [
+     "Jason Parker",
+     null,
+     null,
+     null,
+     24
+    ],
+    [
+     "Aric Gaines",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Sprague",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Henry",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Jay Miller",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Robertson",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Thompson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Mike Rainey",
+     null,
+     null,
+     null,
+     19
+    ]
+   ]
+  },
+  {
+   "name": "Kapaun JV",
+   "pts": 56,
+   "quarters": [
+    18,
+    17,
+    9,
+    12
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    12,
+    16,
+    56
+   ],
+   "players": [
+    [
+     "Rohr",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Shanks",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Wilkins",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Habtemerion",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Carvahlo",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Vinzant",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Cornejo",
+     null,
+     null,
+     null,
+     17
+    ]
+   ]
+  }
+ ]
+}

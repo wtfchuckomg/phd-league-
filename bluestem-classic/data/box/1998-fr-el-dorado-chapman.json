@@ -1,0 +1,179 @@
+{
+ "year": 1998,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 23, 1998 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 79,
+   "quarters": [
+    19,
+    19,
+    20,
+    21
+   ],
+   "fouled_out": [],
+   "totals": [
+    32,
+    11,
+    25,
+    79
+   ],
+   "players": [
+    [
+     "Brickley",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Jeff Melcher",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Spencer Stewart",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Nathan Hiebert",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Huggins",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Taylor",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Myers",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "McBride",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Powell",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Lang",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Copeland",
+     null,
+     null,
+     null,
+     5
+    ]
+   ]
+  },
+  {
+   "name": "Chapman",
+   "pts": 34,
+   "quarters": [
+    10,
+    8,
+    7,
+    9
+   ],
+   "fouled_out": [],
+   "totals": [
+    13,
+    6,
+    10,
+    34
+   ],
+   "players": [
+    [
+     "Stoffer",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Aaron Whaley",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Jameson",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "David Crump",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Sandow",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Zook",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Michaelson",
+     null,
+     null,
+     null,
+     3
+    ]
+   ]
+  }
+ ]
+}

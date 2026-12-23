@@ -1,0 +1,181 @@
+{
+ "year": 1998,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 24, 1998 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 65,
+   "quarters": [
+    19,
+    21,
+    14,
+    11
+   ],
+   "fouled_out": [],
+   "totals": [
+    25,
+    14,
+    19,
+    65
+   ],
+   "players": [
+    [
+     "Wheatcroft",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Nation",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Dan Welu",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Hutto",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Nick Biby",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Barron",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Neal",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Josh Mettling",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "fouls": 15
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 42,
+   "quarters": [
+    10,
+    7,
+    15,
+    10
+   ],
+   "fouled_out": [],
+   "totals": [
+    16,
+    8,
+    10,
+    42
+   ],
+   "players": [
+    [
+     "Zach Hawley",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Williams",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Freeman",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Wood",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Overstake",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Martin",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Wymer",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Morse",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Brett Sweeney",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Elkouri",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 17
+  }
+ ]
+}

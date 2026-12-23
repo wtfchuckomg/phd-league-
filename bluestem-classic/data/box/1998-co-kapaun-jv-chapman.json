@@ -1,0 +1,51 @@
+{
+ "year": 1998,
+ "game": "Consolation",
+ "source": "score only (box not found)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun JV",
+   "pts": 64,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "fouled_out": [],
+   "totals": [
+    null,
+    null,
+    null,
+    64
+   ],
+   "players": []
+  },
+  {
+   "name": "Chapman",
+   "pts": 51,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "fouled_out": [],
+   "totals": [
+    null,
+    null,
+    null,
+    51
+   ],
+   "players": []
+  }
+ ]
+}

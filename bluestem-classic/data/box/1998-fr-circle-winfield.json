@@ -1,0 +1,130 @@
+{
+ "year": 1998,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 23, 1998 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 58,
+   "quarters": [
+    15,
+    17,
+    15,
+    11
+   ],
+   "fouled_out": [],
+   "totals": [
+    16,
+    24,
+    30,
+    58
+   ],
+   "players": [
+    [
+     "Tucker",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hodgens",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Bacon",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Mike Palmer",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Ryan Murphy",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Cooper",
+     null,
+     null,
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "name": "Winfield",
+   "pts": 49,
+   "quarters": [
+    11,
+    10,
+    15,
+    13
+   ],
+   "fouled_out": [],
+   "totals": [
+    18,
+    12,
+    14,
+    49
+   ],
+   "players": [
+    [
+     "Barrow",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mottlink",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Dan Welu",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Hutto",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Nick Biby",
+     null,
+     null,
+     null,
+     27
+    ]
+   ]
+  }
+ ]
+}

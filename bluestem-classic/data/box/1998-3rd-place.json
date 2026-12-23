@@ -1,0 +1,158 @@
+{
+ "year": 1998,
+ "game": "3rd Place",
+ "source": "Wichita Eagle, Jan. 25, 1998 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 71,
+   "quarters": [
+    15,
+    24,
+    12,
+    20
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    31,
+    39,
+    71
+   ],
+   "players": [
+    [
+     "Hodgens",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Bacon",
+     null,
+     null,
+     null,
+     25
+    ],
+    [
+     "Mike Palmer",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Ryan Murphy",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Cooper",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Hendrix",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "White",
+     null,
+     null,
+     null,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "El Dorado",
+   "pts": 59,
+   "quarters": [
+    16,
+    14,
+    15,
+    14
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    12,
+    15,
+    59
+   ],
+   "players": [
+    [
+     "Brickley",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Jeff Melcher",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Spencer Stewart",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Nathan Hiebert",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Huggins",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Taylor",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Myers",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Lang",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  }
+ ]
+}

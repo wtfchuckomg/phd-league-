@@ -1,0 +1,146 @@
+{
+ "year": 1996,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 19, 1996 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 40,
+   "quarters": [
+    9,
+    10,
+    9,
+    12
+   ],
+   "fouled_out": [],
+   "totals": [
+    15,
+    10,
+    20,
+    40
+   ],
+   "players": [
+    [
+     "Zac Zager",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Hummel",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Jared Swilley",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Palmer",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jason Swilley",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Dan Claycamp",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Murphy",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "fouls": 16
+  },
+  {
+   "name": "Maize",
+   "pts": 39,
+   "quarters": [
+    12,
+    10,
+    5,
+    12
+   ],
+   "fouled_out": [],
+   "totals": [
+    14,
+    5,
+    10,
+    39
+   ],
+   "players": [
+    [
+     "Poos",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Hensler",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Wolff",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Robertson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Schneiter",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Hull",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "fouls": 19
+  }
+ ]
+}

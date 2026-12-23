@@ -1,0 +1,167 @@
+{
+ "year": 1996,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 19, 1996 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 82,
+   "quarters": [
+    16,
+    18,
+    15,
+    33
+   ],
+   "fouled_out": [],
+   "totals": [
+    27,
+    25,
+    32,
+    82
+   ],
+   "players": [
+    [
+     "Hill",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Jablonski",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Maurice Evans",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Jed Bond",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Anderson",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Bric Schultz",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Alexander",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Talbot",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "fouls": 16
+  },
+  {
+   "name": "El Dorado",
+   "pts": 66,
+   "quarters": [
+    11,
+    21,
+    11,
+    23
+   ],
+   "fouled_out": [],
+   "totals": [
+    26,
+    7,
+    8,
+    66
+   ],
+   "players": [
+    [
+     "Long",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Evan Funk",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Hinnenkamp",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Jeff Melcher",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Reggie Smithson",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Fowler",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Bruce Briggs",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Tim Taylor",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "fouls": 27
+  }
+ ]
+}

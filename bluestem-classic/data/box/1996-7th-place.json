@@ -1,0 +1,139 @@
+{
+ "year": 1996,
+ "game": "7th Place",
+ "source": "Wichita Eagle, Jan. 21, 1996 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 43,
+   "quarters": [
+    16,
+    5,
+    9,
+    13
+   ],
+   "fouled_out": [],
+   "totals": [
+    16,
+    8,
+    15,
+    43
+   ],
+   "players": [
+    [
+     "Hutto",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Wheatcroft",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Lowe",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Vargas",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Frazier",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 14
+  },
+  {
+   "name": "Maize",
+   "pts": 40,
+   "quarters": [
+    9,
+    8,
+    12,
+    11
+   ],
+   "fouled_out": [],
+   "totals": [
+    15,
+    9,
+    11,
+    40
+   ],
+   "players": [
+    [
+     "Schneiter",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Barton",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Elder",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Wolff",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Hensler",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Poos",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "fouls": 17
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "year": 1996,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 19, 1996 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Chapman",
+   "pts": 56,
+   "quarters": [
+    6,
+    16,
+    10,
+    12,
+    12
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    12,
+    22,
+    56
+   ],
+   "players": [
+    [
+     "Edwards",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Aaron Paul",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Rob Van DeCreek",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Will",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Heller",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Adams",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Kohman",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "fouls": 21
+  },
+  {
+   "name": "Winfield",
+   "pts": 47,
+   "quarters": [
+    6,
+    8,
+    11,
+    19,
+    3
+   ],
+   "fouled_out": [],
+   "totals": [
+    18,
+    10,
+    22,
+    47
+   ],
+   "players": [
+    [
+     "Hutto",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Vargas",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Lowe",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Wheatcroft",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Frazier",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 26
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "year": 1996,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 20, 1996 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 57,
+   "quarters": [
+    13,
+    12,
+    18,
+    14
+   ],
+   "fouled_out": [],
+   "totals": [
+    18,
+    15,
+    21,
+    57
+   ],
+   "players": [
+    [
+     "Evan Funk",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Hinnenkamp",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Jeff Melcher",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Bruce Briggs",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Reggie Smithson",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Long",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 17
+  },
+  {
+   "name": "Winfield",
+   "pts": 46,
+   "quarters": [
+    16,
+    13,
+    11,
+    6
+   ],
+   "fouled_out": [],
+   "totals": [
+    18,
+    10,
+    13,
+    46
+   ],
+   "players": [
+    [
+     "Hutto",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Wheatcroft",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Frazier",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Lowe",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Vargas",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 21
+  }
+ ]
+}

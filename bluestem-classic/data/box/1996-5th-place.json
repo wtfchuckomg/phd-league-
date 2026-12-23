@@ -1,0 +1,146 @@
+{
+ "year": 1996,
+ "game": "5th Place",
+ "source": "Wichita Eagle, Jan. 21, 1996 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 64,
+   "quarters": [
+    14,
+    20,
+    10,
+    20
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    19,
+    22,
+    64
+   ],
+   "players": [
+    [
+     "Evan Funk",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Reggie Smithson",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Long",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Jeff Melcher",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Hinnenkamp",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Tim Taylor",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Bruce Briggs",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "fouls": 12
+  },
+  {
+   "name": "Wellington",
+   "pts": 58,
+   "quarters": [
+    21,
+    14,
+    5,
+    18
+   ],
+   "fouled_out": [],
+   "totals": [
+    23,
+    6,
+    12,
+    58
+   ],
+   "players": [
+    [
+     "Nate Cornejo",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Jeremy Ogden",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Kirk Boster",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Greg Hinshaw",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "David Teague",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Joel Leftwich",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "fouls": 19
+  }
+ ]
+}

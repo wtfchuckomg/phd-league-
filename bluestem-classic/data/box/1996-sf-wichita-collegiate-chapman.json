@@ -1,0 +1,195 @@
+{
+ "year": 1996,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 20, 1996 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 63,
+   "quarters": [
+    15,
+    18,
+    17,
+    13
+   ],
+   "fouled_out": [],
+   "totals": [
+    23,
+    1,
+    4,
+    63
+   ],
+   "players": [
+    [
+     "Hill",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Maurice Evans",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Talbot",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Jed Bond",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Anderson",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Jablonski",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Hawley",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Reed",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Gorsuch",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "M. Alexander",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "T. Alexander",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 11
+  },
+  {
+   "name": "Chapman",
+   "pts": 53,
+   "quarters": [
+    9,
+    12,
+    13,
+    19
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    7,
+    10,
+    53
+   ],
+   "players": [
+    [
+     "Aaron Paul",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Will",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Rob Van DeCreek",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Edwards",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Roskens",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Small",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Kohman",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Adams",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Cook",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "fouls": 13
+  }
+ ]
+}

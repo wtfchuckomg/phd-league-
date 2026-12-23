@@ -1,0 +1,139 @@
+{
+ "year": 1996,
+ "game": "3rd Place",
+ "source": "Wichita Eagle, Jan. 21, 1996 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Chapman",
+   "pts": 69,
+   "quarters": [
+    18,
+    20,
+    13,
+    18
+   ],
+   "fouled_out": [],
+   "totals": [
+    24,
+    20,
+    33,
+    69
+   ],
+   "players": [
+    [
+     "Rob Van DeCreek",
+     null,
+     null,
+     null,
+     27
+    ],
+    [
+     "Edwards",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Will",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Adams",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Aaron Paul",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Roskens",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Heller",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 21
+  },
+  {
+   "name": "Circle",
+   "pts": 66,
+   "quarters": [
+    17,
+    20,
+    10,
+    19
+   ],
+   "fouled_out": [],
+   "totals": [
+    24,
+    16,
+    21,
+    66
+   ],
+   "players": [
+    [
+     "Dan Claycamp",
+     null,
+     null,
+     null,
+     31
+    ],
+    [
+     "Hummel",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Jason Swilley",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Zac Zager",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Wiltshire",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "fouls": 24
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "year": 1996,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 19, 1996 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 54,
+   "quarters": [
+    9,
+    17,
+    14,
+    14
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    10,
+    16,
+    54
+   ],
+   "players": [
+    [
+     "Troy Dusenberry",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "John Rapp",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Mike Keller",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "A.J. Austerman",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Jon Rivera",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Drew Small",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Pat Burchfiel",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Bobby Pirtle",
+     null,
+     null,
+     null,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "Wellington",
+   "pts": 51,
+   "quarters": [
+    15,
+    11,
+    13,
+    12
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    8,
+    10,
+    51
+   ],
+   "players": [
+    [
+     "Nate Cornejo",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Jeremy Ogden",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Kirk Boster",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Aron Watts",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "David Teague",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Greg Hinshaw",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Scott Yessen",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Joel Leftwich",
+     null,
+     null,
+     null,
+     4
+    ]
+   ]
+  }
+ ]
+}

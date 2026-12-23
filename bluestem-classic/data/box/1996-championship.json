@@ -1,0 +1,153 @@
+{
+ "year": 1996,
+ "game": "Championship",
+ "source": "Wichita Eagle, Jan. 22, 1996 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 55,
+   "quarters": [
+    14,
+    17,
+    11,
+    13
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    8,
+    15,
+    55
+   ],
+   "players": [
+    [
+     "Maurice Evans",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Hill",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Talbot",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jed Bond",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Jablonski",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Bric Schultz",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "M. Alexander",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "fouls": 11
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 52,
+   "quarters": [
+    7,
+    17,
+    11,
+    17
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    5,
+    9,
+    52
+   ],
+   "players": [
+    [
+     "John Rapp",
+     null,
+     null,
+     null,
+     25
+    ],
+    [
+     "Mike Keller",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Jon Rivera",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Troy Dusenberry",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "A.J. Austerman",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Drew Small",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Pat Burchfiel",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "fouls": 17
+  }
+ ]
+}

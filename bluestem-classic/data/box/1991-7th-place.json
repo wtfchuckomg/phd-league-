@@ -1,0 +1,153 @@
+{
+ "year": 1991,
+ "game": "7th Place",
+ "source": "Wichita Eagle, Jan. 21, 1991 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 64,
+   "quarters": [
+    16,
+    10,
+    19,
+    19
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    17,
+    28,
+    64
+   ],
+   "players": [
+    [
+     "Kevin Boline",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Galliart",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Horner",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Mull",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Keener",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Henderson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Greg Brock",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "fouls": 21
+  },
+  {
+   "name": "Rose Hill",
+   "pts": 58,
+   "quarters": [
+    11,
+    14,
+    11,
+    22
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    12,
+    19,
+    58
+   ],
+   "players": [
+    [
+     "Bobby Simmons",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Chris Dye",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Rucas",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Coppage",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Farber",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Nickel",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 26
+  }
+ ]
+}

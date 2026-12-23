@@ -1,0 +1,167 @@
+{
+ "year": 1991,
+ "game": "5th Place",
+ "source": "Wichita Eagle, Jan. 21, 1991 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 75,
+   "quarters": [
+    19,
+    16,
+    15,
+    25
+   ],
+   "fouled_out": [],
+   "totals": [
+    25,
+    22,
+    35,
+    75
+   ],
+   "players": [
+    [
+     "Davidson",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Stewart",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Grill",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Jackson",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Dougherty",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mike Browning",
+     null,
+     null,
+     null,
+     25
+    ],
+    [
+     "Geffre",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ralston",
+     null,
+     null,
+     null,
+     14
+    ]
+   ],
+   "fouls": 14
+  },
+  {
+   "name": "Wellington",
+   "pts": 50,
+   "quarters": [
+    9,
+    10,
+    13,
+    18
+   ],
+   "fouled_out": [],
+   "totals": [
+    19,
+    9,
+    19,
+    50
+   ],
+   "players": [
+    [
+     "Russell",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Hill",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Vargas",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Weaver",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Bacon",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "R. Miller",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Neff",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "D. Miller",
+     null,
+     null,
+     null,
+     13
+    ]
+   ],
+   "fouls": 29
+  }
+ ]
+}

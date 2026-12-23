@@ -1,0 +1,153 @@
+{
+ "year": 1991,
+ "game": "3rd Place",
+ "source": "Wichita Eagle, Jan. 21, 1991 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 75,
+   "quarters": [
+    13,
+    13,
+    22,
+    27
+   ],
+   "fouled_out": [],
+   "totals": [
+    31,
+    10,
+    14,
+    75
+   ],
+   "players": [
+    [
+     "Aaron Duryea",
+     null,
+     null,
+     null,
+     29
+    ],
+    [
+     "Stewart",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Reynolds",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "McBride",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Jilg",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Dusty Rudicel",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Ellet",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "fouls": 17
+  },
+  {
+   "name": "Circle",
+   "pts": 60,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    15,
+    23,
+    60
+   ],
+   "players": [
+    [
+     "Thompson",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Scott Swan",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Ryan Carter",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Lygrisse",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Trent Brown",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Casady",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Patton",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "fouls": 14
+  }
+ ]
+}

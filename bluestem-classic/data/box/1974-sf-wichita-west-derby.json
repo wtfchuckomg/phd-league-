@@ -1,0 +1,166 @@
+{
+ "year": 1974,
+ "game": "Semifinals",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita West",
+   "pts": 73,
+   "quarters": [
+    23,
+    24,
+    8,
+    18
+   ],
+   "fouls": 13,
+   "fouled_out": [],
+   "totals": [
+    29,
+    15,
+    null,
+    73
+   ],
+   "players": [
+    [
+     "Marvin Parker",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Keffer",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Arnold Kidd",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Bennett",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Showalter",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Webb",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Al Rohleder",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Mark Heaton",
+     null,
+     null,
+     null,
+     13
+    ]
+   ]
+  },
+  {
+   "name": "Derby",
+   "pts": 56,
+   "quarters": [
+    12,
+    12,
+    14,
+    18
+   ],
+   "fouls": 15,
+   "fouled_out": [],
+   "totals": [
+    19,
+    18,
+    null,
+    56
+   ],
+   "players": [
+    [
+     "Clark",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Bowren",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Howard",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Hein",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Pinkston",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Brown",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Thompson",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Tubbs",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  }
+ ]
+}

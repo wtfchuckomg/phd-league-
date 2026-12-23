@@ -1,0 +1,138 @@
+{
+ "year": 1974,
+ "game": "Semifinals",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 67,
+   "quarters": [
+    18,
+    13,
+    18,
+    18
+   ],
+   "fouls": 13,
+   "fouled_out": [],
+   "totals": [
+    28,
+    11,
+    null,
+    67
+   ],
+   "players": [
+    [
+     "Gary Tenneyson",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Burns",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Dennis Whaley",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Mike Watts",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Steve Gillies",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Cowan",
+     null,
+     null,
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "name": "Valley Center",
+   "pts": 66,
+   "quarters": [
+    14,
+    18,
+    18,
+    16
+   ],
+   "fouls": 19,
+   "fouled_out": [],
+   "totals": [
+    30,
+    6,
+    null,
+    66
+   ],
+   "players": [
+    [
+     "Stanley Carter",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jeff Myers",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Terry Hunsinger",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Gerald Lawrence",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Kelly Minerd",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Jim Dawson",
+     null,
+     null,
+     null,
+     13
+    ]
+   ]
+  }
+ ]
+}

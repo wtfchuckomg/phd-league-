@@ -116,6 +116,7 @@ for f in sorted(os.listdir(os.path.join(HERE, "data", "box"))):
     assert {g["w"], g["l"]} == {t["name"] for t in B["teams"]}, f
     g["box"] = f"/bluestem-classic/history/{B['year']}/{slug}/"; BOXES.append((B, g, Y))
 years = sorted(R, key=lambda Y: Y["year"])
+ATEAMS = json.load(open(os.path.join(HERE, "data", "alltourney.json"))) if os.path.exists(os.path.join(HERE, "data", "alltourney.json")) else {}
 os.makedirs(os.path.join(HERE, "history"), exist_ok=True)
 for i, Y in enumerate(years):
     y = Y["year"]; champ, cg = champ_of(Y)
@@ -148,8 +149,12 @@ for i, Y in enumerate(years):
         assert bhtml.count('<div class="bk-top">') == 1 and bhtml.count('</div><div class="card" id="bkc">') == 1
         bhtml = bhtml.replace('<div class="bk-top">', f'<div class="bk-nav"><span class="pv">{prev}</span><div class="bk-top">', 1)
         bhtml = bhtml.replace('</div><div class="card" id="bkc">', f'</div><span class="nx">{nxt}</span></div><div class="card" id="bkc">', 1)
+        AT = ATEAMS.get(str(y))
+        if AT:   # all-tournament team, from data/alltourney.json
+            rows = "".join(f'<div class="at-h">{e(k)}</div>' + "".join(f'<div class="at-r">{logo(sch, 20)}<b>{e(n)}</b><span>{e(sch)}</span></div>' for n, sch in v) for k, v in AT.items())
+            res.insert(0, f'<div class="card rd at-t"><div class="hd">All-Tournament Team</div>{rows}</div>')
         body = bhtml + f'<div class="bk">' + (f'<div class="card pad xtra">{extra}</div>' if extra else "") + f'<div class="res">{"".join(res)}</div></div>\n'
-        css = bcss + "<style>.res .card{padding:0;overflow:visible}.res .rd:first-child{margin-top:14px}.xtra{padding:2px 0}.xtra .mvp:first-child,.xtra .note:first-child{border-top:0}</style>"
+        css = bcss + "<style>.res .card{padding:0;overflow:visible}.res .rd:first-child{margin-top:14px}.xtra{padding:2px 0}.xtra .mvp:first-child,.xtra .note:first-child{border-top:0}.at-h{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:#6c6d6f;padding:10px 14px 4px}.at-r{display:flex;align-items:center;gap:8px;padding:6px 14px;font-size:13px}.at-r span{color:#6c6d6f;margin-left:auto}.at-t{padding-bottom:6px}</style>"
     else:
         body = (f'<div class="hx"><div class="bk-nav"><span class="pv">{prev}</span><div><p class="hx-k">{ordinal(Y["edition"])} Annual</p><h1 class="hx-h1">{y} Bluestem Classic</h1></div><span class="nx">{nxt}</span></div>'
                 f'{head}{"".join(cards)}</div>\n')

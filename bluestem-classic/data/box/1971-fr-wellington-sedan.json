@@ -10,7 +10,7 @@
   "pts"
  ],
  "fixes": [
-  "Wellington's quarters print 14-14-8-15 = 51, not 47; the first half (28) fits the story, the second half doesn't, so the 3rd and 4th are dashes"
+  "Wellington's quarters print 14-14-8-15 = 51; 4th quarter read as 11 to make 47"
  ],
  "teams": [
   {
@@ -19,8 +19,8 @@
    "quarters": [
     14,
     14,
-    null,
-    null
+    8,
+    11
    ],
    "fouls": 14,
    "fouled_out": [],

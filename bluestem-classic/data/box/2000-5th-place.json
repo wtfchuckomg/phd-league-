@@ -1,0 +1,165 @@
+{
+ "year": 2000,
+ "game": "5th Place",
+ "source": "Wichita Eagle, Jan. 23, 2000 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 76,
+   "quarters": [
+    11,
+    21,
+    21,
+    23
+   ],
+   "fouled_out": [],
+   "totals": [
+    26,
+    22,
+    28,
+    76
+   ],
+   "players": [
+    [
+     "Tyler Ryan",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Gibson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Casady",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Loeffler",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Brandon Hendrix",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Goldsmith",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Travis Brundege",
+     null,
+     null,
+     null,
+     24
+    ],
+    [
+     "Ju. Farner",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Ja. Farner",
+     null,
+     null,
+     null,
+     9
+    ]
+   ]
+  },
+  {
+   "name": "Winfield",
+   "pts": 54,
+   "quarters": [
+    9,
+    21,
+    9,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    10,
+    15,
+    54
+   ],
+   "players": [
+    [
+     "Wheatcroft",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ramirez",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Kaufman",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Mettling",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Snyder",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Schotle",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Bredehoft",
+     null,
+     null,
+     null,
+     3
+    ]
+   ]
+  }
+ ]
+}

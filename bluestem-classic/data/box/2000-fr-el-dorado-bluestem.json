@@ -1,0 +1,165 @@
+{
+ "year": 2000,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 21, 2000 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 65,
+   "quarters": [
+    19,
+    22,
+    11,
+    13
+   ],
+   "fouled_out": [],
+   "totals": [
+    27,
+    9,
+    9,
+    65
+   ],
+   "players": [
+    [
+     "Ryan Wilbanks",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Matt Cook",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Jamie Copeland",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Spencer Stewart",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Chad Lang",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Cost",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Adam Hamilton",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Funk",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Johnston",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Arnett",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "Bluestem",
+   "pts": 24,
+   "quarters": [
+    4,
+    7,
+    5,
+    8
+   ],
+   "fouled_out": [],
+   "totals": [
+    8,
+    7,
+    16,
+    24
+   ],
+   "players": [
+    [
+     "Carson",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Swogger",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Basquez",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Gomez",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Freeman",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Coefield",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  }
+ ]
+}

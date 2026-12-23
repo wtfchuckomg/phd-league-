@@ -1,0 +1,144 @@
+{
+ "year": 2000,
+ "game": "3rd Place",
+ "source": "Wichita Eagle, Jan. 23, 2000 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Chapman",
+   "pts": 54,
+   "quarters": [
+    4,
+    12,
+    16,
+    22
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    17,
+    20,
+    54
+   ],
+   "players": [
+    [
+     "Deeds",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Zook",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Owen",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Toms",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Altenhofen",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Heller",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "McDonald",
+     null,
+     null,
+     null,
+     10
+    ]
+   ]
+  },
+  {
+   "name": "El Dorado",
+   "pts": 51,
+   "quarters": [
+    15,
+    14,
+    12,
+    10
+   ],
+   "fouled_out": [],
+   "totals": [
+    16,
+    12,
+    15,
+    51
+   ],
+   "players": [
+    [
+     "Matt Cook",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Jamie Copeland",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Ryan Wilbanks",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Spencer Stewart",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Adam Hamilton",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Cost",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  }
+ ]
+}

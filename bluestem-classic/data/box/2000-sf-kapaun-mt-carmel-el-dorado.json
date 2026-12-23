@@ -1,0 +1,158 @@
+{
+ "year": 2000,
+ "game": "Semifinals",
+ "source": "Wichita Eagle, Jan. 22, 2000 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 64,
+   "quarters": [
+    9,
+    16,
+    19,
+    20
+   ],
+   "fouled_out": [],
+   "totals": [
+    23,
+    7,
+    13,
+    64
+   ],
+   "players": [
+    [
+     "Brett Begnoche",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Hess",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Matt Rohr",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Kevin Blick",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Jonathan Pickert",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Micale Habtermariam",
+     null,
+     null,
+     null,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "El Dorado",
+   "pts": 61,
+   "quarters": [
+    13,
+    14,
+    16,
+    18
+   ],
+   "fouled_out": [],
+   "totals": [
+    25,
+    3,
+    5,
+    61
+   ],
+   "players": [
+    [
+     "Jamie Copeland",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Matt Cook",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Ryan Wilbanks",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Spencer Stewart",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Chad Lang",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Johnston",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Melcher",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Cost",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Adam Hamilton",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  }
+ ]
+}

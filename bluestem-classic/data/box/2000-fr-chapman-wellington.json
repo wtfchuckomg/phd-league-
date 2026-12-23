@@ -1,0 +1,151 @@
+{
+ "year": 2000,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 21, 2000 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Chapman",
+   "pts": 63,
+   "quarters": [
+    18,
+    12,
+    13,
+    20
+   ],
+   "fouled_out": [],
+   "totals": [
+    25,
+    12,
+    14,
+    63
+   ],
+   "players": [
+    [
+     "Heller",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "McDonald",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Deeds",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Zook",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Owen",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Murphy",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Toms",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Riffel",
+     null,
+     null,
+     null,
+     20
+    ]
+   ]
+  },
+  {
+   "name": "Wellington",
+   "pts": 47,
+   "quarters": [
+    14,
+    9,
+    17,
+    7
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    11,
+    18,
+    47
+   ],
+   "players": [
+    [
+     "Carr",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Tarrant",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Ybarra",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Byler",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Cody",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Elder",
+     null,
+     null,
+     null,
+     12
+    ]
+   ]
+  }
+ ]
+}

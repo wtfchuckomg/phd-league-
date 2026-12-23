@@ -1,0 +1,141 @@
+{
+ "year": 2000,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 21, 2000 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 74,
+   "quarters": [
+    13,
+    12,
+    16,
+    16,
+    6,
+    11
+   ],
+   "fouled_out": [],
+   "totals": [
+    30,
+    8,
+    9,
+    74
+   ],
+   "players": [
+    [
+     "Brett Begnoche",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Hess",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Matt Rohr",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Jonathan Pickert",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Kevin Blick",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Micale Habtermariam",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Justin Bloomer",
+     null,
+     null,
+     null,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "Circle",
+   "pts": 68,
+   "quarters": [
+    10,
+    10,
+    11,
+    26,
+    6,
+    5
+   ],
+   "fouled_out": [],
+   "totals": [
+    24,
+    12,
+    19,
+    68
+   ],
+   "players": [
+    [
+     "Travis Brundege",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Brandon Hendrix",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Loeffler",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Whitson",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Gibson",
+     null,
+     null,
+     null,
+     5
+    ]
+   ]
+  }
+ ]
+}

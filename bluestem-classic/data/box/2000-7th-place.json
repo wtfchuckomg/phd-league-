@@ -1,0 +1,137 @@
+{
+ "year": 2000,
+ "game": "7th Place",
+ "source": "Wichita Eagle, Jan. 23, 2000 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wellington",
+   "pts": 71,
+   "quarters": [
+    20,
+    14,
+    15,
+    22
+   ],
+   "fouled_out": [],
+   "totals": [
+    29,
+    13,
+    26,
+    71
+   ],
+   "players": [
+    [
+     "Morris",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Tarrant",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Ybarra",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Byler",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Cody",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Elder",
+     null,
+     null,
+     null,
+     10
+    ]
+   ]
+  },
+  {
+   "name": "Bluestem",
+   "pts": 50,
+   "quarters": [
+    8,
+    15,
+    17,
+    10
+   ],
+   "fouled_out": [],
+   "totals": [
+    17,
+    14,
+    23,
+    50
+   ],
+   "players": [
+    [
+     "Dorne",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Carson",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Gomez",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Cofield",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Swogger",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Basquez",
+     null,
+     null,
+     null,
+     10
+    ]
+   ]
+  }
+ ]
+}

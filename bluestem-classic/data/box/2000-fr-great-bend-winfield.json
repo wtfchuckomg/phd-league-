@@ -1,0 +1,179 @@
+{
+ "year": 2000,
+ "game": "First Round",
+ "source": "Wichita Eagle, Jan. 21, 2000 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Great Bend",
+   "pts": 85,
+   "quarters": [
+    12,
+    33,
+    24,
+    16
+   ],
+   "fouled_out": [],
+   "totals": [
+    29,
+    19,
+    37,
+    85
+   ],
+   "players": [
+    [
+     "Keeley",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Guthrie",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Miller",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Mazouch",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Ramirez",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Snyder",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Schnoibelen",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Crane",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Noffsinger",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Beahm",
+     null,
+     null,
+     null,
+     8
+    ]
+   ]
+  },
+  {
+   "name": "Winfield",
+   "pts": 54,
+   "quarters": [
+    14,
+    11,
+    19,
+    10
+   ],
+   "fouled_out": [],
+   "totals": [
+    20,
+    8,
+    15,
+    54
+   ],
+   "players": [
+    [
+     "Wheatcroft",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Ramirez",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Kaufman",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Mettling",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Berry",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Vargas",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Sisson",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Schotle",
+     null,
+     null,
+     null,
+     7
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "year": 2000,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 22, 2000 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 55,
+   "quarters": [
+    15,
+    12,
+    12,
+    16
+   ],
+   "fouled_out": [],
+   "totals": [
+    22,
+    11,
+    22,
+    55
+   ],
+   "players": [
+    [
+     "Tyler Ryan",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Gibson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Casady",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Whitson",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Trotter",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Loeffler",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Brandon Hendrix",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Goldsmith",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Travis Brundege",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Ju. Farner",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Ja. Farner",
+     null,
+     null,
+     null,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "Bluestem",
+   "pts": 41,
+   "quarters": [
+    12,
+    7,
+    7,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    16,
+    7,
+    12,
+    41
+   ],
+   "players": [
+    [
+     "Dorne",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Carson",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Gomez",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Schrader",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Swogger",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Basquez",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Freeman",
+     null,
+     null,
+     null,
+     7
+    ]
+   ]
+  }
+ ]
+}

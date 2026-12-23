@@ -1,0 +1,151 @@
+{
+ "year": 2000,
+ "game": "Consolation",
+ "source": "Wichita Eagle, Jan. 22, 2000 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 62,
+   "quarters": [
+    21,
+    12,
+    17,
+    12
+   ],
+   "fouled_out": [],
+   "totals": [
+    21,
+    11,
+    17,
+    62
+   ],
+   "players": [
+    [
+     "Wheatcroft",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Ramirez",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Kaufman",
+     null,
+     null,
+     null,
+     29
+    ],
+    [
+     "Mettling",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Berry",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Snyder",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Vargas",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Schotle",
+     null,
+     null,
+     null,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "Wellington",
+   "pts": 58,
+   "quarters": [
+    9,
+    13,
+    17,
+    19
+   ],
+   "fouled_out": [],
+   "totals": [
+    24,
+    6,
+    12,
+    58
+   ],
+   "players": [
+    [
+     "Sandall",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Tarrant",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Ybarra",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Byler",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Cody",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Elder",
+     null,
+     null,
+     null,
+     4
+    ]
+   ]
+  }
+ ]
+}

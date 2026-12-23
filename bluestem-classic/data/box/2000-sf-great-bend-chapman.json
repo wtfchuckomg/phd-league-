@@ -1,0 +1,179 @@
+{
+ "year": 2000,
+ "game": "Semifinals",
+ "source": "Salina Journal, Jan. 22, 2000 (newspapers.com)",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Great Bend",
+   "pts": 75,
+   "quarters": [
+    21,
+    20,
+    14,
+    20
+   ],
+   "fouled_out": [],
+   "totals": [
+    null,
+    null,
+    null,
+    75
+   ],
+   "players": [
+    [
+     "Keeley",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Miller",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Fanshier",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Mazouch",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Ramirez",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Snyder",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Crane",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Noffsinger",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Beahm",
+     null,
+     null,
+     null,
+     7
+    ]
+   ]
+  },
+  {
+   "name": "Chapman",
+   "pts": 50,
+   "quarters": [
+    9,
+    18,
+    8,
+    15
+   ],
+   "fouled_out": [],
+   "totals": [
+    null,
+    null,
+    null,
+    50
+   ],
+   "players": [
+    [
+     "Altenhofen",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Heller",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Kluesner",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "McDonald",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Deeds",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Zook",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Owen",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Platt",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Toms",
+     null,
+     null,
+     null,
+     12
+    ]
+   ]
+  }
+ ]
+}

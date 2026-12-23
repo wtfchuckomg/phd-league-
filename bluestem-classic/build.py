@@ -7,13 +7,13 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 
 # 2027 field and current records (W, L). Update as the season goes.
 FIELD = [
-    ("Kapaun Mt. Carmel",  "kapaun-mt-carmel",   5, 0),
+    ("Kapaun Mt. Carmel",  "kapaun-mt-carmel",   6, 0),
     ("Wichita Collegiate", "wichita-collegiate", 7, 0),
     ("Wichita Trinity",    "wichita-trinity",    3, 4),
     ("Goddard",            "goddard",            3, 2),
     ("Arkansas City",      "arkansas-city",      0, 6),
     ("El Dorado",          "el-dorado",          2, 4),
-    ("Emporia",            "emporia",            7, 0),
+    ("Emporia",            "emporia",            8, 0),
     ("Circle",             "circle",             6, 2),   # replaced Manhattan CHIEF in the 2027 field (Chuck, 2026-12-22)
 ]
 

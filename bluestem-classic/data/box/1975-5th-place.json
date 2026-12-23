@@ -1,0 +1,197 @@
+{
+ "year": 1975,
+ "game": "5th Place",
+ "source": "newspaper clipping Chuck sent 2026-12-22",
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "pf",
+  "pts"
+ ],
+ "fixes": [
+  "Humboldt totals printed 10-11-19; lines make 16 FG, 18 fouls"
+ ],
+ "teams": [
+  {
+   "name": "Iola",
+   "pts": 62,
+   "quarters": [
+    14,
+    17,
+    18,
+    13
+   ],
+   "fouls": 17,
+   "fouled_out": [],
+   "totals": [
+    25,
+    12,
+    17,
+    62
+   ],
+   "players": [
+    [
+     "Toby McCammon",
+     3,
+     0,
+     2,
+     6
+    ],
+    [
+     "Brian Pannell",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Gary Crabtree",
+     1,
+     0,
+     2,
+     2
+    ],
+    [
+     "Lyle Kern",
+     10,
+     1,
+     0,
+     21
+    ],
+    [
+     "Mike Wilmoth",
+     1,
+     4,
+     0,
+     6
+    ],
+    [
+     "Tim Emmons",
+     1,
+     2,
+     4,
+     4
+    ],
+    [
+     "Richard Regehr",
+     3,
+     1,
+     4,
+     7
+    ],
+    [
+     "Steve Purdon",
+     2,
+     3,
+     2,
+     7
+    ],
+    [
+     "Taylor Preston",
+     1,
+     0,
+     3,
+     2
+    ],
+    [
+     "Steve Yates",
+     1,
+     1,
+     0,
+     3
+    ]
+   ]
+  },
+  {
+   "name": "Humboldt",
+   "pts": 43,
+   "quarters": [
+    6,
+    7,
+    14,
+    16
+   ],
+   "fouls": 18,
+   "fouled_out": [],
+   "totals": [
+    16,
+    11,
+    18,
+    43
+   ],
+   "players": [
+    [
+     "Johnson",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Works",
+     1,
+     0,
+     3,
+     2
+    ],
+    [
+     "David Murrill",
+     3,
+     5,
+     2,
+     11
+    ],
+    [
+     "Rick Hemphill",
+     4,
+     3,
+     4,
+     11
+    ],
+    [
+     "David Peterson",
+     1,
+     1,
+     3,
+     3
+    ],
+    [
+     "Grant Newman",
+     3,
+     0,
+     2,
+     6
+    ],
+    [
+     "Richard Clounch",
+     2,
+     0,
+     1,
+     4
+    ],
+    [
+     "Butts",
+     2,
+     0,
+     2,
+     4
+    ],
+    [
+     "Cartwright",
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     "Autry",
+     0,
+     2,
+     0,
+     2
+    ]
+   ]
+  }
+ ]
+}

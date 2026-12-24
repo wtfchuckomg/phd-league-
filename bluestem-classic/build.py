@@ -29,6 +29,7 @@ def pct(w, l):
     p = w / (w + l)
     return "1.000" if p == 1 else f"{p:.3f}"[1:]
 
+exec(open(os.path.join(HERE, "strip.py")).read())
 src = open(os.path.join(HERE, "index.html")).read()
 head_end = src.index('<div class="wrap">')
 tail = src[src.index("</body>"):]

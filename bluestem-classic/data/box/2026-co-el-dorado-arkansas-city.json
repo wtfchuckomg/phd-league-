@@ -49,7 +49,8 @@
     null,
     null,
     50
-   ]
+   ],
+   "others": 12
   },
   {
    "name": "El Dorado",
@@ -96,7 +97,8 @@
     null,
     null,
     52
-   ]
+   ],
+   "others": 16
   }
  ]
 }

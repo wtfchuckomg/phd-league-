@@ -2,7 +2,9 @@
  "year": 2020,
  "game": "First Round",
  "source": "Newton and CHIEF scoring Chuck sent 2026-12-23",
- "fixes": [],
+ "fixes": [
+  "Newton quarters printed 16-27-27-23 (93); 4th made 22"
+ ],
  "columns": [
   "name",
   "fg",
@@ -15,10 +17,10 @@
    "name": "Manhattan CHIEF",
    "pts": 81,
    "quarters": [
-    null,
-    null,
-    null,
-    null
+    22,
+    20,
+    23,
+    16
    ],
    "players": [
     [
@@ -97,10 +99,10 @@
    "name": "Newton",
    "pts": 92,
    "quarters": [
-    null,
-    null,
-    null,
-    null
+    16,
+    27,
+    27,
+    22
    ],
    "players": [
     [

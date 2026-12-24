@@ -1,0 +1,88 @@
+{
+ "year": 2020,
+ "game": "First Round",
+ "source": "Box and story Chuck sent 2026-12-23",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Great Bend",
+   "pts": 61,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "players": [
+    [
+     "Schremmer",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Payton Duval",
+     null,
+     null,
+     null,
+     14
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    61
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Circle",
+   "pts": 40,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "players": [
+    [
+     "Drew Middleton",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Jake Shaults",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Beougher",
+     null,
+     null,
+     null,
+     7
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    40
+   ],
+   "fouled_out": []
+  }
+ ]
+}

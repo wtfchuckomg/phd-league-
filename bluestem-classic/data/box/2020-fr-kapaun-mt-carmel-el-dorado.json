@@ -1,0 +1,167 @@
+{
+ "year": 2020,
+ "game": "First Round",
+ "source": "Box and story Chuck sent 2026-12-23",
+ "fixes": [
+  "Kapaun lines printed 75; Woodward's 2 dropped to match 73"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 73,
+   "quarters": [
+    18,
+    20,
+    17,
+    18
+   ],
+   "players": [
+    [
+     "Dantiscek",
+     null,
+     null,
+     null,
+     24
+    ],
+    [
+     "Anciaux",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Gimino",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Bezdeck",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Thengvall",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Kennedy",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Woodward",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    73
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 48,
+   "quarters": [
+    11,
+    12,
+    16,
+    9
+   ],
+   "players": [
+    [
+     "Berkstresser",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Wittenberg",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Sundgren",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Meyer",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Kemboi",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Fowler",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    48
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,8 +1,10 @@
 {
  "year": 2020,
  "game": "First Round",
- "source": "Story Chuck sent 2026-12-23",
- "fixes": [],
+ "source": "Box and story Chuck sent 2026-12-23",
+ "fixes": [
+  "Cole Thornton's 7 from the story fills the box"
+ ],
  "columns": [
   "name",
   "fg",
@@ -15,10 +17,10 @@
    "name": "Wichita Collegiate",
    "pts": 64,
    "quarters": [
-    null,
-    null,
-    null,
-    null
+    13,
+    23,
+    13,
+    15
    ],
    "players": [
     [
@@ -36,11 +38,46 @@
      17
     ],
     [
+     "O'Hearn",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
      "Cole Thornton",
      null,
      null,
      null,
      7
+    ],
+    [
+     "Fox",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Fair",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Ramsey",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Chugg",
+     null,
+     null,
+     null,
+     1
     ]
    ],
    "totals": [
@@ -55,10 +92,10 @@
    "name": "Wichita Trinity",
    "pts": 38,
    "quarters": [
-    null,
-    null,
-    null,
-    null
+    13,
+    10,
+    7,
+    8
    ],
    "players": [
     [
@@ -67,6 +104,48 @@
      null,
      null,
      11
+    ],
+    [
+     "Ekshili",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Spencer",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Kelly",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "May",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Gerber",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Nortberg",
+     null,
+     null,
+     null,
+     2
     ]
    ],
    "totals": [

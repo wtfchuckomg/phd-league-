@@ -1,0 +1,95 @@
+{
+ "year": 2021,
+ "game": "Saturday Jan. 23",
+ "source": "Wichita West scoring Chuck sent 2026-12-23",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita West",
+   "pts": 39,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "players": [
+    [
+     "A. McCullough",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "R. Basks Jr.",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "M. Rogers",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "H. Washington",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "C. Taylor",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "S. Ridpath",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    39
+   ],
+   "fouled_out": [],
+   "others": 3
+  },
+  {
+   "name": "Great Bend",
+   "pts": 42,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "players": [],
+   "totals": [
+    null,
+    null,
+    null,
+    42
+   ],
+   "fouled_out": []
+  }
+ ]
+}

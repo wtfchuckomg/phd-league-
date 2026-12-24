@@ -53,6 +53,7 @@ SCJS = ("<script>(function(){var t=document.querySelector('.ch'),hs=t.querySelec
         "var v=r.map(function(x){return x.cells[c].dataset.v});r.forEach(function(x,i){var k=v.indexOf(v[i]),t=v.lastIndexOf(v[i])>k;x.cells[0].textContent=(t?'T':'')+(k+1);x.style.display=(c===3?+v[i]>=12:k<50)?'':'none';b.appendChild(x)})})})})()</script>\n")
 SCSS = """<style>
 .ch td.pn{font-weight:600}
+.ch tr.mk td{border-bottom:3px solid var(--red,#c8102e)}
 .at .card{overflow-x:auto}
 @media(max-width:720px){.ch td,.ch th{font-size:12px;padding-left:5px;padding-right:5px}.ch th{font-size:10px}.ch td.rk{width:18px}.ch .tm .tx{display:none}.ch .tm img{width:22px;height:22px}}
 </style>"""
@@ -76,12 +77,12 @@ sc_page("all-time", "All-Time Scoring",
          f'<td class="n" data-v="{CAR[(n, s)][1]}"><b>{CAR[(n, s)][1]}</b></td><td class="n" data-v="{CAR[(n, s)][1] / CAR[(n, s)][0]:.4f}">{CAR[(n, s)][1] / CAR[(n, s)][0]:.1f}</td></tr>'
          for i, (n, s) in zip(tied([CAR[k][1] for k in order]), order)], SCJS)
 
-def games_page(slug, title, lines):
+def games_page(slug, title, lines, mark=None):
     lines = sorted(lines, key=lambda x: (-x[0], x[1], x[2].split()[-1], x[2]))
     sc_page(slug, title, '<th></th><th>Player</th><th>School</th><th class="n">PTS</th><th>Opponent</th><th class="n">Year</th>',
-            [f'<tr><td class="rk">{i}</td><td class="pn">{e(n)}</td><td>{tm2(s)}</td><td class="n"><b>{pts}</b></td><td>{tm2(o)}</td>'
-             f'<td class="n yl"><a href="{u}">{y}</a></td></tr>' for i, (pts, y, n, s, o, u) in zip(tied([x[0] for x in lines]), lines)])
-games_page("single-game", "Single-Game Scoring", [x for x in LINES if x[0] >= 15])   # public list: 15+ only for now (Chuck, 2026-12-22); all lines still tracked
+            [f'<tr{" class=mk" if k + 1 == mark else ""}><td class="rk">{i}</td><td class="pn">{e(n)}</td><td>{tm2(s)}</td><td class="n"><b>{pts}</b></td><td>{tm2(o)}</td>'
+             f'<td class="n yl"><a href="{u}">{y}</a></td></tr>' for k, (i, (pts, y, n, s, o, u)) in enumerate(zip(tied([x[0] for x in lines]), lines))])
+games_page("single-game", "Single-Game Scoring", [x for x in LINES if x[0] >= 15], mark=1000)   # public list: 15+ only for now (Chuck, 2026-12-22); all lines still tracked
 games_page("25-points", "25-Point Games", [x for x in LINES if x[0] >= 25])
 games_page("20-points", "20-Point Games", [x for x in LINES if x[0] >= 20])
 # 20 Points by Year: one card per year, every 20+ game that year (Chuck, 2026-12-23)

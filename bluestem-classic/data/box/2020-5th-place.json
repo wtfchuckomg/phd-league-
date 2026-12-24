@@ -15,12 +15,76 @@
    "name": "El Dorado",
    "pts": 73,
    "quarters": [
-    null,
-    null,
-    null,
-    null
+    17,
+    19,
+    18,
+    19
    ],
-   "players": [],
+   "players": [
+    [
+     "Kemboi",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Wittenberg",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Meyer",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Sundgren",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Clausing",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Berkstresser",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Baker",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Fowler",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
    "totals": [
     null,
     null,
@@ -33,10 +97,10 @@
    "name": "Manhattan CHIEF",
    "pts": 68,
    "quarters": [
-    null,
-    null,
-    null,
-    null
+    11,
+    10,
+    20,
+    27
    ],
    "players": [
     [

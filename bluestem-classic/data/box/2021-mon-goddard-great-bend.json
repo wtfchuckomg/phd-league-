@@ -1,0 +1,194 @@
+{
+ "year": 2021,
+ "game": "Monday Jan. 18",
+ "source": "Box score Chuck sent 2026-12-23",
+ "fixes": [
+  "Goddard quarters printed 11-15-11-9 (46); 4th quarter 8 makes 45"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "fga",
+  "ftm",
+  "fta",
+  "reb",
+  "pf",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Great Bend",
+   "pts": 37,
+   "quarters": [
+    4,
+    13,
+    10,
+    10
+   ],
+   "players": [
+    [
+     "Council",
+     4,
+     8,
+     0,
+     0,
+     null,
+     null,
+     10
+    ],
+    [
+     "Sam Hall",
+     3,
+     6,
+     1,
+     6,
+     null,
+     null,
+     8
+    ],
+    [
+     "Koelsch",
+     3,
+     11,
+     0,
+     0,
+     null,
+     null,
+     7
+    ],
+    [
+     "Joseph Moeder",
+     2,
+     4,
+     1,
+     4,
+     null,
+     null,
+     5
+    ],
+    [
+     "Spray",
+     2,
+     6,
+     0,
+     0,
+     null,
+     null,
+     5
+    ],
+    [
+     "Mathew Moeder",
+     1,
+     2,
+     0,
+     0,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hernandez",
+     0,
+     1,
+     0,
+     0,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    15,
+    38,
+    2,
+    10,
+    null,
+    null,
+    37
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Goddard",
+   "pts": 45,
+   "quarters": [
+    11,
+    15,
+    11,
+    8
+   ],
+   "players": [
+    [
+     "Moses",
+     6,
+     14,
+     1,
+     3,
+     null,
+     null,
+     15
+    ],
+    [
+     "LeFevre",
+     5,
+     11,
+     0,
+     0,
+     null,
+     null,
+     14
+    ],
+    [
+     "Trotter",
+     3,
+     5,
+     0,
+     3,
+     null,
+     null,
+     7
+    ],
+    [
+     "Jasnoski",
+     3,
+     3,
+     1,
+     3,
+     null,
+     null,
+     7
+    ],
+    [
+     "Lubbers",
+     1,
+     1,
+     0,
+     0,
+     null,
+     null,
+     2
+    ],
+    [
+     "Wilhelm",
+     0,
+     2,
+     0,
+     2,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    18,
+    36,
+    2,
+    11,
+    null,
+    null,
+    45
+   ],
+   "fouled_out": []
+  }
+ ]
+}

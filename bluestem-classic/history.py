@@ -114,7 +114,7 @@ for f in sorted(os.listdir(os.path.join(HERE, "data", "box"))):
         place, slug = SLUG[B["game"]]; g = next(g for g in Y["medal"] if g["place"] == place)
     else:   # a round game: find it by its two teams; slug like semifinals-augusta-wichita-south
         g = next(g for r in Y["rounds"] if r["name"] == B["game"] for g in r["games"] if {g["w"], g["l"]} == TN)
-        slug = "-".join([B["game"].lower().replace(" ", "-")] + [re.sub(r"[^a-z0-9]+", "-", n.lower()).strip("-") for n in (g["w"], g["l"])])
+        slug = "-".join([re.sub(r"[^a-z0-9]+", "-", B["game"].lower()).strip("-")] + [re.sub(r"[^a-z0-9]+", "-", n.lower()).strip("-") for n in (g["w"], g["l"])])
     assert {g["w"], g["l"]} == {t["name"] for t in B["teams"]}, f
     g["box"] = f"/bluestem-classic/history/{B['year']}/{slug}/"; BOXES.append((B, g, Y))
 years = sorted(R, key=lambda Y: Y["year"])

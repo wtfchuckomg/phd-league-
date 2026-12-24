@@ -1,93 +1,190 @@
 {
  "year": 2021,
  "game": "Saturday Jan. 23",
- "source": "Wichita West scoring Chuck sent 2026-12-23",
+ "source": "Box Chuck sent 2026-12-23",
  "fixes": [],
  "columns": [
   "name",
   "fg",
+  "fga",
   "ftm",
   "fta",
+  "reb",
+  "pf",
   "pts"
  ],
  "teams": [
   {
    "name": "Wichita West",
-   "pts": 39,
+   "pts": 37,
    "quarters": [
-    null,
-    null,
-    null,
-    null
+    12,
+    7,
+    7,
+    11
    ],
    "players": [
     [
-     "A. McCullough",
-     null,
-     null,
-     null,
-     9
-    ],
-    [
-     "R. Basks Jr.",
-     null,
-     null,
-     null,
-     0
-    ],
-    [
      "M. Rogers",
-     null,
-     null,
-     null,
-     10
-    ],
-    [
-     "H. Washington",
-     null,
+     2,
+     5,
+     7,
+     8,
      null,
      null,
      12
     ],
     [
-     "C. Taylor",
+     "H. Washington",
+     5,
+     9,
+     1,
+     4,
      null,
+     null,
+     11
+    ],
+    [
+     "A. McCullough",
+     3,
+     6,
+     2,
+     3,
+     null,
+     null,
+     9
+    ],
+    [
+     "S. Ridpath",
+     1,
+     9,
+     0,
+     0,
+     null,
+     null,
+     3
+    ],
+    [
+     "C. Taylor",
+     1,
+     3,
+     0,
+     0,
      null,
      null,
      2
     ],
     [
-     "S. Ridpath",
+     "R. Basks Jr.",
+     0,
+     2,
+     0,
+     0,
      null,
      null,
-     null,
-     3
+     0
     ]
    ],
    "totals": [
+    12,
+    34,
+    10,
+    15,
     null,
     null,
-    null,
-    39
+    37
    ],
-   "fouled_out": [],
-   "others": 3
+   "fouled_out": []
   },
   {
    "name": "Great Bend",
-   "pts": 42,
+   "pts": 41,
    "quarters": [
-    null,
-    null,
-    null,
-    null
+    10,
+    9,
+    12,
+    10
    ],
-   "players": [],
+   "players": [
+    [
+     "Koelsch",
+     6,
+     12,
+     6,
+     8,
+     null,
+     null,
+     19
+    ],
+    [
+     "Streck",
+     3,
+     6,
+     2,
+     2,
+     null,
+     null,
+     11
+    ],
+    [
+     "Joseph Moeder",
+     3,
+     8,
+     2,
+     4,
+     null,
+     null,
+     8
+    ],
+    [
+     "Sam Hall",
+     1,
+     2,
+     0,
+     0,
+     null,
+     null,
+     2
+    ],
+    [
+     "Spray",
+     0,
+     1,
+     1,
+     2,
+     null,
+     null,
+     1
+    ],
+    [
+     "Council",
+     0,
+     2,
+     0,
+     0,
+     null,
+     null,
+     0
+    ],
+    [
+     "Mathew Moeder",
+     0,
+     1,
+     0,
+     0,
+     null,
+     null,
+     0
+    ]
+   ],
    "totals": [
+    13,
+    32,
+    11,
+    16,
     null,
     null,
-    null,
-    42
+    41
    ],
    "fouled_out": []
   }

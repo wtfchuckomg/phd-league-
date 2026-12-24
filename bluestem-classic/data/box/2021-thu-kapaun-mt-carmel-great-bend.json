@@ -1,0 +1,225 @@
+{
+ "year": 2021,
+ "game": "Thursday Jan. 21",
+ "source": "Box Chuck sent 2026-12-23",
+ "fixes": [
+  "Kapaun FG printed 22-42; lines add to 21-41"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "fga",
+  "ftm",
+  "fta",
+  "reb",
+  "pf",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Great Bend",
+   "pts": 36,
+   "quarters": [
+    10,
+    7,
+    13,
+    6
+   ],
+   "players": [
+    [
+     "Koelsch",
+     5,
+     9,
+     2,
+     4,
+     null,
+     null,
+     15
+    ],
+    [
+     "Joseph Moeder",
+     2,
+     2,
+     4,
+     4,
+     null,
+     null,
+     8
+    ],
+    [
+     "Spray",
+     0,
+     0,
+     2,
+     2,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mathew Moeder",
+     1,
+     3,
+     0,
+     0,
+     null,
+     null,
+     2
+    ],
+    [
+     "Council",
+     0,
+     0,
+     2,
+     2,
+     null,
+     null,
+     2
+    ],
+    [
+     "Sam Hall",
+     1,
+     3,
+     0,
+     0,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hernandez",
+     0,
+     2,
+     0,
+     0,
+     null,
+     null,
+     0
+    ],
+    [
+     "Scheuerman",
+     0,
+     1,
+     0,
+     1,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    11,
+    29,
+    10,
+    13,
+    null,
+    null,
+    36
+   ],
+   "fouled_out": [],
+   "others": 5
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 66,
+   "quarters": [
+    15,
+    14,
+    21,
+    16
+   ],
+   "players": [
+    [
+     "Danitschek",
+     7,
+     13,
+     3,
+     4,
+     null,
+     null,
+     20
+    ],
+    [
+     "Johnson",
+     4,
+     7,
+     3,
+     3,
+     null,
+     null,
+     11
+    ],
+    [
+     "Anciaux",
+     5,
+     7,
+     0,
+     0,
+     null,
+     null,
+     10
+    ],
+    [
+     "Jones",
+     2,
+     6,
+     0,
+     0,
+     null,
+     null,
+     6
+    ],
+    [
+     "Woodward",
+     0,
+     0,
+     4,
+     4,
+     null,
+     null,
+     4
+    ],
+    [
+     "Luke Porter",
+     1,
+     1,
+     0,
+     0,
+     null,
+     null,
+     3
+    ],
+    [
+     "Thengvall",
+     1,
+     2,
+     2,
+     2,
+     null,
+     null,
+     5
+    ],
+    [
+     "Stuhlsatz",
+     1,
+     5,
+     4,
+     4,
+     null,
+     null,
+     7
+    ]
+   ],
+   "totals": [
+    21,
+    41,
+    16,
+    17,
+    null,
+    null,
+    66
+   ],
+   "fouled_out": []
+  }
+ ]
+}

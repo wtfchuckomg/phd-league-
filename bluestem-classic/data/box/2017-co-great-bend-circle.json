@@ -1,13 +1,19 @@
 {
  "year": 2017,
  "game": "Consolation",
- "source": "Wichita Eagle, Jan. 21, 2017 (newspapers.com)",
- "fixes": [],
+ "source": "Box Chuck sent 2026-12-23",
+ "fixes": [
+  "Circle FGA printed 50; lines make 49",
+  "Great Bend FG printed 21; lines make 20"
+ ],
  "columns": [
   "name",
   "fg",
+  "fga",
   "ftm",
   "fta",
+  "reb",
+  "pf",
   "pts"
  ],
  "teams": [
@@ -23,56 +29,90 @@
    "players": [
     [
      "Cal Hartley",
-     null,
+     7,
+     21,
+     2,
+     2,
      null,
      null,
      21
     ],
     [
-     "Warren",
-     null,
-     null,
-     null,
-     8
-    ],
-    [
-     "Erikson",
-     null,
-     null,
-     null,
-     8
-    ],
-    [
      "Meier",
-     null,
+     3,
+     5,
+     0,
+     1,
      null,
      null,
      7
     ],
     [
-     "Failes",
+     "Warren",
+     3,
+     10,
+     1,
+     1,
      null,
+     null,
+     8
+    ],
+    [
+     "Failes",
+     1,
+     2,
+     0,
+     0,
      null,
      null,
      3
     ],
     [
      "Straw",
-     null,
+     0,
+     3,
+     2,
+     2,
      null,
      null,
      2
     ],
     [
-     "Jernigan",
+     "Erikson",
+     3,
+     6,
+     0,
+     0,
      null,
+     null,
+     8
+    ],
+    [
+     "Jernigan",
+     0,
+     1,
+     2,
+     2,
      null,
      null,
      2
+    ],
+    [
+     "Lies",
+     0,
+     1,
+     0,
+     0,
+     null,
+     null,
+     0
     ]
    ],
    "totals": [
-    null,
+    17,
+    49,
+    7,
+    8,
     null,
     null,
     51
@@ -91,56 +131,90 @@
    "players": [
     [
      "Kody Crosby",
-     null,
+     7,
+     12,
+     6,
+     6,
      null,
      null,
      21
     ],
     [
      "Brayden Smith",
-     null,
+     5,
+     8,
+     2,
+     7,
      null,
      null,
      12
     ],
     [
-     "Murray",
+     "Ty Esfeld",
+     1,
+     2,
+     0,
+     3,
      null,
      null,
-     null,
-     9
+     2
     ],
     [
-     "Perry",
-     null,
-     null,
-     null,
-     8
-    ],
-    [
-     "Ireland",
-     null,
+     "Konner Ireland",
+     0,
+     2,
+     5,
+     6,
      null,
      null,
      5
     ],
     [
-     "Ty Esfeld",
+     "Logan Perry",
+     3,
+     4,
+     2,
+     2,
      null,
+     null,
+     8
+    ],
+    [
+     "Koy Brack",
+     0,
+     2,
+     2,
+     2,
      null,
      null,
      2
     ],
     [
-     "Brock",
+     "Jacob Murray",
+     4,
+     9,
+     0,
+     0,
      null,
      null,
+     9
+    ],
+    [
+     "Eric Woods",
+     0,
+     1,
+     0,
+     0,
      null,
-     2
+     null,
+     0
     ]
    ],
    "totals": [
-    null,
+    20,
+    40,
+    17,
+    26,
     null,
     null,
     59

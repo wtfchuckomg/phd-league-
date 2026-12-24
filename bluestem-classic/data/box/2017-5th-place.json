@@ -1,8 +1,11 @@
 {
  "year": 2017,
  "game": "5th Place",
- "source": "Wichita Eagle, Jan. 22, 2017 (newspapers.com)",
- "fixes": [],
+ "source": "Box Chuck sent 2026-12-23",
+ "fixes": [
+  "Campus quarters printed 10-12-9-21 (52); 4th is 20",
+  "Campus FG printed 20; lines make 19"
+ ],
  "columns": [
   "name",
   "fg",
@@ -23,51 +26,51 @@
    "players": [
     [
      "Demetrius Schley",
-     null,
-     null,
-     null,
+     7,
+     3,
+     5,
      18
     ],
     [
      "Federico Harvey",
-     null,
-     null,
-     null,
+     6,
+     2,
+     2,
      16
     ],
     [
      "Kahmann",
-     null,
-     null,
-     null,
+     4,
+     0,
+     0,
      8
     ],
     [
+     "Rogers",
+     0,
+     2,
+     2,
+     2
+    ],
+    [
      "Leslie",
-     null,
-     null,
-     null,
+     2,
+     0,
+     0,
      5
     ],
     [
      "Howard",
-     null,
-     null,
-     null,
-     2
-    ],
-    [
-     "Rogers",
-     null,
-     null,
-     null,
+     0,
+     2,
+     2,
      2
     ]
    ],
    "totals": [
-    null,
-    null,
-    null,
+    19,
+    9,
+    11,
     51
    ],
    "fouled_out": []
@@ -84,58 +87,58 @@
    "players": [
     [
      "Brayden Smith",
-     null,
-     null,
-     null,
+     9,
+     2,
+     5,
      20
     ],
     [
      "Kody Crosby",
-     null,
-     null,
-     null,
+     7,
+     3,
+     4,
      18
     ],
     [
-     "Perry",
-     null,
-     null,
-     null,
+     "Ty Esfeld",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Konner Ireland",
+     1,
+     2,
+     2,
+     4
+    ],
+    [
+     "Logan Perry",
+     3,
+     1,
+     2,
      7
     ],
     [
-     "Ireland",
-     null,
-     null,
-     null,
+     "Koy Brack",
+     2,
+     0,
+     0,
      4
     ],
     [
-     "Brock",
-     null,
-     null,
-     null,
-     4
-    ],
-    [
-     "Murray",
-     null,
-     null,
-     null,
+     "Jacob Murray",
+     1,
+     0,
+     1,
      2
-    ],
-    [
-     "Ty Esfeld",
-     null,
-     null,
-     null,
-     1
     ]
    ],
    "totals": [
-    null,
-    null,
-    null,
+    23,
+    9,
+    16,
     56
    ],
    "fouled_out": []

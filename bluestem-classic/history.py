@@ -141,6 +141,12 @@ for i, Y in enumerate(years):
     prev = f'<a href="/bluestem-classic/history/{years[i-1]["year"]}/">‹ {years[i-1]["year"]}</a>' if i else "<span></span>"
     nxt = f'<a href="/bluestem-classic/history/{years[i+1]["year"]}/">{years[i+1]["year"]} ›</a>' if i + 1 < len(years) else "<span></span>"
     yrs = f'<div class="yrs">{prev}<a href="/bluestem-classic/history/">All Years</a>{nxt}</div>'
+    at_card = ""
+    AT = ATEAMS.get(str(y))
+    if AT:   # all-tournament team, from data/alltourney.json
+        AT = {f"_{i}": AT[""][i * 5:(i + 1) * 5] for i in range(2)} if list(AT) == [""] else AT   # one unsplit list: two columns, no headers
+        rows = '<div class="at-g">' + "".join(f'<div class="at-c">' + ("" if k.startswith("_") else f'<div class="at-h">{e(k)}</div>') + "".join(f'<div class="at-r">{logo(sch, 20)}<b>{e(n)}</b><span>{e(sch)}</span></div>' for n, sch in v) + '</div>' for k, v in AT.items()) + '</div>'
+        at_card = f'<div class="card rd at-t"><div class="hd">All-Tournament Team</div>{rows}</div>'
     if bracket_ok(Y):
         bcss, bhtml = bracket(Y, logo, e, ordinal)
         extra = (f'<div class="mvp"><b>MVP</b>{mv}</div>' if mv else "") + "".join(f'<div class="note">{e(n)}</div>' for n in Y["notes"])
@@ -151,17 +157,13 @@ for i, Y in enumerate(years):
         assert bhtml.count('<div class="bk-top">') == 1 and bhtml.count('</div><div class="card" id="bkc">') == 1
         bhtml = bhtml.replace('<div class="bk-top">', f'<div class="bk-nav"><span class="pv">{prev}</span><div class="bk-top">', 1)
         bhtml = bhtml.replace('</div><div class="card" id="bkc">', f'</div><span class="nx">{nxt}</span></div><div class="card" id="bkc">', 1)
-        AT = ATEAMS.get(str(y))
-        if AT:   # all-tournament team, from data/alltourney.json
-            AT = {f"_{i}": AT[""][i * 5:(i + 1) * 5] for i in range(2)} if list(AT) == [""] else AT   # one unsplit list: two columns, no headers
-            rows = '<div class="at-g">' + "".join(f'<div class="at-c">' + ("" if k.startswith("_") else f'<div class="at-h">{e(k)}</div>') + "".join(f'<div class="at-r">{logo(sch, 20)}<b>{e(n)}</b><span>{e(sch)}</span></div>' for n, sch in v) + '</div>' for k, v in AT.items()) + '</div>'
-            res.insert(0, f'<div class="card rd at-t"><div class="hd">All-Tournament Team</div>{rows}</div>')
+        if at_card: res.insert(0, at_card)
         body = bhtml + f'<div class="bk">' + (f'<div class="card pad xtra">{extra}</div>' if extra else "") + f'<div class="res">{"".join(res)}</div></div>\n'
         css = bcss + "<style>.res .card{padding:0;overflow:visible}.res .rd:first-child{margin-top:14px}.xtra{padding:2px 0}.xtra .mvp:first-child,.xtra .note:first-child{border-top:0}.at-h{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:#6c6d6f;padding:10px 14px 4px}.at-r{display:flex;align-items:center;gap:8px;padding:6px 14px;font-size:13px}.at-r span{color:#6c6d6f;margin-left:0}.at-g{display:grid;grid-template-columns:1fr 1fr;padding-bottom:6px}.at-r{padding:4px 14px}@media(max-width:720px){.at-g{grid-template-columns:1fr}}.at-t{padding-bottom:6px}</style>"
     else:
         body = (f'<div class="hx"><div class="bk-nav"><span class="pv">{prev}</span><div><p class="hx-k">{ordinal(Y["edition"])} Annual</p><h1 class="hx-h1">{y} Bluestem Classic</h1></div><span class="nx">{nxt}</span></div>'
-                f'{head}{"".join(cards)}</div>\n')
-        css = ""
+                f'{head}{at_card}{"".join(cards)}</div>\n')
+        css = "<style>.at-t{padding:0}.at-h{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:#6c6d6f;padding:10px 14px 4px}.at-r{display:flex;align-items:center;gap:8px;padding:4px 14px;font-size:13px}.at-r span{color:#6c6d6f}.at-g{display:grid;grid-template-columns:1fr 1fr;padding-bottom:6px}@media(max-width:720px){.at-g{grid-template-columns:1fr}}</style>" if at_card else ""
     d = os.path.join(HERE, "history", str(y)); os.makedirs(d, exist_ok=True)
     open(os.path.join(d, "index.html"), "w").write(page(f"{y} Results", f"history/{y}/", body, css))
 

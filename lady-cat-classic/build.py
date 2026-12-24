@@ -11,7 +11,7 @@ FIELD = [   # 2027 field = the 2026 field (Chuck, 2026-12-24). Records (W, L): u
     ("Topeka Hayden",      "topeka-hayden",      6, 1),
     ("Kapaun Mt. Carmel",  "kapaun-mt-carmel",   5, 1),
     ("Mill Valley",        "mill-valley",        6, 1),
-    ("Goddard",            "goddard",            0, 0),
+    ("Goddard",            "goddard",            3, 2),
     ("Gardner Edgerton",   "gardner-edgerton",   2, 0),
     ("El Dorado",          "el-dorado",          2, 4),
     ("Augusta",            "augusta",            3, 3),

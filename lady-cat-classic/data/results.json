@@ -1,0 +1,3686 @@
+{
+ "years": [
+  {
+   "year": 1994,
+   "edition": 1,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Bluestem",
+       "ws": 64,
+       "l": "Parsons",
+       "ls": 43,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 54,
+       "l": "Wichita Collegiate",
+       "ls": 50,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Second Round",
+     "games": [
+      {
+       "w": "Wichita Collegiate",
+       "ws": 70,
+       "l": "Bluestem",
+       "ls": 68,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 76,
+       "l": "Parsons",
+       "ls": 45,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "El Dorado",
+     "ws": 57,
+     "l": "Bluestem",
+     "ls": 50,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Wichita Collegiate",
+     "ws": 69,
+     "l": "Parsons",
+     "ls": 59,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Carrie Jablonski",
+     "school": "Wichita Collegiate"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 1995,
+   "edition": 2,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Bishop Carroll",
+       "ws": 74,
+       "l": "Circle",
+       "ls": 33,
+       "ot": ""
+      },
+      {
+       "w": "Winfield",
+       "ws": 53,
+       "l": "Bluestem",
+       "ls": 30,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 69,
+       "l": "Parsons",
+       "ls": 56,
+       "ot": ""
+      },
+      {
+       "w": "Maize",
+       "ws": 47,
+       "l": "Wichita Collegiate",
+       "ls": 35,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Bishop Carroll",
+       "ws": 71,
+       "l": "Maize",
+       "ls": 61,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 43,
+       "l": "Winfield",
+       "ls": 25,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Circle",
+       "ws": 42,
+       "l": "Wichita Collegiate",
+       "ls": 40,
+       "ot": ""
+      },
+      {
+       "w": "Parsons",
+       "ws": 46,
+       "l": "Bluestem",
+       "ls": 42,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "El Dorado",
+     "ws": 56,
+     "l": "Bishop Carroll",
+     "ls": 43,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Maize",
+     "ws": 65,
+     "l": "Winfield",
+     "ls": 37,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Parsons",
+     "ws": 52,
+     "l": "Circle",
+     "ls": 48,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Wichita Collegiate",
+     "ws": 51,
+     "l": "Bluestem",
+     "ls": 34,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Jenny Page",
+     "school": "El Dorado"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 1996,
+   "edition": 3,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Bishop Carroll",
+       "ws": 68,
+       "l": "Parsons",
+       "ls": 54,
+       "ot": ""
+      },
+      {
+       "w": "Maize",
+       "ws": 65,
+       "l": "Winfield",
+       "ls": 47,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 56,
+       "l": "Bluestem",
+       "ls": 37,
+       "ot": ""
+      },
+      {
+       "w": "Circle",
+       "ws": 58,
+       "l": "Wichita Collegiate",
+       "ls": 43,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Bishop Carroll",
+       "ws": 70,
+       "l": "El Dorado",
+       "ls": 40,
+       "ot": ""
+      },
+      {
+       "w": "Maize",
+       "ws": 59,
+       "l": "Circle",
+       "ls": 41,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Parsons",
+       "ws": 53,
+       "l": "Bluestem",
+       "ls": 39,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Collegiate",
+       "ws": 62,
+       "l": "Winfield",
+       "ls": 47,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Bishop Carroll",
+     "ws": 78,
+     "l": "Maize",
+     "ls": 69,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "El Dorado",
+     "ws": 43,
+     "l": "Circle",
+     "ls": 29,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Parsons",
+     "ws": 63,
+     "l": "Wichita Collegiate",
+     "ls": 51,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Winfield",
+     "ws": 44,
+     "l": "Bluestem",
+     "ls": 43,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Genny Garcia",
+     "school": "Bishop Carroll"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 1997,
+   "edition": 4,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Bishop Carroll",
+       "ws": 85,
+       "l": "Winfield",
+       "ls": 24,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 68,
+       "l": "Bluestem",
+       "ls": 33,
+       "ot": ""
+      },
+      {
+       "w": "Maize",
+       "ws": 65,
+       "l": "Parsons",
+       "ls": 41,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Collegiate",
+       "ws": 43,
+       "l": "Circle",
+       "ls": 41,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Bishop Carroll",
+       "ws": 55,
+       "l": "El Dorado",
+       "ls": 42,
+       "ot": ""
+      },
+      {
+       "w": "Maize",
+       "ws": 60,
+       "l": "Wichita Collegiate",
+       "ls": 46,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Winfield",
+       "ws": 48,
+       "l": "Bluestem",
+       "ls": 40,
+       "ot": ""
+      },
+      {
+       "w": "Parsons",
+       "ws": 40,
+       "l": "Circle",
+       "ls": 39,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Bishop Carroll",
+     "ws": 60,
+     "l": "Maize",
+     "ls": 45,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Winfield",
+     "ws": 38,
+     "l": "Parsons",
+     "ls": 35,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Circle",
+     "ws": 64,
+     "l": "Bluestem",
+     "ls": 50,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Jaime Bohannan",
+     "school": "El Dorado"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 1998,
+   "edition": 5,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Bishop Carroll",
+       "ws": 82,
+       "l": "Parsons",
+       "ls": 35,
+       "ot": ""
+      },
+      {
+       "w": "Circle",
+       "ws": 66,
+       "l": "Winfield",
+       "ls": 35,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 70,
+       "l": "Bluestem",
+       "ls": 41,
+       "ot": ""
+      },
+      {
+       "w": "Maize",
+       "ws": 69,
+       "l": "Wichita Collegiate",
+       "ls": 35,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Bishop Carroll",
+       "ws": 37,
+       "l": "Circle",
+       "ls": 36,
+       "ot": ""
+      },
+      {
+       "w": "Maize",
+       "ws": 59,
+       "l": "El Dorado",
+       "ls": 43,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Parsons",
+       "ws": 46,
+       "l": "Winfield",
+       "ls": 39,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Collegiate",
+       "ws": 52,
+       "l": "Bluestem",
+       "ls": 47,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Bishop Carroll",
+     "ws": 55,
+     "l": "Maize",
+     "ls": 53,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "El Dorado",
+     "ws": 57,
+     "l": "Circle",
+     "ls": 38,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Parsons",
+     "ws": 45,
+     "l": "Wichita Collegiate",
+     "ls": 43,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Bluestem",
+     "ws": 40,
+     "l": "Winfield",
+     "ls": 39,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Casey Soft",
+     "school": "Maize"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 1999,
+   "edition": 6,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Wichita Collegiate",
+       "ws": 59,
+       "l": "Bluestem",
+       "ls": 51,
+       "ot": ""
+      },
+      {
+       "w": "Bishop Carroll",
+       "ws": 64,
+       "l": "El Dorado",
+       "ls": 34,
+       "ot": ""
+      },
+      {
+       "w": "Maize",
+       "ws": 58,
+       "l": "Winfield",
+       "ls": 23,
+       "ot": ""
+      },
+      {
+       "w": "Circle",
+       "ws": 62,
+       "l": "Parsons",
+       "ls": 29,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Bishop Carroll",
+       "ws": 51,
+       "l": "Maize",
+       "ls": 43,
+       "ot": ""
+      },
+      {
+       "w": "Circle",
+       "ws": 58,
+       "l": "Wichita Collegiate",
+       "ls": 36,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "El Dorado",
+       "ws": 46,
+       "l": "Winfield",
+       "ls": 25,
+       "ot": ""
+      },
+      {
+       "w": "Parsons",
+       "ws": 55,
+       "l": "Bluestem",
+       "ls": 51,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Bishop Carroll",
+     "ws": 54,
+     "l": "Circle",
+     "ls": 50,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Maize",
+     "ws": 65,
+     "l": "Wichita Collegiate",
+     "ls": 44,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "El Dorado",
+     "ws": 49,
+     "l": "Parsons",
+     "ls": 42,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Bluestem",
+     "ws": 55,
+     "l": "Winfield",
+     "ls": 27,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Casey Soft",
+     "school": "Maize"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2000,
+   "edition": 7,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Bishop Carroll",
+       "ws": 58,
+       "l": "Winfield",
+       "ls": 16,
+       "ot": ""
+      },
+      {
+       "w": "Bluestem",
+       "ws": 56,
+       "l": "Rose Hill",
+       "ls": 42,
+       "ot": ""
+      },
+      {
+       "w": "Augusta",
+       "ws": 40,
+       "l": "Circle",
+       "ls": 29,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Heights",
+       "ws": 34,
+       "l": "El Dorado",
+       "ls": 32,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Bishop Carroll",
+       "ws": 60,
+       "l": "Augusta",
+       "ls": 23,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Heights",
+       "ws": 70,
+       "l": "Bluestem",
+       "ls": 59,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "El Dorado",
+       "ws": 45,
+       "l": "Rose Hill",
+       "ls": 29,
+       "ot": ""
+      },
+      {
+       "w": "Winfield",
+       "ws": 42,
+       "l": "Circle",
+       "ls": 39,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Bishop Carroll",
+     "ws": 57,
+     "l": "Wichita Heights",
+     "ls": 41,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Augusta",
+     "ws": 55,
+     "l": "Bluestem",
+     "ls": 42,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "El Dorado",
+     "ws": 36,
+     "l": "Winfield",
+     "ls": 29,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Rose Hill",
+     "ws": 58,
+     "l": "Circle",
+     "ls": 54,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Andrea Mohr",
+     "school": "Bishop Carroll"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2001,
+   "edition": 8,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Wichita Heights",
+       "ws": 70,
+       "l": "Augusta",
+       "ls": 24,
+       "ot": ""
+      },
+      {
+       "w": "Circle",
+       "ws": 48,
+       "l": "El Dorado",
+       "ls": 37,
+       "ot": ""
+      },
+      {
+       "w": "Bishop Carroll",
+       "ws": 57,
+       "l": "Winfield",
+       "ls": 33,
+       "ot": ""
+      },
+      {
+       "w": "Bluestem",
+       "ws": 48,
+       "l": "Rose Hill",
+       "ls": 34,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Wichita Heights",
+       "ws": 73,
+       "l": "Circle",
+       "ls": 52,
+       "ot": ""
+      },
+      {
+       "w": "Bishop Carroll",
+       "ws": 81,
+       "l": "Bluestem",
+       "ls": 56,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "El Dorado",
+       "ws": 50,
+       "l": "Augusta",
+       "ls": 49,
+       "ot": "OT"
+      },
+      {
+       "w": "Rose Hill",
+       "ws": 48,
+       "l": "Winfield",
+       "ls": 33,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Wichita Heights",
+     "ws": 65,
+     "l": "Bishop Carroll",
+     "ls": 41,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Circle",
+     "ws": 53,
+     "l": "Bluestem",
+     "ls": 48,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Rose Hill",
+     "ws": 41,
+     "l": "El Dorado",
+     "ls": 39,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Winfield",
+     "ws": 40,
+     "l": "Augusta",
+     "ls": 37,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Nichole Switzer",
+     "school": "Wichita Heights"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2002,
+   "edition": 9,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Circle",
+       "ws": 49,
+       "l": "El Dorado",
+       "ls": 46,
+       "ot": ""
+      },
+      {
+       "w": "Bishop Carroll",
+       "ws": 61,
+       "l": "Winfield",
+       "ls": 41,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Heights",
+       "ws": 92,
+       "l": "Augusta",
+       "ls": 24,
+       "ot": ""
+      },
+      {
+       "w": "Rose Hill",
+       "ws": 74,
+       "l": "Bluestem",
+       "ls": 59,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Wichita Heights",
+       "ws": 85,
+       "l": "Rose Hill",
+       "ls": 43,
+       "ot": ""
+      },
+      {
+       "w": "Bishop Carroll",
+       "ws": 57,
+       "l": "Circle",
+       "ls": 42,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Bluestem",
+       "ws": 62,
+       "l": "Augusta",
+       "ls": 52,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 60,
+       "l": "Winfield",
+       "ls": 44,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Wichita Heights",
+     "ws": 41,
+     "l": "Bishop Carroll",
+     "ls": 35,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Circle",
+     "ws": 45,
+     "l": "Rose Hill",
+     "ls": 38,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Bluestem",
+     "ws": 44,
+     "l": "El Dorado",
+     "ls": 42,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Winfield",
+     "ws": 52,
+     "l": "Augusta",
+     "ls": 44,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Kelcey Richardson",
+     "school": "Wichita Heights"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2003,
+   "edition": 10,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Circle",
+       "ws": 37,
+       "l": "Chapman",
+       "ls": 33,
+       "ot": ""
+      },
+      {
+       "w": "Winfield",
+       "ws": 39,
+       "l": "Bluestem",
+       "ls": 33,
+       "ot": ""
+      },
+      {
+       "w": "Bishop Carroll",
+       "ws": 98,
+       "l": "Augusta",
+       "ls": 33,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 47,
+       "l": "Rose Hill",
+       "ls": 37,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Circle",
+       "ws": 45,
+       "l": "Winfield",
+       "ls": 42,
+       "ot": ""
+      },
+      {
+       "w": "Bishop Carroll",
+       "ws": 61,
+       "l": "El Dorado",
+       "ls": 38,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Bluestem",
+       "ws": 46,
+       "l": "Chapman",
+       "ls": 45,
+       "ot": ""
+      },
+      {
+       "w": "Rose Hill",
+       "ws": 48,
+       "l": "Augusta",
+       "ls": 42,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Bishop Carroll",
+     "ws": 52,
+     "l": "Circle",
+     "ls": 46,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Winfield",
+     "ws": 43,
+     "l": "El Dorado",
+     "ls": 40,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Rose Hill",
+     "ws": 49,
+     "l": "Bluestem",
+     "ls": 38,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Chapman",
+     "ws": 48,
+     "l": "Augusta",
+     "ls": 44,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Taylor Steven",
+     "school": "Bishop Carroll"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2004,
+   "edition": 11,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Circle",
+       "ws": 70,
+       "l": "Chapman",
+       "ls": 47,
+       "ot": ""
+      },
+      {
+       "w": "Winfield",
+       "ws": 76,
+       "l": "Bluestem",
+       "ls": 52,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 48,
+       "l": "Rose Hill",
+       "ls": 34,
+       "ot": ""
+      },
+      {
+       "w": "Bishop Carroll",
+       "ws": 58,
+       "l": "Augusta",
+       "ls": 26,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Bishop Carroll",
+       "ws": 68,
+       "l": "Winfield",
+       "ls": 34,
+       "ot": ""
+      },
+      {
+       "w": "Circle",
+       "ws": 43,
+       "l": "El Dorado",
+       "ls": 26,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Rose Hill",
+       "ws": 59,
+       "l": "Chapman",
+       "ls": 44,
+       "ot": ""
+      },
+      {
+       "w": "Augusta",
+       "ws": 49,
+       "l": "Bluestem",
+       "ls": 45,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Bishop Carroll",
+     "ws": 48,
+     "l": "Circle",
+     "ls": 47,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "El Dorado",
+     "ws": 36,
+     "l": "Winfield",
+     "ls": 30,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Augusta",
+     "ws": 34,
+     "l": "Rose Hill",
+     "ls": 33,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Chapman",
+     "ws": 61,
+     "l": "Bluestem",
+     "ls": 38,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "JoAnn Hamlin",
+     "school": "Winfield"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2005,
+   "edition": 12,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Rose Hill",
+       "ws": 34,
+       "l": "El Dorado",
+       "ls": 30,
+       "ot": ""
+      },
+      {
+       "w": "Winfield",
+       "ws": 44,
+       "l": "Augusta",
+       "ls": 20,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Second Round",
+     "games": [
+      {
+       "w": "Rose Hill",
+       "ws": 56,
+       "l": "Winfield",
+       "ls": 45,
+       "ot": ""
+      },
+      {
+       "w": "Augusta",
+       "ws": 45,
+       "l": "El Dorado",
+       "ls": 32,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Rose Hill",
+     "ws": 41,
+     "l": "Augusta",
+     "ls": 32,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "El Dorado",
+     "ws": 43,
+     "l": "Winfield",
+     "ls": 33,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Erica Rothweiler",
+     "school": "Rose Hill"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2006,
+   "edition": 13,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Rose Hill",
+       "ws": 43,
+       "l": "Olathe Northwest",
+       "ls": 24,
+       "ot": ""
+      },
+      {
+       "w": "Augusta",
+       "ws": 53,
+       "l": "Chanute",
+       "ls": 37,
+       "ot": ""
+      },
+      {
+       "w": "Winfield",
+       "ws": 42,
+       "l": "El Dorado",
+       "ls": 30,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Second Round",
+     "games": [
+      {
+       "w": "Rose Hill",
+       "ws": 73,
+       "l": "Winfield",
+       "ls": 42,
+       "ot": ""
+      },
+      {
+       "w": "Augusta",
+       "ws": 49,
+       "l": "Olathe Northwest",
+       "ls": 37,
+       "ot": ""
+      },
+      {
+       "w": "Chanute",
+       "ws": 47,
+       "l": "El Dorado",
+       "ls": 28,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Third Round",
+     "games": [
+      {
+       "w": "Rose Hill",
+       "ws": 54,
+       "l": "Chanute",
+       "ls": 34,
+       "ot": ""
+      },
+      {
+       "w": "Augusta",
+       "ws": 59,
+       "l": "Winfield",
+       "ls": 32,
+       "ot": ""
+      },
+      {
+       "w": "Olathe Northwest",
+       "ws": 53,
+       "l": "El Dorado",
+       "ls": 47,
+       "ot": "OT"
+      }
+     ]
+    }
+   ],
+   "medal": [],
+   "mvp": [
+    {
+     "name": "Erica Herman",
+     "school": "Rose Hill"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2007,
+   "edition": 14,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Wichita East",
+       "ws": 44,
+       "l": "El Dorado",
+       "ls": 21,
+       "ot": ""
+      },
+      {
+       "w": "Augusta",
+       "ws": 65,
+       "l": "Garden City",
+       "ls": 32,
+       "ot": ""
+      },
+      {
+       "w": "Olathe Northwest",
+       "ws": 63,
+       "l": "Winfield",
+       "ls": 45,
+       "ot": ""
+      },
+      {
+       "w": "Ulysses",
+       "ws": 53,
+       "l": "Clay Center",
+       "ls": 45,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Wichita East",
+       "ws": 68,
+       "l": "Ulysses",
+       "ls": 44,
+       "ot": ""
+      },
+      {
+       "w": "Augusta",
+       "ws": 53,
+       "l": "Olathe Northwest",
+       "ls": 43,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "El Dorado",
+       "ws": 41,
+       "l": "Clay Center",
+       "ls": 33,
+       "ot": ""
+      },
+      {
+       "w": "Garden City",
+       "ws": 60,
+       "l": "Winfield",
+       "ls": 50,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Wichita East",
+     "ws": 59,
+     "l": "Augusta",
+     "ls": 56,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Olathe Northwest",
+     "ws": 57,
+     "l": "Ulysses",
+     "ls": 38,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "El Dorado",
+     "ws": 42,
+     "l": "Garden City",
+     "ls": 37,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Winfield",
+     "ws": 64,
+     "l": "Clay Center",
+     "ls": 57,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Tarita Gordon",
+     "school": "Wichita East"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2008,
+   "edition": 15,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Wichita Collegiate",
+       "ws": 70,
+       "l": "Winfield",
+       "ls": 30,
+       "ot": ""
+      },
+      {
+       "w": "Augusta",
+       "ws": 40,
+       "l": "Garden City",
+       "ls": 39,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 49,
+       "l": "Clay Center",
+       "ls": 40,
+       "ot": ""
+      },
+      {
+       "w": "Olathe Northwest",
+       "ws": 54,
+       "l": "Wichita East",
+       "ls": 43,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Wichita Collegiate",
+       "ws": 51,
+       "l": "Augusta",
+       "ls": 25,
+       "ot": ""
+      },
+      {
+       "w": "Olathe Northwest",
+       "ws": 43,
+       "l": "El Dorado",
+       "ls": 37,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Wichita East",
+       "ws": 47,
+       "l": "Clay Center",
+       "ls": 46,
+       "ot": ""
+      },
+      {
+       "w": "Garden City",
+       "ws": 55,
+       "l": "Winfield",
+       "ls": 38,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Wichita Collegiate",
+     "ws": 64,
+     "l": "Olathe Northwest",
+     "ls": 47,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Augusta",
+     "ws": 43,
+     "l": "El Dorado",
+     "ls": 33,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Garden City",
+     "ws": 63,
+     "l": "Wichita East",
+     "ls": 52,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Winfield",
+     "ws": 39,
+     "l": "Clay Center",
+     "ls": 37,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Alexis Boeh",
+     "school": "Olathe Northwest"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2009,
+   "edition": 16,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Wichita Collegiate",
+       "ws": 53,
+       "l": "El Dorado",
+       "ls": 38,
+       "ot": ""
+      },
+      {
+       "w": "Gardner Edgerton",
+       "ws": 55,
+       "l": "Wichita East",
+       "ls": 42,
+       "ot": ""
+      },
+      {
+       "w": "Clay Center",
+       "ws": 50,
+       "l": "Augusta",
+       "ls": 31,
+       "ot": ""
+      },
+      {
+       "w": "Olathe Northwest",
+       "ws": 65,
+       "l": "Winfield",
+       "ls": 34,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Wichita Collegiate",
+       "ws": 60,
+       "l": "Clay Center",
+       "ls": 30,
+       "ot": ""
+      },
+      {
+       "w": "Olathe Northwest",
+       "ws": 59,
+       "l": "Gardner Edgerton",
+       "ls": 46,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Augusta",
+       "ws": 48,
+       "l": "El Dorado",
+       "ls": 35,
+       "ot": ""
+      },
+      {
+       "w": "Winfield",
+       "ws": 52,
+       "l": "Wichita East",
+       "ls": 45,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Olathe Northwest",
+     "ws": 55,
+     "l": "Wichita Collegiate",
+     "ls": 51,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Gardner Edgerton",
+     "ws": 59,
+     "l": "Clay Center",
+     "ls": 58,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Winfield",
+     "ws": 35,
+     "l": "Augusta",
+     "ls": 27,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "El Dorado",
+     "ws": 45,
+     "l": "Wichita East",
+     "ls": 27,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Alexis Boeh",
+     "school": "Olathe Northwest"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2010,
+   "edition": 17,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Wichita Collegiate",
+       "ws": 67,
+       "l": "Augusta",
+       "ls": 35,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 50,
+       "l": "Clay Center",
+       "ls": 49,
+       "ot": ""
+      },
+      {
+       "w": "Circle",
+       "ws": 58,
+       "l": "Winfield",
+       "ls": 28,
+       "ot": ""
+      },
+      {
+       "w": "Gardner Edgerton",
+       "ws": 60,
+       "l": "Wichita East",
+       "ls": 36,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Wichita Collegiate",
+       "ws": 57,
+       "l": "El Dorado",
+       "ls": 28,
+       "ot": ""
+      },
+      {
+       "w": "Gardner Edgerton",
+       "ws": 50,
+       "l": "Circle",
+       "ls": 43,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Winfield",
+       "ws": 53,
+       "l": "Wichita East",
+       "ls": 43,
+       "ot": ""
+      },
+      {
+       "w": "Clay Center",
+       "ws": 61,
+       "l": "Augusta",
+       "ls": 50,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Wichita Collegiate",
+     "ws": 57,
+     "l": "Gardner Edgerton",
+     "ls": 31,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Circle",
+     "ws": 56,
+     "l": "El Dorado",
+     "ls": 45,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "a": "Winfield",
+     "b": "Clay Center",
+     "cancelled": true
+    },
+    {
+     "place": 7,
+     "w": "Wichita East",
+     "ws": 50,
+     "l": "Augusta",
+     "ls": 41,
+     "ot": ""
+    }
+   ],
+   "mvp": [],
+   "notes": []
+  },
+  {
+   "year": 2011,
+   "edition": 18,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Augusta",
+       "ws": 37,
+       "l": "Circle",
+       "ls": 34,
+       "ot": ""
+      },
+      {
+       "w": "Wichita East",
+       "ws": 63,
+       "l": "Wichita Collegiate",
+       "ls": 54,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Second Round",
+     "games": [
+      {
+       "w": "Wichita Collegiate",
+       "ws": 39,
+       "l": "El Dorado",
+       "ls": 37,
+       "ot": ""
+      },
+      {
+       "w": "Gardner Edgerton",
+       "ws": 36,
+       "l": "Circle",
+       "ls": 34,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Gardner Edgerton",
+     "ws": 55,
+     "l": "Wichita East",
+     "ls": 29,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Wichita Collegiate",
+     "ws": 46,
+     "l": "Augusta",
+     "ls": 37,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Circle",
+     "ws": 46,
+     "l": "El Dorado",
+     "ls": 45,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Krysten Crawford",
+     "school": "Augusta"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2012,
+   "edition": 19,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Wichita East",
+       "ws": 37,
+       "l": "Valley Center",
+       "ls": 27,
+       "ot": ""
+      },
+      {
+       "w": "Mill Valley",
+       "ws": 72,
+       "l": "Wichita West",
+       "ls": 25,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Collegiate",
+       "ws": 55,
+       "l": "El Dorado",
+       "ls": 47,
+       "ot": ""
+      },
+      {
+       "w": "Circle",
+       "ws": 38,
+       "l": "Augusta",
+       "ls": 25,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Wichita Collegiate",
+       "ws": 45,
+       "l": "Circle",
+       "ls": 39,
+       "ot": ""
+      },
+      {
+       "w": "Mill Valley",
+       "ws": 51,
+       "l": "Wichita East",
+       "ls": 39,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "El Dorado",
+       "ws": 49,
+       "l": "Augusta",
+       "ls": 43,
+       "ot": ""
+      },
+      {
+       "w": "Valley Center",
+       "ws": 60,
+       "l": "Wichita West",
+       "ls": 24,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Mill Valley",
+     "ws": 60,
+     "l": "Wichita Collegiate",
+     "ls": 18,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Wichita East",
+     "ws": 69,
+     "l": "Circle",
+     "ls": 39,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Valley Center",
+     "ws": 62,
+     "l": "El Dorado",
+     "ls": 35,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Augusta",
+     "ws": 53,
+     "l": "Wichita West",
+     "ls": 32,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Relina Johnson",
+     "school": "Wichita East"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2013,
+   "edition": 20,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Wichita East",
+       "ws": 68,
+       "l": "Wichita Collegiate",
+       "ls": 35,
+       "ot": ""
+      },
+      {
+       "w": "Circle",
+       "ws": 42,
+       "l": "El Dorado",
+       "ls": 31,
+       "ot": ""
+      },
+      {
+       "w": "Mill Valley",
+       "ws": 60,
+       "l": "Wichita West",
+       "ls": 32,
+       "ot": ""
+      },
+      {
+       "w": "Gardner Edgerton",
+       "ws": 58,
+       "l": "Augusta",
+       "ls": 28,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Mill Valley",
+       "ws": 48,
+       "l": "Wichita East",
+       "ls": 47,
+       "ot": ""
+      },
+      {
+       "w": "Gardner Edgerton",
+       "ws": 45,
+       "l": "Circle",
+       "ls": 38,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Wichita Collegiate",
+       "ws": 49,
+       "l": "Wichita West",
+       "ls": 44,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 41,
+       "l": "Augusta",
+       "ls": 38,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Mill Valley",
+     "ws": 48,
+     "l": "Gardner Edgerton",
+     "ls": 28,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Wichita East",
+     "ws": 54,
+     "l": "Circle",
+     "ls": 33,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "El Dorado",
+     "ws": 46,
+     "l": "Wichita Collegiate",
+     "ls": 27,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Wichita West",
+     "ws": 57,
+     "l": "Augusta",
+     "ls": 51,
+     "ot": ""
+    }
+   ],
+   "mvp": [],
+   "notes": []
+  },
+  {
+   "year": 2014,
+   "edition": 21,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Circle",
+       "ws": 81,
+       "l": "Wichita West",
+       "ls": 28,
+       "ot": ""
+      },
+      {
+       "w": "Mill Valley",
+       "ws": 31,
+       "l": "Augusta",
+       "ls": 29,
+       "ot": ""
+      },
+      {
+       "w": "Wichita East",
+       "ws": 41,
+       "l": "Wichita Collegiate",
+       "ls": 36,
+       "ot": ""
+      },
+      {
+       "w": "Valley Center",
+       "ws": 56,
+       "l": "El Dorado",
+       "ls": 31,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Mill Valley",
+       "ws": 54,
+       "l": "Circle",
+       "ls": 40,
+       "ot": ""
+      },
+      {
+       "w": "Valley Center",
+       "ws": 39,
+       "l": "Wichita East",
+       "ls": 29,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Augusta",
+       "ws": 69,
+       "l": "Wichita West",
+       "ls": 29,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 43,
+       "l": "Wichita Collegiate",
+       "ls": 38,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Mill Valley",
+     "ws": 50,
+     "l": "Valley Center",
+     "ls": 36,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Circle",
+     "ws": 48,
+     "l": "Wichita East",
+     "ls": 41,
+     "ot": "OT"
+    },
+    {
+     "place": 5,
+     "w": "Augusta",
+     "ws": 34,
+     "l": "El Dorado",
+     "ls": 32,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Wichita Collegiate",
+     "ws": 66,
+     "l": "Wichita West",
+     "ls": 26,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Kyli Webber",
+     "school": "Valley Center"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2015,
+   "edition": 22,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Mill Valley",
+       "ws": 51,
+       "l": "El Dorado",
+       "ls": 16,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Collegiate",
+       "ws": 36,
+       "l": "Augusta",
+       "ls": 27,
+       "ot": ""
+      },
+      {
+       "w": "Circle",
+       "ws": 39,
+       "l": "Wichita East",
+       "ls": 29,
+       "ot": ""
+      },
+      {
+       "w": "Gardner Edgerton",
+       "ws": 55,
+       "l": "Maranatha Christian",
+       "ls": 16,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Gardner Edgerton",
+       "ws": 49,
+       "l": "Mill Valley",
+       "ls": 28,
+       "ot": ""
+      },
+      {
+       "w": "Wichita Collegiate",
+       "ws": 35,
+       "l": "Circle",
+       "ls": 24,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "El Dorado",
+       "ws": 43,
+       "l": "Maranatha Christian",
+       "ls": 34,
+       "ot": ""
+      },
+      {
+       "w": "Wichita East",
+       "ws": 39,
+       "l": "Augusta",
+       "ls": 22,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Wichita Collegiate",
+     "ws": 37,
+     "l": "Gardner Edgerton",
+     "ls": 34,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Mill Valley",
+     "ws": 28,
+     "l": "Circle",
+     "ls": 28,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Wichita East",
+     "ws": 39,
+     "l": "El Dorado",
+     "ls": 36,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Augusta",
+     "ws": 49,
+     "l": "Maranatha Christian",
+     "ls": 32,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Kelsey Leffert",
+     "school": "Gardner Edgerton"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2016,
+   "edition": 23,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Valley Center",
+       "ws": 56,
+       "l": "Wichita Collegiate",
+       "ls": 34,
+       "ot": ""
+      },
+      {
+       "w": "Gardner Edgerton",
+       "ws": 64,
+       "l": "Augusta",
+       "ls": 39,
+       "ot": ""
+      },
+      {
+       "w": "Circle",
+       "ws": 66,
+       "l": "Wichita East",
+       "ls": 34,
+       "ot": ""
+      },
+      {
+       "w": "Mill Valley",
+       "ws": 40,
+       "l": "El Dorado",
+       "ls": 9,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Valley Center",
+       "ws": 49,
+       "l": "Gardner Edgerton",
+       "ls": 42,
+       "ot": ""
+      },
+      {
+       "w": "Mill Valley",
+       "ws": 56,
+       "l": "Circle",
+       "ls": 46,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Augusta",
+       "ws": 66,
+       "l": "Wichita Collegiate",
+       "ls": 46,
+       "ot": ""
+      },
+      {
+       "w": "Wichita East",
+       "ws": 32,
+       "l": "El Dorado",
+       "ls": 31,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Mill Valley",
+     "ws": 39,
+     "l": "Valley Center",
+     "ls": 33,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Gardner Edgerton",
+     "ws": 65,
+     "l": "Circle",
+     "ls": 46,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Augusta",
+     "ws": 46,
+     "l": "Wichita East",
+     "ls": 32,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "El Dorado",
+     "ws": 32,
+     "l": "Wichita Collegiate",
+     "ls": 28,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Kyli Webber",
+     "school": "Valley Center"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2017,
+   "edition": 24,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Circle",
+       "ws": 61,
+       "l": "Wichita East",
+       "ls": 47,
+       "ot": ""
+      },
+      {
+       "w": "Maize South",
+       "ws": 58,
+       "l": "Wichita Collegiate",
+       "ls": 36,
+       "ot": ""
+      },
+      {
+       "w": "Mill Valley",
+       "ws": 40,
+       "l": "Augusta",
+       "ls": 39,
+       "ot": ""
+      },
+      {
+       "w": "Gardner Edgerton",
+       "ws": 55,
+       "l": "El Dorado",
+       "ls": 11,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Circle",
+       "ws": 47,
+       "l": "Mill Valley",
+       "ls": 40,
+       "ot": ""
+      },
+      {
+       "w": "Maize South",
+       "ws": 57,
+       "l": "Gardner Edgerton",
+       "ls": 50,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Augusta",
+       "ws": 77,
+       "l": "Wichita East",
+       "ls": 64,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 35,
+       "l": "Wichita Collegiate",
+       "ls": 33,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Circle",
+     "ws": 51,
+     "l": "Maize South",
+     "ls": 39,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Gardner Edgerton",
+     "ws": 50,
+     "l": "Mill Valley",
+     "ls": 42,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Augusta",
+     "ws": 51,
+     "l": "El Dorado",
+     "ls": 19,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Wichita East",
+     "ws": 60,
+     "l": "Wichita Collegiate",
+     "ls": 40,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Jaelynn McLaurian",
+     "school": "Maize South"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2018,
+   "edition": 25,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Wichita East",
+       "ws": 43,
+       "l": "Maize South",
+       "ls": 37,
+       "ot": ""
+      },
+      {
+       "w": "Circle",
+       "ws": 47,
+       "l": "Campus",
+       "ls": 34,
+       "ot": ""
+      },
+      {
+       "w": "Mill Valley",
+       "ws": 62,
+       "l": "El Dorado",
+       "ls": 35,
+       "ot": ""
+      },
+      {
+       "w": "Gardner Edgerton",
+       "ws": 51,
+       "l": "Augusta",
+       "ls": 29,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Gardner Edgerton",
+       "ws": 50,
+       "l": "Circle",
+       "ls": 44,
+       "ot": ""
+      },
+      {
+       "w": "Mill Valley",
+       "ws": 63,
+       "l": "Wichita East",
+       "ls": 37,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Maize South",
+       "ws": 63,
+       "l": "El Dorado",
+       "ls": 33,
+       "ot": ""
+      },
+      {
+       "w": "Augusta",
+       "ws": 57,
+       "l": "Campus",
+       "ls": 40,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Mill Valley",
+     "ws": 48,
+     "l": "Gardner Edgerton",
+     "ls": 45,
+     "ot": "OT"
+    },
+    {
+     "place": 3,
+     "w": "Wichita East",
+     "ws": 51,
+     "l": "Circle",
+     "ls": 45,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Augusta",
+     "ws": 48,
+     "l": "Maize South",
+     "ls": 41,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Campus",
+     "ws": 54,
+     "l": "El Dorado",
+     "ls": 33,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Ean Zars",
+     "school": "Mill Valley"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2019,
+   "edition": 26,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Maize South",
+       "ws": 54,
+       "l": "El Dorado",
+       "ls": 21,
+       "ot": ""
+      },
+      {
+       "w": "Augusta",
+       "ws": 49,
+       "l": "Wichita East",
+       "ls": 41,
+       "ot": ""
+      },
+      {
+       "w": "Circle",
+       "ws": 36,
+       "l": "Gardner Edgerton",
+       "ls": 29,
+       "ot": ""
+      },
+      {
+       "w": "Mill Valley",
+       "ws": 58,
+       "l": "Campus",
+       "ls": 36,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Maize South",
+       "ws": 57,
+       "l": "Augusta",
+       "ls": 40,
+       "ot": ""
+      },
+      {
+       "w": "Mill Valley",
+       "ws": 54,
+       "l": "Circle",
+       "ls": 49,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Campus",
+       "ws": 43,
+       "l": "Gardner Edgerton",
+       "ls": 27,
+       "ot": ""
+      },
+      {
+       "w": "Wichita East",
+       "ws": 65,
+       "l": "El Dorado",
+       "ls": 45,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Maize South",
+     "ws": 67,
+     "l": "Mill Valley",
+     "ls": 17,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Circle",
+     "ws": 42,
+     "l": "Augusta",
+     "ls": 27,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Campus",
+     "ws": 47,
+     "l": "Wichita East",
+     "ls": 37,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Gardner Edgerton",
+     "ws": 40,
+     "l": "El Dorado",
+     "ls": 29,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Zayda Perez",
+     "school": "Mill Valley"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2020,
+   "edition": 27,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Maize South",
+       "ws": 53,
+       "l": "El Dorado",
+       "ls": 37,
+       "ot": ""
+      },
+      {
+       "w": "Mill Valley",
+       "ws": 41,
+       "l": "Augusta",
+       "ls": 32,
+       "ot": ""
+      },
+      {
+       "w": "Circle",
+       "ws": 63,
+       "l": "Campus",
+       "ls": 29,
+       "ot": ""
+      },
+      {
+       "w": "Goddard",
+       "ws": 55,
+       "l": "Gardner Edgerton",
+       "ls": 42,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Circle",
+       "ws": 58,
+       "l": "Goddard",
+       "ls": 53,
+       "ot": "OT"
+      },
+      {
+       "w": "Maize South",
+       "ws": 42,
+       "l": "Mill Valley",
+       "ls": 25,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Gardner Edgerton",
+       "ws": 61,
+       "l": "Campus",
+       "ls": 34,
+       "ot": ""
+      },
+      {
+       "w": "El Dorado",
+       "ws": 40,
+       "l": "Augusta",
+       "ls": 33,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Maize South",
+     "ws": 56,
+     "l": "Circle",
+     "ls": 42,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Goddard",
+     "ws": 48,
+     "l": "Mill Valley",
+     "ls": 29,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Gardner Edgerton",
+     "ws": 59,
+     "l": "El Dorado",
+     "ls": 42,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Augusta",
+     "ws": 37,
+     "l": "Campus",
+     "ls": 31,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Kade Hackerott",
+     "school": "Goddard"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2021,
+   "edition": 28,
+   "rounds": [
+    {
+     "name": "Day 1",
+     "games": [
+      {
+       "w": "Circle",
+       "ws": 62,
+       "l": "Campus",
+       "ls": 32,
+       "ot": ""
+      },
+      {
+       "w": "Campus",
+       "ws": 54,
+       "l": "El Dorado",
+       "ls": 19,
+       "ot": ""
+      },
+      {
+       "w": "Goddard",
+       "ws": 48,
+       "l": "Augusta",
+       "ls": 38,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Day 2",
+     "games": [
+      {
+       "w": "Maize South",
+       "ws": 47,
+       "l": "Augusta",
+       "ls": 18,
+       "ot": ""
+      },
+      {
+       "w": "Maize South",
+       "ws": 54,
+       "l": "El Dorado",
+       "ls": 18,
+       "ot": ""
+      },
+      {
+       "w": "Circle",
+       "ws": 54,
+       "l": "Goddard",
+       "ls": 46,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Final Day",
+     "games": [
+      {
+       "w": "Goddard",
+       "ws": 54,
+       "l": "El Dorado",
+       "ls": 33,
+       "ot": ""
+      },
+      {
+       "w": "Augusta",
+       "ws": 57,
+       "l": "Campus",
+       "ls": 49,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Maize South",
+     "ws": 42,
+     "l": "Circle",
+     "ls": 36,
+     "ot": ""
+    }
+   ],
+   "mvp": [],
+   "notes": [
+    "Due to COVID, KSHSAA did not allow more than 6 in a tournament, teams played 2 games, best teams moved on based on various tiebreakers if needed."
+   ]
+  },
+  {
+   "year": 2022,
+   "edition": 29,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Goddard",
+       "ws": 52,
+       "l": "El Dorado",
+       "ls": 11,
+       "ot": ""
+      },
+      {
+       "w": "Maize South",
+       "ws": 42,
+       "l": "Kapaun Mt. Carmel",
+       "ls": 35,
+       "ot": ""
+      },
+      {
+       "w": "Mill Valley",
+       "ws": 51,
+       "l": "Augusta",
+       "ls": 27,
+       "ot": ""
+      },
+      {
+       "w": "Gardner Edgerton",
+       "ws": 38,
+       "l": "Circle",
+       "ls": 37,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Goddard",
+       "ws": 47,
+       "l": "Maize South",
+       "ls": 25,
+       "ot": ""
+      },
+      {
+       "w": "Mill Valley",
+       "ws": 44,
+       "l": "Gardner Edgerton",
+       "ls": 34,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 51,
+       "l": "El Dorado",
+       "ls": 21,
+       "ot": ""
+      },
+      {
+       "w": "Circle",
+       "ws": 39,
+       "l": "Augusta",
+       "ls": 36,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Goddard",
+     "ws": 41,
+     "l": "Mill Valley",
+     "ls": 31,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Maize South",
+     "ws": 55,
+     "l": "Gardner Edgerton",
+     "ls": 24,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Kapaun Mt. Carmel",
+     "ws": 42,
+     "l": "Circle",
+     "ls": 26,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Augusta",
+     "ws": 39,
+     "l": "El Dorado",
+     "ls": 32,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Emeree Zars",
+     "school": "Mill Valley"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2023,
+   "edition": 30,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Maize South",
+       "ws": 52,
+       "l": "Mill Valley",
+       "ls": 20,
+       "ot": ""
+      },
+      {
+       "w": "Wichita East",
+       "ws": 47,
+       "l": "Augusta",
+       "ls": 32,
+       "ot": ""
+      },
+      {
+       "w": "Goddard",
+       "ws": 43,
+       "l": "Kapaun Mt. Carmel",
+       "ls": 31,
+       "ot": ""
+      },
+      {
+       "w": "Gardner Edgerton",
+       "ws": 46,
+       "l": "El Dorado",
+       "ls": 16,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Gardner Edgerton",
+       "ws": 54,
+       "l": "Goddard",
+       "ls": 20,
+       "ot": ""
+      },
+      {
+       "w": "Maize South",
+       "ws": 68,
+       "l": "Wichita East",
+       "ls": 45,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Augusta",
+       "ws": 32,
+       "l": "Mill Valley",
+       "ls": 31,
+       "ot": ""
+      },
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 55,
+       "l": "El Dorado",
+       "ls": 23,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Maize South",
+     "ws": 44,
+     "l": "Gardner Edgerton",
+     "ls": 43,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Wichita East",
+     "ws": 40,
+     "l": "Goddard",
+     "ls": 32,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Kapaun Mt. Carmel",
+     "ws": 57,
+     "l": "Augusta",
+     "ls": 43,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Mill Valley",
+     "ws": 52,
+     "l": "El Dorado",
+     "ls": 20,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Avery Lowe",
+     "school": "Maize South"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2024,
+   "edition": 31,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 50,
+       "l": "Mill Valley",
+       "ls": 21,
+       "ot": ""
+      },
+      {
+       "w": "Gardner Edgerton",
+       "ws": 51,
+       "l": "Augusta",
+       "ls": 23,
+       "ot": ""
+      },
+      {
+       "w": "Maize South",
+       "ws": 75,
+       "l": "El Dorado",
+       "ls": 5,
+       "ot": ""
+      },
+      {
+       "w": "Goddard",
+       "ws": 46,
+       "l": "Wichita East",
+       "ls": 36,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 56,
+       "l": "Gardner Edgerton",
+       "ls": 42,
+       "ot": ""
+      },
+      {
+       "w": "Maize South",
+       "ws": 37,
+       "l": "Goddard",
+       "ls": 30,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Wichita East",
+       "ws": 56,
+       "l": "El Dorado",
+       "ls": 19,
+       "ot": ""
+      },
+      {
+       "w": "Mill Valley",
+       "ws": 46,
+       "l": "Augusta",
+       "ls": 24,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Maize South",
+     "ws": 48,
+     "l": "Kapaun Mt. Carmel",
+     "ls": 43,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Gardner Edgerton",
+     "ws": 45,
+     "l": "Goddard",
+     "ls": 41,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Mill Valley",
+     "ws": 70,
+     "l": "Wichita East",
+     "ls": 57,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Augusta",
+     "ws": 48,
+     "l": "El Dorado",
+     "ls": 18,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Ashley Singhateh",
+     "school": "Maize South"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2025,
+   "edition": 32,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Maize South",
+       "ws": 52,
+       "l": "Augusta",
+       "ls": 17,
+       "ot": ""
+      },
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 66,
+       "l": "Mill Valley",
+       "ls": 50,
+       "ot": ""
+      },
+      {
+       "w": "Topeka Hayden",
+       "ws": 64,
+       "l": "El Dorado",
+       "ls": 15,
+       "ot": ""
+      },
+      {
+       "w": "Gardner Edgerton",
+       "ws": 48,
+       "l": "Goddard",
+       "ls": 46,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Maize South",
+       "ws": 58,
+       "l": "Kapaun Mt. Carmel",
+       "ls": 42,
+       "ot": ""
+      },
+      {
+       "w": "Topeka Hayden",
+       "ws": 57,
+       "l": "Gardner Edgerton",
+       "ls": 49,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Goddard",
+       "ws": 37,
+       "l": "El Dorado",
+       "ls": 32,
+       "ot": ""
+      },
+      {
+       "w": "Mill Valley",
+       "ws": 58,
+       "l": "Augusta",
+       "ls": 37,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Maize South",
+     "ws": 50,
+     "l": "Topeka Hayden",
+     "ls": 48,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Kapaun Mt. Carmel",
+     "ws": 61,
+     "l": "Gardner Edgerton",
+     "ls": 39,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Mill Valley",
+     "ws": 44,
+     "l": "Goddard",
+     "ls": 23,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "Augusta",
+     "ws": 58,
+     "l": "El Dorado",
+     "ls": 28,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Millie Ramsay",
+     "school": "Topeka Hayden"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "year": 2026,
+   "edition": 33,
+   "rounds": [
+    {
+     "name": "First Round",
+     "games": [
+      {
+       "w": "Kapaun Mt. Carmel",
+       "ws": 58,
+       "l": "Goddard",
+       "ls": 36,
+       "ot": ""
+      },
+      {
+       "w": "Maize South",
+       "ws": 56,
+       "l": "Augusta",
+       "ls": 19,
+       "ot": ""
+      },
+      {
+       "w": "Topeka Hayden",
+       "ws": 41,
+       "l": "Gardner Edgerton",
+       "ls": 38,
+       "ot": ""
+      },
+      {
+       "w": "Mill Valley",
+       "ws": 57,
+       "l": "El Dorado",
+       "ls": 34,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Semifinals",
+     "games": [
+      {
+       "w": "Topeka Hayden",
+       "ws": 37,
+       "l": "Mill Valley",
+       "ls": 31,
+       "ot": ""
+      },
+      {
+       "w": "Maize South",
+       "ws": 69,
+       "l": "Kapaun Mt. Carmel",
+       "ls": 53,
+       "ot": ""
+      }
+     ]
+    },
+    {
+     "name": "Consolation",
+     "games": [
+      {
+       "w": "Gardner Edgerton",
+       "ws": 42,
+       "l": "El Dorado",
+       "ls": 26,
+       "ot": ""
+      },
+      {
+       "w": "Goddard",
+       "ws": 55,
+       "l": "Augusta",
+       "ls": 42,
+       "ot": ""
+      }
+     ]
+    }
+   ],
+   "medal": [
+    {
+     "place": 1,
+     "w": "Maize South",
+     "ws": 42,
+     "l": "Topeka Hayden",
+     "ls": 32,
+     "ot": ""
+    },
+    {
+     "place": 3,
+     "w": "Kapaun Mt. Carmel",
+     "ws": 70,
+     "l": "Mill Valley",
+     "ls": 44,
+     "ot": ""
+    },
+    {
+     "place": 5,
+     "w": "Goddard",
+     "ws": 47,
+     "l": "Gardner Edgerton",
+     "ls": 40,
+     "ot": ""
+    },
+    {
+     "place": 7,
+     "w": "El Dorado",
+     "ws": 63,
+     "l": "Augusta",
+     "ls": 46,
+     "ot": ""
+    }
+   ],
+   "mvp": [
+    {
+     "name": "Jaela Thompson",
+     "school": "Maize South"
+    }
+   ],
+   "notes": []
+  }
+ ]
+}

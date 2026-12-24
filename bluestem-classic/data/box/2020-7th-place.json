@@ -1,0 +1,60 @@
+{
+ "year": 2020,
+ "game": "7th Place",
+ "source": "Story Chuck sent 2026-12-23",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 68,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "players": [
+    [
+     "Matt Hromek",
+     null,
+     null,
+     null,
+     20
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    68
+   ],
+   "fouled_out": [],
+   "others": 48
+  },
+  {
+   "name": "Wichita Trinity",
+   "pts": 57,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "players": [],
+   "totals": [
+    null,
+    null,
+    null,
+    57
+   ],
+   "fouled_out": []
+  }
+ ]
+}

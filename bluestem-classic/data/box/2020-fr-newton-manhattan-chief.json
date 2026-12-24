@@ -1,7 +1,7 @@
 {
  "year": 2020,
  "game": "First Round",
- "source": "Newton scoring Chuck sent 2026-12-23",
+ "source": "Newton and CHIEF scoring Chuck sent 2026-12-23",
  "fixes": [],
  "columns": [
   "name",
@@ -20,7 +20,71 @@
     null,
     null
    ],
-   "players": [],
+   "players": [
+    [
+     "C. Mericle",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "G. Amerin (Fr)",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "S. Kraus",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "L. Casada",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "A. Mericle",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "P. White",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "C. Schurle",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "G. Amerin",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "L. Mugler",
+     null,
+     null,
+     null,
+     7
+    ]
+   ],
    "totals": [
     null,
     null,

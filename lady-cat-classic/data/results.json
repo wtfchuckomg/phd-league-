@@ -391,6 +391,14 @@
      "ot": ""
     },
     {
+     "place": 3,
+     "w": "El Dorado",
+     "ws": 57,
+     "l": "Wichita Collegiate",
+     "ls": 44,
+     "ot": ""
+    },
+    {
      "place": 5,
      "w": "Winfield",
      "ws": 38,
@@ -2381,7 +2389,7 @@
     {
      "place": 3,
      "w": "Mill Valley",
-     "ws": 28,
+     "ws": 55,
      "l": "Circle",
      "ls": 28,
      "ot": ""

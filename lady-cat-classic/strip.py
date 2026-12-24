@@ -2,6 +2,7 @@
 import json as _j, re as _re, os as _os, glob as _g
 _src = open(_os.path.join(HERE, "index.html")).read()
 AB = {m.group(1): m.group(2) for m in _re.finditer(r'logos/([a-z0-9-]+)\.png" alt="" width="20" height="20"><span class="pb-ab">([^<]+)</span>', _src)}
+AB.update({"maize-south": "MZS", "topeka-hayden": "HAY", "mill-valley": "MV", "wichita-east": "EAST", "gardner-edgerton": "GE", "maize": "MAIZ", "bishop-carroll": "BC", "wichita-heights": "HTS", "olathe-northwest": "ONW", "clay-center": "CC", "garden-city": "GC", "parsons": "PAR", "maranatha-christian": "MCA"})
 _Y = max(_j.load(open(_os.path.join(HERE, "data", "results.json")))["years"], key=lambda y: y["year"]); _yr = _Y["year"]
 _LG = _j.load(open(_os.path.join(HERE, "data", "logos.json")))
 def _slug(n): return _re.sub(r"[^a-z0-9]+", "-", n.lower()).strip("-")

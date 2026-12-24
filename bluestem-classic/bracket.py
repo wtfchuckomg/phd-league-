@@ -86,17 +86,17 @@ def bracket(Y, logo, e, ordinal):
             sd = f'<i class="sd">{seeds[t]}</i>' if t in seeds else ""
             rows += f'<div class="r{"" if win else " l"}">{sd}{logo(t, 18)}<span class="t">{e(t)}</span><span class="p">{pts}</span></div>'
         st = "Cancelled" if g.get("cancelled") else "Final" + (f"/{g['ot']}" if g["ot"] else "")
-        if g.get("box"): st += ' · <a class="bxa" href="' + g["box"] + '">Box Score</a>'
-        return f'<div class="bs"><i class="s">{st}</i><span>{e(when)}</span></div>{rows}'
+        lk = f'<a class="bxa" href="{g["box"]}">Box Score</a>' if g.get("box") else '<span class="bxa no"></span>'
+        return f'<div class="bs"><i class="s">{st}</i><span>{e(when)}</span></div>{rows}{lk}'
 
     # geometry (px): five columns, quarterfinals in the middle
-    BW, BH, GAP = 210, 72, 30
+    BW, BH, GAP = 204, 104, 22
     X = [0, BW + GAP, 2 * (BW + GAP), 3 * (BW + GAP), 4 * (BW + GAP)]
-    TOP = 34; QY = [TOP + 8 + i * 118 for i in range(4)]
+    TOP = 34; QY = [TOP + 8 + i * 136 for i in range(4)]
     cy = lambda y: y + BH / 2
     SFY = [(QY[0] + QY[1]) / 2, (QY[2] + QY[3]) / 2]
     FY = (SFY[0] + SFY[1]) / 2
-    LOWY = QY[3] + BH + 60
+    LOWY = QY[3] + BH + 64
     WIDTH, HEIGHT = X[4] + BW, LOWY + BH + 8
     els, lines = [], []
     def place(x, y, inner, cls=""): els.append(f'<div class="bx {cls}" style="left:{x}px;top:{y:.0f}px;width:{BW}px">{inner}</div>')
@@ -136,22 +136,22 @@ def bracket(Y, logo, e, ordinal):
     .bk .card{{padding:18px 16px 16px;overflow-x:auto;-webkit-overflow-scrolling:touch}}
     .cv{{position:relative;width:{WIDTH}px;height:{HEIGHT:.0f}px;margin:0 auto}}
     .cv svg{{position:absolute;left:0;top:0;overflow:visible}}
-    .cv svg line{{stroke:#B9BABC;stroke-width:1.5}}
-    .lb{{position:absolute;font:700 11px var(--sans);color:var(--muted);text-transform:uppercase;letter-spacing:.04em}}
-    .bx{{position:absolute;box-sizing:border-box;height:{BH}px;background:#fff;border:1px solid var(--line);border-radius:4px;padding:6px 10px 5px}}
-    .bx.medal{{border-color:#9FA0A2}}
-    .bs{{display:flex;justify-content:space-between;font:600 10px var(--sans);color:var(--ink);margin-bottom:2px}}
-    .bs span{{font-weight:400;color:var(--muted)}}
-.bs .s{{font-style:normal}}.bxa{{color:#06C;text-decoration:none;font-weight:600}}.bxa:hover{{text-decoration:underline}}
-    .bx .r{{display:flex;align-items:center;gap:7px;height:22px;font:600 12.5px var(--sans)}}
-    .bx .r img,.bx .r .nologo{{width:18px;height:18px;flex:none}}
-    .bx .r .sd{{font:400 10px var(--sans);font-style:normal;color:var(--muted);width:8px;text-align:right;flex:none}}
+    .cv svg line{{stroke:#C9C9C9;stroke-width:1.5}}
+    .lb{{position:absolute;font:800 13px var(--sans);color:var(--muted);text-transform:uppercase;letter-spacing:.04em}}
+    .bx{{position:absolute;box-sizing:border-box;height:{BH}px;background:#fff;border:0;border-radius:8px;box-shadow:0 1px 4px rgba(0,0,0,.18);padding:8px 0 4px}}
+    .bx.medal{{box-shadow:0 1px 5px rgba(0,0,0,.25)}}
+    .bs{{display:flex;justify-content:space-between;font:700 12px var(--sans);color:var(--ink);margin-bottom:3px;padding:0 12px}}
+    .bs span{{font-weight:600;color:var(--muted)}}
+.bs .s{{font-style:normal}}.bxa{{display:block;text-align:center;color:#1556C9;text-decoration:none;font:600 12px/20px var(--sans);text-transform:uppercase;letter-spacing:.03em;margin-top:2px}}.bxa.no{{height:20px}}.bxa:hover{{text-decoration:underline}}
+    .bx .r{{display:flex;align-items:center;gap:6px;height:28px;font:700 14px var(--sans);padding:0 10px;position:relative}}
+    .bx .r img,.bx .r .nologo{{width:20px;height:20px;flex:none}}.bx .r:not(.l)::after{{content:'';position:absolute;right:0;top:3px;bottom:3px;width:3px;background:#1556C9}}
+    .bx .r .sd{{font:500 13px var(--sans);font-style:normal;color:var(--muted);width:10px;text-align:right;flex:none}}
     .bx .r .t{{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
-    .bx .r .p{{font-weight:700;font-variant-numeric:tabular-nums}}
-    .bx .r.l{{font-weight:400;color:var(--muted)}}.bx .r.l .p{{font-weight:400}}
-    .cb{{position:absolute;box-sizing:border-box;display:flex;align-items:center;gap:10px;padding:8px 10px;border-left:3px solid var(--red);background:#FAFAFA;border-radius:0 4px 4px 0}}
+    .bx .r .p{{font-weight:800;font-size:15px;font-variant-numeric:tabular-nums}}
+    .bx .r.l{{font-weight:500;color:#555}}.bx .r.l .p{{font-weight:500}}
+    .cb{{position:absolute;box-sizing:border-box;display:flex;align-items:center;gap:10px;padding:10px 12px;border-left:3px solid #1556C9;background:#F4F7FD;border-radius:0 8px 8px 0}}
     .cb img{{width:34px;height:34px;flex:none}}
-    .cb .lab{{font:700 10px var(--sans);color:var(--red);text-transform:uppercase;letter-spacing:.04em}}
+    .cb .lab{{font:700 11px var(--sans);color:#1556C9;text-transform:uppercase;letter-spacing:.04em}}
     .cb .nm{{font:800 15px/1.15 var(--sans)}}
     @media(max-width:720px){{.bk{{padding:0 8px}}.bk-h1{{font-size:20px}}.bk-top img{{width:40px;height:40px}}.bk-top{{gap:12px}}}}
     </style>"""

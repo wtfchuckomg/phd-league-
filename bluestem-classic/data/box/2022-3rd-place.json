@@ -1,0 +1,158 @@
+{
+ "year": 2022,
+ "game": "3rd Place",
+ "source": "Box score Chuck sent 2026-12-23",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 51,
+   "quarters": [
+    6,
+    18,
+    19,
+    8
+   ],
+   "players": [
+    [
+     "Wesley Fair",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Jack Duarte",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Brown",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Dunne",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Q. Fair",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ruffin",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Agustin",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    51
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Trinity",
+   "pts": 58,
+   "quarters": [
+    8,
+    12,
+    15,
+    23
+   ],
+   "players": [
+    [
+     "Zimmerman",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Buckner",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Alex Kirsten-Westgard",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Green",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Lear",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Weimar",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Wertenberger",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Draper",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    58
+   ],
+   "fouled_out": []
+  }
+ ]
+}

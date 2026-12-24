@@ -1,0 +1,137 @@
+{
+ "year": 2022,
+ "game": "Championship",
+ "source": "Box score Chuck sent 2026-12-23",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Great Bend",
+   "pts": 32,
+   "quarters": [
+    6,
+    12,
+    5,
+    9
+   ],
+   "players": [
+    [
+     "Joseph Moeder",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Coombs",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Stuhlsatz",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Council",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Koelsch",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    32
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 61,
+   "quarters": [
+    18,
+    21,
+    17,
+    5
+   ],
+   "players": [
+    [
+     "Henry Thengvall",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Will Anciaux",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Charles",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Luke Porter",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Will Thengvall",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Schmitz",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    61
+   ],
+   "fouled_out": []
+  }
+ ]
+}

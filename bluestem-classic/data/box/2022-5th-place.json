@@ -1,0 +1,144 @@
+{
+ "year": 2022,
+ "game": "5th Place",
+ "source": "Box score Chuck sent 2026-12-23",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Goddard",
+   "pts": 45,
+   "quarters": [
+    9,
+    19,
+    7,
+    10
+   ],
+   "players": [
+    [
+     "Jasnoski",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Bay",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Lubbers",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Healy",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Wilhelm",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    45
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 75,
+   "quarters": [
+    17,
+    13,
+    25,
+    20
+   ],
+   "players": [
+    [
+     "Kemboi",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Sundgren",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Clausing",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "L.J. Berkstresser",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Baker",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Summers",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Rickard",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Garner",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    75
+   ],
+   "fouled_out": []
+  }
+ ]
+}

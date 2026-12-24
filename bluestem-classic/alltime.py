@@ -163,11 +163,28 @@ def comb_card(title, rows, col):
     return (f'<div class="card"><div class="hd">{e(title)}</div><table class="ch"><thead><tr><th></th><th>Winner</th><th class="n">{col}</th><th class="n">Score</th><th>Loser</th><th>Year</th><th>Round</th></tr></thead>'
             f'<tbody>{trs}</tbody></table></div>')
 sec = lambda t: f'<h2 class="tr-h">{e(t)}</h2>'
+TT = {}   # (year, team) -> [pts, games, finish]
+for y, rd, g in GAMES:
+    for t, p in ((g["w"], g["ws"]), (g["l"], g["ls"])):
+        r = TT.setdefault((y, t), [0, 0, None]); r[0] += p; r[1] += 1
+    if rd in PLN.values() or rd.endswith("th Place"):
+        pl = next(k for k, v in PLN.items() if v == rd) if rd in PLN.values() else int(rd.split("th")[0])
+        TT[(y, g["w"])][2] = pl; TT[(y, g["l"])][2] = pl + 1
+TTR = [(round(v[0] / v[1], 1), t, y, v[0], v[1], v[2]) for (y, t), v in TT.items() if v[1] >= 2]
+def ordn(n): return {1: "1st", 2: "2nd", 3: "3rd"}.get(n, f"{n}th") if n else ""
+def tt_card(title, high):
+    rows = sorted(TTR, key=lambda r: ((-r[0] if high else r[0]), r[2], r[1]))
+    rows = [r for r in rows if (r[0] >= rows[9][0] if high else r[0] <= rows[9][0])]
+    trs = "".join(f'<tr><td class="rk">{i}</td><td>{tm(t)}</td><td class="n"><b>{v:.1f}</b></td><td class="n sc">{p}</td><td class="n sc">{n}</td><td class="yl">{ylink(y)}</td><td class="yl">{ordn(f)}</td></tr>'
+                  for i, (v, t, y, p, n, f) in zip(tied([r[0] for r in rows]), rows))
+    return (f'<div class="card"><div class="hd">{e(title)}</div><table class="ch"><thead><tr><th></th><th>Team</th><th class="n">PPG</th><th class="n">PTS</th><th class="n">GP</th><th>Year</th><th>Finish</th></tr></thead>'
+            f'<tbody>{trs}</tbody></table></div>')
 body = ('<div class="at"><h1 class="hx-h1">Team Records</h1>'
         + sec("Game") + rec_card("Most Points", topn(TEAMG, True), "Round") + rec_card("Fewest Points", topn(TEAMG, False), "Round")
         + rec_card("Fewest Points in a Win", topn([(g["ws"], g["w"], g["l"], y, rd, g) for y, rd, g in GAMES if g["ws"] > g["ls"]], False), "Round")
         + comb_card("Most Points, Both Teams", topn(COMB, True), "PTS") + comb_card("Fewest Points, Both Teams", topn(COMB, False), "PTS")
         + comb_card("Largest Margin", topn(MARG, True), "MARGIN")
+        + sec("Tournament") + tt_card("Highest Scoring Teams", True) + tt_card("Lowest Scoring Teams", False)
         + sec("Half") + rec_card("Most Points", topn(HS, True), "Half") + rec_card("Fewest Points", topn(HS, False), "Half")
         + sec("Quarter") + rec_card("Most Points", topn(QS, True), "Quarter") + rec_card("Fewest Points", topn(QS, False), "Quarter")
         + '</div>\n')

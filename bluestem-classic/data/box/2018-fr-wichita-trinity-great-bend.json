@@ -1,0 +1,253 @@
+{
+ "year": 2018,
+ "game": "First Round",
+ "source": "Box Chuck sent 2026-12-23",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "fga",
+  "ftm",
+  "fta",
+  "reb",
+  "pf",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Great Bend",
+   "pts": 58,
+   "quarters": [
+    8,
+    19,
+    12,
+    19
+   ],
+   "players": [
+    [
+     "Ty Esfeld",
+     6,
+     11,
+     4,
+     6,
+     null,
+     null,
+     21
+    ],
+    [
+     "Payton Duvall",
+     0,
+     2,
+     0,
+     0,
+     null,
+     null,
+     0
+    ],
+    [
+     "Sam Ryan",
+     2,
+     6,
+     0,
+     0,
+     null,
+     null,
+     6
+    ],
+    [
+     "Blessing",
+     1,
+     1,
+     1,
+     3,
+     null,
+     null,
+     3
+    ],
+    [
+     "Miller",
+     3,
+     5,
+     4,
+     6,
+     null,
+     null,
+     11
+    ],
+    [
+     "Stueder",
+     2,
+     6,
+     3,
+     3,
+     null,
+     null,
+     7
+    ],
+    [
+     "Brack",
+     0,
+     4,
+     0,
+     0,
+     null,
+     null,
+     0
+    ],
+    [
+     "Penka",
+     3,
+     6,
+     0,
+     0,
+     null,
+     null,
+     8
+    ],
+    [
+     "Wondra",
+     1,
+     2,
+     0,
+     0,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    18,
+    43,
+    12,
+    18,
+    null,
+    null,
+    58
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Trinity",
+   "pts": 60,
+   "quarters": [
+    12,
+    16,
+    20,
+    12
+   ],
+   "players": [
+    [
+     "Kerr",
+     0,
+     0,
+     2,
+     2,
+     null,
+     null,
+     2
+    ],
+    [
+     "Anderson",
+     0,
+     2,
+     0,
+     0,
+     null,
+     null,
+     0
+    ],
+    [
+     "Vanlandingham",
+     4,
+     5,
+     1,
+     1,
+     null,
+     null,
+     10
+    ],
+    [
+     "Jones",
+     2,
+     5,
+     1,
+     2,
+     null,
+     null,
+     6
+    ],
+    [
+     "Williams",
+     2,
+     5,
+     2,
+     5,
+     null,
+     null,
+     7
+    ],
+    [
+     "Baker",
+     3,
+     7,
+     0,
+     0,
+     null,
+     null,
+     8
+    ],
+    [
+     "Davis",
+     0,
+     1,
+     0,
+     0,
+     null,
+     null,
+     0
+    ],
+    [
+     "Linder",
+     2,
+     4,
+     2,
+     3,
+     null,
+     null,
+     7
+    ],
+    [
+     "Ekeshili",
+     0,
+     0,
+     0,
+     1,
+     null,
+     null,
+     0
+    ],
+    [
+     "Cozine",
+     6,
+     7,
+     3,
+     5,
+     null,
+     null,
+     15
+    ]
+   ],
+   "totals": [
+    21,
+    39,
+    11,
+    19,
+    null,
+    null,
+    60
+   ],
+   "fouled_out": [],
+   "others": 5
+  }
+ ]
+}

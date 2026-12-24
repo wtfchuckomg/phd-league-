@@ -1,0 +1,232 @@
+{
+ "year": 2018,
+ "game": "Consolation",
+ "source": "Box Chuck sent 2026-12-23",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "fga",
+  "ftm",
+  "fta",
+  "reb",
+  "pf",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Great Bend",
+   "pts": 60,
+   "quarters": [
+    13,
+    13,
+    16,
+    18
+   ],
+   "players": [
+    [
+     "Alex Schremmer",
+     4,
+     9,
+     8,
+     8,
+     null,
+     null,
+     19
+    ],
+    [
+     "Brack",
+     3,
+     6,
+     1,
+     2,
+     null,
+     null,
+     7
+    ],
+    [
+     "Penka",
+     2,
+     3,
+     1,
+     2,
+     null,
+     null,
+     6
+    ],
+    [
+     "Miller",
+     2,
+     3,
+     2,
+     2,
+     null,
+     null,
+     6
+    ],
+    [
+     "Ty Esfeld",
+     1,
+     7,
+     3,
+     4,
+     null,
+     null,
+     5
+    ],
+    [
+     "Schmeidler",
+     2,
+     2,
+     1,
+     1,
+     null,
+     null,
+     5
+    ],
+    [
+     "Sam Ryan",
+     2,
+     6,
+     0,
+     0,
+     null,
+     null,
+     4
+    ],
+    [
+     "Wondra",
+     1,
+     1,
+     0,
+     0,
+     null,
+     null,
+     3
+    ],
+    [
+     "Stueder",
+     1,
+     2,
+     1,
+     2,
+     null,
+     null,
+     3
+    ],
+    [
+     "Payton Duvall",
+     1,
+     1,
+     0,
+     0,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    19,
+    40,
+    17,
+    21,
+    null,
+    null,
+    60
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 46,
+   "quarters": [
+    11,
+    14,
+    6,
+    15
+   ],
+   "players": [
+    [
+     "Jarin Koehler",
+     6,
+     16,
+     4,
+     4,
+     null,
+     null,
+     17
+    ],
+    [
+     "A. Haines",
+     0,
+     1,
+     0,
+     1,
+     null,
+     null,
+     0
+    ],
+    [
+     "Price",
+     2,
+     3,
+     2,
+     2,
+     null,
+     null,
+     7
+    ],
+    [
+     "C. Wittenberg",
+     2,
+     2,
+     1,
+     2,
+     null,
+     null,
+     6
+    ],
+    [
+     "Duryea",
+     2,
+     4,
+     3,
+     8,
+     null,
+     null,
+     8
+    ],
+    [
+     "Armijo",
+     0,
+     1,
+     0,
+     0,
+     null,
+     null,
+     0
+    ],
+    [
+     "C. Clausing",
+     4,
+     13,
+     0,
+     0,
+     null,
+     null,
+     8
+    ]
+   ],
+   "totals": [
+    16,
+    40,
+    10,
+    17,
+    null,
+    null,
+    46
+   ],
+   "fouled_out": []
+  }
+ ]
+}

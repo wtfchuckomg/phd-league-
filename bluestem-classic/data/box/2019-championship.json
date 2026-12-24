@@ -1,0 +1,60 @@
+{
+ "year": 2019,
+ "game": "Championship",
+ "source": "Story Chuck sent 2026-12-23",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Campus",
+   "pts": 57,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "players": [
+    [
+     "Sterling Chapman",
+     null,
+     null,
+     null,
+     25
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    57
+   ],
+   "fouled_out": [],
+   "others": 32
+  },
+  {
+   "name": "Wichita Trinity",
+   "pts": 39,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "players": [],
+   "totals": [
+    null,
+    null,
+    null,
+    39
+   ],
+   "fouled_out": []
+  }
+ ]
+}

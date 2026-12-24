@@ -1,0 +1,81 @@
+{
+ "year": 2020,
+ "game": "First Round",
+ "source": "Story Chuck sent 2026-12-23",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 64,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "players": [
+    [
+     "Gradey Dick",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Jack Duarte",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Cole Thornton",
+     null,
+     null,
+     null,
+     7
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    64
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Trinity",
+   "pts": 38,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "players": [
+    [
+     "Christian Williams",
+     null,
+     null,
+     null,
+     11
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    38
+   ],
+   "fouled_out": []
+  }
+ ]
+}

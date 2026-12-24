@@ -8,7 +8,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 # 2027 field and current records (W, L). Update as the season goes.
 FIELD = [   # 2027 field = the 2026 field (Chuck, 2026-12-24). Records (W, L): update as the season goes.
     ("Maize South",        "maize-south",        5, 2),
-    ("Topeka Hayden",      "topeka-hayden",      6, 1),
+    ("Hayden",             "topeka-hayden",      6, 1),
     ("Kapaun Mt. Carmel",  "kapaun-mt-carmel",   5, 1),
     ("Mill Valley",        "mill-valley",        6, 1),
     ("Goddard",            "goddard",            3, 2),

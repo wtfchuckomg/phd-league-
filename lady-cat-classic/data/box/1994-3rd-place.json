@@ -1,0 +1,154 @@
+{
+ "year": 1994,
+ "game": "3rd Place",
+ "source": "newspaper clipping Chuck sent 2026-12-24",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "1994-0db8000e5d.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 69,
+   "quarters": [
+    13,
+    19,
+    17,
+    20
+   ],
+   "players": [
+    [
+     "Cindy Siedhoff",
+     null,
+     null,
+     null,
+     25
+    ],
+    [
+     "Carrie Jablonski",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Marielle Schultz",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Carduff",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Olsen",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Rheem",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Dakhill",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    27,
+    12,
+    20,
+    69
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Parsons",
+   "pts": 59,
+   "quarters": [
+    14,
+    12,
+    17,
+    16
+   ],
+   "players": [
+    [
+     "Sandy Burris",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Yonette Gatewood",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Eckert",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Dawson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "McAtee",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Burnett",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Redmond",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    24,
+    7,
+    15,
+    59
+   ],
+   "fouled_out": []
+  }
+ ]
+}

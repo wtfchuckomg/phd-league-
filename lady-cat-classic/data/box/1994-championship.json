@@ -1,0 +1,175 @@
+{
+ "year": 1994,
+ "game": "Championship",
+ "source": "newspaper clipping Chuck sent 2026-12-24",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "1994-0f96b0cb19.jpg"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 57,
+   "quarters": [
+    10,
+    20,
+    17,
+    10
+   ],
+   "players": [
+    [
+     "Hiebert",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Page",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Derstein",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Nelson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Flowers",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Fowler",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Peffly",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Gardner",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Miller",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Choens",
+     null,
+     null,
+     null,
+     9
+    ]
+   ],
+   "totals": [
+    24,
+    9,
+    10,
+    57
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Bluestem",
+   "pts": 50,
+   "quarters": [
+    12,
+    10,
+    14,
+    14
+   ],
+   "players": [
+    [
+     "Kingsley",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Wright",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Patterson",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Shaffer",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Frazier",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Schwindt",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Forsythe",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    20,
+    10,
+    17,
+    50
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "year": 2019,
+ "game": "First Round",
+ "source": "Box Chuck sent 2026-12-23",
+ "fixes": [
+  "Great Bend lines printed 44 of 45; Olivas 2-5 made 6 (two 3s)"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "fga",
+  "ftm",
+  "fta",
+  "reb",
+  "pf",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Trinity",
+   "pts": 57,
+   "quarters": [
+    11,
+    13,
+    16,
+    17
+   ],
+   "players": [],
+   "totals": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    57
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Great Bend",
+   "pts": 45,
+   "quarters": [
+    15,
+    11,
+    12,
+    7
+   ],
+   "players": [
+    [
+     "Alex Schremmer",
+     6,
+     17,
+     0,
+     0,
+     null,
+     null,
+     17
+    ],
+    [
+     "Stueder",
+     5,
+     11,
+     0,
+     0,
+     null,
+     null,
+     10
+    ],
+    [
+     "Miller",
+     3,
+     7,
+     2,
+     4,
+     null,
+     null,
+     9
+    ],
+    [
+     "Olivas",
+     2,
+     5,
+     0,
+     0,
+     null,
+     null,
+     6
+    ],
+    [
+     "Wondra",
+     0,
+     1,
+     0,
+     0,
+     null,
+     null,
+     0
+    ],
+    [
+     "Payton Duvall",
+     0,
+     5,
+     1,
+     2,
+     null,
+     null,
+     1
+    ],
+    [
+     "Sam Ryan",
+     1,
+     1,
+     0,
+     0,
+     null,
+     null,
+     2
+    ],
+    [
+     "Blessing",
+     0,
+     1,
+     0,
+     0,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    17,
+    48,
+    3,
+    6,
+    null,
+    null,
+    45
+   ],
+   "fouled_out": []
+  }
+ ]
+}

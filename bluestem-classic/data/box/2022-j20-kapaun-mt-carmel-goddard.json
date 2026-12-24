@@ -1,0 +1,165 @@
+{
+ "year": 2022,
+ "game": "Jan. 20",
+ "source": "Box score Chuck sent 2026-12-23",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Goddard",
+   "pts": 48,
+   "quarters": [
+    10,
+    10,
+    11,
+    17
+   ],
+   "players": [
+    [
+     "Lubbers",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Wilhelm",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Villegas",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Jasnoski",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Healy",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Rudkin",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Bay",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    48
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 57,
+   "quarters": [
+    14,
+    19,
+    15,
+    9
+   ],
+   "players": [
+    [
+     "Shipley",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "H. Thengvall",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Anciaux",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Charles",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "W. Thengvall",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Keller",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Schmitz",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Bloomer",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    57
+   ],
+   "fouled_out": []
+  }
+ ]
+}

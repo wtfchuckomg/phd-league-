@@ -1,0 +1,151 @@
+{
+ "year": 2022,
+ "game": "Jan. 20",
+ "source": "Box score Chuck sent 2026-12-23",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 52,
+   "quarters": [
+    12,
+    7,
+    13,
+    20
+   ],
+   "players": [
+    [
+     "Summers",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Berkstresser",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Kemboi",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Baker",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Garner",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Clausing",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Sundgren",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    52
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Great Bend",
+   "pts": 63,
+   "quarters": [
+    12,
+    16,
+    18,
+    17
+   ],
+   "players": [
+    [
+     "Koelsch",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Joseph Moeder",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Spray",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Council",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Coombs",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Stuhlsatz",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Mathew Moeder",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    63
+   ],
+   "fouled_out": []
+  }
+ ]
+}

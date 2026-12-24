@@ -84,6 +84,33 @@ def games_page(slug, title, lines):
 games_page("single-game", "Single-Game Scoring", [x for x in LINES if x[0] >= 15])   # public list: 15+ only for now (Chuck, 2026-12-22); all lines still tracked
 games_page("25-points", "25-Point Games", [x for x in LINES if x[0] >= 25])
 games_page("20-points", "20-Point Games", [x for x in LINES if x[0] >= 20])
+# 20 Points by Year: one card per year, every 20+ game that year (Chuck, 2026-12-23)
+BYY = defaultdict(list)
+for x in LINES:
+    if x[0] >= 20: BYY[x[1]].append(x)
+YCSS = """<style>
+.yg{display:grid;grid-template-columns:repeat(auto-fill,minmax(400px,1fr));gap:14px;align-items:start}
+.yg .card{padding:0;overflow-x:auto}
+.yt{width:100%;border-collapse:collapse;font-size:13px}
+.yt th{background:var(--red,#c8102e);color:#fff;text-align:left;font-weight:700;padding:6px 8px;font-size:12px;white-space:nowrap}
+.yt th.n,.yt td.n{text-align:right}
+.yt td{padding:5px 8px;border-top:1px solid #e5e5e5;white-space:nowrap}
+.yt td.pn{font-weight:600}
+.yt td a{color:inherit}
+@media(max-width:640px){.yg{grid-template-columns:1fr}.yt{font-size:12px}.yt td,.yt th{padding:5px 5px}.yt td:last-child{white-space:normal}}
+</style>"""
+def ycard(y):
+    L = sorted(BYY.get(y, []), key=lambda x: (-x[0], x[2].split()[-1], x[2]))
+    rows = "".join(f'<tr><td class="pn">{e(n)}</td><td>{e(s)}</td><td class="n"><b>{p}</b></td><td><a href="{u}">{e(o)}</a></td></tr>' for p, _, n, s, o, u in L)
+    if not rows: rows = '<tr><td colspan="4">&nbsp;</td></tr>'
+    return f'<div class="card"><table class="yt"><thead><tr><th>{y}</th><th>School</th><th class="n">PT</th><th>Opp.</th></tr></thead><tbody>{rows}</tbody></table></div>'
+YRS = sorted({B["year"] for B, g, Y in BOXES})
+body = f'<div class="at"><h1 class="hx-h1">20 Points by Year</h1><div class="yg">{"".join(ycard(y) for y in YRS)}</div></div>\n'
+p = page("20 Points by Year", "scoring/20-by-year/", body, ACSS + SCSS + YCSS)
+p = p.replace('<li class="has-drop"><button class="on"', '<li class="has-drop"><button', 1)
+p = p.replace('<li class="has-drop" id="m-sc"><button', '<li class="has-drop" id="m-sc"><button class="on"', 1)
+d = os.path.join(HERE, "scoring", "20-by-year"); os.makedirs(d, exist_ok=True)
+open(os.path.join(d, "index.html"), "w").write(p)
 print("scoring:", len(LINES), "player games,", sum(x[0] > 0 for x in LINES), "shown,", len(CAR), "players,", sum(x[0] >= 20 for x in LINES), "20+,", sum(x[0] >= 25 for x in LINES), "25+")
 # Private copies (not on the site): every player game and every player's totals, kept next to the box data.
 import csv

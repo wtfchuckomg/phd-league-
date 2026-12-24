@@ -71,7 +71,7 @@ def sc_page(slug, title, head, rows, js=""):
 order = sorted([k for k in CAR if CAR[k][1] > 0], key=lambda k: (-CAR[k][1], k[0].split()[-1], k[0]))
 # every scoring player is on the page; only the top 50 (plus ties at 50th) of the sorted column show (Chuck, 2026-12-22)
 sc_page("all-time", "All-Time Scoring",
-        '<th></th><th>Player</th><th>School</th><th class="n so" data-c="3">GP</th><th class="n so on" data-c="4">PTS</th><th class="n so" data-c="5">PPG</th>',
+        '<th></th><th>Player</th><th>School</th><th class="n">GP</th><th class="n so on" data-c="4">PTS</th><th class="n so" data-c="5">PPG</th>',
         [f'<tr data-n="{e(n)}"{"" if int(i.lstrip("T")) <= 50 else " style=display:none"}><td class="rk">{i}</td><td class="pn">{e(n)}</td><td>{tm2(s)}</td><td class="n" data-v="{CAR[(n, s)][0]}">{CAR[(n, s)][0]}</td>'
          f'<td class="n" data-v="{CAR[(n, s)][1]}"><b>{CAR[(n, s)][1]}</b></td><td class="n" data-v="{CAR[(n, s)][1] / CAR[(n, s)][0]:.4f}">{CAR[(n, s)][1] / CAR[(n, s)][0]:.1f}</td></tr>'
          for i, (n, s) in zip(tied([CAR[k][1] for k in order]), order)], SCJS)

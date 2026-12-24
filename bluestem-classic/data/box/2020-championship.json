@@ -1,0 +1,264 @@
+{
+ "year": 2020,
+ "game": "Championship",
+ "source": "Box Chuck sent 2026-12-23",
+ "fixes": [
+  "Schremmer FT printed 1-3; team 11-11 makes it 1-1"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "fga",
+  "ftm",
+  "fta",
+  "reb",
+  "pf",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Great Bend",
+   "pts": 60,
+   "quarters": [
+    21,
+    9,
+    13,
+    17
+   ],
+   "players": [
+    [
+     "Payton Duvall",
+     6,
+     10,
+     2,
+     2,
+     null,
+     null,
+     20
+    ],
+    [
+     "Wondra",
+     2,
+     6,
+     0,
+     0,
+     null,
+     null,
+     6
+    ],
+    [
+     "Brown",
+     1,
+     1,
+     0,
+     0,
+     null,
+     null,
+     3
+    ],
+    [
+     "Sam Ryan",
+     1,
+     2,
+     2,
+     2,
+     null,
+     null,
+     4
+    ],
+    [
+     "Miller",
+     2,
+     5,
+     2,
+     2,
+     null,
+     null,
+     7
+    ],
+    [
+     "Kuhlman",
+     2,
+     5,
+     2,
+     2,
+     null,
+     null,
+     7
+    ],
+    [
+     "Schremmer",
+     1,
+     4,
+     1,
+     1,
+     null,
+     null,
+     3
+    ],
+    [
+     "Dunekack",
+     0,
+     1,
+     2,
+     2,
+     null,
+     null,
+     2
+    ],
+    [
+     "Olivas",
+     2,
+     4,
+     0,
+     0,
+     null,
+     null,
+     6
+    ],
+    [
+     "Hall",
+     1,
+     1,
+     0,
+     0,
+     null,
+     null,
+     2
+    ],
+    [
+     "Koelsch",
+     0,
+     0,
+     0,
+     0,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    18,
+    39,
+    11,
+    11,
+    null,
+    null,
+    60
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 35,
+   "quarters": [
+    8,
+    9,
+    11,
+    7
+   ],
+   "players": [
+    [
+     "Gradey Dick",
+     2,
+     16,
+     3,
+     4,
+     null,
+     null,
+     7
+    ],
+    [
+     "Fox",
+     2,
+     2,
+     0,
+     0,
+     null,
+     null,
+     4
+    ],
+    [
+     "Ashley",
+     0,
+     3,
+     0,
+     0,
+     null,
+     null,
+     0
+    ],
+    [
+     "O'Hearn",
+     2,
+     4,
+     0,
+     0,
+     null,
+     null,
+     4
+    ],
+    [
+     "Goree",
+     2,
+     5,
+     3,
+     3,
+     null,
+     null,
+     7
+    ],
+    [
+     "Ramsey",
+     0,
+     1,
+     3,
+     4,
+     null,
+     null,
+     3
+    ],
+    [
+     "Wesley Fair",
+     1,
+     4,
+     0,
+     1,
+     null,
+     null,
+     2
+    ],
+    [
+     "Cole Thornton",
+     3,
+     3,
+     0,
+     0,
+     null,
+     null,
+     6
+    ],
+    [
+     "Jack Duarte",
+     0,
+     1,
+     2,
+     4,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    12,
+    39,
+    11,
+    16,
+    null,
+    null,
+    35
+   ],
+   "fouled_out": []
+  }
+ ]
+}

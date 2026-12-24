@@ -26,7 +26,7 @@ def champ_of(Y):
     return (g["w"], g) if g else (None, None)
 
 src = open(os.path.join(HERE, "index.html")).read()
-top = src[:src.index('<div class="wrap">')]
+top = src[:src.index('<div class="hm">')]
 tail = src[src.index("</body>"):]
 top = top.replace('<li><a href="/bluestem-classic/" class="on">Home</a></li>', '<li><a href="/bluestem-classic/">Home</a></li>')
 top = top.replace('<li class="has-drop"><button', '<li class="has-drop"><button class="on"', 1)

@@ -13,7 +13,7 @@
 <meta name="twitter:image" content="https://chaneymedia.org/bluestem-classic/card.png?v=3">
 <meta name="theme-color" content="#121212">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500;600;700;800;900&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--page:#EDEEF0;--card:#FFFFFF;--ink:#121212;--muted:#6C6D6F;--line:#DCDDDF;--red:#D6301E;--frank:'Libre Franklin',-apple-system,system-ui,Arial,sans-serif;--sans:-apple-system,system-ui,Roboto,Arial,"Helvetica Neue",Helvetica,sans-serif}
 *{box-sizing:border-box}
@@ -91,6 +91,38 @@ a.pb-game{color:inherit;text-decoration:none}a.pb-game:hover{background:#F7F7F8}
 .pb-div{padding:0 10px;min-width:60px;max-width:none;font:700 11px/1.2 var(--sans)}
 .nav{height:44px}.menu a,.menu button,.menu span.it{font-size:12px}.mark{font-size:18px}
 @media(max-width:720px){.menu{top:44px}}
+
+/* CBS look (2026-12-23) */
+:root{--page:#FFFFFF;--card:#FFFFFF;--ink:#111111;--muted:#6A6A6A;--line:#E3E3E3;--red:#1556C9;--frank:'Figtree',-apple-system,system-ui,Arial,sans-serif;--sans:'Figtree',-apple-system,system-ui,Roboto,Arial,sans-serif}
+.card{box-shadow:none;border:1px solid var(--line);border-radius:10px}
+.nav{background:#fff;height:64px;border-bottom:1px solid var(--line);padding-left:max(16px,calc((100% - 1200px)/2))}
+.mark{background:none;clip-path:none;box-shadow:none;margin-left:0;padding:0 18px 0 0;color:#111}.mark img{display:block;height:40px;width:auto}
+.menu a,.menu button,.menu span.it{color:#111;font:500 15px var(--sans);padding:0 14px}
+.menu>li:hover>a,.menu>li:hover>button,.menu>li:hover>span.it{background:#F4F4F4}
+.menu .on{background:none;font-weight:700;box-shadow:inset 0 -3px 0 #1556C9}
+.drop{border:1px solid var(--line);border-radius:0 0 10px 10px;box-shadow:0 6px 18px rgba(0,0,0,.10)}.drop li a{font:500 14px var(--sans)}
+.burger{background:none;color:#111}.burger i,.burger i::before,.burger i::after{background:#111}
+.pastbar{border-bottom:0}.pb-in{max-width:1200px;padding:10px 16px}
+.pb-wk{border-right:0;padding:0 8px 0 0}.pb-wk span{border-radius:8px;background:#F4F4F4;font:700 12px/1 var(--sans);height:65px;padding:0 14px}
+.pb-list{gap:8px}.pb-game{border:1px solid var(--line);border-radius:8px;width:150px}
+.pb-div{border-radius:8px;border:0;background:#F4F4F4;min-width:70px}
+.pb-arrow.l{background:linear-gradient(90deg,#fff 60%,rgba(255,255,255,0))}
+@media(max-width:720px){.nav{height:56px}.menu{top:56px;background:#fff;box-shadow:0 8px 18px rgba(0,0,0,.12)}.menu a,.menu button,.menu span.it{color:#111;padding:13px 20px;font-size:16px}.menu .on{box-shadow:inset 3px 0 0 #1556C9}.drop li a{padding:11px 36px;font-size:15px}.drop{background:#F7F7F7;border:0}.drop li a{color:#111}.drop li:hover{background:#EFEFEF}.mark img{height:34px}.pb-in{padding:8px}}
+.hm{max-width:1200px;margin:0 auto;padding:0 16px 40px}
+.hm-chips{display:flex;gap:26px;overflow-x:auto;padding:4px 0 16px;scrollbar-width:none}.hm-chips a{white-space:nowrap;color:#111;font:500 14px var(--sans);text-decoration:none}.hm-chips a:hover{text-decoration:underline}
+.hm-top{display:flex;flex-wrap:wrap;gap:28px;padding:6px 0 28px}
+.hm-lead{flex:999 1 560px;min-width:0;color:#111;text-decoration:none}.hm-lead img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:50% 85%;border-radius:12px}
+.hm-lead .k{margin:14px 0 4px;font:700 13px var(--sans);color:#1556C9;text-transform:uppercase;letter-spacing:.04em}.hm-lead h1{margin:0;font:800 34px/1.15 var(--sans);letter-spacing:-.015em}
+.hm-side{flex:1 1 300px;min-width:0}.hm-side h2{margin:0 0 4px;font:800 20px var(--sans)}
+.hm-hl a{display:block;padding:12px 0;border-bottom:1px solid #EBEBEB;color:#111;font:700 16px/1.3 var(--sans);text-decoration:none}.hm-hl a:hover{text-decoration:underline}
+.hm-sec{padding:26px 0;border-top:1px solid var(--line)}.hm-sec h2{margin:0 0 16px;font:800 24px var(--sans);letter-spacing:-.01em}
+.hm-row{display:flex;gap:20px;overflow-x:auto;padding-bottom:4px}
+.hm-tm{flex:1 0 120px;color:#111;text-decoration:none}.hm-tm span.b{height:120px;border-radius:10px;background:#F4F4F4;display:grid;place-items:center}.hm-tm img{width:64px;height:64px;object-fit:contain}.hm-tm b{display:block;margin-top:8px;font:700 15px/1.25 var(--sans)}.hm-tm i{display:block;font:normal 400 13px var(--sans);color:#6A6A6A;margin-top:2px}
+.hm-arc{flex:0 0 260px;color:#111;text-decoration:none}.hm-arc img{width:100%;height:150px;object-fit:cover;object-position:top;display:block;border-radius:10px;filter:grayscale(1)}.hm-arc b{display:block;margin-top:10px;font:700 16px var(--sans)}
+.hm-two{display:flex;flex-wrap:wrap;gap:28px}.hm-two>div{flex:1 1 420px;min-width:0}
+.hm-hd{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}.hm-hd h2{margin:0}.hm-hd a{font:600 15px var(--sans);color:#1556C9;text-decoration:none}
+.hm-t{width:100%;border-collapse:collapse;font:400 15px var(--sans)}.hm-t th{text-align:left;padding:8px 0;border-bottom:2px solid #111;font:600 13px var(--sans);color:#6A6A6A}.hm-t td{padding:10px 0;border-bottom:1px solid #EBEBEB}.hm-t td.r,.hm-t th.r{text-align:right}.hm-t td.b{font-weight:700}.hm-t td.m{color:#6A6A6A}
+@media(max-width:720px){.hm{padding:0 12px 30px}.hm-lead h1{font-size:26px}.hm-lead img{aspect-ratio:4/3}.pb-wk span{height:auto;padding:8px 10px}.pb-div{min-width:0;padding:0 8px;font-size:10px}.pb-game{width:128px}}
 </style>
 <style>
 .hx{max-width:1000px;margin:16px auto;padding:0 16px}
@@ -172,7 +204,7 @@ a.pb-game{color:inherit;text-decoration:none}a.pb-game:hover{background:#F7F7F8}
 
 <header class="nav" id="nav">
   <button class="burger" aria-label="Menu" aria-expanded="false" onclick="var n=document.getElementById('nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)"><i></i></button>
-  <a class="mark" href="/bluestem-classic/">Bluestem Classic</a>
+  <a class="mark" href="/bluestem-classic/"><img src="/bluestem-classic/logo.jpg" alt="Bluestem Classic" width="111" height="40"></a>
   <ul class="menu">
     <li><a href="/bluestem-classic/">Home</a></li>
     <li><a href="/bluestem-classic/2027-bracket/">2027 Bracket</a></li>

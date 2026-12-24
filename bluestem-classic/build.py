@@ -31,7 +31,7 @@ def pct(w, l):
 
 exec(open(os.path.join(HERE, "strip.py")).read())
 src = open(os.path.join(HERE, "index.html")).read()
-head_end = src.index('<div class="wrap">')
+head_end = src.index('<div class="hm">')
 tail = src[src.index("</body>"):]
 page = src[:head_end]
 page = page.replace("<title>Bluestem Classic</title>", "<title>2027 Bracket · Bluestem Classic</title>")
@@ -68,3 +68,4 @@ os.makedirs(os.path.join(HERE, "2027-bracket"), exist_ok=True)
 open(os.path.join(HERE, "2027-bracket", "index.html"), "w").write(page)
 print("\n".join(f"{n} {w}-{l}" for n, _, w, l in sorted(FIELD, key=order)))
 exec(open(os.path.join(HERE, "history.py")).read())
+exec(open(os.path.join(HERE, "home.py")).read())

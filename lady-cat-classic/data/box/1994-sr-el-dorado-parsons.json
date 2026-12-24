@@ -1,0 +1,154 @@
+{
+ "year": 1994,
+ "game": "Second Round",
+ "source": "newspaper clipping Chuck sent 2026-12-24",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1994-ddead1fee5.jpg"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 76,
+   "quarters": [
+    24,
+    26,
+    16,
+    10
+   ],
+   "players": [
+    [
+     "Hiebert",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Page",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Derstein",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Nelson",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Flowers",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Fowler",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Peffly",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Gardner",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Miller",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Choens",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    32,
+    11,
+    16,
+    76
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Parsons",
+   "pts": 45,
+   "quarters": [
+    11,
+    8,
+    8,
+    18
+   ],
+   "players": [
+    [
+     "McAtee",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Dawson",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Sandy Burris",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Yonette Gatewood",
+     null,
+     null,
+     null,
+     8
+    ]
+   ],
+   "totals": [
+    15,
+    11,
+    19,
+    45
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "year": 1994,
+ "game": "First Round",
+ "source": "newspaper clipping Chuck sent 2026-12-24",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1994-d0e1974be2.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 50,
+   "quarters": [
+    16,
+    8,
+    12,
+    14
+   ],
+   "players": [
+    [
+     "Carrie Jablonski",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Cindy Siedhoff",
+     null,
+     null,
+     null,
+     26
+    ],
+    [
+     "Dakhill",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    20,
+    7,
+    10,
+    50
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 54,
+   "quarters": [
+    11,
+    12,
+    15,
+    16
+   ],
+   "players": [
+    [
+     "Page",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Nelson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Flowers",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Fowler",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Rein",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Peffly",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Miller",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Choens",
+     null,
+     null,
+     null,
+     8
+    ]
+   ],
+   "totals": [
+    17,
+    20,
+    27,
+    54
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "year": 1994,
+ "game": "First Round",
+ "source": "newspaper clipping Chuck sent 2026-12-24",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1994-32fc790618.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Bluestem",
+   "pts": 64,
+   "quarters": [
+    18,
+    16,
+    14,
+    16
+   ],
+   "players": [
+    [
+     "Jo Ann Kingsley",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Rex",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Patterson",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Becky Shaffer",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Mardy Frazier",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Kristin Schwindt",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Forsythe",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Burden",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    29,
+    6,
+    12,
+    64
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Parsons",
+   "pts": 43,
+   "quarters": [
+    6,
+    17,
+    12,
+    8
+   ],
+   "players": [
+    [
+     "McAtee",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Dawson",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Sandy Burris",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Eckert",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Yonette Gatewood",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Willey",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    18,
+    3,
+    13,
+    43
+   ],
+   "fouled_out": []
+  }
+ ]
+}

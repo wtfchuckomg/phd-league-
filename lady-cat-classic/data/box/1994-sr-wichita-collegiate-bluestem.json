@@ -1,0 +1,148 @@
+{
+ "year": 1994,
+ "game": "Second Round",
+ "source": "newspaper clipping Chuck sent 2026-12-24",
+ "fixes": [
+  "Collegiate FG printed 23; 27 makes 70",
+  "Bluestem 4th quarter printed 13; 19 ties regulation at 55",
+  "Bluestem FG printed 27; 29 makes 68"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1994-1914ddc685.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 70,
+   "quarters": [
+    19,
+    11,
+    11,
+    14,
+    7,
+    8
+   ],
+   "players": [
+    [
+     "Carrie Jablonski",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Cindy Siedhoff",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Marielle Schultz",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "C. Carduff",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Hoffmann",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Olsen",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Dakhill",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    27,
+    12,
+    19,
+    70
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Bluestem",
+   "pts": 68,
+   "quarters": [
+    9,
+    13,
+    14,
+    19,
+    7,
+    6
+   ],
+   "players": [
+    [
+     "Mardy Frazier",
+     null,
+     null,
+     null,
+     26
+    ],
+    [
+     "Becky Shaffer",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Kristin Schwindt",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Jo Ann Kingsley",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Patterson",
+     null,
+     null,
+     null,
+     7
+    ]
+   ],
+   "totals": [
+    29,
+    8,
+    13,
+    68
+   ],
+   "fouled_out": []
+  }
+ ]
+}

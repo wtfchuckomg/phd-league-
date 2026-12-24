@@ -1,0 +1,173 @@
+{
+ "year": 2017,
+ "game": "Championship",
+ "source": "Box score Chuck sent 2026-12-23",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Trinity",
+   "pts": 51,
+   "quarters": [
+    11,
+    12,
+    10,
+    18
+   ],
+   "players": [
+    [
+     "Caden Williams",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Jacob Baker",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Jarrett Counts",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Caden VanLandingham",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Prohaska",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "B. Adler",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Reusser",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "W. Anderson",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    51
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 69,
+   "quarters": [
+    21,
+    17,
+    12,
+    19
+   ],
+   "players": [
+    [
+     "Gabe Fisher",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Cody McNerney",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Ashley",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Riley Dick",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Cuillo",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Root",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "S. Reddy",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Bradley",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    69
+   ],
+   "fouled_out": [],
+   "others": 4
+  }
+ ]
+}

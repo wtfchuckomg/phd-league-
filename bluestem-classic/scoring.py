@@ -104,7 +104,7 @@ def ycard(y):
     rows = "".join(f'<tr><td class="pn">{e(n)}</td><td>{e(s)}</td><td class="n"><b>{p}</b></td><td><a href="{u}">{e(o)}</a></td></tr>' for p, _, n, s, o, u in L)
     if not rows: rows = '<tr><td colspan="4">&nbsp;</td></tr>'
     return f'<div class="card"><table class="yt"><thead><tr><th>{y}</th><th>School</th><th class="n">PT</th><th>Opp.</th></tr></thead><tbody>{rows}</tbody></table></div>'
-YRS = sorted({B["year"] for B, g, Y in BOXES})
+YRS = sorted({Y["year"] for Y in years})   # every tournament year gets a card, box scores or not (Chuck, 2026-12-23)
 body = f'<div class="at"><h1 class="hx-h1">20 Points by Year</h1><div class="yg">{"".join(ycard(y) for y in YRS)}</div></div>\n'
 p = page("20 Points by Year", "scoring/20-by-year/", body, ACSS + SCSS + YCSS)
 p = p.replace('<li class="has-drop"><button class="on"', '<li class="has-drop"><button', 1)

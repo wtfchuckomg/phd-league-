@@ -30,58 +30,58 @@
    "players": [
     [
      "John Rapp",
-     null,
-     null,
-     null,
+     7,
+     0,
+     3,
      16
     ],
     [
      "Mike Keller",
-     null,
-     null,
-     null,
+     6,
+     2,
+     3,
      14
     ],
     [
      "Jon Rivera",
-     null,
-     null,
-     null,
+     2,
+     0,
+     0,
      4
     ],
     [
      "Troy Dusenberry",
-     null,
-     null,
-     null,
+     3,
+     2,
+     2,
      9
     ],
     [
      "A.J. Austerman",
-     null,
-     null,
-     null,
+     1,
+     2,
+     2,
      5
     ],
     [
      "Drew Small",
-     null,
-     null,
-     null,
+     0,
+     0,
+     0,
      0
     ],
     [
      "Pat Burchfiel",
-     null,
-     null,
-     null,
+     1,
+     0,
+     0,
      2
     ],
     [
      "Bobby Pirtle",
-     null,
-     null,
-     null,
+     0,
+     0,
+     0,
      0
     ]
    ],
@@ -106,44 +106,44 @@
    "players": [
     [
      "Zac Zager",
-     null,
-     null,
-     null,
+     0,
+     1,
+     2,
      1
     ],
     [
      "Jason Swilley",
-     null,
-     null,
-     null,
+     1,
+     0,
+     0,
      2
     ],
     [
      "Dan Claycamp",
-     null,
-     null,
-     null,
+     4,
+     1,
+     4,
      9
     ],
     [
      "Hummel",
-     null,
-     null,
-     null,
+     4,
+     7,
+     9,
      15
     ],
     [
      "Jared Swilley",
-     null,
-     null,
-     null,
+     1,
+     3,
+     4,
      6
     ],
     [
      "Ryan Murphy",
-     null,
-     null,
-     null,
+     1,
+     1,
+     2,
      3
     ]
    ],

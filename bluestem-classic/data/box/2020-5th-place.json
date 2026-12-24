@@ -1,0 +1,108 @@
+{
+ "year": 2020,
+ "game": "5th Place",
+ "source": "CHIEF scoring Chuck sent 2026-12-23",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 73,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "players": [],
+   "totals": [
+    null,
+    null,
+    null,
+    73
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Manhattan CHIEF",
+   "pts": 68,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "players": [
+    [
+     "Cody Mericle",
+     null,
+     null,
+     null,
+     24
+    ],
+    [
+     "Seth Kraus",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Luke Casada",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Aden Mericle",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Pat White",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Cody Schurle",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Gage Amerin",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Luke Mugler",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    68
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "year": 2020,
+ "game": "3rd Place",
+ "source": "Box Chuck sent 2026-12-23",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Newton",
+   "pts": 83,
+   "quarters": [
+    19,
+    28,
+    14,
+    22
+   ],
+   "players": [
+    [
+     "Alex Krogmeier",
+     null,
+     null,
+     null,
+     26
+    ],
+    [
+     "Jaheem Ray",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Jaxon Brackeen",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Dylan Petz",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Kolyn Sauceda",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Owen Mills",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Elijah Edwards",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Max Ruth",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    83
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 56,
+   "quarters": [
+    14,
+    15,
+    11,
+    16
+   ],
+   "players": [
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Anciaux",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Kennedy",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Bezdek",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Thengvall",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Dantiscek",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    56
+   ],
+   "fouled_out": []
+  }
+ ]
+}

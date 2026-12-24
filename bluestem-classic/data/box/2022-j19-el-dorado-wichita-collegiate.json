@@ -1,0 +1,151 @@
+{
+ "year": 2022,
+ "game": "Jan. 19",
+ "source": "Box score Chuck sent 2026-12-23",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 50,
+   "quarters": [
+    17,
+    12,
+    12,
+    9
+   ],
+   "players": [
+    [
+     "W. Fair",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Duarte",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Brown",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Q. Fair",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Dunne",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Shackelford",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Wetta",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    50
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 63,
+   "quarters": [
+    15,
+    11,
+    23,
+    14
+   ],
+   "players": [
+    [
+     "Berkstresser",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Sundgren",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Summers",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Kemboi",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Garner",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Baker",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Clausing",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    63
+   ],
+   "fouled_out": []
+  }
+ ]
+}

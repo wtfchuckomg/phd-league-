@@ -1,0 +1,144 @@
+{
+ "year": 2022,
+ "game": "Jan. 19",
+ "source": "Box score Chuck sent 2026-12-23",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Goddard",
+   "pts": 43,
+   "quarters": [
+    15,
+    10,
+    6,
+    12
+   ],
+   "players": [
+    [
+     "Wilhelm",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Jasnoski",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Lubbers",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Bay",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Villegas",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    43
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Trinity",
+   "pts": 65,
+   "quarters": [
+    28,
+    9,
+    17,
+    11
+   ],
+   "players": [
+    [
+     "Kirsten-Westgard",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Zimmerman",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Buckner",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Draper",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Wertenberger",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Green",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Lear",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    65
+   ],
+   "fouled_out": []
+  }
+ ]
+}

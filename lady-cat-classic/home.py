@@ -7,7 +7,12 @@ _LG = _j.load(open(_o.path.join(HERE, "data", "logos.json")))
 def _lg(n): return f"/lady-cat-classic/logos/{_LG.get(n, '')}.png" if _LG.get(n) else ""
 _ti = _c.Counter(g["w"] for Y in _R for g in Y["medal"] if g.get("place") == 1 and "w" in g)
 _last = next((g for g in _R[-1]["medal"] if g.get("place") == 1), None) if _R else None
-_HL = []   # (link, headline): Chuck sends them
+_HL = [
+ ("https://www.butlercountytimesgazette.com/2026/01/31/sports/championship-day-at-the-33rd-annual-lady-cat-classic/", "Maize South wins fourth straight"),
+ ("https://www.butlercountytimesgazette.com/2025/02/01/sports/championship-day-at-the-32nd-annual-lady-cat-classic/", "Maize South notches another Lady Cat title"),
+ ("https://www.butlercountytimesgazette.com/2024/01/27/sports/championship-day-scores-and-results-in-31st-annual-lady-cat-classic/", "Maize South goes back-to-back"),
+ ("https://www.butlercountytimesgazette.com/2023/01/28/sports/championship-day-at-the-lady-cat-classic-results-and-recaps/", "Fourth in 5 years for Maize South"),
+]
 _QL = [("/lady-cat-classic/scoring/all-time/", "All-Time Scoring"),
        ("/lady-cat-classic/scoring/25-points/", "25-Point Games"), ("/lady-cat-classic/all-time/team-records/", "Team Records"),
        ("/lady-cat-classic/all-time/champions/", "Champions"), ("/lady-cat-classic/all-time/appearances/", "Appearances"),

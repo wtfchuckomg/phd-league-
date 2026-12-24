@@ -6,7 +6,16 @@ import os, re, html
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 # 2027 field and current records (W, L). Update as the season goes.
-FIELD = []   # Lady Cat field and records: Chuck sends them
+FIELD = [   # 2027 field = the 2026 field (Chuck, 2026-12-24). Records (W, L): update as the season goes.
+    ("Maize South",        "maize-south",        5, 2),
+    ("Topeka Hayden",      "topeka-hayden",      6, 1),
+    ("Kapaun Mt. Carmel",  "kapaun-mt-carmel",   5, 1),
+    ("Mill Valley",        "mill-valley",        6, 1),
+    ("Goddard",            "goddard",            0, 0),
+    ("Gardner Edgerton",   "gardner-edgerton",   2, 0),
+    ("El Dorado",          "el-dorado",          2, 4),
+    ("Augusta",            "augusta",            3, 3),
+]
 
 def order(t):
     name, _, w, l = t

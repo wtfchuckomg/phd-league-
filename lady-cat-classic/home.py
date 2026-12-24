@@ -13,7 +13,7 @@ _HL = [
  ("https://www.butlercountytimesgazette.com/2024/01/27/sports/championship-day-scores-and-results-in-31st-annual-lady-cat-classic/", "Maize South goes back-to-back"),
  ("https://www.butlercountytimesgazette.com/2023/01/28/sports/championship-day-at-the-lady-cat-classic-results-and-recaps/", "Fourth in 5 years for Maize South"),
 ]
-_QL = [("/lady-cat-classic/scoring/all-time/", "All-Time Scoring"),
+_QL = [("/lady-cat-classic/2027-bracket/", "2027 Field"), ("/lady-cat-classic/scoring/all-time/", "All-Time Scoring"),
        ("/lady-cat-classic/scoring/25-points/", "25-Point Games"), ("/lady-cat-classic/all-time/team-records/", "Team Records"),
        ("/lady-cat-classic/all-time/champions/", "Champions"), ("/lady-cat-classic/all-time/appearances/", "Appearances"),
        ("/lady-cat-classic/all-time/win-loss/", "Win-Loss"), ("/lady-cat-classic/all-time/overtime/", "Overtime"),

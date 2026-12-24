@@ -1,0 +1,165 @@
+{
+ "year": 2020,
+ "game": "Consolation",
+ "source": "Box Chuck sent 2026-12-23",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 45,
+   "quarters": [
+    13,
+    13,
+    9,
+    10
+   ],
+   "players": [
+    [
+     "Beougher",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Drew Middleton",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Matt Hromek",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Jacobson",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Willhite",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Jake Shaults",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Hutson",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Maholland",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    45
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 55,
+   "quarters": [
+    17,
+    10,
+    12,
+    16
+   ],
+   "players": [
+    [
+     "Jake Johnson",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Kemboi",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Wittenberg",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Meyer",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Sundgren",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Clausing",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Berkstresser",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Fowler",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    55
+   ],
+   "fouled_out": []
+  }
+ ]
+}

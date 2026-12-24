@@ -1,0 +1,165 @@
+{
+ "year": 2020,
+ "game": "Semifinals",
+ "source": "Box Chuck sent 2026-12-23",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Great Bend",
+   "pts": 60,
+   "quarters": [
+    14,
+    8,
+    15,
+    23
+   ],
+   "players": [
+    [
+     "Alex Schremmer",
+     7,
+     12,
+     14,
+     29
+    ],
+    [
+     "Olivas",
+     3,
+     0,
+     0,
+     9
+    ],
+    [
+     "Kuhlman",
+     0,
+     4,
+     4,
+     4
+    ],
+    [
+     "Payton Duvall",
+     3,
+     0,
+     0,
+     7
+    ],
+    [
+     "Dunekack",
+     1,
+     0,
+     0,
+     3
+    ],
+    [
+     "Miller",
+     1,
+     1,
+     2,
+     3
+    ],
+    [
+     "Sam Ryan",
+     1,
+     0,
+     0,
+     3
+    ],
+    [
+     "Wondra",
+     1,
+     0,
+     0,
+     2
+    ]
+   ],
+   "totals": [
+    17,
+    17,
+    20,
+    60
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Kapaun Mt. Carmel",
+   "pts": 52,
+   "quarters": [
+    12,
+    7,
+    17,
+    16
+   ],
+   "players": [
+    [
+     "Danitschek",
+     5,
+     1,
+     2,
+     13
+    ],
+    [
+     "Anciaux",
+     4,
+     2,
+     4,
+     10
+    ],
+    [
+     "Johnson",
+     5,
+     0,
+     0,
+     10
+    ],
+    [
+     "Woodward",
+     3,
+     0,
+     0,
+     7
+    ],
+    [
+     "Jones",
+     2,
+     0,
+     0,
+     5
+    ],
+    [
+     "Bezdek",
+     1,
+     0,
+     0,
+     3
+    ],
+    [
+     "Kennedy",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Thengvall",
+     1,
+     0,
+     0,
+     2
+    ]
+   ],
+   "totals": [
+    22,
+    3,
+    6,
+    52
+   ],
+   "fouled_out": []
+  }
+ ]
+}

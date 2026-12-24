@@ -22,7 +22,7 @@
    ],
    "players": [
     [
-     "Schremmer",
+     "Alex Schremmer",
      null,
      null,
      null,
@@ -42,7 +42,8 @@
     null,
     61
    ],
-   "fouled_out": []
+   "fouled_out": [],
+   "others": 30
   },
   {
    "name": "Circle",
@@ -82,7 +83,8 @@
     null,
     40
    ],
-   "fouled_out": []
+   "fouled_out": [],
+   "others": 12
   }
  ]
 }

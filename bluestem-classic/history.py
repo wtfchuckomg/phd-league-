@@ -216,6 +216,7 @@ for B, g, Y in BOXES:
                                   f'<td class="n">{dv(p[6])}</td><td class="n">{dv(p[7])}</td>')
             rows = "".join(f'<tr><td>{e(p[0])}</td>{r6(0, p)}</tr>' for p in t["players"])
             if t.get("team_reb") is not None: rows += f'<tr><td>Team</td><td></td><td></td><td class="n">{t["team_reb"]}</td><td></td><td></td></tr>'
+            if t.get("others"): rows += f'<tr><td>Others</td><td></td><td></td><td></td><td></td><td class="n">{t["others"]}</td></tr>'
             rows += f'<tr class="tot"><td>Totals</td>{r6(0, [None] + t["totals"])}</tr>'
             hd = '<th>Player</th><th class="n">FG</th><th class="n">FT</th><th class="n">REB</th><th class="n">PF</th><th class="n">PTS</th>'
         elif PF:

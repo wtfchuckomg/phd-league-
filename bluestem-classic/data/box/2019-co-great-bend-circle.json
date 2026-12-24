@@ -1,0 +1,246 @@
+{
+ "year": 2019,
+ "game": "Consolation",
+ "source": "Box Chuck sent 2026-12-23",
+ "fixes": [
+  "Circle quarters printed 10-8-10-8 (36); 4th made 9",
+  "Miller printed 0-3 0-2 1; can't score, so 0"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "fga",
+  "ftm",
+  "fta",
+  "reb",
+  "pf",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Great Bend",
+   "pts": 53,
+   "quarters": [
+    17,
+    8,
+    8,
+    20
+   ],
+   "players": [
+    [
+     "Wondra",
+     3,
+     3,
+     2,
+     3,
+     null,
+     null,
+     10
+    ],
+    [
+     "Alex Schremmer",
+     1,
+     4,
+     7,
+     10,
+     null,
+     null,
+     10
+    ],
+    [
+     "Stueder",
+     3,
+     5,
+     1,
+     2,
+     null,
+     null,
+     7
+    ],
+    [
+     "Sam Ryan",
+     2,
+     3,
+     0,
+     0,
+     null,
+     null,
+     6
+    ],
+    [
+     "Widiger",
+     2,
+     4,
+     1,
+     2,
+     null,
+     null,
+     5
+    ],
+    [
+     "Payton Duvall",
+     1,
+     4,
+     2,
+     3,
+     null,
+     null,
+     5
+    ],
+    [
+     "Blessing",
+     0,
+     3,
+     1,
+     2,
+     null,
+     null,
+     1
+    ],
+    [
+     "Miller",
+     0,
+     3,
+     0,
+     2,
+     null,
+     null,
+     0
+    ],
+    [
+     "Kuhlman",
+     0,
+     1,
+     0,
+     0,
+     null,
+     null,
+     0
+    ],
+    [
+     "Brown",
+     1,
+     1,
+     0,
+     0,
+     null,
+     null,
+     3
+    ],
+    [
+     "Olivas",
+     0,
+     1,
+     0,
+     2,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    16,
+    38,
+    14,
+    26,
+    null,
+    null,
+    53
+   ],
+   "fouled_out": [],
+   "others": 6
+  },
+  {
+   "name": "Circle",
+   "pts": 37,
+   "quarters": [
+    10,
+    8,
+    10,
+    9
+   ],
+   "players": [
+    [
+     "Hutson",
+     3,
+     null,
+     3,
+     4,
+     null,
+     null,
+     9
+    ],
+    [
+     "Hromek",
+     3,
+     null,
+     0,
+     0,
+     null,
+     null,
+     9
+    ],
+    [
+     "Warren",
+     3,
+     null,
+     2,
+     4,
+     null,
+     null,
+     8
+    ],
+    [
+     "Jacobson",
+     2,
+     null,
+     1,
+     2,
+     null,
+     null,
+     5
+    ],
+    [
+     "Allison",
+     0,
+     null,
+     2,
+     2,
+     null,
+     null,
+     2
+    ],
+    [
+     "Chaplin",
+     1,
+     null,
+     0,
+     1,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hollinger",
+     1,
+     null,
+     0,
+     0,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    13,
+    null,
+    8,
+    13,
+    null,
+    null,
+    37
+   ],
+   "fouled_out": []
+  }
+ ]
+}

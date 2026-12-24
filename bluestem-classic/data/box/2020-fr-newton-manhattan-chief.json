@@ -1,0 +1,115 @@
+{
+ "year": 2020,
+ "game": "First Round",
+ "source": "Newton scoring Chuck sent 2026-12-23",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Manhattan CHIEF",
+   "pts": 81,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "players": [],
+   "totals": [
+    null,
+    null,
+    null,
+    81
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Newton",
+   "pts": 92,
+   "quarters": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "players": [
+    [
+     "D. Petz",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "J. Brackeen",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "K. Sauceda",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "A. Krogmeier",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "J. Ray",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "C. Anderson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "R. Saucedo",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "O. Mills",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "E. Edwards",
+     null,
+     null,
+     null,
+     12
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    92
+   ],
+   "fouled_out": []
+  }
+ ]
+}

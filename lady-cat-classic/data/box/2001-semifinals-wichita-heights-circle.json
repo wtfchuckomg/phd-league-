@@ -1,0 +1,189 @@
+{
+ "year": 2001,
+ "game": "Semifinals",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2001-560bdaf0fa.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 52,
+   "quarters": [
+    8,
+    7,
+    14,
+    23
+   ],
+   "players": [
+    [
+     "Wooderson",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Mills",
+     3,
+     0,
+     1,
+     6
+    ],
+    [
+     "Kinder",
+     9,
+     2,
+     6,
+     21
+    ],
+    [
+     "Carson",
+     1,
+     2,
+     2,
+     4
+    ],
+    [
+     "Hendrix",
+     2,
+     1,
+     2,
+     5
+    ],
+    [
+     "Sullard",
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     "Collins",
+     1,
+     2,
+     4,
+     4
+    ],
+    [
+     "Palmer",
+     4,
+     0,
+     2,
+     8
+    ],
+    [
+     "Urton",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    21,
+    9,
+    19,
+    52
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Heights",
+   "pts": 73,
+   "quarters": [
+    15,
+    12,
+    24,
+    22
+   ],
+   "players": [
+    [
+     "McIntosh",
+     7,
+     6,
+     13,
+     20
+    ],
+    [
+     "Richardson",
+     4,
+     0,
+     0,
+     10
+    ],
+    [
+     "Switzer",
+     6,
+     2,
+     2,
+     17
+    ],
+    [
+     "Jones",
+     3,
+     2,
+     3,
+     8
+    ],
+    [
+     "Green",
+     5,
+     0,
+     0,
+     12
+    ],
+    [
+     "Timmermeyer",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Mitchell",
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     "Stuever",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "May",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Lewis",
+     3,
+     0,
+     3,
+     6
+    ]
+   ],
+   "totals": [
+    28,
+    10,
+    23,
+    73
+   ],
+   "fouled_out": []
+  }
+ ]
+}

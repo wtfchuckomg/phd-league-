@@ -1,0 +1,224 @@
+{
+ "year": 2001,
+ "game": "Consolation",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2001-f998cb48e6.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 33,
+   "quarters": [
+    4,
+    10,
+    9,
+    10
+   ],
+   "players": [
+    [
+     "Lewis",
+     1,
+     2,
+     2,
+     4
+    ],
+    [
+     "Madrigal",
+     1,
+     2,
+     4,
+     4
+    ],
+    [
+     "Schotte",
+     1,
+     2,
+     4,
+     4
+    ],
+    [
+     "Stinson",
+     2,
+     1,
+     3,
+     6
+    ],
+    [
+     "Niederee",
+     3,
+     4,
+     11,
+     10
+    ],
+    [
+     "Marler",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "White",
+     1,
+     0,
+     0,
+     3
+    ],
+    [
+     "Long",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Snell",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Kaufman",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Andrews",
+     1,
+     0,
+     2,
+     2
+    ],
+    [
+     "Riggs",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    10,
+    11,
+    26,
+    33
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Rose Hill",
+   "pts": 48,
+   "quarters": [
+    16,
+    2,
+    12,
+    18
+   ],
+   "players": [
+    [
+     "Scott",
+     3,
+     0,
+     1,
+     9
+    ],
+    [
+     "Dinkel",
+     4,
+     1,
+     3,
+     9
+    ],
+    [
+     "Ringwall",
+     5,
+     5,
+     10,
+     15
+    ],
+    [
+     "Hoyt",
+     1,
+     2,
+     4,
+     4
+    ],
+    [
+     "Draper",
+     0,
+     3,
+     8,
+     3
+    ],
+    [
+     "Thomas",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Roby",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "McRae",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Purdy",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "George",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Decker",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Hansen",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    15,
+    15,
+    34,
+    48
+   ],
+   "fouled_out": []
+  }
+ ]
+}

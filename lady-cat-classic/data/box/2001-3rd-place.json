@@ -1,0 +1,168 @@
+{
+ "year": 2001,
+ "game": "3rd Place",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2001-24b2c93094.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Bluestem",
+   "pts": 48,
+   "quarters": [
+    16,
+    14,
+    6,
+    12
+   ],
+   "players": [
+    [
+     "Fleming",
+     4,
+     4,
+     6,
+     12
+    ],
+    [
+     "Becker",
+     6,
+     1,
+     2,
+     13
+    ],
+    [
+     "Daily",
+     1,
+     0,
+     2,
+     2
+    ],
+    [
+     "Cornish",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Ridgeway",
+     6,
+     1,
+     4,
+     13
+    ],
+    [
+     "Wells",
+     0,
+     2,
+     6,
+     2
+    ],
+    [
+     "Kilgore",
+     1,
+     0,
+     1,
+     2
+    ],
+    [
+     "Patterson",
+     1,
+     0,
+     0,
+     2
+    ]
+   ],
+   "totals": [
+    20,
+    8,
+    21,
+    48
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Circle",
+   "pts": 53,
+   "quarters": [
+    13,
+    16,
+    9,
+    15
+   ],
+   "players": [
+    [
+     "Kinder",
+     6,
+     2,
+     4,
+     14
+    ],
+    [
+     "Carson",
+     2,
+     3,
+     4,
+     7
+    ],
+    [
+     "Mills",
+     3,
+     3,
+     4,
+     10
+    ],
+    [
+     "Sullard",
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     "Wooderson",
+     0,
+     4,
+     4,
+     4
+    ],
+    [
+     "Hendrix",
+     2,
+     0,
+     1,
+     5
+    ],
+    [
+     "Palmer",
+     1,
+     4,
+     6,
+     6
+    ],
+    [
+     "Loeffler",
+     1,
+     1,
+     2,
+     3
+    ]
+   ],
+   "totals": [
+    16,
+    19,
+    28,
+    53
+   ],
+   "fouled_out": []
+  }
+ ]
+}

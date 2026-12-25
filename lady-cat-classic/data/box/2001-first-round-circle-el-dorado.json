@@ -1,0 +1,175 @@
+{
+ "year": 2001,
+ "game": "First Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2001-a8382da2ea.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 48,
+   "quarters": [
+    4,
+    12,
+    14,
+    18
+   ],
+   "players": [
+    [
+     "Mills",
+     2,
+     4,
+     6,
+     8
+    ],
+    [
+     "Sullard",
+     2,
+     1,
+     2,
+     5
+    ],
+    [
+     "Wooderson",
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     "Carson",
+     4,
+     3,
+     4,
+     11
+    ],
+    [
+     "Kinder",
+     0,
+     4,
+     5,
+     4
+    ],
+    [
+     "Hendrix",
+     2,
+     0,
+     1,
+     4
+    ],
+    [
+     "Collins",
+     6,
+     0,
+     0,
+     12
+    ],
+    [
+     "Palmer",
+     2,
+     0,
+     0,
+     4
+    ]
+   ],
+   "totals": [
+    18,
+    12,
+    20,
+    48
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 37,
+   "quarters": [
+    6,
+    10,
+    9,
+    12
+   ],
+   "players": [
+    [
+     "Marshall",
+     4,
+     6,
+     8,
+     14
+    ],
+    [
+     "Winkle",
+     1,
+     1,
+     2,
+     3
+    ],
+    [
+     "Burns",
+     2,
+     1,
+     2,
+     5
+    ],
+    [
+     "Stewart",
+     3,
+     0,
+     0,
+     7
+    ],
+    [
+     "Hamilton",
+     3,
+     0,
+     1,
+     6
+    ],
+    [
+     "Murry",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Fooshee",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Cost",
+     0,
+     2,
+     7,
+     2
+    ],
+    [
+     "Demo",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    13,
+    10,
+    20,
+    37
+   ],
+   "fouled_out": []
+  }
+ ]
+}

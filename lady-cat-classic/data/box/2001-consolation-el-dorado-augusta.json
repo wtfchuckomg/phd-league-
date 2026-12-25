@@ -1,0 +1,184 @@
+{
+ "year": 2001,
+ "game": "Consolation",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2001-065ed53b34.jpg"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 50,
+   "quarters": [
+    10,
+    16,
+    7,
+    12,
+    5
+   ],
+   "players": [
+    [
+     "Stewart",
+     6,
+     0,
+     0,
+     14
+    ],
+    [
+     "Burns",
+     1,
+     4,
+     10,
+     6
+    ],
+    [
+     "Marshall",
+     6,
+     3,
+     4,
+     15
+    ],
+    [
+     "Murry",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Hamilton",
+     1,
+     1,
+     2,
+     3
+    ],
+    [
+     "Demo",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Fooshee",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Winkle",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Cost",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    20,
+    8,
+    16,
+    50
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Augusta",
+   "pts": 49,
+   "quarters": [
+    8,
+    19,
+    11,
+    7,
+    4
+   ],
+   "players": [
+    [
+     "Schwemmer",
+     4,
+     3,
+     3,
+     11
+    ],
+    [
+     "Loewen",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Taton",
+     5,
+     5,
+     7,
+     15
+    ],
+    [
+     "Kappelmann",
+     1,
+     3,
+     4,
+     5
+    ],
+    [
+     "Harger",
+     3,
+     6,
+     9,
+     12
+    ],
+    [
+     "Harrison",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Dreiling",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Rinkenbaugh",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Fuller",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    16,
+    17,
+    23,
+    49
+   ],
+   "fouled_out": []
+  }
+ ]
+}

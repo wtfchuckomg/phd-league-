@@ -1,0 +1,233 @@
+{
+ "year": 2001,
+ "game": "First Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [
+  "Winfield quarters printed 13-8-6-4 (31); 4th quarter 6 makes 33"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2001-887d546b47.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 33,
+   "quarters": [
+    13,
+    8,
+    6,
+    6
+   ],
+   "players": [
+    [
+     "Niederee",
+     3,
+     2,
+     3,
+     8
+    ],
+    [
+     "Madrigal",
+     1,
+     5,
+     8,
+     7
+    ],
+    [
+     "Schotte",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Stinson",
+     0,
+     1,
+     4,
+     1
+    ],
+    [
+     "Lewis",
+     2,
+     2,
+     2,
+     6
+    ],
+    [
+     "Andrews",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Marler",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Snell",
+     1,
+     1,
+     2,
+     3
+    ],
+    [
+     "Long",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "White",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Kaufman",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Barber",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Riggs",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    11,
+    11,
+    19,
+    33
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Bishop Carroll",
+   "pts": 57,
+   "quarters": [
+    23,
+    16,
+    14,
+    4
+   ],
+   "players": [
+    [
+     "Gutschenritter",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Williams",
+     4,
+     0,
+     0,
+     10
+    ],
+    [
+     "Gray",
+     2,
+     4,
+     4,
+     8
+    ],
+    [
+     "Blanding",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Torres",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "McGreevy",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Zeller",
+     8,
+     3,
+     3,
+     19
+    ],
+    [
+     "Steven",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Glen",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Gross",
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     "Bluml",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Woodard",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    23,
+    9,
+    9,
+    57
+   ],
+   "fouled_out": []
+  }
+ ]
+}

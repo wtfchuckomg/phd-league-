@@ -1,0 +1,135 @@
+{
+ "year": 2001,
+ "game": "7th Place",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [
+  "The Eagle's Augusta line is cut off after Loewen; the rest of Augusta's 37 points are not listed"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2001-3008c43ac6.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 40,
+   "quarters": [
+    12,
+    7,
+    10,
+    11
+   ],
+   "players": [
+    [
+     "Niederee",
+     2,
+     3,
+     5,
+     7
+    ],
+    [
+     "Madrigal",
+     4,
+     0,
+     2,
+     8
+    ],
+    [
+     "Andrews",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Stinson",
+     1,
+     2,
+     4,
+     5
+    ],
+    [
+     "Lewis",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Marler",
+     3,
+     1,
+     2,
+     7
+    ],
+    [
+     "Schotte",
+     4,
+     1,
+     2,
+     9
+    ]
+   ],
+   "totals": [
+    16,
+    7,
+    15,
+    40
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Augusta",
+   "pts": 37,
+   "quarters": [
+    11,
+    13,
+    9,
+    4
+   ],
+   "players": [
+    [
+     "Harrison",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Harger",
+     2,
+     4,
+     10,
+     8
+    ],
+    [
+     "Fuller",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Loewen",
+     1,
+     1,
+     3,
+     3
+    ]
+   ],
+   "totals": [
+    null,
+    null,
+    null,
+    37
+   ],
+   "fouled_out": []
+  }
+ ]
+}

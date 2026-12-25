@@ -1,0 +1,196 @@
+{
+ "year": 2001,
+ "game": "First Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2001-6c56f0fef3.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Rose Hill",
+   "pts": 34,
+   "quarters": [
+    10,
+    13,
+    2,
+    9
+   ],
+   "players": [
+    [
+     "George",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Ringwall",
+     2,
+     0,
+     4,
+     4
+    ],
+    [
+     "Thomas",
+     2,
+     2,
+     5,
+     6
+    ],
+    [
+     "McRae",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Roby",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Scott",
+     2,
+     0,
+     0,
+     6
+    ],
+    [
+     "Draper",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Hansen",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Decker",
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     "Hoyt",
+     2,
+     0,
+     3,
+     4
+    ],
+    [
+     "Purdy",
+     2,
+     0,
+     1,
+     4
+    ]
+   ],
+   "totals": [
+    15,
+    2,
+    14,
+    34
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Bluestem",
+   "pts": 48,
+   "quarters": [
+    15,
+    10,
+    9,
+    14
+   ],
+   "players": [
+    [
+     "Becker",
+     4,
+     7,
+     8,
+     15
+    ],
+    [
+     "Cornish",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Ridgeway",
+     2,
+     7,
+     10,
+     11
+    ],
+    [
+     "Daily",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Fleming",
+     2,
+     3,
+     4,
+     7
+    ],
+    [
+     "Wells",
+     2,
+     6,
+     8,
+     10
+    ],
+    [
+     "Solis",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Patterson",
+     1,
+     0,
+     1,
+     3
+    ],
+    [
+     "Kilgore",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    12,
+    23,
+    31,
+    48
+   ],
+   "fouled_out": []
+  }
+ ]
+}

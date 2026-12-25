@@ -1,0 +1,189 @@
+{
+ "year": 2001,
+ "game": "5th Place",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2001-b0a81d68b4.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Rose Hill",
+   "pts": 41,
+   "quarters": [
+    17,
+    8,
+    7,
+    9
+   ],
+   "players": [
+    [
+     "Ringwall",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Scott",
+     2,
+     0,
+     1,
+     5
+    ],
+    [
+     "Dinkel",
+     8,
+     3,
+     6,
+     19
+    ],
+    [
+     "Hoyt",
+     1,
+     0,
+     3,
+     2
+    ],
+    [
+     "Thomas",
+     1,
+     2,
+     2,
+     4
+    ],
+    [
+     "Draper",
+     0,
+     4,
+     5,
+     4
+    ],
+    [
+     "George",
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     "Hansen",
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     "Roby",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Purdy",
+     1,
+     0,
+     0,
+     2
+    ]
+   ],
+   "totals": [
+    14,
+    12,
+    22,
+    41
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 39,
+   "quarters": [
+    12,
+    14,
+    4,
+    9
+   ],
+   "players": [
+    [
+     "Hamilton",
+     2,
+     1,
+     2,
+     6
+    ],
+    [
+     "Stewart",
+     6,
+     6,
+     10,
+     20
+    ],
+    [
+     "Marshall",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Murry",
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     "Burns",
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     "Fooshee",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Winkle",
+     1,
+     0,
+     0,
+     3
+    ],
+    [
+     "Demo",
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     "Cost",
+     1,
+     0,
+     1,
+     2
+    ]
+   ],
+   "totals": [
+    13,
+    9,
+    19,
+    39
+   ],
+   "fouled_out": []
+  }
+ ]
+}

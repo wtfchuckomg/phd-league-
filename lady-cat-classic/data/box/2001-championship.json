@@ -1,0 +1,175 @@
+{
+ "year": 2001,
+ "game": "Championship",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2001-82219b0189.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Bishop Carroll",
+   "pts": 41,
+   "quarters": [
+    8,
+    13,
+    12,
+    8
+   ],
+   "players": [
+    [
+     "Torres",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Blanding",
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     "Williams",
+     2,
+     0,
+     0,
+     5
+    ],
+    [
+     "Gray",
+     7,
+     6,
+     14,
+     20
+    ],
+    [
+     "Gutschenritter",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Zeller",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Steven",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "McGreevy",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Glen",
+     0,
+     2,
+     2,
+     2
+    ]
+   ],
+   "totals": [
+    16,
+    8,
+    18,
+    41
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Heights",
+   "pts": 65,
+   "quarters": [
+    18,
+    10,
+    17,
+    20
+   ],
+   "players": [
+    [
+     "Jones",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Green",
+     2,
+     3,
+     4,
+     8
+    ],
+    [
+     "Richardson",
+     3,
+     1,
+     1,
+     7
+    ],
+    [
+     "Switzer",
+     8,
+     2,
+     3,
+     20
+    ],
+    [
+     "McIntosh",
+     10,
+     4,
+     8,
+     24
+    ],
+    [
+     "May",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Lewis",
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     "Mitchell",
+     0,
+     0,
+     2,
+     0
+    ]
+   ],
+   "totals": [
+    25,
+    12,
+    20,
+    65
+   ],
+   "fouled_out": []
+  }
+ ]
+}

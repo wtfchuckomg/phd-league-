@@ -1,0 +1,196 @@
+{
+ "year": 2001,
+ "game": "First Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2001-2ce1ffc400.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 24,
+   "quarters": [
+    4,
+    8,
+    6,
+    6
+   ],
+   "players": [
+    [
+     "Taton",
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     "Loewen",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Schwemmer",
+     7,
+     0,
+     0,
+     14
+    ],
+    [
+     "Kappelmann",
+     0,
+     4,
+     4,
+     4
+    ],
+    [
+     "Harger",
+     2,
+     2,
+     2,
+     6
+    ],
+    [
+     "Rinkenbaugh",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Dreiling",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Fuller",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Harrison",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    9,
+    6,
+    7,
+    24
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Heights",
+   "pts": 70,
+   "quarters": [
+    15,
+    18,
+    20,
+    17
+   ],
+   "players": [
+    [
+     "Richardson",
+     5,
+     0,
+     0,
+     11
+    ],
+    [
+     "McIntosh",
+     5,
+     0,
+     0,
+     10
+    ],
+    [
+     "Switzer",
+     5,
+     0,
+     0,
+     12
+    ],
+    [
+     "Green",
+     4,
+     2,
+     4,
+     10
+    ],
+    [
+     "Jones",
+     3,
+     2,
+     2,
+     8
+    ],
+    [
+     "Timmermeyer",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "May",
+     4,
+     0,
+     0,
+     8
+    ],
+    [
+     "Stuever",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Lewis",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Mitchell",
+     1,
+     1,
+     1,
+     3
+    ],
+    [
+     "Osborne",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    31,
+    5,
+    7,
+    70
+   ],
+   "fouled_out": []
+  }
+ ]
+}

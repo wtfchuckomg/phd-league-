@@ -1,0 +1,130 @@
+{
+ "year": 2004,
+ "game": "Semifinals",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2004-c6bce418be.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 43,
+   "quarters": [],
+   "players": [
+    [
+     "Kinder",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Mills",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "L. Siemens",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "V. Siemens",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Marsh",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Saenger",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    16,
+    9,
+    12,
+    43
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 26,
+   "quarters": [],
+   "players": [
+    [
+     "Demo",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Deen",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Barnes",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Connell",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Matthews",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "totals": [
+    12,
+    2,
+    6,
+    26
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "year": 2004,
+ "game": "First Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2004-646d4ae77b.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Bluestem",
+   "pts": 52,
+   "quarters": [
+    16,
+    11,
+    11,
+    14
+   ],
+   "players": [
+    [
+     "Squier",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Arnold",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Stanfield",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Ferrell",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Carleton",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Helmer",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Fleming",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Wedman",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    20,
+    9,
+    14,
+    52
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Winfield",
+   "pts": 76,
+   "quarters": [
+    28,
+    10,
+    13,
+    25
+   ],
+   "players": [
+    [
+     "Niederee",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Andrews",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Rice",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Anderson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Hamlin",
+     null,
+     null,
+     null,
+     31
+    ],
+    [
+     "Watson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Peters",
+     null,
+     null,
+     null,
+     7
+    ]
+   ],
+   "totals": [
+    27,
+    18,
+    26,
+    76
+   ],
+   "fouled_out": []
+  }
+ ]
+}

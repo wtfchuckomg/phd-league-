@@ -1,0 +1,147 @@
+{
+ "year": 2004,
+ "game": "5th Place",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2004-8ea2b11595.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Rose Hill",
+   "pts": 33,
+   "quarters": [
+    8,
+    8,
+    6,
+    11
+   ],
+   "players": [
+    [
+     "Rothweiler",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Barnes",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Ozben",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Smades",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Hoyt",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Logson",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    11,
+    10,
+    13,
+    33
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Augusta",
+   "pts": 34,
+   "quarters": [
+    4,
+    14,
+    8,
+    8
+   ],
+   "players": [
+    [
+     "Waldorf",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Garcia",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Nickel",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Critchfield",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Rinkenbaugh",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Ledgerwood",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Stephenson",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    13,
+    6,
+    8,
+    34
+   ],
+   "fouled_out": []
+  }
+ ]
+}

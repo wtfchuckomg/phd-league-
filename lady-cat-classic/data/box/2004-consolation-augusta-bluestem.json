@@ -1,0 +1,168 @@
+{
+ "year": 2004,
+ "game": "Consolation",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2004-6a879e7b87.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Bluestem",
+   "pts": 45,
+   "quarters": [
+    12,
+    13,
+    9,
+    11
+   ],
+   "players": [
+    [
+     "Fleming",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Helmer",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Squier",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Arnold",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Call",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Wedman",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Stanfield",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Ferrell",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Carleton",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "totals": [
+    16,
+    13,
+    30,
+    45
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Augusta",
+   "pts": 49,
+   "quarters": [
+    11,
+    4,
+    10,
+    24
+   ],
+   "players": [
+    [
+     "Waldorf",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Ledgerwood",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "L. Garcia",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Nickel",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Critchfield",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Stephenson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Rinkenbaugh",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    13,
+    19,
+    31,
+    49
+   ],
+   "fouled_out": []
+  }
+ ]
+}

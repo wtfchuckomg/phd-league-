@@ -1,0 +1,168 @@
+{
+ "year": 2004,
+ "game": "7th Place",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2004-52ccfde29a.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Chapman",
+   "pts": 61,
+   "quarters": [
+    20,
+    18,
+    10,
+    13
+   ],
+   "players": [
+    [
+     "Hoffman",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "C. Irvine",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Altwegg",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Gfeller",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "W. Irvine",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Thomas",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Krinhop",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Poland",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Wallace",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "totals": [
+    21,
+    12,
+    23,
+    61
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Bluestem",
+   "pts": 38,
+   "quarters": [
+    12,
+    4,
+    6,
+    16
+   ],
+   "players": [
+    [
+     "Arnold",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Stanfield",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Ferrell",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Carleton",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Helmer",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Fleming",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Call",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    16,
+    6,
+    16,
+    38
+   ],
+   "fouled_out": []
+  }
+ ]
+}

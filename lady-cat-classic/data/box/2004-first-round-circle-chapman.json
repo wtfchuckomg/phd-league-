@@ -1,0 +1,182 @@
+{
+ "year": 2004,
+ "game": "First Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2004-c342b67dec.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Chapman",
+   "pts": 47,
+   "quarters": [
+    13,
+    14,
+    7,
+    13
+   ],
+   "players": [
+    [
+     "Hoffman",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "C. Irvine",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Altwegg",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Gfeller",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "W. Irvine",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Wolf",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Thomas",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Krinhop",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Poland",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Acker",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    19,
+    6,
+    13,
+    47
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Circle",
+   "pts": 70,
+   "quarters": [
+    22,
+    24,
+    13,
+    11
+   ],
+   "players": [
+    [
+     "Kinder",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Mills",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "L. Siemens",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Saenger",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "V. Siemens",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Marsh",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Patton",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Wilt",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    28,
+    10,
+    15,
+    70
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "year": 2004,
+ "game": "First Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [
+  "Rose Hill's printed players add to 33 of its 34"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2004-ffe14c35ff.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Rose Hill",
+   "pts": 34,
+   "quarters": [
+    4,
+    2,
+    11,
+    17
+   ],
+   "players": [
+    [
+     "Rothweiler",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Barnes",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Ozben",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Smades",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Hoyt",
+     null,
+     null,
+     null,
+     10
+    ]
+   ],
+   "totals": [
+    8,
+    16,
+    18,
+    34
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 48,
+   "quarters": [
+    4,
+    12,
+    16,
+    16
+   ],
+   "players": [
+    [
+     "Demo",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Ward",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Matthews",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Connell",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Callaway",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    16,
+    15,
+    26,
+    48
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "year": 2004,
+ "game": "3rd Place",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2004-26ece4bf3c.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 30,
+   "quarters": [
+    8,
+    8,
+    8,
+    6
+   ],
+   "players": [
+    [
+     "Rice",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Anderson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hamlin",
+     null,
+     null,
+     null,
+     20
+    ]
+   ],
+   "totals": [
+    13,
+    4,
+    10,
+    30
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 36,
+   "quarters": [
+    6,
+    9,
+    8,
+    13
+   ],
+   "players": [
+    [
+     "Demo",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Deen",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Matthews",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Connell",
+     null,
+     null,
+     null,
+     11
+    ]
+   ],
+   "totals": [
+    11,
+    14,
+    24,
+    36
+   ],
+   "fouled_out": []
+  }
+ ]
+}

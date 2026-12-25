@@ -1,0 +1,154 @@
+{
+ "year": 2004,
+ "game": "Consolation",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2004-cbb409c492.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Chapman",
+   "pts": 44,
+   "quarters": [
+    13,
+    11,
+    12,
+    8
+   ],
+   "players": [
+    [
+     "Hoffman",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Thomas",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "C. Irvine",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Wallace",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Altwegg",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Wolf",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Gfeller",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "W. Irvine",
+     null,
+     null,
+     null,
+     17
+    ]
+   ],
+   "totals": [
+    16,
+    10,
+    17,
+    44
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Rose Hill",
+   "pts": 59,
+   "quarters": [
+    11,
+    13,
+    21,
+    14
+   ],
+   "players": [
+    [
+     "Rothweiler",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Parrish",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "L. Barnes",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Ozben",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Smades",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Hoyt",
+     null,
+     null,
+     null,
+     18
+    ]
+   ],
+   "totals": [
+    21,
+    16,
+    21,
+    59
+   ],
+   "fouled_out": []
+  }
+ ]
+}

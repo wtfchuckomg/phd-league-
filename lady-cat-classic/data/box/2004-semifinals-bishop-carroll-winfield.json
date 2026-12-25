@@ -1,0 +1,182 @@
+{
+ "year": 2004,
+ "game": "Semifinals",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2004-8fd2d349d4.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 34,
+   "quarters": [
+    9,
+    11,
+    10,
+    4
+   ],
+   "players": [
+    [
+     "Niederee",
+     2,
+     0,
+     0,
+     5
+    ],
+    [
+     "Andrews",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Rice",
+     1,
+     4,
+     6,
+     6
+    ],
+    [
+     "See",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Peters",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Lewis",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Hamlin",
+     8,
+     3,
+     4,
+     19
+    ]
+   ],
+   "totals": [
+    13,
+    7,
+    10,
+    34
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Bishop Carroll",
+   "pts": 68,
+   "quarters": [
+    16,
+    14,
+    21,
+    17
+   ],
+   "players": [
+    [
+     "Gross",
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     "Koehler",
+     3,
+     1,
+     2,
+     7
+    ],
+    [
+     "Tallman",
+     1,
+     1,
+     2,
+     3
+    ],
+    [
+     "Whittle",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Glen",
+     6,
+     1,
+     2,
+     13
+    ],
+    [
+     "Steven",
+     6,
+     3,
+     4,
+     17
+    ],
+    [
+     "Williams",
+     7,
+     0,
+     0,
+     19
+    ],
+    [
+     "Stuhlsatz",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Werner",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Halsig",
+     1,
+     1,
+     2,
+     3
+    ],
+    [
+     "Rico",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    26,
+    9,
+    14,
+    68
+   ],
+   "fouled_out": []
+  }
+ ]
+}

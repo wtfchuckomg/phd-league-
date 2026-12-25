@@ -1,0 +1,196 @@
+{
+ "year": 1997,
+ "game": "Consolation",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1997-44b06e59c4.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Parsons",
+   "pts": 40,
+   "quarters": [
+    15,
+    5,
+    9,
+    11
+   ],
+   "players": [
+    [
+     "Pierce",
+     8,
+     2,
+     3,
+     18
+    ],
+    [
+     "Posch",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Burris",
+     2,
+     3,
+     5,
+     7
+    ],
+    [
+     "Hastings",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Moss",
+     4,
+     3,
+     4,
+     11
+    ],
+    [
+     "Sailsbury",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Schibi",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Forbes",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Stauffer",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    16,
+    8,
+    12,
+    40
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Circle",
+   "pts": 39,
+   "quarters": [
+    15,
+    5,
+    6,
+    13
+   ],
+   "players": [
+    [
+     "Berry",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Collins",
+     3,
+     1,
+     2,
+     7
+    ],
+    [
+     "Seidl",
+     2,
+     5,
+     6,
+     10
+    ],
+    [
+     "Hammer",
+     2,
+     0,
+     2,
+     4
+    ],
+    [
+     "Laughlin",
+     4,
+     2,
+     2,
+     11
+    ],
+    [
+     "G. Hall",
+     0,
+     2,
+     4,
+     2
+    ],
+    [
+     "Hecker",
+     1,
+     1,
+     3,
+     3
+    ],
+    [
+     "Short",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Hodgens",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Ammerman",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "D. Hall",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    13,
+    11,
+    19,
+    39
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,212 @@
+{
+ "year": 1997,
+ "game": "Championship",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [
+  "Frasco field goals printed 3; 2 matches her 6 points and the 20 total"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1997-73f6047e07.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Bishop Carroll",
+   "pts": 60,
+   "quarters": [
+    11,
+    23,
+    18,
+    8
+   ],
+   "players": [
+    [
+     "Lee",
+     2,
+     3,
+     4,
+     7
+    ],
+    [
+     "Steven",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Woydziak",
+     4,
+     5,
+     7,
+     13
+    ],
+    [
+     "Genny Garcia",
+     3,
+     0,
+     0,
+     7
+    ],
+    [
+     "Cheney",
+     7,
+     9,
+     11,
+     23
+    ],
+    [
+     "Lewis",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Woodard",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Robben",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Oliverson",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Weed",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Graf",
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     "Strunk",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    21,
+    17,
+    23,
+    60
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Maize",
+   "pts": 45,
+   "quarters": [
+    10,
+    12,
+    12,
+    11
+   ],
+   "players": [
+    [
+     "Frasco",
+     2,
+     1,
+     4,
+     6
+    ],
+    [
+     "Stiverson",
+     5,
+     0,
+     2,
+     10
+    ],
+    [
+     "Soft",
+     5,
+     0,
+     3,
+     10
+    ],
+    [
+     "Hostetler",
+     3,
+     1,
+     2,
+     8
+    ],
+    [
+     "Wyer",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Jackson",
+     1,
+     0,
+     2,
+     3
+    ],
+    [
+     "Peirano",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Oleson",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Kelley",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Muncy",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    20,
+    2,
+    13,
+    45
+   ],
+   "fouled_out": []
+  }
+ ]
+}

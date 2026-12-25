@@ -1,0 +1,196 @@
+{
+ "year": 1997,
+ "game": "7th Place",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1997-f52b33be88.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Bluestem",
+   "pts": 50,
+   "quarters": [
+    9,
+    9,
+    20,
+    12
+   ],
+   "players": [
+    [
+     "Spies",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Berndsen",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Hawley",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Thompson",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Freeman",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Higgins",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Wright",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Dawson",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Baker",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    16,
+    15,
+    23,
+    50
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Circle",
+   "pts": 64,
+   "quarters": [
+    11,
+    13,
+    15,
+    25
+   ],
+   "players": [
+    [
+     "Laughlin",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Seidl",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Berry",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Collins",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Hammer",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Hodgens",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Short",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Ammerman",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Hecker",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "G. Hall",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "D. Hall",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    22,
+    19,
+    32,
+    64
+   ],
+   "fouled_out": []
+  }
+ ]
+}

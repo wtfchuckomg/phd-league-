@@ -1,0 +1,203 @@
+{
+ "year": 1997,
+ "game": "3rd Place",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1997-2129153be6.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 44,
+   "quarters": [
+    15,
+    4,
+    11,
+    14
+   ],
+   "players": [
+    [
+     "Johnston",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Walsh",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Will",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Rheem",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Henry",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Talbot",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Ramseyer",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Simms",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hawley",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Hitz",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Deanna Dakhil",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    14,
+    13,
+    27,
+    44
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 57,
+   "quarters": [
+    13,
+    15,
+    20,
+    9
+   ],
+   "players": [
+    [
+     "Parks",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "J. Bohannon",
+     null,
+     null,
+     null,
+     26
+    ],
+    [
+     "Fagg",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Evans",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Baker",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Foltz",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "S. Bohannon",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "King",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Long",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Fairman",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    19,
+    19,
+    30,
+    57
+   ],
+   "fouled_out": []
+  }
+ ]
+}

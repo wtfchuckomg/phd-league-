@@ -1,0 +1,217 @@
+{
+ "year": 1997,
+ "game": "Consolation",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1997-18b2825bed.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Bluestem",
+   "pts": 40,
+   "quarters": [
+    11,
+    6,
+    14,
+    9
+   ],
+   "players": [
+    [
+     "Thompson",
+     1,
+     1,
+     2,
+     3
+    ],
+    [
+     "Priddy",
+     1,
+     1,
+     3,
+     3
+    ],
+    [
+     "Hawley",
+     2,
+     3,
+     4,
+     7
+    ],
+    [
+     "Berndsen",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Dawson",
+     3,
+     1,
+     3,
+     7
+    ],
+    [
+     "Higgins",
+     3,
+     1,
+     1,
+     7
+    ],
+    [
+     "Me. Spies",
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     "Hamm",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Freeman",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Ma. Spies",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Baker",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    15,
+    10,
+    17,
+    40
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Winfield",
+   "pts": 48,
+   "quarters": [
+    10,
+    14,
+    11,
+    13
+   ],
+   "players": [
+    [
+     "Mull",
+     1,
+     3,
+     4,
+     5
+    ],
+    [
+     "Imel",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Quarles",
+     3,
+     7,
+     12,
+     13
+    ],
+    [
+     "Pearce",
+     1,
+     2,
+     2,
+     4
+    ],
+    [
+     "Okeson",
+     4,
+     0,
+     0,
+     8
+    ],
+    [
+     "Eis",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Sanders",
+     1,
+     1,
+     1,
+     3
+    ],
+    [
+     "Youle",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Baker",
+     1,
+     2,
+     4,
+     4
+    ],
+    [
+     "McPherson",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Heimer",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "McIver",
+     1,
+     0,
+     0,
+     3
+    ]
+   ],
+   "totals": [
+    16,
+    15,
+    23,
+    48
+   ],
+   "fouled_out": []
+  }
+ ]
+}

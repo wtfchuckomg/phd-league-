@@ -1,0 +1,184 @@
+{
+ "year": 1997,
+ "game": "5th Place",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [
+  "Parsons players printed to 39; Hastings 5 (printed 9) makes 35"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1997-e460686105.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 38,
+   "quarters": [
+    5,
+    6,
+    6,
+    21
+   ],
+   "players": [
+    [
+     "Imel",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Mull",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Quarles",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Okeson",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Eis",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Sanders",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Pearce",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Youle",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "McPherson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Baker",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    13,
+    10,
+    24,
+    38
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Parsons",
+   "pts": 35,
+   "quarters": [
+    6,
+    8,
+    8,
+    13
+   ],
+   "players": [
+    [
+     "Burris",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Hastings",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Pierce",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Posch",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Moss",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Schibi",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Sailsbury",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Stauffer",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    12,
+    11,
+    28,
+    35
+   ],
+   "fouled_out": []
+  }
+ ]
+}

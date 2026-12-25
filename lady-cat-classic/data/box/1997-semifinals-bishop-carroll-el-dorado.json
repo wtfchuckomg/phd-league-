@@ -1,0 +1,189 @@
+{
+ "year": 1997,
+ "game": "Semifinals",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1997-d2257ae37c.jpg"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 42,
+   "quarters": [
+    7,
+    12,
+    12,
+    11
+   ],
+   "players": [
+    [
+     "Evans",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "J. Bohannon",
+     7,
+     8,
+     12,
+     22
+    ],
+    [
+     "Fagg",
+     2,
+     0,
+     2,
+     4
+    ],
+    [
+     "Parks",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Baker",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Foltz",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "S. Bohannon",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "King",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Long",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    17,
+    8,
+    14,
+    42
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Bishop Carroll",
+   "pts": 55,
+   "quarters": [
+    15,
+    9,
+    11,
+    20
+   ],
+   "players": [
+    [
+     "Steven",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Woydziak",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Lee",
+     2,
+     1,
+     1,
+     5
+    ],
+    [
+     "Genny Garcia",
+     5,
+     0,
+     0,
+     11
+    ],
+    [
+     "Cheney",
+     5,
+     6,
+     11,
+     16
+    ],
+    [
+     "Woodard",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Weed",
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     "Robben",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Lewis",
+     3,
+     1,
+     2,
+     7
+    ],
+    [
+     "Oliverson",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    22,
+    10,
+    16,
+    55
+   ],
+   "fouled_out": []
+  }
+ ]
+}

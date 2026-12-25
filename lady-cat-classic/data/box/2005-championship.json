@@ -1,0 +1,133 @@
+{
+ "year": 2005,
+ "game": "Championship",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2005-0e52def437.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Rose Hill",
+   "pts": 41,
+   "quarters": [
+    8,
+    13,
+    11,
+    9
+   ],
+   "players": [
+    [
+     "J. Barnes",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Rothweiler",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Logsdon",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "L. Barnes",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Parrish",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Ozbun",
+     null,
+     null,
+     null,
+     10
+    ]
+   ],
+   "totals": [
+    15,
+    10,
+    14,
+    41
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Augusta",
+   "pts": 32,
+   "quarters": [
+    6,
+    5,
+    12,
+    9
+   ],
+   "players": [
+    [
+     "Waldorf",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Ledgerwood",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Rainey Nickel",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Little",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Stephenson",
+     null,
+     null,
+     null,
+     9
+    ]
+   ],
+   "totals": [
+    12,
+    3,
+    7,
+    32
+   ],
+   "fouled_out": []
+  }
+ ]
+}

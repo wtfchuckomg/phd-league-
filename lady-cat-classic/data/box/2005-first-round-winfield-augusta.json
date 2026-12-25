@@ -1,0 +1,140 @@
+{
+ "year": 2005,
+ "game": "First Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2005-9bbd41d310.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 44,
+   "quarters": [
+    13,
+    9,
+    10,
+    12
+   ],
+   "players": [
+    [
+     "Watson",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "See",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Waite",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Hamlin",
+     null,
+     null,
+     null,
+     24
+    ],
+    [
+     "German",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    17,
+    7,
+    9,
+    44
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Augusta",
+   "pts": 20,
+   "quarters": [
+    2,
+    7,
+    5,
+    6
+   ],
+   "players": [
+    [
+     "Waldorf",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Rainey Nickel",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Little",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Stephenson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Farmer",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Garcia",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Haworth",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    9,
+    2,
+    8,
+    20
+   ],
+   "fouled_out": []
+  }
+ ]
+}

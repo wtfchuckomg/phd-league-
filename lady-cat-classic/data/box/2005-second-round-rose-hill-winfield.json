@@ -1,0 +1,140 @@
+{
+ "year": 2005,
+ "game": "Second Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2005-062648780c.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 45,
+   "quarters": [
+    13,
+    10,
+    11,
+    11
+   ],
+   "players": [
+    [
+     "Watson",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Mugler",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "See",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "McKinney",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Waite",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Hamlin",
+     null,
+     null,
+     null,
+     16
+    ]
+   ],
+   "totals": [
+    17,
+    5,
+    8,
+    45
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Rose Hill",
+   "pts": 56,
+   "quarters": [
+    9,
+    15,
+    12,
+    20
+   ],
+   "players": [
+    [
+     "J. Barnes",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Rothweiler",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Logsdon",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "L. Barnes",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Parrish",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ozbun",
+     null,
+     null,
+     null,
+     9
+    ]
+   ],
+   "totals": [
+    21,
+    10,
+    14,
+    56
+   ],
+   "fouled_out": []
+  }
+ ]
+}

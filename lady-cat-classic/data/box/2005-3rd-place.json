@@ -1,0 +1,133 @@
+{
+ "year": 2005,
+ "game": "3rd Place",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2005-6652e3feae.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 33,
+   "quarters": [
+    10,
+    2,
+    4,
+    17
+   ],
+   "players": [
+    [
+     "Watson",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Roth",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "See",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Hamlin",
+     null,
+     null,
+     null,
+     13
+    ]
+   ],
+   "totals": [
+    12,
+    7,
+    11,
+    33
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 43,
+   "quarters": [
+    4,
+    5,
+    15,
+    19
+   ],
+   "players": [
+    [
+     "Banion",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Deen",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Ward",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Connell",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Matthews",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Ladson",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    11,
+    20,
+    30,
+    43
+   ],
+   "fouled_out": []
+  }
+ ]
+}

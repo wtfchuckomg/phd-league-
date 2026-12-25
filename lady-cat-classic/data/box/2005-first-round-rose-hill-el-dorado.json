@@ -1,0 +1,133 @@
+{
+ "year": 2005,
+ "game": "First Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2005-0d60ebc530.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Rose Hill",
+   "pts": 34,
+   "quarters": [
+    6,
+    11,
+    5,
+    12
+   ],
+   "players": [
+    [
+     "J. Barnes",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Rothweiler",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Logsdon",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "L. Barnes",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Ozbun",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Parrish",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    9,
+    15,
+    19,
+    34
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 30,
+   "quarters": [
+    6,
+    5,
+    11,
+    8
+   ],
+   "players": [
+    [
+     "Deen",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ward",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Connell",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Matthews",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    10,
+    9,
+    13,
+    30
+   ],
+   "fouled_out": []
+  }
+ ]
+}

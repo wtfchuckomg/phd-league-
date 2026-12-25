@@ -1,0 +1,140 @@
+{
+ "year": 2005,
+ "game": "Second Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2005-5d7250728b.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 45,
+   "quarters": [
+    10,
+    9,
+    14,
+    12
+   ],
+   "players": [
+    [
+     "Waldorf",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Burns",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Ledgerwood",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Rainey Nickel",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Garcia",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Critchfield",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Little",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Stephenson",
+     null,
+     null,
+     null,
+     13
+    ]
+   ],
+   "totals": [
+    14,
+    14,
+    21,
+    45
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 32,
+   "quarters": [
+    10,
+    8,
+    10,
+    4
+   ],
+   "players": [
+    [
+     "Ward",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Connell",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Matthews",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    14,
+    3,
+    13,
+    32
+   ],
+   "fouled_out": []
+  }
+ ]
+}

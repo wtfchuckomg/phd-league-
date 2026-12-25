@@ -1,0 +1,196 @@
+{
+ "year": 1999,
+ "game": "Consolation",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1999-7ff5d83590.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 25,
+   "quarters": [
+    2,
+    10,
+    8,
+    5
+   ],
+   "players": [
+    [
+     "Niederee",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Quarles",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "McIver",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Dippel",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Ka. Wilke",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hass",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Eis",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Kr. Wilke",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Marler",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    11,
+    3,
+    9,
+    25
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 46,
+   "quarters": [
+    6,
+    10,
+    15,
+    15
+   ],
+   "players": [
+    [
+     "Grange",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Cross",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Paetzold",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Long",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Starkel",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Haines",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Cervantes",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Fairman",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Fagg",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Squires",
+     null,
+     null,
+     null,
+     9
+    ]
+   ],
+   "totals": [
+    20,
+    4,
+    8,
+    46
+   ],
+   "fouled_out": []
+  }
+ ]
+}

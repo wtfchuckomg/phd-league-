@@ -1,0 +1,205 @@
+{
+ "year": 1999,
+ "game": "Semifinals",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [
+  "Circle 2nd quarter printed 26; 10 makes 58"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1999-1d1de8a583.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 36,
+   "quarters": [
+    6,
+    10,
+    5,
+    15
+   ],
+   "players": [
+    [
+     "Pickering",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Healy",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Talbot",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Cooper",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Pilgreen",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Henderson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Houlik",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Deanna Dakhil",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Hawley",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Barrier",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    13,
+    8,
+    8,
+    36
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Circle",
+   "pts": 58,
+   "quarters": [
+    16,
+    10,
+    17,
+    15
+   ],
+   "players": [
+    [
+     "Berry",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Hall",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Hecker",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Laughlin",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Hammer",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Mills",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Arasmith",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "DeWerff",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Carson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Wendell",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Wooderson",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    23,
+    11,
+    26,
+    58
+   ],
+   "fouled_out": []
+  }
+ ]
+}

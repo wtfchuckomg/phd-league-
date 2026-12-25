@@ -1,0 +1,182 @@
+{
+ "year": 1999,
+ "game": "Semifinals",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1999-621c9d6d87.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Maize",
+   "pts": 43,
+   "quarters": [
+    10,
+    11,
+    10,
+    12
+   ],
+   "players": [
+    [
+     "Wyer",
+     1,
+     1,
+     2,
+     3
+    ],
+    [
+     "Jones",
+     4,
+     0,
+     4,
+     8
+    ],
+    [
+     "Soft",
+     4,
+     5,
+     7,
+     13
+    ],
+    [
+     "Kelley",
+     2,
+     3,
+     4,
+     9
+    ],
+    [
+     "Bever",
+     2,
+     2,
+     2,
+     6
+    ],
+    [
+     "Rink",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "McClellan",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Beggs",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    15,
+    11,
+    19,
+    43
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Bishop Carroll",
+   "pts": 51,
+   "quarters": [
+    8,
+    16,
+    6,
+    21
+   ],
+   "players": [
+    [
+     "Mohr",
+     5,
+     2,
+     2,
+     13
+    ],
+    [
+     "Hanson",
+     5,
+     1,
+     2,
+     11
+    ],
+    [
+     "Woydziak",
+     1,
+     6,
+     7,
+     8
+    ],
+    [
+     "Lewis",
+     6,
+     1,
+     2,
+     13
+    ],
+    [
+     "Stuhlsatz",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Torres",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Meyer",
+     0,
+     1,
+     6,
+     1
+    ],
+    [
+     "Molina",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Fisher",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Woodard",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    19,
+    12,
+    21,
+    51
+   ],
+   "fouled_out": []
+  }
+ ]
+}

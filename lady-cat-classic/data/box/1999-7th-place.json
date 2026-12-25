@@ -1,0 +1,133 @@
+{
+ "year": 1999,
+ "game": "7th Place",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1999-98eb169d10.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 27,
+   "quarters": [
+    6,
+    7,
+    4,
+    10
+   ],
+   "players": [
+    [
+     "Dippel",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "McIver",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Marler",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Quarles",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    12,
+    2,
+    8,
+    27
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Bluestem",
+   "pts": 55,
+   "quarters": [
+    16,
+    15,
+    8,
+    16
+   ],
+   "players": [
+    [
+     "Easum",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Spies",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Freeman",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "S. Becker",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "N. Becker",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Higgins",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Prewitt",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "totals": [
+    20,
+    13,
+    26,
+    55
+   ],
+   "fouled_out": []
+  }
+ ]
+}

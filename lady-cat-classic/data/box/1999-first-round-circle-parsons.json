@@ -1,0 +1,212 @@
+{
+ "year": 1999,
+ "game": "First Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [
+  "Parsons players printed to 30; Hastings 8 (printed 9) makes 29"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1999-6d1822c882.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Parsons",
+   "pts": 29,
+   "quarters": [
+    8,
+    9,
+    4,
+    8
+   ],
+   "players": [
+    [
+     "M. Schibi",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Posch",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mack",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hastings",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Markham",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Stauffer",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Sailsbury",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Bush",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Phillips",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "N. Schibi",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "McDaniel",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    13,
+    3,
+    8,
+    29
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Circle",
+   "pts": 62,
+   "quarters": [
+    27,
+    14,
+    12,
+    9
+   ],
+   "players": [
+    [
+     "Hall",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Laughlin",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Berry",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Carson",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Mills",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Arasmith",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hecker",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Wooderson",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hammer",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "DeWerff",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Wendell",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    24,
+    12,
+    26,
+    62
+   ],
+   "fouled_out": []
+  }
+ ]
+}

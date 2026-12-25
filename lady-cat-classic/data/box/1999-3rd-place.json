@@ -1,0 +1,161 @@
+{
+ "year": 1999,
+ "game": "3rd Place",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1999-0f79134282.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Maize",
+   "pts": 65,
+   "quarters": [
+    17,
+    9,
+    22,
+    17
+   ],
+   "players": [
+    [
+     "Wyer",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Soft",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Bever",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Rink",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "McClellan",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Betzen",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Beggs",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    28,
+    7,
+    9,
+    65
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 44,
+   "quarters": [
+    11,
+    9,
+    12,
+    12
+   ],
+   "players": [
+    [
+     "Healy",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Cooper",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Pilgreen",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Pickering",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Houlik",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Henderson",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Hawley",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    19,
+    4,
+    7,
+    44
+   ],
+   "fouled_out": []
+  }
+ ]
+}

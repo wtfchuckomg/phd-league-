@@ -1,0 +1,168 @@
+{
+ "year": 1999,
+ "game": "First Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1999-a092229913.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 59,
+   "quarters": [
+    16,
+    11,
+    15,
+    17
+   ],
+   "players": [
+    [
+     "Healy",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Pickering",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Cooper",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Talbot",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Pilgreen",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Houlik",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Henderson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Hawley",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Deanna Dakhil",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    21,
+    11,
+    16,
+    59
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Bluestem",
+   "pts": 51,
+   "quarters": [
+    17,
+    15,
+    12,
+    7
+   ],
+   "players": [
+    [
+     "N. Becker",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Higgins",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Freeman",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Easum",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Spies",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "S. Becker",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Daily",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    19,
+    13,
+    20,
+    51
+   ],
+   "fouled_out": []
+  }
+ ]
+}

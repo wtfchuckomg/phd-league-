@@ -1,0 +1,140 @@
+{
+ "year": 1999,
+ "game": "5th Place",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1999-ee32740690.jpg"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 49,
+   "quarters": [
+    12,
+    13,
+    14,
+    10
+   ],
+   "players": [
+    [
+     "Grange",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Cross",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Haines",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Paetzold",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Long",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Fairman",
+     null,
+     null,
+     null,
+     7
+    ]
+   ],
+   "totals": [
+    18,
+    12,
+    21,
+    49
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Parsons",
+   "pts": 42,
+   "quarters": [
+    10,
+    14,
+    9,
+    9
+   ],
+   "players": [
+    [
+     "Schibi",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Posch",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Hastings",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Stauffer",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Sailsbury",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Markham",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    16,
+    4,
+    10,
+    42
+   ],
+   "fouled_out": []
+  }
+ ]
+}

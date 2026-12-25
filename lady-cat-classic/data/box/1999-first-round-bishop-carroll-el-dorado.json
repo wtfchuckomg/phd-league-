@@ -1,0 +1,217 @@
+{
+ "year": 1999,
+ "game": "First Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1999-91bf55d3a8.jpg"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 34,
+   "quarters": [
+    9,
+    12,
+    8,
+    5
+   ],
+   "players": [
+    [
+     "Paetzold",
+     4,
+     5,
+     7,
+     13
+    ],
+    [
+     "Long",
+     1,
+     0,
+     0,
+     3
+    ],
+    [
+     "Fairman",
+     0,
+     2,
+     5,
+     2
+    ],
+    [
+     "Cross",
+     2,
+     5,
+     6,
+     10
+    ],
+    [
+     "Grange",
+     2,
+     1,
+     2,
+     6
+    ],
+    [
+     "Starkel",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Fagg",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Haines",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Cervantes",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Neubauer",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    9,
+    13,
+    20,
+    34
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Bishop Carroll",
+   "pts": 64,
+   "quarters": [
+    24,
+    13,
+    11,
+    16
+   ],
+   "players": [
+    [
+     "Mohr",
+     6,
+     0,
+     0,
+     13
+    ],
+    [
+     "Lewis",
+     5,
+     1,
+     1,
+     11
+    ],
+    [
+     "Hanson",
+     5,
+     0,
+     0,
+     10
+    ],
+    [
+     "Meyer",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Stuhlsatz",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Woydziak",
+     3,
+     2,
+     2,
+     8
+    ],
+    [
+     "Torres",
+     5,
+     0,
+     0,
+     12
+    ],
+    [
+     "Long",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Woodard",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Fisher",
+     1,
+     2,
+     2,
+     4
+    ],
+    [
+     "Molina",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Gray",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Palmer",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    28,
+    5,
+    5,
+    64
+   ],
+   "fouled_out": []
+  }
+ ]
+}

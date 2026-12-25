@@ -1,0 +1,177 @@
+{
+ "year": 1999,
+ "game": "Championship",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1999-007fc01e60.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Bishop Carroll",
+   "pts": 54,
+   "quarters": [
+    10,
+    9,
+    9,
+    13,
+    13
+   ],
+   "players": [
+    [
+     "Hanson",
+     9,
+     0,
+     1,
+     18
+    ],
+    [
+     "Mohr",
+     3,
+     2,
+     2,
+     8
+    ],
+    [
+     "Woydziak",
+     2,
+     3,
+     5,
+     7
+    ],
+    [
+     "Stuhlsatz",
+     1,
+     6,
+     8,
+     8
+    ],
+    [
+     "Lewis",
+     2,
+     1,
+     2,
+     5
+    ],
+    [
+     "Molina",
+     1,
+     0,
+     0,
+     3
+    ],
+    [
+     "Meyer",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Torres",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Woodard",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Fisher",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    20,
+    13,
+    20,
+    54
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Circle",
+   "pts": 50,
+   "quarters": [
+    6,
+    8,
+    13,
+    14,
+    9
+   ],
+   "players": [
+    [
+     "Berry",
+     3,
+     7,
+     14,
+     14
+    ],
+    [
+     "Laughlin",
+     2,
+     4,
+     6,
+     8
+    ],
+    [
+     "Hall",
+     2,
+     1,
+     6,
+     5
+    ],
+    [
+     "Hecker",
+     3,
+     2,
+     4,
+     9
+    ],
+    [
+     "Hammer",
+     3,
+     4,
+     5,
+     10
+    ],
+    [
+     "Arasmith",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Mills",
+     0,
+     2,
+     2,
+     2
+    ]
+   ],
+   "totals": [
+    14,
+    20,
+    37,
+    50
+   ],
+   "fouled_out": []
+  }
+ ]
+}

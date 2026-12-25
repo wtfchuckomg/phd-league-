@@ -1,0 +1,189 @@
+{
+ "year": 1999,
+ "game": "First Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1999-6062ece5e5.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 23,
+   "quarters": [
+    4,
+    4,
+    8,
+    7
+   ],
+   "players": [
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Quarles",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Marler",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Ka. Wilke",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Eis",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "McIver",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Niederee",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Kr. Wilke",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Dippel",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hass",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    10,
+    3,
+    8,
+    23
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Maize",
+   "pts": 58,
+   "quarters": [
+    11,
+    12,
+    17,
+    18
+   ],
+   "players": [
+    [
+     "Soft",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Wyer",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "McClellan",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Kelley",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Bever",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Beggs",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Clark",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Rink",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    24,
+    8,
+    10,
+    58
+   ],
+   "fouled_out": []
+  }
+ ]
+}

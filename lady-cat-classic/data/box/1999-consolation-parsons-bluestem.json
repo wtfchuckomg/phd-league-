@@ -1,0 +1,168 @@
+{
+ "year": 1999,
+ "game": "Consolation",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1999-1d4b46a45e.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Bluestem",
+   "pts": 51,
+   "quarters": [
+    9,
+    12,
+    13,
+    17
+   ],
+   "players": [
+    [
+     "Higgins",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "N. Becker",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "S. Becker",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Prewitt",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Spies",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Easum",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Daily",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Freeman",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    18,
+    13,
+    23,
+    51
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Parsons",
+   "pts": 55,
+   "quarters": [
+    12,
+    11,
+    11,
+    21
+   ],
+   "players": [
+    [
+     "M. Schibi",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Markham",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "McDaniel",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Posch",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Hastings",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Stauffer",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Sailsbury",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "N. Schibi",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    21,
+    9,
+    15,
+    55
+   ],
+   "fouled_out": []
+  }
+ ]
+}

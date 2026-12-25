@@ -1,0 +1,154 @@
+{
+ "year": 1996,
+ "game": "First Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1996-1d2a34ae58.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Bluestem",
+   "pts": 37,
+   "quarters": [
+    6,
+    7,
+    12,
+    12
+   ],
+   "players": [
+    [
+     "Thompson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Priddy",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Berndsen",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Woodard",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Mardy Frazier",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Hawley",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Rex",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "totals": [
+    15,
+    6,
+    13,
+    37
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 56,
+   "quarters": [
+    12,
+    14,
+    13,
+    17
+   ],
+   "players": [
+    [
+     "Foltz",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Evans",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "McElroy",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Schake",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "J. Bohannon",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "S. Bohannon",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Fagg",
+     null,
+     null,
+     null,
+     16
+    ]
+   ],
+   "totals": [
+    23,
+    10,
+    12,
+    56
+   ],
+   "fouled_out": []
+  }
+ ]
+}

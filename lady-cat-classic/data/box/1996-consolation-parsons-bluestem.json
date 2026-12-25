@@ -1,0 +1,177 @@
+{
+ "year": 1996,
+ "game": "Consolation",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [
+  "Berndsen's points not printed; 2 makes 39"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1996-093a887ed8.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Parsons",
+   "pts": 53,
+   "quarters": [
+    10,
+    13,
+    18,
+    12
+   ],
+   "players": [
+    [
+     "Sandy Burris",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Pam Burris",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Pierce",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "A. Burnett",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Posch",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Smith",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "B. Burnett",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Redmond",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    21,
+    7,
+    10,
+    53
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Bluestem",
+   "pts": 39,
+   "quarters": [
+    13,
+    3,
+    8,
+    15
+   ],
+   "players": [
+    [
+     "Mardy Frazier",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Woodard",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Rex",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Berndsen",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Forsythe",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Priddy",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Thompson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Hawley",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Spies",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    14,
+    7,
+    11,
+    39
+   ],
+   "fouled_out": []
+  }
+ ]
+}

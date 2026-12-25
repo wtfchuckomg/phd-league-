@@ -1,0 +1,175 @@
+{
+ "year": 1996,
+ "game": "Consolation",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1996-771064f2b4.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 62,
+   "quarters": [
+    10,
+    16,
+    14,
+    22
+   ],
+   "players": [
+    [
+     "Oleson",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Johnston",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Will",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Henry",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Rheem",
+     null,
+     null,
+     null,
+     23
+    ],
+    [
+     "Deanna Dakhil",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Becker",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    20,
+    22,
+    35,
+    62
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Winfield",
+   "pts": 47,
+   "quarters": [
+    8,
+    19,
+    10,
+    10
+   ],
+   "players": [
+    [
+     "Mandy Flower",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Youle",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Quarles",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Pearce",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Okeson",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Jarvis",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Imel",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Baker",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Eis",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mitchell",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    20,
+    7,
+    13,
+    47
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "year": 1996,
+ "game": "5th Place",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1996-f4d6dd1620.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Parsons",
+   "pts": 63,
+   "quarters": [
+    14,
+    20,
+    7,
+    22
+   ],
+   "players": [
+    [
+     "Posch",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Smith",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Pam Burris",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Sandy Burris",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Burnett",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Pierce",
+     null,
+     null,
+     null,
+     20
+    ]
+   ],
+   "totals": [
+    24,
+    10,
+    24,
+    63
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 51,
+   "quarters": [
+    14,
+    10,
+    14,
+    13
+   ],
+   "players": [
+    [
+     "Rheem",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Henry",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Johnston",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Olsen",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Becker",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Deanna Dakhil",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "totals": [
+    19,
+    11,
+    14,
+    51
+   ],
+   "fouled_out": []
+  }
+ ]
+}

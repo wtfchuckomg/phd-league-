@@ -1,0 +1,161 @@
+{
+ "year": 1996,
+ "game": "7th Place",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1996-9a14bd40be.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Bluestem",
+   "pts": 43,
+   "quarters": [
+    6,
+    7,
+    22,
+    8
+   ],
+   "players": [
+    [
+     "Thompson",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Forsythe",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Priddy",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Woodard",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Mardy Frazier",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Hawley",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Rex",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    14,
+    15,
+    28,
+    43
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Winfield",
+   "pts": 44,
+   "quarters": [
+    10,
+    5,
+    13,
+    16
+   ],
+   "players": [
+    [
+     "Okeson",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Baker",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Pearce",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Mull",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Imel",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Youle",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Mandy Flower",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Quarles",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    17,
+    5,
+    16,
+    44
+   ],
+   "fouled_out": []
+  }
+ ]
+}

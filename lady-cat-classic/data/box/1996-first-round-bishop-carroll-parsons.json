@@ -1,0 +1,203 @@
+{
+ "year": 1996,
+ "game": "First Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1996-7e8f89c745.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Parsons",
+   "pts": 54,
+   "quarters": [
+    21,
+    8,
+    9,
+    16
+   ],
+   "players": [
+    [
+     "Sandy Burris",
+     4,
+     7,
+     9,
+     15
+    ],
+    [
+     "A. Burnett",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Pam Burris",
+     4,
+     1,
+     3,
+     9
+    ],
+    [
+     "Posch",
+     5,
+     0,
+     0,
+     13
+    ],
+    [
+     "Smith",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Pierce",
+     1,
+     5,
+     7,
+     7
+    ],
+    [
+     "B. Burnett",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Redmond",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Phillips",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    19,
+    13,
+    19,
+    54
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Bishop Carroll",
+   "pts": 68,
+   "quarters": [
+    12,
+    16,
+    12,
+    28
+   ],
+   "players": [
+    [
+     "Lewis",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Micah Roman",
+     2,
+     0,
+     1,
+     4
+    ],
+    [
+     "Kammerer",
+     3,
+     4,
+     4,
+     10
+    ],
+    [
+     "Amy Krier",
+     9,
+     2,
+     3,
+     20
+    ],
+    [
+     "Genny Garcia",
+     5,
+     4,
+     7,
+     14
+    ],
+    [
+     "Cheney",
+     4,
+     2,
+     6,
+     10
+    ],
+    [
+     "Lee",
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     "Hall",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "White",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Kelley",
+     1,
+     2,
+     2,
+     4
+    ],
+    [
+     "Robben",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Woodard",
+     0,
+     2,
+     2,
+     2
+    ]
+   ],
+   "totals": [
+    25,
+    18,
+    27,
+    68
+   ],
+   "fouled_out": []
+  }
+ ]
+}

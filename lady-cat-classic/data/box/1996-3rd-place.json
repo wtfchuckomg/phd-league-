@@ -1,0 +1,154 @@
+{
+ "year": 1996,
+ "game": "3rd Place",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1996-337aad6384.jpg"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 43,
+   "quarters": [
+    12,
+    11,
+    6,
+    14
+   ],
+   "players": [
+    [
+     "J. Bohannon",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Fagg",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Schake",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "S. Bohannon",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Dick",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Evans",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    17,
+    9,
+    23,
+    43
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Circle",
+   "pts": 29,
+   "quarters": [
+    4,
+    10,
+    13,
+    2
+   ],
+   "players": [
+    [
+     "Collins",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Laughlin",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Patterson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hammer",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Seidl",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "G. Hall",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "D. Hall",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ammerman",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    13,
+    2,
+    5,
+    29
+   ],
+   "fouled_out": []
+  }
+ ]
+}

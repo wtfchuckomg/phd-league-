@@ -1,0 +1,173 @@
+{
+ "year": 1996,
+ "game": "Championship",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [
+  "Carroll FTA printed 29; players add to 30",
+  "Maize field goals not printed; players add to 25"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1996-5cef70b73c.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Bishop Carroll",
+   "pts": 78,
+   "quarters": [
+    20,
+    20,
+    19,
+    8,
+    11
+   ],
+   "players": [
+    [
+     "Cheney",
+     8,
+     8,
+     9,
+     24
+    ],
+    [
+     "Genny Garcia",
+     3,
+     6,
+     8,
+     13
+    ],
+    [
+     "Micah Roman",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Amy Krier",
+     5,
+     1,
+     2,
+     11
+    ],
+    [
+     "Kammerer",
+     3,
+     3,
+     3,
+     9
+    ],
+    [
+     "Lewis",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "White",
+     1,
+     1,
+     2,
+     3
+    ],
+    [
+     "Hall",
+     2,
+     2,
+     2,
+     6
+    ],
+    [
+     "Kelley",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Woodard",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Lee",
+     3,
+     1,
+     2,
+     7
+    ]
+   ],
+   "totals": [
+    27,
+    23,
+    30,
+    78
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Maize",
+   "pts": 69,
+   "quarters": [
+    15,
+    21,
+    14,
+    17,
+    2
+   ],
+   "players": [
+    [
+     "Stacy Denton",
+     4,
+     4,
+     6,
+     12
+    ],
+    [
+     "Norris",
+     4,
+     0,
+     2,
+     9
+    ],
+    [
+     "Heather Fletcher",
+     12,
+     5,
+     8,
+     29
+    ],
+    [
+     "Frasco",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Hostetler",
+     5,
+     8,
+     10,
+     19
+    ]
+   ],
+   "totals": [
+    25,
+    17,
+    26,
+    69
+   ],
+   "fouled_out": []
+  }
+ ]
+}

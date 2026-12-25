@@ -1,0 +1,161 @@
+{
+ "year": 1996,
+ "game": "First Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1996-04eca497a9.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 47,
+   "quarters": [
+    9,
+    16,
+    6,
+    16
+   ],
+   "players": [
+    [
+     "Okeson",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Pearce",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Jarvis",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Eis",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Youle",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Mandy Flower",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Quarles",
+     null,
+     null,
+     null,
+     20
+    ]
+   ],
+   "totals": [
+    20,
+    7,
+    12,
+    47
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Maize",
+   "pts": 65,
+   "quarters": [
+    18,
+    8,
+    20,
+    19
+   ],
+   "players": [
+    [
+     "Frasco",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Manion",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Heather Fletcher",
+     null,
+     null,
+     null,
+     25
+    ],
+    [
+     "Soft",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jackson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Norris",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Stacy Denton",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Hostetler",
+     null,
+     null,
+     null,
+     11
+    ]
+   ],
+   "totals": [
+    29,
+    6,
+    19,
+    65
+   ],
+   "fouled_out": []
+  }
+ ]
+}

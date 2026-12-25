@@ -1,0 +1,203 @@
+{
+ "year": 1996,
+ "game": "Semifinals",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1996-5ab6a4c31f.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Bishop Carroll",
+   "pts": 70,
+   "quarters": [
+    16,
+    20,
+    15,
+    19
+   ],
+   "players": [
+    [
+     "Kammerer",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Cheney",
+     6,
+     0,
+     0,
+     12
+    ],
+    [
+     "Micah Roman",
+     2,
+     4,
+     7,
+     8
+    ],
+    [
+     "Genny Garcia",
+     8,
+     3,
+     3,
+     23
+    ],
+    [
+     "Amy Krier",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Lewis",
+     4,
+     0,
+     0,
+     9
+    ],
+    [
+     "Hall",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Kelley",
+     1,
+     2,
+     2,
+     4
+    ],
+    [
+     "White",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Lee",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Woodard",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Robben",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    28,
+    9,
+    12,
+    70
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 40,
+   "quarters": [
+    11,
+    10,
+    7,
+    12
+   ],
+   "players": [
+    [
+     "Evans",
+     2,
+     2,
+     4,
+     6
+    ],
+    [
+     "J. Bohannon",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Fagg",
+     4,
+     1,
+     2,
+     9
+    ],
+    [
+     "Schake",
+     2,
+     5,
+     6,
+     9
+    ],
+    [
+     "McElroy",
+     0,
+     3,
+     4,
+     3
+    ],
+    [
+     "S. Bohannon",
+     3,
+     0,
+     2,
+     6
+    ],
+    [
+     "Dick",
+     1,
+     0,
+     1,
+     2
+    ],
+    [
+     "Parks",
+     2,
+     0,
+     2,
+     4
+    ],
+    [
+     "Burr",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    14,
+    12,
+    23,
+    40
+   ],
+   "fouled_out": []
+  }
+ ]
+}

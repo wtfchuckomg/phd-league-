@@ -1,0 +1,168 @@
+{
+ "year": 1996,
+ "game": "Semifinals",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1996-eb6f09125f.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 41,
+   "quarters": [
+    8,
+    12,
+    13,
+    8
+   ],
+   "players": [
+    [
+     "Seidl",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Collins",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "D. Hall",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Hummel",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Patterson",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Laughlin",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Hodgens",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hammer",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "G. Hall",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    16,
+    9,
+    25,
+    41
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Maize",
+   "pts": 59,
+   "quarters": [
+    8,
+    22,
+    13,
+    16
+   ],
+   "players": [
+    [
+     "Norris",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Stacy Denton",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Heather Fletcher",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Frasco",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Hostetler",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Soft",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Manion",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    22,
+    13,
+    20,
+    59
+   ],
+   "fouled_out": []
+  }
+ ]
+}

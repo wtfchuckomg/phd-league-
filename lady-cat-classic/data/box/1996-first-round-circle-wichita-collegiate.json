@@ -1,0 +1,149 @@
+{
+ "year": 1996,
+ "game": "First Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [
+  "Circle quarters printed 10-16-11-17 (54); 2nd quarter 18 makes 56"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1996-e7885bb3b3.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 43,
+   "quarters": [
+    11,
+    7,
+    11,
+    14
+   ],
+   "players": [
+    [
+     "Rheem",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Henry",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Will",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Becker",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Olsen",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Deanna Dakhil",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    13,
+    16,
+    22,
+    43
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Circle",
+   "pts": 56,
+   "quarters": [
+    10,
+    18,
+    11,
+    17
+   ],
+   "players": [
+    [
+     "Patterson",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Laughlin",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Hummel",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Seidl",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "G. Hall",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Collins",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "D. Hall",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    20,
+    null,
+    null,
+    56
+   ],
+   "fouled_out": []
+  }
+ ]
+}

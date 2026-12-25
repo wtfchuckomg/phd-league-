@@ -1,0 +1,210 @@
+{
+ "year": 1998,
+ "game": "First Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1998-c85778365f.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Bishop Carroll",
+   "pts": 82,
+   "quarters": [
+    15,
+    19,
+    27,
+    21
+   ],
+   "players": [
+    [
+     "Lee",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Woodard",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Woydziak",
+     7,
+     2,
+     8,
+     16
+    ],
+    [
+     "Lewis",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Cheney",
+     8,
+     2,
+     3,
+     18
+    ],
+    [
+     "Steven",
+     4,
+     2,
+     2,
+     10
+    ],
+    [
+     "Weed",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Oliverson",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Stuhlsatz",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Hanson",
+     2,
+     3,
+     4,
+     7
+    ],
+    [
+     "Mohr",
+     2,
+     1,
+     2,
+     5
+    ],
+    [
+     "Fisher",
+     0,
+     1,
+     2,
+     1
+    ]
+   ],
+   "totals": [
+    35,
+    12,
+    23,
+    82
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Parsons",
+   "pts": 35,
+   "quarters": [
+    4,
+    7,
+    7,
+    17
+   ],
+   "players": [
+    [
+     "Forbes",
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     "Hastings",
+     1,
+     0,
+     2,
+     2
+    ],
+    [
+     "Burris",
+     8,
+     0,
+     1,
+     17
+    ],
+    [
+     "Posch",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Moss",
+     1,
+     2,
+     8,
+     4
+    ],
+    [
+     "Schibi",
+     0,
+     3,
+     4,
+     3
+    ],
+    [
+     "Markham",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Stauffer",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Sailsbury",
+     1,
+     0,
+     2,
+     2
+    ],
+    [
+     "Reust",
+     0,
+     3,
+     5,
+     3
+    ]
+   ],
+   "totals": [
+    12,
+    10,
+    24,
+    35
+   ],
+   "fouled_out": []
+  }
+ ]
+}

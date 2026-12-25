@@ -1,0 +1,182 @@
+{
+ "year": 1998,
+ "game": "Consolation",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1998-0f15c62cbe.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Parsons",
+   "pts": 46,
+   "quarters": [
+    13,
+    6,
+    6,
+    21
+   ],
+   "players": [
+    [
+     "Moss",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Posch",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Forbes",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Hastings",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Burris",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Schibi",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Stauffer",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Sailsbury",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Markham",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    14,
+    18,
+    34,
+    46
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Winfield",
+   "pts": 39,
+   "quarters": [
+    10,
+    13,
+    4,
+    12
+   ],
+   "players": [
+    [
+     "Helmer",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "McIver",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Mull",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Imel",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "McPherson",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Dippel",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Tatro",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Snell",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Eis",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    15,
+    6,
+    10,
+    39
+   ],
+   "fouled_out": []
+  }
+ ]
+}

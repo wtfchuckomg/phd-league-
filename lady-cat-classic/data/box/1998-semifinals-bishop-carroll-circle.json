@@ -1,0 +1,203 @@
+{
+ "year": 1998,
+ "game": "Semifinals",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1998-362dfe70fb.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Bishop Carroll",
+   "pts": 37,
+   "quarters": [
+    12,
+    9,
+    8,
+    8
+   ],
+   "players": [
+    [
+     "Lee",
+     1,
+     1,
+     2,
+     3
+    ],
+    [
+     "Woodard",
+     3,
+     1,
+     1,
+     7
+    ],
+    [
+     "Woydziak",
+     4,
+     4,
+     6,
+     12
+    ],
+    [
+     "Cheney",
+     4,
+     1,
+     2,
+     9
+    ],
+    [
+     "Lewis",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Steven",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Weed",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Oliverson",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Molina",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Stuhlsatz",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Mohr",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    15,
+    7,
+    11,
+    37
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Circle",
+   "pts": 36,
+   "quarters": [
+    7,
+    6,
+    9,
+    14
+   ],
+   "players": [
+    [
+     "Seidl",
+     4,
+     4,
+     5,
+     13
+    ],
+    [
+     "Hall",
+     1,
+     2,
+     2,
+     4
+    ],
+    [
+     "Berry",
+     1,
+     2,
+     4,
+     4
+    ],
+    [
+     "Laughlin",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Hecker",
+     2,
+     2,
+     2,
+     8
+    ],
+    [
+     "Hammer",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Ammerman",
+     1,
+     1,
+     2,
+     3
+    ],
+    [
+     "Hummel",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Pursell",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Short",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    11,
+    11,
+    15,
+    36
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,205 @@
+{
+ "year": 1998,
+ "game": "Consolation",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [
+  "Bluestem total printed 45; players and quarters make 47"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1998-3e52e0d433.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Bluestem",
+   "pts": 47,
+   "quarters": [
+    8,
+    11,
+    6,
+    22
+   ],
+   "players": [
+    [
+     "Thompson",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Dawson",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Higgins",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Priddy",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Hawley",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Freeman",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Pilcher",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hamm",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Spies",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Becker",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Easum",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    18,
+    9,
+    14,
+    47
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 52,
+   "quarters": [
+    11,
+    10,
+    16,
+    15
+   ],
+   "players": [
+    [
+     "Henry",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Cooper",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Talbot",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Pickering",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Deanna Dakhil",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Healy",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Henderson",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Pilgreen",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hawley",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Kumar",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    14,
+    21,
+    32,
+    52
+   ],
+   "fouled_out": []
+  }
+ ]
+}

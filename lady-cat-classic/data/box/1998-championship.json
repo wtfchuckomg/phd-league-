@@ -1,0 +1,182 @@
+{
+ "year": 1998,
+ "game": "Championship",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1998-d1eb43c94c.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Bishop Carroll",
+   "pts": 55,
+   "quarters": [
+    15,
+    12,
+    13,
+    15
+   ],
+   "players": [
+    [
+     "Woodard",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Lee",
+     4,
+     1,
+     3,
+     9
+    ],
+    [
+     "Woydziak",
+     0,
+     6,
+     8,
+     6
+    ],
+    [
+     "Lewis",
+     5,
+     2,
+     4,
+     12
+    ],
+    [
+     "Cheney",
+     4,
+     1,
+     4,
+     9
+    ],
+    [
+     "Steven",
+     1,
+     1,
+     2,
+     3
+    ],
+    [
+     "Weed",
+     1,
+     1,
+     2,
+     3
+    ],
+    [
+     "Oliverson",
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     "Molina",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Mohr",
+     3,
+     0,
+     0,
+     7
+    ]
+   ],
+   "totals": [
+    21,
+    12,
+    24,
+    55
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Maize",
+   "pts": 53,
+   "quarters": [
+    12,
+    17,
+    13,
+    11
+   ],
+   "players": [
+    [
+     "Wyer",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Stiverson",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Soft",
+     8,
+     2,
+     4,
+     18
+    ],
+    [
+     "Hostetler",
+     3,
+     2,
+     3,
+     9
+    ],
+    [
+     "Frasco",
+     4,
+     0,
+     0,
+     11
+    ],
+    [
+     "Kelley",
+     2,
+     0,
+     0,
+     6
+    ],
+    [
+     "Bever",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Hayner",
+     0,
+     1,
+     2,
+     1
+    ]
+   ],
+   "totals": [
+    21,
+    5,
+    9,
+    53
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "year": 1998,
+ "game": "5th Place",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1998-8e8820f804.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Parsons",
+   "pts": 45,
+   "quarters": [
+    4,
+    10,
+    6,
+    16,
+    9
+   ],
+   "players": [
+    [
+     "Posch",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Forbes",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Burris",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Hastings",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Moss",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Markham",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Schibi",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Stauffer",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    21,
+    3,
+    11,
+    45
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 43,
+   "quarters": [
+    4,
+    13,
+    10,
+    9,
+    7
+   ],
+   "players": [
+    [
+     "Henry",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Cooper",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Talbot",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Deanna Dakhil",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Pickering",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Henderson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Healy",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Pilgreen",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Kumar",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hawley",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Koop",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Ramsmeyer",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    17,
+    7,
+    21,
+    43
+   ],
+   "fouled_out": []
+  }
+ ]
+}

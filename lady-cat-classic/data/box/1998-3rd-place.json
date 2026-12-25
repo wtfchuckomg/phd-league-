@@ -1,0 +1,219 @@
+{
+ "year": 1998,
+ "game": "3rd Place",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [
+  "Circle players printed to 28; Hecker 12 (printed 2) makes 38"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1998-e0aa86a196.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 38,
+   "quarters": [
+    6,
+    14,
+    8,
+    10
+   ],
+   "players": [
+    [
+     "Hall",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Seidl",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Berry",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Laughlin",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hecker",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Hummel",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hammer",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Ammerman",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Short",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Pursell",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Bishop",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Pond",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    12,
+    14,
+    23,
+    38
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 57,
+   "quarters": [
+    12,
+    16,
+    13,
+    16
+   ],
+   "players": [
+    [
+     "Evans",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "King",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Bohannon",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Foltz",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Baker",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Cross",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Long",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Fairman",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Muncy",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Paetzold",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Grange",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    24,
+    8,
+    12,
+    57
+   ],
+   "fouled_out": []
+  }
+ ]
+}

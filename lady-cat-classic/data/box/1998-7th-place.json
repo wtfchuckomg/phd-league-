@@ -1,0 +1,182 @@
+{
+ "year": 1998,
+ "game": "7th Place",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1998-8c8e0f125e.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 39,
+   "quarters": [
+    9,
+    11,
+    6,
+    13
+   ],
+   "players": [
+    [
+     "Heimer",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "McIver",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Mull",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Eis",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "McPherson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Dippel",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Imel",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Snell",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Wilke",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    14,
+    4,
+    12,
+    39
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Bluestem",
+   "pts": 40,
+   "quarters": [
+    7,
+    9,
+    11,
+    13
+   ],
+   "players": [
+    [
+     "Thompson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Freeman",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Dawson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Priddy",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Hawley",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Hamm",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Spies",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Pilcher",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Becker",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    11,
+    17,
+    24,
+    40
+   ],
+   "fouled_out": []
+  }
+ ]
+}

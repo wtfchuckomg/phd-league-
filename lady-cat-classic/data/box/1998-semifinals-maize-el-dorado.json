@@ -1,0 +1,182 @@
+{
+ "year": 1998,
+ "game": "Semifinals",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1998-a5df5e6b7b.jpg"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 43,
+   "quarters": [
+    7,
+    12,
+    10,
+    14
+   ],
+   "players": [
+    [
+     "Baker",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Foltz",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Bohannon",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Evans",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "King",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Fairman",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Long",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Cross",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Paetzold",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    14,
+    14,
+    25,
+    43
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Maize",
+   "pts": 59,
+   "quarters": [
+    15,
+    16,
+    14,
+    14
+   ],
+   "players": [
+    [
+     "Wyer",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Stiverson",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Soft",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Frasco",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Hostetler",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Kelley",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Bever",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Mark",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Hayner",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    22,
+    13,
+    16,
+    59
+   ],
+   "fouled_out": []
+  }
+ ]
+}

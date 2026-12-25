@@ -1,0 +1,217 @@
+{
+ "year": 1998,
+ "game": "First Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1998-6c3bcc1b37.jpg"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 70,
+   "quarters": [
+    19,
+    20,
+    12,
+    19
+   ],
+   "players": [
+    [
+     "King",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Evans",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Bohannon",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Foltz",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Baker",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Long",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Fairman",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Cross",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Muncy",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Paetzold",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Grange",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Fagg",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    30,
+    10,
+    20,
+    70
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Bluestem",
+   "pts": 41,
+   "quarters": [
+    13,
+    10,
+    6,
+    12
+   ],
+   "players": [
+    [
+     "Dawson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Higgins",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Hawley",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Thompson",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Priddy",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Freeman",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Pilcher",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hamm",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Spies",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Becker",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Easum",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    14,
+    13,
+    19,
+    41
+   ],
+   "fouled_out": []
+  }
+ ]
+}

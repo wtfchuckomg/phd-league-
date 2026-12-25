@@ -1,0 +1,224 @@
+{
+ "year": 1998,
+ "game": "First Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1998-79d0bcc742.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 66,
+   "quarters": [
+    14,
+    21,
+    18,
+    13
+   ],
+   "players": [
+    [
+     "Seidl",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Berry",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Hall",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Laughlin",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Hecker",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Hammer",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Ammerman",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Pursell",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Short",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Bishop",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Pond",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hummel",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    23,
+    19,
+    29,
+    66
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Winfield",
+   "pts": 53,
+   "quarters": [
+    7,
+    10,
+    20,
+    16
+   ],
+   "players": [
+    [
+     "Eis",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Mull",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "McPherson",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "McIver",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Helmer",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Imel",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Dippel",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Snell",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Kr. Wilke",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Tatro",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Winblad",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Ka. Wilke",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    23,
+    2,
+    2,
+    53
+   ],
+   "fouled_out": []
+  }
+ ]
+}

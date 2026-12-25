@@ -1,0 +1,217 @@
+{
+ "year": 1998,
+ "game": "First Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1998-f31776e8c0.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 35,
+   "quarters": [
+    8,
+    14,
+    7,
+    6
+   ],
+   "players": [
+    [
+     "Henry",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Cooper",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Talbot",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Deanna Dakhil",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Pickering",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Healy",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Henderson",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Pilgreen",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hawley",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Ramseyer",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Koop",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    14,
+    3,
+    8,
+    35
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Maize",
+   "pts": 69,
+   "quarters": [
+    20,
+    16,
+    15,
+    18
+   ],
+   "players": [
+    [
+     "Wyer",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Stiverson",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Soft",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Hostetler",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Frasco",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Mark",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Kelley",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Bever",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hayner",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Clark",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Jurgensen",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Dean",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    30,
+    5,
+    9,
+    69
+   ],
+   "fouled_out": []
+  }
+ ]
+}

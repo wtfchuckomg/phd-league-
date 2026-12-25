@@ -1,0 +1,184 @@
+{
+ "year": 2006,
+ "game": "Second Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [
+  "Winfield's Jauregn printed; Jaureghi as in the next day's box"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2006-63981ff9f1.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 42,
+   "quarters": [
+    9,
+    8,
+    11,
+    14
+   ],
+   "players": [
+    [
+     "Miller",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Watson",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Soto",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Legoko",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Roth",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "See",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Jaureghi",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Tackett",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Waite",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Jackson",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    15,
+    7,
+    11,
+    42
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Rose Hill",
+   "pts": 73,
+   "quarters": [
+    23,
+    18,
+    15,
+    17
+   ],
+   "players": [
+    [
+     "Logsdon",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Sooter",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Campbell",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Pfannenstiel",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Herman",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Ozbun",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Lucas",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "totals": [
+    32,
+    6,
+    12,
+    73
+   ],
+   "fouled_out": []
+  }
+ ]
+}

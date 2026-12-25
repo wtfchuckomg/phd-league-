@@ -1,0 +1,147 @@
+{
+ "year": 2006,
+ "game": "Third Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2006-e04da13997.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Chanute",
+   "pts": 34,
+   "quarters": [
+    8,
+    7,
+    13,
+    6
+   ],
+   "players": [
+    [
+     "Slane",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Haight",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Sharp",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Peterson",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Murry",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Ratliff",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Wilken",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Mallett",
+     null,
+     null,
+     null,
+     10
+    ]
+   ],
+   "totals": [
+    15,
+    2,
+    6,
+    34
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Rose Hill",
+   "pts": 54,
+   "quarters": [
+    20,
+    10,
+    8,
+    16
+   ],
+   "players": [
+    [
+     "Logsdon",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "E. Herman",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Ozbun",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Hathaway",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Lucas",
+     null,
+     null,
+     null,
+     8
+    ]
+   ],
+   "totals": [
+    19,
+    13,
+    24,
+    54
+   ],
+   "fouled_out": []
+  }
+ ]
+}

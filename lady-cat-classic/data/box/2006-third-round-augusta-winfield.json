@@ -1,0 +1,175 @@
+{
+ "year": 2006,
+ "game": "Third Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2006-4870963415.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 32,
+   "quarters": [
+    9,
+    12,
+    2,
+    9
+   ],
+   "players": [
+    [
+     "Miller",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Watson",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Johnson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "See",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Jaureghi",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Tackett",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Waite",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "McKinney",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    10,
+    11,
+    17,
+    32
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Augusta",
+   "pts": 59,
+   "quarters": [
+    13,
+    19,
+    15,
+    12
+   ],
+   "players": [
+    [
+     "Hromek",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Waldorf",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Myers",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Meyer",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Burns",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Hawortt",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Rainey Nickel",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Garcia",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Stephenson",
+     null,
+     null,
+     null,
+     17
+    ]
+   ],
+   "totals": [
+    24,
+    8,
+    17,
+    59
+   ],
+   "fouled_out": []
+  }
+ ]
+}

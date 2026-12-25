@@ -1,0 +1,154 @@
+{
+ "year": 2006,
+ "game": "Second Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2006-d5127a4430.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Olathe Northwest",
+   "pts": 37,
+   "quarters": [
+    6,
+    10,
+    9,
+    12
+   ],
+   "players": [
+    [
+     "Spear",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Santee",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Ronnebaum",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Stowe",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Chipman",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Morgan",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Murdock",
+     null,
+     null,
+     null,
+     11
+    ]
+   ],
+   "totals": [
+    11,
+    10,
+    13,
+    37
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Augusta",
+   "pts": 49,
+   "quarters": [
+    17,
+    17,
+    6,
+    9
+   ],
+   "players": [
+    [
+     "Waldorf",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Burns",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Farmer",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Rainey Nickel",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Garcia",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Little",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Stephenson",
+     null,
+     null,
+     null,
+     12
+    ]
+   ],
+   "totals": [
+    19,
+    5,
+    11,
+    49
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "year": 2006,
+ "game": "Third Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2006-913df15504.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Olathe Northwest",
+   "pts": 53,
+   "quarters": [
+    8,
+    11,
+    10,
+    15,
+    9
+   ],
+   "players": [
+    [
+     "Spear",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Santee",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Ronnebaum",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Smith",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Chipman",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Murdock",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Allen",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "totals": [
+    14,
+    22,
+    32,
+    53
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 47,
+   "quarters": [
+    8,
+    9,
+    8,
+    19,
+    3
+   ],
+   "players": [
+    [
+     "Bookout",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Nightengale",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Fagg",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "McAllister",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Brown",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Fleener",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Ladson",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Lawson",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    14,
+    15,
+    29,
+    47
+   ],
+   "fouled_out": []
+  }
+ ]
+}

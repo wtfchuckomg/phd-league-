@@ -1,0 +1,168 @@
+{
+ "year": 2003,
+ "game": "Consolation",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2003-35ec91b2d4.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Chapman",
+   "pts": 45,
+   "quarters": [
+    11,
+    9,
+    14,
+    11
+   ],
+   "players": [
+    [
+     "Hamel",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Dixson",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Beemer",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Gfeller",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "W. Irvine",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Artwegg",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hoffman",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Murphy",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "C. Irvine",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    17,
+    11,
+    20,
+    45
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Bluestem",
+   "pts": 46,
+   "quarters": [
+    14,
+    14,
+    10,
+    8
+   ],
+   "players": [
+    [
+     "Arnold",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Squier",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Ferrell",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Carleton",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Helmer",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Stanfield",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Lockard",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "totals": [
+    16,
+    14,
+    21,
+    46
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "year": 2003,
+ "game": "Consolation",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2003-1b1179823a.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Rose Hill",
+   "pts": 48,
+   "quarters": [
+    12,
+    9,
+    9,
+    18
+   ],
+   "players": [
+    [
+     "J. Barnes",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Rothweiler",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "L. Barnes",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Smades",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hoyt",
+     null,
+     null,
+     null,
+     13
+    ]
+   ],
+   "totals": [
+    17,
+    13,
+    20,
+    48
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Augusta",
+   "pts": 42,
+   "quarters": [
+    14,
+    10,
+    8,
+    10
+   ],
+   "players": [
+    [
+     "Hancock",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Dreiling",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Schwemmer",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Critchfield",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Rinkenbaugh",
+     null,
+     null,
+     null,
+     10
+    ]
+   ],
+   "totals": [
+    18,
+    6,
+    8,
+    42
+   ],
+   "fouled_out": []
+  }
+ ]
+}

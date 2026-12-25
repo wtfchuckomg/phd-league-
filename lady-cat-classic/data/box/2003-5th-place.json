@@ -1,0 +1,142 @@
+{
+ "year": 2003,
+ "game": "5th Place",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [
+  "Bluestem quarters printed 8-16-8-8 (40); 2nd quarter 14 makes 38"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2003-72d02a1643.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Bluestem",
+   "pts": 38,
+   "quarters": [
+    8,
+    14,
+    8,
+    8
+   ],
+   "players": [
+    [
+     "Helmer",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Squier",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Arnold",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Stanfield",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Ferrell",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Carleton",
+     null,
+     null,
+     null,
+     10
+    ]
+   ],
+   "totals": [
+    16,
+    6,
+    12,
+    38
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Rose Hill",
+   "pts": 49,
+   "quarters": [
+    21,
+    7,
+    8,
+    13
+   ],
+   "players": [
+    [
+     "J. Barnes",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Rothweiler",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Ozben",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Smades",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "McRae",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Hoyt",
+     null,
+     null,
+     null,
+     7
+    ]
+   ],
+   "totals": [
+    14,
+    18,
+    29,
+    49
+   ],
+   "fouled_out": []
+  }
+ ]
+}

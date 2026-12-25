@@ -1,0 +1,135 @@
+{
+ "year": 2003,
+ "game": "First Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [
+  "Winfield's printed players add to 37 of its 39"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2003-96f7ee6d19.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Bluestem",
+   "pts": 33,
+   "quarters": [
+    4,
+    15,
+    10,
+    4
+   ],
+   "players": [
+    [
+     "Fleming",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Squier",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Arnold",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Ferrell",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Carleton",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Stanfield",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    13,
+    7,
+    13,
+    33
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Winfield",
+   "pts": 39,
+   "quarters": [
+    11,
+    7,
+    7,
+    14
+   ],
+   "players": [
+    [
+     "Niederee",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Madrigal",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Rice",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Hamlin",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Kaufman",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    15,
+    9,
+    15,
+    39
+   ],
+   "fouled_out": []
+  }
+ ]
+}

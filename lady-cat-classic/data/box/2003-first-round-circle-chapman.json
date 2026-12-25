@@ -1,0 +1,126 @@
+{
+ "year": 2003,
+ "game": "First Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2003-b2ec449244.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 37,
+   "quarters": [
+    4,
+    14,
+    10,
+    9
+   ],
+   "players": [
+    [
+     "Kinder",
+     null,
+     null,
+     null,
+     25
+    ],
+    [
+     "V. Siemens",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Collins",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Loeffler",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    14,
+    9,
+    16,
+    37
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Chapman",
+   "pts": 33,
+   "quarters": [
+    10,
+    13,
+    6,
+    4
+   ],
+   "players": [
+    [
+     "Hamel",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Dixson",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Beemer",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Gfeller",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "W. Irvine",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Hoffman",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    11,
+    10,
+    13,
+    33
+   ],
+   "fouled_out": []
+  }
+ ]
+}

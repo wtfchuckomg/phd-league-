@@ -1,0 +1,217 @@
+{
+ "year": 2003,
+ "game": "First Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2003-f1a697c1ec.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 33,
+   "quarters": [
+    7,
+    12,
+    12,
+    2
+   ],
+   "players": [
+    [
+     "Ta",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Hancock",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Dreiling",
+     3,
+     4,
+     6,
+     10
+    ],
+    [
+     "Crawford",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Ledgerwood",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Usher",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Garcia",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Schwemmer",
+     7,
+     0,
+     0,
+     14
+    ],
+    [
+     "Nordman",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Critchfield",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Rinkenbaugh",
+     1,
+     0,
+     0,
+     3
+    ]
+   ],
+   "totals": [
+    14,
+    4,
+    6,
+    33
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Bishop Carroll",
+   "pts": 98,
+   "quarters": [
+    30,
+    27,
+    21,
+    20
+   ],
+   "players": [
+    [
+     "Knauff",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Koehler",
+     6,
+     3,
+     3,
+     15
+    ],
+    [
+     "Ab. Tallman",
+     1,
+     6,
+     8,
+     8
+    ],
+    [
+     "Whittle",
+     1,
+     1,
+     2,
+     3
+    ],
+    [
+     "Glen",
+     10,
+     1,
+     1,
+     21
+    ],
+    [
+     "Steven",
+     9,
+     0,
+     1,
+     19
+    ],
+    [
+     "Williams",
+     4,
+     0,
+     0,
+     11
+    ],
+    [
+     "Stuhlsatz",
+     3,
+     0,
+     0,
+     8
+    ],
+    [
+     "Werner",
+     2,
+     1,
+     2,
+     5
+    ],
+    [
+     "Ad. Tallman",
+     0,
+     1,
+     1,
+     1
+    ],
+    [
+     "Woodard",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Al. Tallman",
+     0,
+     2,
+     2,
+     2
+    ]
+   ],
+   "totals": [
+    38,
+    16,
+    22,
+    98
+   ],
+   "fouled_out": []
+  }
+ ]
+}

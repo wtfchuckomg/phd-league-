@@ -1,0 +1,140 @@
+{
+ "year": 2003,
+ "game": "Semifinals",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2003-33a8a1d784.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 45,
+   "quarters": [
+    4,
+    10,
+    15,
+    16
+   ],
+   "players": [
+    [
+     "Hendrix",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Kinder",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "V. Siemens",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Collins",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Loeffler",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    18,
+    1,
+    2,
+    45
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Winfield",
+   "pts": 42,
+   "quarters": [
+    7,
+    11,
+    16,
+    8
+   ],
+   "players": [
+    [
+     "Niederee",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Madrigal",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Larsen",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Rice",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Hamlin",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Anderson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Andrews",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    16,
+    8,
+    13,
+    42
+   ],
+   "fouled_out": []
+  }
+ ]
+}

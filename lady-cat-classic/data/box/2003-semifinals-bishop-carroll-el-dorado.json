@@ -1,0 +1,203 @@
+{
+ "year": 2003,
+ "game": "Semifinals",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2003-2b84185f4f.jpg"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 38,
+   "quarters": [
+    4,
+    12,
+    8,
+    14
+   ],
+   "players": [
+    [
+     "Demo",
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     "Stewart",
+     3,
+     2,
+     2,
+     9
+    ],
+    [
+     "Jones",
+     4,
+     6,
+     6,
+     14
+    ],
+    [
+     "Bender",
+     2,
+     1,
+     1,
+     5
+    ],
+    [
+     "Cost",
+     0,
+     5,
+     6,
+     5
+    ],
+    [
+     "Connell",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Banion",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Deen",
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     "Ward",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Matthews",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "O'Brien",
+     0,
+     1,
+     2,
+     1
+    ]
+   ],
+   "totals": [
+    10,
+    17,
+    20,
+    38
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Bishop Carroll",
+   "pts": 61,
+   "quarters": [
+    18,
+    13,
+    15,
+    15
+   ],
+   "players": [
+    [
+     "Koehler",
+     3,
+     3,
+     3,
+     9
+    ],
+    [
+     "Steven",
+     3,
+     0,
+     0,
+     7
+    ],
+    [
+     "Ab. Tallman",
+     1,
+     0,
+     1,
+     2
+    ],
+    [
+     "Williams",
+     7,
+     0,
+     0,
+     21
+    ],
+    [
+     "Glen",
+     6,
+     2,
+     2,
+     14
+    ],
+    [
+     "Stuhlsatz",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Knauff",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Woodard",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Werner",
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     "Whittle",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    23,
+    7,
+    8,
+    61
+   ],
+   "fouled_out": []
+  }
+ ]
+}

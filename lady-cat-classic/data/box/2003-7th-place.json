@@ -1,0 +1,161 @@
+{
+ "year": 2003,
+ "game": "7th Place",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2003-fb8f6098b4.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 44,
+   "quarters": [
+    14,
+    10,
+    7,
+    13
+   ],
+   "players": [
+    [
+     "Hancock",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Dreiling",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Usher",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Schwemmer",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Critchfield",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Rinkenbaugh",
+     null,
+     null,
+     null,
+     7
+    ]
+   ],
+   "totals": [
+    15,
+    12,
+    17,
+    44
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Chapman",
+   "pts": 48,
+   "quarters": [
+    7,
+    18,
+    8,
+    15
+   ],
+   "players": [
+    [
+     "Murphy",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Hamel",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Hoffman",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "C. Irvine",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Dixson",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Beemer",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Artwegg",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Gfeller",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "W. Irvine",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    15,
+    15,
+    30,
+    48
+   ],
+   "fouled_out": []
+  }
+ ]
+}

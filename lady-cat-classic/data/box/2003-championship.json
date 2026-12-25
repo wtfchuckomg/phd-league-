@@ -1,0 +1,164 @@
+{
+ "year": 2003,
+ "game": "Championship",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [
+  "Circle printed to 44 against a 46 final: V. Siemens 16 with her three, Loeffler 2-2, 4th quarter 13",
+  "Carroll: Ab. Tallman 6 (2 FG, 2-2) makes the 52"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2003-e2ea6c55f9.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 46,
+   "quarters": [
+    10,
+    10,
+    13,
+    13
+   ],
+   "players": [
+    [
+     "Hendrix",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Kinder",
+     9,
+     1,
+     2,
+     20
+    ],
+    [
+     "Loeffler",
+     1,
+     2,
+     2,
+     4
+    ],
+    [
+     "V. Siemens",
+     6,
+     3,
+     5,
+     16
+    ],
+    [
+     "Collins",
+     2,
+     2,
+     2,
+     6
+    ],
+    [
+     "Delay",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    18,
+    8,
+    12,
+    46
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Bishop Carroll",
+   "pts": 52,
+   "quarters": [
+    12,
+    20,
+    13,
+    7
+   ],
+   "players": [
+    [
+     "Koehler",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Ab. Tallman",
+     2,
+     2,
+     2,
+     6
+    ],
+    [
+     "Glen",
+     7,
+     2,
+     2,
+     16
+    ],
+    [
+     "Steven",
+     3,
+     6,
+     8,
+     12
+    ],
+    [
+     "Williams",
+     3,
+     0,
+     0,
+     9
+    ],
+    [
+     "Woodard",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Knauff",
+     4,
+     0,
+     2,
+     8
+    ],
+    [
+     "Stuhlsatz",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Werner",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    19,
+    11,
+    16,
+    52
+   ],
+   "fouled_out": []
+  }
+ ]
+}

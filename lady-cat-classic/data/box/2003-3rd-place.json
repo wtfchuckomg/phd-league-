@@ -1,0 +1,133 @@
+{
+ "year": 2003,
+ "game": "3rd Place",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2003-28999c3e19.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 43,
+   "quarters": [
+    9,
+    8,
+    14,
+    12
+   ],
+   "players": [
+    [
+     "Niederee",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Madrigal",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Larsen",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hamlin",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Rice",
+     null,
+     null,
+     null,
+     16
+    ]
+   ],
+   "totals": [
+    15,
+    12,
+    21,
+    43
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 40,
+   "quarters": [
+    7,
+    13,
+    4,
+    16
+   ],
+   "players": [
+    [
+     "Demo",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Stewart",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Cost",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Matthews",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Deen",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    13,
+    13,
+    29,
+    40
+   ],
+   "fouled_out": []
+  }
+ ]
+}

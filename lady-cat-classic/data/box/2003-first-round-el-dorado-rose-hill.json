@@ -1,0 +1,121 @@
+{
+ "year": 2003,
+ "game": "First Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [
+  "Rose Hill's printed players add to 35 of its 37"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2003-8fe499de4d.jpg"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 47,
+   "quarters": [
+    4,
+    10,
+    10,
+    23
+   ],
+   "players": [
+    [
+     "Demo",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Bender",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Stewart",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Jones",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Cost",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "totals": [
+    17,
+    12,
+    18,
+    47
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Rose Hill",
+   "pts": 37,
+   "quarters": [
+    16,
+    7,
+    5,
+    9
+   ],
+   "players": [
+    [
+     "J. Barnes",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "L. Barnes",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Hoyt",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Rothweiler",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "totals": [
+    15,
+    5,
+    9,
+    37
+   ],
+   "fouled_out": []
+  }
+ ]
+}

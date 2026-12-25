@@ -105,6 +105,16 @@
      null,
      null,
      0
+    ],
+    [
+     "Streck",
+     2,
+     null,
+     0,
+     null,
+     null,
+     null,
+     5
     ]
    ],
    "totals": [
@@ -221,5 +231,8 @@
    ],
    "fouled_out": []
   }
+ ],
+ "clips": [
+  "2021-780aedda44.jpg"
  ]
 }

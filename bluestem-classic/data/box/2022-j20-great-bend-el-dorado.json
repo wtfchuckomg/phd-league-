@@ -23,58 +23,65 @@
    "players": [
     [
      "Summers",
-     null,
-     null,
-     null,
+     5,
+     2,
+     3,
      12
     ],
     [
-     "L.J. Berkstresser",
-     null,
-     null,
-     null,
-     9
+     "Garner",
+     3,
+     0,
+     0,
+     6
     ],
     [
      "Kemboi",
-     null,
-     null,
-     null,
+     3,
+     1,
+     2,
      8
-    ],
-    [
-     "Baker",
-     null,
-     null,
-     null,
-     8
-    ],
-    [
-     "Garner",
-     null,
-     null,
-     null,
-     6
-    ],
-    [
-     "Clausing",
-     null,
-     null,
-     null,
-     6
     ],
     [
      "Sundgren",
-     null,
-     null,
-     null,
+     1,
+     0,
+     0,
      3
+    ],
+    [
+     "Baker",
+     3,
+     0,
+     0,
+     8
+    ],
+    [
+     "L.J. Berkstresser",
+     4,
+     1,
+     2,
+     9
+    ],
+    [
+     "Clausing",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Rickard",
+     0,
+     0,
+     2,
+     0
     ]
    ],
    "totals": [
-    null,
-    null,
-    null,
+    22,
+    4,
+    9,
     52
    ],
    "fouled_out": []
@@ -90,62 +97,65 @@
    ],
    "players": [
     [
+     "Stefan Spray",
+     5,
+     2,
+     3,
+     14
+    ],
+    [
      "Koelsch",
-     null,
-     null,
-     null,
+     4,
+     6,
+     6,
      14
     ],
     [
      "Joseph Moeder",
-     null,
-     null,
-     null,
+     7,
+     0,
+     0,
      14
-    ],
-    [
-     "Stefan Spray",
-     null,
-     null,
-     null,
-     14
-    ],
-    [
-     "Council",
-     null,
-     null,
-     null,
-     8
-    ],
-    [
-     "Coombs",
-     null,
-     null,
-     null,
-     7
     ],
     [
      "Stuhlsatz",
-     null,
-     null,
-     null,
+     2,
+     0,
+     1,
      4
     ],
     [
+     "Council",
+     3,
+     1,
+     2,
+     8
+    ],
+    [
      "Mathew Moeder",
-     null,
-     null,
-     null,
+     1,
+     0,
+     0,
      2
+    ],
+    [
+     "Coombs",
+     3,
+     0,
+     0,
+     7
     ]
    ],
    "totals": [
-    null,
-    null,
-    null,
+    25,
+    9,
+    12,
     63
    ],
    "fouled_out": []
   }
+ ],
+ "clips": [
+  "2022-b76277eb48.jpg"
  ]
 }

@@ -1,0 +1,235 @@
+{
+ "year": 2019,
+ "game": "5th Place",
+ "source": "Box score Chuck sent 2026-12-25",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "fga",
+  "ftm",
+  "fta",
+  "reb",
+  "pf",
+  "pts"
+ ],
+ "teams": [
+  {
+   "name": "Gardner Edgerton",
+   "pts": 74,
+   "quarters": [
+    12,
+    23,
+    20,
+    19
+   ],
+   "totals": [
+    26,
+    null,
+    16,
+    22,
+    null,
+    null,
+    74
+   ],
+   "fouled_out": [],
+   "players": [
+    [
+     "McKelvey",
+     6,
+     null,
+     6,
+     9,
+     null,
+     null,
+     20
+    ],
+    [
+     "Jennings",
+     6,
+     null,
+     5,
+     6,
+     null,
+     null,
+     17
+    ],
+    [
+     "Marshall",
+     7,
+     null,
+     0,
+     1,
+     null,
+     null,
+     14
+    ],
+    [
+     "Kuesser",
+     1,
+     null,
+     0,
+     0,
+     null,
+     null,
+     2
+    ],
+    [
+     "Rollhagen",
+     1,
+     null,
+     5,
+     6,
+     null,
+     null,
+     8
+    ],
+    [
+     "Reynolds",
+     2,
+     null,
+     0,
+     0,
+     null,
+     null,
+     6
+    ],
+    [
+     "Bryson Rohr",
+     2,
+     null,
+     0,
+     0,
+     null,
+     null,
+     5
+    ],
+    [
+     "Warner",
+     1,
+     1,
+     0,
+     0,
+     null,
+     null,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "Great Bend",
+   "pts": 60,
+   "quarters": [
+    11,
+    19,
+    13,
+    17
+   ],
+   "totals": [
+    20,
+    37,
+    12,
+    20,
+    null,
+    null,
+    60
+   ],
+   "fouled_out": [],
+   "players": [
+    [
+     "Alex Schremmer",
+     8,
+     14,
+     9,
+     14,
+     null,
+     null,
+     32
+    ],
+    [
+     "Wondra",
+     3,
+     6,
+     0,
+     0,
+     null,
+     null,
+     7
+    ],
+    [
+     "Miller",
+     2,
+     4,
+     2,
+     2,
+     null,
+     null,
+     6
+    ],
+    [
+     "Widiger",
+     1,
+     1,
+     0,
+     0,
+     null,
+     null,
+     2
+    ],
+    [
+     "Payton Duvall",
+     0,
+     2,
+     0,
+     0,
+     null,
+     null,
+     0
+    ],
+    [
+     "Kuhlman",
+     0,
+     1,
+     0,
+     0,
+     null,
+     null,
+     0
+    ],
+    [
+     "Stueder",
+     2,
+     4,
+     1,
+     2,
+     null,
+     null,
+     5
+    ],
+    [
+     "Olivas",
+     0,
+     1,
+     0,
+     2,
+     null,
+     null,
+     0
+    ],
+    [
+     "Hall",
+     2,
+     2,
+     0,
+     0,
+     null,
+     null,
+     4
+    ]
+   ]
+  }
+ ],
+ "clips": [
+  "2019-c252d85666.jpg"
+ ]
+}

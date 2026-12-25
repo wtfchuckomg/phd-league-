@@ -2,9 +2,7 @@
  "year": 2019,
  "game": "First Round",
  "source": "Box Chuck sent 2026-12-23",
- "fixes": [
-  "Great Bend lines printed 44 of 45; Olivas 2-5 made 6 (two 3s)"
- ],
+ "fixes": [],
  "columns": [
   "name",
   "fg",
@@ -85,7 +83,7 @@
      0,
      null,
      null,
-     6
+     5
     ],
     [
      "Wondra",
@@ -115,7 +113,7 @@
      0,
      null,
      null,
-     2
+     3
     ],
     [
      "Blessing",
@@ -139,5 +137,8 @@
    ],
    "fouled_out": []
   }
+ ],
+ "clips": [
+  "2019-66dbecebdc.jpg"
  ]
 }

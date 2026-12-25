@@ -23,44 +23,65 @@
    "players": [
     [
      "Joseph Moeder",
-     null,
-     null,
-     null,
+     5,
+     1,
+     1,
      11
     ],
     [
      "Coombs",
-     null,
-     null,
-     null,
+     3,
+     0,
+     0,
      8
     ],
     [
      "Stuhlsatz",
-     null,
-     null,
-     null,
+     2,
+     1,
+     2,
      6
     ],
     [
-     "Council",
-     null,
-     null,
-     null,
-     5
+     "Koelsch",
+     1,
+     0,
+     1,
+     2
     ],
     [
-     "Koelsch",
-     null,
-     null,
-     null,
-     2
+     "Maddox Spray",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Poe",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Stefan Spray",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Council",
+     1,
+     2,
+     3,
+     4
     ]
    ],
    "totals": [
-    null,
-    null,
-    null,
+    12,
+    5,
+    9,
     32
    ],
    "fouled_out": []
@@ -77,61 +98,78 @@
    "players": [
     [
      "Henry Thengvall",
-     null,
-     null,
-     null,
+     8,
+     4,
+     5,
      22
     ],
     [
      "Will Anciaux",
-     null,
-     null,
-     null,
+     6,
+     3,
+     5,
      15
     ],
     [
-     "Charles",
-     null,
-     null,
-     null,
-     6
+     "Dominic Shipley",
+     0,
+     0,
+     0,
+     0
     ],
     [
      "Luke Porter",
-     null,
-     null,
-     null,
-     5
-    ],
-    [
-     "Johnson",
-     null,
-     null,
-     null,
-     5
+     2,
+     0,
+     0,
+     4
     ],
     [
      "Will Thengvall",
-     null,
-     null,
-     null,
-     4
+     2,
+     1,
+     2,
+     5
     ],
     [
      "Schmitz",
-     null,
-     null,
-     null,
+     2,
+     0,
+     0,
      4
+    ],
+    [
+     "Johnson",
+     2,
+     0,
+     0,
+     5
+    ],
+    [
+     "Charles",
+     2,
+     2,
+     4,
+     6
+    ],
+    [
+     "Keller",
+     0,
+     0,
+     0,
+     0
     ]
    ],
    "totals": [
-    null,
-    null,
-    null,
+    24,
+    10,
+    16,
     61
    ],
    "fouled_out": []
   }
+ ],
+ "clips": [
+  "2022-cc83da8eee.jpg"
  ]
 }

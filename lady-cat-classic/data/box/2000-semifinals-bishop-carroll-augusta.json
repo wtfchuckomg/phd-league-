@@ -1,0 +1,163 @@
+{
+ "year": 2000,
+ "game": "Semifinals",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [
+  "Augusta players printed to 21; Harger 2 (printed 0) makes 23"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2000-65a61951de.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 23,
+   "quarters": [
+    4,
+    10,
+    9,
+    0
+   ],
+   "players": [
+    [
+     "Harger",
+     1,
+     0,
+     2,
+     2
+    ],
+    [
+     "M. Smithson",
+     1,
+     2,
+     2,
+     5
+    ],
+    [
+     "S. Smithson",
+     2,
+     4,
+     4,
+     9
+    ],
+    [
+     "Loewen",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Schwemmer",
+     2,
+     0,
+     1,
+     4
+    ],
+    [
+     "Dreiling",
+     0,
+     1,
+     2,
+     1
+    ]
+   ],
+   "totals": [
+    7,
+    7,
+    11,
+    23
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Bishop Carroll",
+   "pts": 60,
+   "quarters": [
+    13,
+    15,
+    21,
+    11
+   ],
+   "players": [
+    [
+     "Torres",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Watts",
+     4,
+     0,
+     2,
+     8
+    ],
+    [
+     "Mohr",
+     6,
+     0,
+     0,
+     12
+    ],
+    [
+     "Meyer",
+     4,
+     2,
+     5,
+     10
+    ],
+    [
+     "Hanson",
+     4,
+     0,
+     0,
+     8
+    ],
+    [
+     "Stuhlsatz",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Woodard",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Gray",
+     0,
+     2,
+     4,
+     2
+    ],
+    [
+     "Molina",
+     2,
+     0,
+     0,
+     6
+    ]
+   ],
+   "totals": [
+    27,
+    4,
+    11,
+    60
+   ],
+   "fouled_out": []
+  }
+ ]
+}

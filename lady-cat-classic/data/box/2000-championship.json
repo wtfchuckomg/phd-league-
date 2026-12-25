@@ -1,0 +1,163 @@
+{
+ "year": 2000,
+ "game": "Championship",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [
+  "Carroll quarters printed 14-11-14-16 (55); 4th quarter 18 makes 57"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2000-bf756cd6c1.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Heights",
+   "pts": 41,
+   "quarters": [
+    6,
+    10,
+    16,
+    9
+   ],
+   "players": [
+    [
+     "Jones",
+     2,
+     0,
+     5,
+     4
+    ],
+    [
+     "Green",
+     3,
+     2,
+     2,
+     8
+    ],
+    [
+     "Richardson",
+     2,
+     2,
+     2,
+     6
+    ],
+    [
+     "Switzer",
+     1,
+     4,
+     5,
+     6
+    ],
+    [
+     "Stuever",
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     "Horn",
+     4,
+     2,
+     6,
+     10
+    ],
+    [
+     "Anderson",
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     "Freeman",
+     0,
+     3,
+     6,
+     3
+    ]
+   ],
+   "totals": [
+    13,
+    15,
+    31,
+    41
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Bishop Carroll",
+   "pts": 57,
+   "quarters": [
+    14,
+    11,
+    14,
+    18
+   ],
+   "players": [
+    [
+     "Molina",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Mohr",
+     6,
+     4,
+     4,
+     16
+    ],
+    [
+     "Stuhlsatz",
+     3,
+     3,
+     5,
+     9
+    ],
+    [
+     "Gray",
+     3,
+     1,
+     2,
+     7
+    ],
+    [
+     "Meyer",
+     1,
+     2,
+     2,
+     4
+    ],
+    [
+     "Woodard",
+     0,
+     3,
+     6,
+     3
+    ],
+    [
+     "Hanson",
+     6,
+     4,
+     4,
+     16
+    ]
+   ],
+   "totals": [
+    20,
+    17,
+    23,
+    57
+   ],
+   "fouled_out": []
+  }
+ ]
+}

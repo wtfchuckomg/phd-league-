@@ -1,0 +1,128 @@
+{
+ "year": 2000,
+ "game": "5th Place",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [
+  "Winfield free throws printed 0-6; 3-6 makes 29"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2000-50b8d6a46f.jpg"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 36,
+   "quarters": [
+    8,
+    13,
+    4,
+    11
+   ],
+   "players": [
+    [
+     "Hamilton",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Stewart",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Haines",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Paetzold",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Burns",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Squires",
+     null,
+     null,
+     null,
+     12
+    ]
+   ],
+   "totals": [
+    13,
+    9,
+    17,
+    36
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Winfield",
+   "pts": 29,
+   "quarters": [
+    13,
+    8,
+    5,
+    3
+   ],
+   "players": [
+    [
+     "Dippel",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Stinson",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Wilke",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Snell",
+     null,
+     null,
+     null,
+     13
+    ]
+   ],
+   "totals": [
+    11,
+    3,
+    6,
+    29
+   ],
+   "fouled_out": []
+  }
+ ]
+}

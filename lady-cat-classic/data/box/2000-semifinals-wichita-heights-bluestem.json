@@ -1,0 +1,149 @@
+{
+ "year": 2000,
+ "game": "Semifinals",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [
+  "Richardson free throws printed 0-3, Switzer 0-4; 3-3 and 0-1 match the 12-20 total"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2000-2d0c4d57bc.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Bluestem",
+   "pts": 59,
+   "quarters": [
+    13,
+    16,
+    7,
+    23
+   ],
+   "players": [
+    [
+     "Fleming",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Prewitt",
+     1,
+     4,
+     8,
+     6
+    ],
+    [
+     "S. Becker",
+     9,
+     6,
+     6,
+     24
+    ],
+    [
+     "N. Becker",
+     1,
+     4,
+     6,
+     6
+    ],
+    [
+     "Daily",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Ridgeway",
+     8,
+     3,
+     9,
+     19
+    ]
+   ],
+   "totals": [
+    21,
+    17,
+    29,
+    59
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Heights",
+   "pts": 70,
+   "quarters": [
+    25,
+    11,
+    16,
+    18
+   ],
+   "players": [
+    [
+     "Jones",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Green",
+     2,
+     6,
+     9,
+     10
+    ],
+    [
+     "Richardson",
+     5,
+     3,
+     3,
+     16
+    ],
+    [
+     "Switzer",
+     2,
+     0,
+     1,
+     4
+    ],
+    [
+     "Stuever",
+     7,
+     1,
+     3,
+     16
+    ],
+    [
+     "Horn",
+     8,
+     2,
+     4,
+     18
+    ],
+    [
+     "May",
+     2,
+     0,
+     0,
+     4
+    ]
+   ],
+   "totals": [
+    27,
+    12,
+    20,
+    70
+   ],
+   "fouled_out": []
+  }
+ ]
+}

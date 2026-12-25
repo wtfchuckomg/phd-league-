@@ -1,0 +1,147 @@
+{
+ "year": 2000,
+ "game": "First Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2000-cd81d2533b.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Rose Hill",
+   "pts": 42,
+   "quarters": [
+    10,
+    10,
+    9,
+    13
+   ],
+   "players": [
+    [
+     "Ringwall",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Addington",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Hamlin",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "K. Thomas",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Hansen",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Stancoff",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "J. Thomas",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    17,
+    5,
+    14,
+    42
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Bluestem",
+   "pts": 56,
+   "quarters": [
+    20,
+    11,
+    14,
+    11
+   ],
+   "players": [
+    [
+     "Fleming",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Easum",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "S. Becker",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "N. Becker",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Daily",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Kilgore",
+     null,
+     null,
+     null,
+     8
+    ]
+   ],
+   "totals": [
+    24,
+    4,
+    10,
+    56
+   ],
+   "fouled_out": []
+  }
+ ]
+}

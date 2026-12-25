@@ -1,0 +1,226 @@
+{
+ "year": 2000,
+ "game": "First Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [
+  "Winfield FTA printed 17; players add to 19"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2000-2dc7b4891e.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 16,
+   "quarters": [
+    2,
+    7,
+    1,
+    6
+   ],
+   "players": [
+    [
+     "Tatro",
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     "Niederee",
+     0,
+     1,
+     4,
+     1
+    ],
+    [
+     "Dippel",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Langenwalter",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Andrews",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Etinson",
+     1,
+     2,
+     2,
+     4
+    ],
+    [
+     "Lewis",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Johnson",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Wilke",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Hass",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Snell",
+     1,
+     1,
+     6,
+     3
+    ],
+    [
+     "Marler",
+     1,
+     0,
+     2,
+     2
+    ]
+   ],
+   "totals": [
+    5,
+    6,
+    19,
+    16
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Bishop Carroll",
+   "pts": 58,
+   "quarters": [
+    10,
+    10,
+    21,
+    17
+   ],
+   "players": [
+    [
+     "Molina",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Torres",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Watts",
+     7,
+     0,
+     1,
+     14
+    ],
+    [
+     "Walsh",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Long",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Mohr",
+     5,
+     0,
+     0,
+     10
+    ],
+    [
+     "Stuhlsatz",
+     1,
+     0,
+     2,
+     2
+    ],
+    [
+     "Gray",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Meyer",
+     4,
+     3,
+     10,
+     11
+    ],
+    [
+     "Woodard",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Hanson",
+     2,
+     2,
+     2,
+     6
+    ],
+    [
+     "Blandding",
+     1,
+     1,
+     2,
+     3
+    ]
+   ],
+   "totals": [
+    26,
+    6,
+    17,
+    58
+   ],
+   "fouled_out": []
+  }
+ ]
+}

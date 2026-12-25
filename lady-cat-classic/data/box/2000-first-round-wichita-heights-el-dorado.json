@@ -1,0 +1,182 @@
+{
+ "year": 2000,
+ "game": "First Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2000-705199fbc4.jpg"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 32,
+   "quarters": [
+    7,
+    8,
+    8,
+    9
+   ],
+   "players": [
+    [
+     "Haines",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Paetzold",
+     4,
+     9,
+     13,
+     17
+    ],
+    [
+     "Squires",
+     3,
+     2,
+     4,
+     8
+    ],
+    [
+     "Burns",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Hamilton",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Marshall",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Stewart",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Fooshee",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    10,
+    12,
+    19,
+    32
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Heights",
+   "pts": 34,
+   "quarters": [
+    4,
+    7,
+    12,
+    11
+   ],
+   "players": [
+    [
+     "Horn",
+     1,
+     0,
+     2,
+     2
+    ],
+    [
+     "Stuever",
+     1,
+     0,
+     0,
+     3
+    ],
+    [
+     "Switzer",
+     6,
+     5,
+     7,
+     18
+    ],
+    [
+     "Richardson",
+     1,
+     0,
+     3,
+     3
+    ],
+    [
+     "Green",
+     1,
+     2,
+     4,
+     4
+    ],
+    [
+     "Jones",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Hudson",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "May",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Hopkins",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Freeman",
+     1,
+     0,
+     2,
+     2
+    ]
+   ],
+   "totals": [
+    12,
+    7,
+    18,
+    34
+   ],
+   "fouled_out": []
+  }
+ ]
+}

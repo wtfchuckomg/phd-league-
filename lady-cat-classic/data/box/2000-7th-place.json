@@ -1,0 +1,147 @@
+{
+ "year": 2000,
+ "game": "7th Place",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2000-4532b2c23f.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Rose Hill",
+   "pts": 58,
+   "quarters": [
+    12,
+    15,
+    13,
+    18
+   ],
+   "players": [
+    [
+     "Ringwall",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Addington",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "K. Thomas",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Roby",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Stancoff",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "J. Thomas",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "totals": [
+    22,
+    12,
+    23,
+    58
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Circle",
+   "pts": 54,
+   "quarters": [
+    9,
+    14,
+    11,
+    20
+   ],
+   "players": [
+    [
+     "Mills",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "McFann",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Sullard",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Arasmith",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hecker",
+     null,
+     null,
+     null,
+     19
+    ],
+    [
+     "Wendell",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Todd",
+     null,
+     null,
+     null,
+     5
+    ]
+   ],
+   "totals": [
+    20,
+    9,
+    14,
+    54
+   ],
+   "fouled_out": []
+  }
+ ]
+}

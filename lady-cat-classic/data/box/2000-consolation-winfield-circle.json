@@ -1,0 +1,168 @@
+{
+ "year": 2000,
+ "game": "Consolation",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2000-ef9c2f4b04.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 42,
+   "quarters": [
+    2,
+    9,
+    8,
+    23
+   ],
+   "players": [
+    [
+     "Tatro",
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     "Niederee",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Dippel",
+     2,
+     4,
+     5,
+     8
+    ],
+    [
+     "Andrews",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Johnson",
+     3,
+     2,
+     2,
+     8
+    ],
+    [
+     "Wilke",
+     2,
+     0,
+     1,
+     5
+    ],
+    [
+     "Snell",
+     5,
+     0,
+     0,
+     10
+    ],
+    [
+     "Marler",
+     1,
+     2,
+     2,
+     4
+    ]
+   ],
+   "totals": [
+    15,
+    11,
+    15,
+    42
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Circle",
+   "pts": 39,
+   "quarters": [
+    12,
+    10,
+    5,
+    12
+   ],
+   "players": [
+    [
+     "Carson",
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     "Mills",
+     2,
+     2,
+     5,
+     6
+    ],
+    [
+     "McFann",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Sullard",
+     1,
+     4,
+     8,
+     6
+    ],
+    [
+     "Arasmith",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Hecker",
+     6,
+     3,
+     3,
+     16
+    ],
+    [
+     "Wooderson",
+     0,
+     2,
+     6,
+     2
+    ],
+    [
+     "Todd",
+     0,
+     3,
+     4,
+     3
+    ]
+   ],
+   "totals": [
+    11,
+    16,
+    28,
+    39
+   ],
+   "fouled_out": []
+  }
+ ]
+}

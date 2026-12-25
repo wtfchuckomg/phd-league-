@@ -1,0 +1,154 @@
+{
+ "year": 2000,
+ "game": "3rd Place",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2000-885d29aa01.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Bluestem",
+   "pts": 42,
+   "quarters": [
+    13,
+    7,
+    4,
+    18
+   ],
+   "players": [
+    [
+     "Patterson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Fleming",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "S. Becker",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "N. Becker",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Daily",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Ridgeway",
+     null,
+     null,
+     null,
+     9
+    ]
+   ],
+   "totals": [
+    19,
+    4,
+    13,
+    42
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Augusta",
+   "pts": 55,
+   "quarters": [
+    13,
+    12,
+    14,
+    16
+   ],
+   "players": [
+    [
+     "Harger",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Fuller",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Hahn",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "M. Smithson",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "S. Smithson",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Schwemmer",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Randall",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Kappelmann",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    18,
+    15,
+    23,
+    55
+   ],
+   "fouled_out": []
+  }
+ ]
+}

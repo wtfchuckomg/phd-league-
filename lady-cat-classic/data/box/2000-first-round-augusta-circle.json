@@ -1,0 +1,140 @@
+{
+ "year": 2000,
+ "game": "First Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2000-81a4046b97.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 29,
+   "quarters": [
+    9,
+    4,
+    7,
+    9
+   ],
+   "players": [
+    [
+     "Mills",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "McFann",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Arasmith",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hecker",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Palmer",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Todd",
+     null,
+     null,
+     null,
+     7
+    ]
+   ],
+   "totals": [
+    11,
+    6,
+    14,
+    29
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Augusta",
+   "pts": 40,
+   "quarters": [
+    8,
+    11,
+    6,
+    15
+   ],
+   "players": [
+    [
+     "Harger",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Fuller",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "M. Smithson",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "S. Smithson",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Loewen",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Randall",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "totals": [
+    11,
+    17,
+    27,
+    40
+   ],
+   "fouled_out": []
+  }
+ ]
+}

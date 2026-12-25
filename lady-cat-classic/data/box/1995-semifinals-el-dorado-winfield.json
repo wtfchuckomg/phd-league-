@@ -1,0 +1,126 @@
+{
+ "year": 1995,
+ "game": "Semifinals",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1995-d69fd6d60c.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 25,
+   "quarters": [
+    2,
+    12,
+    6,
+    5
+   ],
+   "players": [
+    [
+     "Peterson",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Ramirez",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Sara Grunder",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Sympson",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Flower",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    11,
+    3,
+    5,
+    25
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 43,
+   "quarters": [
+    13,
+    13,
+    8,
+    9
+   ],
+   "players": [
+    [
+     "Jenny Page",
+     null,
+     null,
+     null,
+     22
+    ],
+    [
+     "Rein",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Bohannon",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Gardner",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Miller",
+     null,
+     null,
+     null,
+     9
+    ]
+   ],
+   "totals": [
+    16,
+    9,
+    11,
+    43
+   ],
+   "fouled_out": []
+  }
+ ]
+}

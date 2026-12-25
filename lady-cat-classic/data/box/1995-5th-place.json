@@ -1,0 +1,154 @@
+{
+ "year": 1995,
+ "game": "5th Place",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1995-c95459d34b.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Parsons",
+   "pts": 52,
+   "quarters": [
+    10,
+    18,
+    8,
+    16
+   ],
+   "players": [
+    [
+     "Sandy Burris",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Vanetta Gatewood",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Posch",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "McAtee",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Smith",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Dawson",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    16,
+    16,
+    24,
+    52
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Circle",
+   "pts": 48,
+   "quarters": [
+    13,
+    11,
+    11,
+    13
+   ],
+   "players": [
+    [
+     "Collins",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Hall",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Arnold",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Shaffer",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Darnell",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Holding",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Biggs",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Kari Johnson",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    19,
+    9,
+    20,
+    48
+   ],
+   "fouled_out": []
+  }
+ ]
+}

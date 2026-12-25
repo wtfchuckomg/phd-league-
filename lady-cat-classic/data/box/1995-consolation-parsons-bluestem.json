@@ -1,0 +1,147 @@
+{
+ "year": 1995,
+ "game": "Consolation",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1995-d0e822617d.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Bluestem",
+   "pts": 42,
+   "quarters": [
+    13,
+    4,
+    17,
+    8
+   ],
+   "players": [
+    [
+     "Forsythe",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Cornish",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Patterson",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Rex",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Schrader",
+     null,
+     null,
+     null,
+     16
+    ]
+   ],
+   "totals": [
+    18,
+    5,
+    9,
+    42
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Parsons",
+   "pts": 46,
+   "quarters": [
+    17,
+    10,
+    7,
+    12
+   ],
+   "players": [
+    [
+     "Posch",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "McAtee",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Smith",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Willey",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Gatewood",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Burris",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Meier",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Dawson",
+     null,
+     null,
+     null,
+     6
+    ]
+   ],
+   "totals": [
+    19,
+    7,
+    15,
+    46
+   ],
+   "fouled_out": []
+  }
+ ]
+}

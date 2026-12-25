@@ -1,0 +1,168 @@
+{
+ "year": 1995,
+ "game": "7th Place",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1995-200f6c436b.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Bluestem",
+   "pts": 34,
+   "quarters": [
+    5,
+    9,
+    5,
+    15
+   ],
+   "players": [
+    [
+     "Cornish",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Jessi Patterson",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Rex",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Schrader",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Hall",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Gomez",
+     null,
+     null,
+     null,
+     2
+    ]
+   ],
+   "totals": [
+    10,
+    13,
+    24,
+    34
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Collegiate",
+   "pts": 51,
+   "quarters": [
+    14,
+    15,
+    12,
+    10
+   ],
+   "players": [
+    [
+     "Rheem",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Deanna Dakhil",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Osborn",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Amanda Hoffman",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Olsen",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Small",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Kuman",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Johnston",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Will",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Wilson",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    20,
+    10,
+    19,
+    51
+   ],
+   "fouled_out": []
+  }
+ ]
+}

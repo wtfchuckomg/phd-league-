@@ -1,0 +1,154 @@
+{
+ "year": 1995,
+ "game": "Consolation",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1995-919f7ec4b6.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 40,
+   "quarters": [
+    7,
+    10,
+    7,
+    16
+   ],
+   "players": [
+    [
+     "Rheem",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Will",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Osborn",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hoffmann",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Olsen",
+     null,
+     null,
+     null,
+     10
+    ],
+    [
+     "Small",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Dakhil",
+     null,
+     null,
+     null,
+     7
+    ]
+   ],
+   "totals": [
+    13,
+    12,
+    15,
+    40
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Circle",
+   "pts": 42,
+   "quarters": [
+    9,
+    17,
+    6,
+    10
+   ],
+   "players": [
+    [
+     "Patterson",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Hummel",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Kari Johnson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Biggs",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Shaffer",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Collins",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Arnold",
+     null,
+     null,
+     null,
+     10
+    ]
+   ],
+   "totals": [
+    16,
+    10,
+    20,
+    42
+   ],
+   "fouled_out": []
+  }
+ ]
+}

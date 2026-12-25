@@ -1,0 +1,168 @@
+{
+ "year": 1995,
+ "game": "First Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1995-44e739c807.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Wichita Collegiate",
+   "pts": 35,
+   "quarters": [
+    6,
+    6,
+    15,
+    8
+   ],
+   "players": [
+    [
+     "Rheem",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Will",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Osborn",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Amanda Hoffman",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Olsen",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Small",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Wilson",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Deanna Dakhil",
+     null,
+     null,
+     null,
+     3
+    ]
+   ],
+   "totals": [
+    14,
+    7,
+    14,
+    35
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Maize",
+   "pts": 47,
+   "quarters": [
+    13,
+    11,
+    11,
+    12
+   ],
+   "players": [
+    [
+     "Stacy Denton",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Heather Fletcher",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Norris",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Bruce",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Frasco",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Sylvia Bribiesca",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Patti Oleson",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Jackson",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    18,
+    11,
+    25,
+    47
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "year": 1995,
+ "game": "First Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1995-5050f9fe78.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 53,
+   "quarters": [
+    8,
+    9,
+    10,
+    26
+   ],
+   "players": [
+    [
+     "Jenny Peterson",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Sympson",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Sara Grunder",
+     null,
+     null,
+     null,
+     17
+    ],
+    [
+     "Ramirez",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Jarvis",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Mandy Flower",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    18,
+    17,
+    24,
+    53
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Bluestem",
+   "pts": 30,
+   "quarters": [
+    0,
+    8,
+    12,
+    10
+   ],
+   "players": [
+    [
+     "Rex",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Forsythe",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Schrader",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Spies",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Hall",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Gomez",
+     null,
+     null,
+     null,
+     4
+    ]
+   ],
+   "totals": [
+    11,
+    8,
+    20,
+    30
+   ],
+   "fouled_out": []
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "year": 1995,
+ "game": "Semifinals",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1995-030ae9477c.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Bishop Carroll",
+   "pts": 71,
+   "quarters": [
+    25,
+    12,
+    17,
+    17
+   ],
+   "players": [
+    [
+     "Kammerer",
+     4,
+     2,
+     5,
+     10
+    ],
+    [
+     "Lewis",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Klenda",
+     2,
+     1,
+     2,
+     5
+    ],
+    [
+     "Amy Krier",
+     4,
+     8,
+     12,
+     16
+    ],
+    [
+     "White",
+     6,
+     1,
+     1,
+     13
+    ],
+    [
+     "Baalman",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Hall",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Micah Roman",
+     0,
+     5,
+     9,
+     5
+    ],
+    [
+     "Genny Garcia",
+     1,
+     6,
+     6,
+     9
+    ],
+    [
+     "Cheney",
+     3,
+     5,
+     6,
+     11
+    ]
+   ],
+   "totals": [
+    21,
+    28,
+    41,
+    71
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Maize",
+   "pts": 61,
+   "quarters": [
+    6,
+    15,
+    16,
+    24
+   ],
+   "players": [
+    [
+     "Bruce",
+     0,
+     1,
+     5,
+     1
+    ],
+    [
+     "Norris",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Heather Fletcher",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Jackson",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Sylvia Bribiesca",
+     3,
+     0,
+     0,
+     8
+    ],
+    [
+     "Frasco",
+     0,
+     2,
+     3,
+     2
+    ],
+    [
+     "Patti Oleson",
+     5,
+     4,
+     6,
+     15
+    ],
+    [
+     "Stacy Denton",
+     9,
+     11,
+     18,
+     29
+    ]
+   ],
+   "totals": [
+    20,
+    18,
+    32,
+    61
+   ],
+   "fouled_out": []
+  }
+ ]
+}

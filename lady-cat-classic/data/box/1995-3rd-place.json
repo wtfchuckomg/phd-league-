@@ -1,0 +1,154 @@
+{
+ "year": 1995,
+ "game": "3rd Place",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1995-e1e501ae16.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 37,
+   "quarters": [
+    9,
+    8,
+    7,
+    13
+   ],
+   "players": [
+    [
+     "Jenny Peterson",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Jarvis",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Sara Grunder",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Sympson",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Mandy Flower",
+     null,
+     null,
+     null,
+     10
+    ]
+   ],
+   "totals": [
+    11,
+    15,
+    31,
+    37
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Maize",
+   "pts": 65,
+   "quarters": [
+    24,
+    14,
+    18,
+    9
+   ],
+   "players": [
+    [
+     "Frasco",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Sylvia Bribiesca",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Patti Oleson",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Jackson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Stacy Denton",
+     null,
+     null,
+     null,
+     15
+    ],
+    [
+     "Heather Fletcher",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Norris",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Shuster",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Bruce",
+     null,
+     null,
+     null,
+     8
+    ]
+   ],
+   "totals": [
+    27,
+    7,
+    14,
+    65
+   ],
+   "fouled_out": []
+  }
+ ]
+}

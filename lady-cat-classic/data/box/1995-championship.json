@@ -1,0 +1,161 @@
+{
+ "year": 1995,
+ "game": "Championship",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1995-c68b814032.jpg"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 56,
+   "quarters": [
+    13,
+    7,
+    14,
+    22
+   ],
+   "players": [
+    [
+     "Flowers",
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     "Gardner",
+     1,
+     2,
+     4,
+     4
+    ],
+    [
+     "Miller",
+     7,
+     3,
+     5,
+     17
+    ],
+    [
+     "Hiebert",
+     3,
+     2,
+     2,
+     8
+    ],
+    [
+     "Jenny Page",
+     6,
+     9,
+     10,
+     21
+    ],
+    [
+     "Rein",
+     2,
+     2,
+     2,
+     6
+    ],
+    [
+     "Bohannon",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    19,
+    18,
+    24,
+    56
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Bishop Carroll",
+   "pts": 43,
+   "quarters": [
+    6,
+    11,
+    5,
+    21
+   ],
+   "players": [
+    [
+     "Kammerer",
+     2,
+     2,
+     2,
+     6
+    ],
+    [
+     "Lewis",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Klenda",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Amy Krier",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "White",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Genny Garcia",
+     1,
+     2,
+     4,
+     4
+    ],
+    [
+     "Cheney",
+     7,
+     0,
+     0,
+     14
+    ],
+    [
+     "Micah Roman",
+     0,
+     3,
+     4,
+     3
+    ]
+   ],
+   "totals": [
+    18,
+    7,
+    10,
+    43
+   ],
+   "fouled_out": []
+  }
+ ]
+}

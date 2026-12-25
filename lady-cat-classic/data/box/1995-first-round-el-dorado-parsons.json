@@ -1,0 +1,154 @@
+{
+ "year": 1995,
+ "game": "First Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/1995-286d424a18.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Parsons",
+   "pts": 56,
+   "quarters": [
+    14,
+    16,
+    13,
+    13
+   ],
+   "players": [
+    [
+     "Sandy Burris",
+     null,
+     null,
+     null,
+     21
+    ],
+    [
+     "Vanetta Gatewood",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Meier",
+     null,
+     null,
+     null,
+     9
+    ],
+    [
+     "Posch",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Smith",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Willey",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Dawson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Pierce",
+     null,
+     null,
+     null,
+     1
+    ]
+   ],
+   "totals": [
+    22,
+    7,
+    11,
+    56
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 69,
+   "quarters": [
+    14,
+    25,
+    9,
+    21
+   ],
+   "players": [
+    [
+     "Jenny Page",
+     null,
+     null,
+     null,
+     20
+    ],
+    [
+     "Bohannon",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Gardner",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Hiebert",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Rein",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Miller",
+     null,
+     null,
+     null,
+     9
+    ]
+   ],
+   "totals": [
+    31,
+    5,
+    9,
+    69
+   ],
+   "fouled_out": []
+  }
+ ]
+}

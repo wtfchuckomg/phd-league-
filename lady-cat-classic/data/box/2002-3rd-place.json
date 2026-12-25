@@ -1,0 +1,189 @@
+{
+ "year": 2002,
+ "game": "3rd Place",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2002-587a7082f6.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 45,
+   "quarters": [
+    16,
+    9,
+    8,
+    12
+   ],
+   "players": [
+    [
+     "Hendrix",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Mills",
+     null,
+     null,
+     null,
+     14
+    ],
+    [
+     "Kinder",
+     null,
+     null,
+     null,
+     12
+    ],
+    [
+     "Collins",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Palmer",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Hogoboom",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Siemens",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Loeffler",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Smith",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    16,
+    12,
+    20,
+    45
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Rose Hill",
+   "pts": 38,
+   "quarters": [
+    12,
+    11,
+    9,
+    6
+   ],
+   "players": [
+    [
+     "J. Barnes",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Ringwall",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "L. Barnes",
+     null,
+     null,
+     null,
+     8
+    ],
+    [
+     "Rothweiler",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Hoyt",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Scogin",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Thomas",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Dinkel",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "George",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "McRae",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    13,
+    9,
+    18,
+    38
+   ],
+   "fouled_out": []
+  }
+ ]
+}

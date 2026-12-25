@@ -1,0 +1,189 @@
+{
+ "year": 2002,
+ "game": "First Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2002-08aa21b671.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Bluestem",
+   "pts": 59,
+   "quarters": [
+    22,
+    12,
+    11,
+    14
+   ],
+   "players": [
+    [
+     "Wells",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Ridgeway",
+     6,
+     6,
+     10,
+     18
+    ],
+    [
+     "Becker",
+     7,
+     8,
+     12,
+     22
+    ],
+    [
+     "Fleming",
+     3,
+     1,
+     2,
+     7
+    ],
+    [
+     "Solis",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Patterson",
+     2,
+     0,
+     0,
+     5
+    ],
+    [
+     "Cornish",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Kilgore",
+     1,
+     0,
+     0,
+     2
+    ]
+   ],
+   "totals": [
+    21,
+    16,
+    26,
+    59
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Rose Hill",
+   "pts": 74,
+   "quarters": [
+    21,
+    21,
+    19,
+    13
+   ],
+   "players": [
+    [
+     "Ringwall",
+     10,
+     4,
+     4,
+     24
+    ],
+    [
+     "McRae",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Hoyt",
+     4,
+     0,
+     1,
+     8
+    ],
+    [
+     "J. Barnes",
+     4,
+     0,
+     2,
+     9
+    ],
+    [
+     "Rothweiler",
+     8,
+     1,
+     2,
+     19
+    ],
+    [
+     "L. Barnes",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Thomas",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "George",
+     1,
+     0,
+     1,
+     2
+    ],
+    [
+     "Scoggin",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Dinkel",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Rayner",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    33,
+    5,
+    10,
+    74
+   ],
+   "fouled_out": []
+  }
+ ]
+}

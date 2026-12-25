@@ -1,0 +1,184 @@
+{
+ "year": 2002,
+ "game": "7th Place",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [
+  "Augusta's printed players add to 40 of its 44"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2002-2d1b1f36d0.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 52,
+   "quarters": [
+    11,
+    12,
+    14,
+    15
+   ],
+   "players": [
+    [
+     "Niederee",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Madrigal",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Larson",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Lewis",
+     null,
+     null,
+     null,
+     3
+    ],
+    [
+     "Hamlin",
+     null,
+     null,
+     null,
+     29
+    ],
+    [
+     "Kaufman",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Rice",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Anderson",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "White",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Riggs",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Long",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Snell",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    20,
+    10,
+    19,
+    52
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Augusta",
+   "pts": 44,
+   "quarters": [
+    10,
+    17,
+    8,
+    9
+   ],
+   "players": [
+    [
+     "Hancock",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Dreiling",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Hahn",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Rinkenbaugh",
+     null,
+     null,
+     null,
+     6
+    ],
+    [
+     "Schwemmer",
+     null,
+     null,
+     null,
+     13
+    ],
+    [
+     "Critchfield",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    17,
+    8,
+    12,
+    44
+   ],
+   "fouled_out": []
+  }
+ ]
+}

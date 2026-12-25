@@ -1,0 +1,198 @@
+{
+ "year": 2002,
+ "game": "Championship",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [
+  "Carroll players printed to 33 with 10-16 free throws; Glen 2-2 (printed 0-0) matches the 12-18 total and 35"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2002-8a05857db0.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Bishop Carroll",
+   "pts": 35,
+   "quarters": [
+    8,
+    7,
+    9,
+    11
+   ],
+   "players": [
+    [
+     "Zeller",
+     1,
+     0,
+     1,
+     2
+    ],
+    [
+     "Glen",
+     4,
+     2,
+     2,
+     10
+    ],
+    [
+     "Steven",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "McGreevy",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Gutschenritter",
+     2,
+     2,
+     2,
+     6
+    ],
+    [
+     "Koehler",
+     2,
+     5,
+     7,
+     10
+    ],
+    [
+     "Williams",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Gross",
+     1,
+     1,
+     2,
+     3
+    ],
+    [
+     "Tallman",
+     0,
+     2,
+     4,
+     2
+    ],
+    [
+     "Woodard",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    11,
+    12,
+    18,
+    35
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Heights",
+   "pts": 41,
+   "quarters": [
+    6,
+    10,
+    6,
+    19
+   ],
+   "players": [
+    [
+     "Jones",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Green",
+     1,
+     2,
+     2,
+     4
+    ],
+    [
+     "Richardson",
+     5,
+     1,
+     1,
+     11
+    ],
+    [
+     "McIntosh",
+     4,
+     4,
+     13,
+     12
+    ],
+    [
+     "May",
+     0,
+     7,
+     8,
+     7
+    ],
+    [
+     "Freeman",
+     1,
+     2,
+     4,
+     4
+    ],
+    [
+     "Hopkins",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Lewis",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Ridley",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Love",
+     1,
+     0,
+     0,
+     2
+    ]
+   ],
+   "totals": [
+    12,
+    17,
+    30,
+    41
+   ],
+   "fouled_out": []
+  }
+ ]
+}

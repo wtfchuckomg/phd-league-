@@ -1,0 +1,217 @@
+{
+ "year": 2002,
+ "game": "First Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2002-67f93ba279.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Augusta",
+   "pts": 24,
+   "quarters": [
+    4,
+    2,
+    8,
+    10
+   ],
+   "players": [
+    [
+     "Hahn",
+     1,
+     0,
+     1,
+     2
+    ],
+    [
+     "Rinkenbaugh",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Schwemmer",
+     6,
+     0,
+     1,
+     14
+    ],
+    [
+     "Dreiling",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Hancock",
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     "Critchfield",
+     0,
+     2,
+     4,
+     2
+    ],
+    [
+     "Ledgerwood",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Ta",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Usher",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Garcia",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Helmer",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    10,
+    2,
+    7,
+    24
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Heights",
+   "pts": 92,
+   "quarters": [
+    26,
+    22,
+    30,
+    14
+   ],
+   "players": [
+    [
+     "Richardson",
+     9,
+     1,
+     2,
+     19
+    ],
+    [
+     "May",
+     4,
+     0,
+     2,
+     8
+    ],
+    [
+     "McIntosh",
+     8,
+     1,
+     3,
+     17
+    ],
+    [
+     "Green",
+     5,
+     1,
+     4,
+     11
+    ],
+    [
+     "Jones",
+     3,
+     0,
+     1,
+     6
+    ],
+    [
+     "Freeman",
+     4,
+     0,
+     0,
+     8
+    ],
+    [
+     "Hopkins",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Lewis",
+     2,
+     1,
+     2,
+     5
+    ],
+    [
+     "Ridley",
+     5,
+     0,
+     0,
+     10
+    ],
+    [
+     "Blanchard",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Love",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Osborne",
+     1,
+     0,
+     0,
+     2
+    ]
+   ],
+   "totals": [
+    44,
+    4,
+    14,
+    92
+   ],
+   "fouled_out": []
+  }
+ ]
+}

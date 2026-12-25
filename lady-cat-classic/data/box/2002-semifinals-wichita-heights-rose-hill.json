@@ -1,0 +1,224 @@
+{
+ "year": 2002,
+ "game": "Semifinals",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2002-e73067cbd8.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Rose Hill",
+   "pts": 43,
+   "quarters": [
+    7,
+    13,
+    10,
+    13
+   ],
+   "players": [
+    [
+     "Hoyt",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "J. Barnes",
+     3,
+     0,
+     0,
+     7
+    ],
+    [
+     "Rothweiler",
+     3,
+     0,
+     0,
+     7
+    ],
+    [
+     "L. Barnes",
+     0,
+     4,
+     4,
+     4
+    ],
+    [
+     "Ringwall",
+     2,
+     9,
+     12,
+     13
+    ],
+    [
+     "George",
+     1,
+     2,
+     2,
+     4
+    ],
+    [
+     "Thomas",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "McRae",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Scogin",
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     "Dinkel",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Rayner",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Smith",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    12,
+    17,
+    20,
+    43
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Wichita Heights",
+   "pts": 85,
+   "quarters": [
+    17,
+    24,
+    22,
+    22
+   ],
+   "players": [
+    [
+     "McIntosh",
+     8,
+     1,
+     2,
+     17
+    ],
+    [
+     "Richardson",
+     13,
+     4,
+     6,
+     34
+    ],
+    [
+     "May",
+     1,
+     1,
+     2,
+     3
+    ],
+    [
+     "Green",
+     1,
+     0,
+     2,
+     2
+    ],
+    [
+     "Jones",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Hopkins",
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     "Freeman",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Lewis",
+     4,
+     0,
+     0,
+     8
+    ],
+    [
+     "Love",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Ridley",
+     2,
+     1,
+     2,
+     5
+    ],
+    [
+     "Blanchard",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Osborne",
+     1,
+     0,
+     0,
+     2
+    ]
+   ],
+   "totals": [
+    36,
+    9,
+    16,
+    85
+   ],
+   "fouled_out": []
+  }
+ ]
+}

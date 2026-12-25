@@ -1,0 +1,168 @@
+{
+ "year": 2002,
+ "game": "5th Place",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2002-cc611ab3ee.jpg"
+ ],
+ "teams": [
+  {
+   "name": "El Dorado",
+   "pts": 42,
+   "quarters": [
+    13,
+    7,
+    8,
+    14
+   ],
+   "players": [
+    [
+     "Demo",
+     null,
+     null,
+     null,
+     4
+    ],
+    [
+     "Hamilton",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Bender",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Stewart",
+     null,
+     null,
+     null,
+     11
+    ],
+    [
+     "Cost",
+     null,
+     null,
+     null,
+     5
+    ],
+    [
+     "Winkle",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Winegarner",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    17,
+    5,
+    10,
+    42
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Bluestem",
+   "pts": 44,
+   "quarters": [
+    7,
+    8,
+    15,
+    14
+   ],
+   "players": [
+    [
+     "Solis",
+     null,
+     null,
+     null,
+     1
+    ],
+    [
+     "Fleming",
+     null,
+     null,
+     null,
+     2
+    ],
+    [
+     "Becker",
+     null,
+     null,
+     null,
+     16
+    ],
+    [
+     "Wells",
+     null,
+     null,
+     null,
+     7
+    ],
+    [
+     "Ridgeway",
+     null,
+     null,
+     null,
+     18
+    ],
+    [
+     "Patterson",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Arnold",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Cornish",
+     null,
+     null,
+     null,
+     0
+    ],
+    [
+     "Kilgore",
+     null,
+     null,
+     null,
+     0
+    ]
+   ],
+   "totals": [
+    15,
+    14,
+    24,
+    44
+   ],
+   "fouled_out": []
+  }
+ ]
+}

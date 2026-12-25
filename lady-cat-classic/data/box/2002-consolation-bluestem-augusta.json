@@ -1,0 +1,189 @@
+{
+ "year": 2002,
+ "game": "Consolation",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2002-073b229c40.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Bluestem",
+   "pts": 62,
+   "quarters": [
+    16,
+    18,
+    19,
+    9
+   ],
+   "players": [
+    [
+     "Wells",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Becker",
+     7,
+     0,
+     0,
+     14
+    ],
+    [
+     "Ridgeway",
+     11,
+     4,
+     9,
+     26
+    ],
+    [
+     "Fleming",
+     3,
+     1,
+     2,
+     7
+    ],
+    [
+     "Solis",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Patterson",
+     2,
+     0,
+     2,
+     6
+    ],
+    [
+     "Cornish",
+     1,
+     0,
+     1,
+     2
+    ],
+    [
+     "Arnold",
+     0,
+     2,
+     4,
+     2
+    ],
+    [
+     "Kilgore",
+     1,
+     1,
+     2,
+     3
+    ]
+   ],
+   "totals": [
+    25,
+    10,
+    24,
+    62
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Augusta",
+   "pts": 52,
+   "quarters": [
+    13,
+    12,
+    14,
+    13
+   ],
+   "players": [
+    [
+     "Dreiling",
+     6,
+     0,
+     0,
+     12
+    ],
+    [
+     "Rinkenbaugh",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Hahn",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Schwemmer",
+     13,
+     1,
+     2,
+     27
+    ],
+    [
+     "Hancock",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Critchfield",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Ta",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Ledgerwood",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Usher",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Garcia",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    25,
+    2,
+    4,
+    52
+   ],
+   "fouled_out": []
+  }
+ ]
+}

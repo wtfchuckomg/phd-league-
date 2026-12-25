@@ -1,0 +1,224 @@
+{
+ "year": 2002,
+ "game": "First Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2002-0d41482029.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Winfield",
+   "pts": 41,
+   "quarters": [
+    11,
+    11,
+    7,
+    12
+   ],
+   "players": [
+    [
+     "Larson",
+     1,
+     0,
+     1,
+     2
+    ],
+    [
+     "Lewis",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Hamlin",
+     7,
+     7,
+     9,
+     21
+    ],
+    [
+     "Madrigal",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Niederee",
+     1,
+     2,
+     4,
+     5
+    ],
+    [
+     "Snell",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Rice",
+     1,
+     2,
+     2,
+     4
+    ],
+    [
+     "Kaufman",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Anderson",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Long",
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     "White",
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     "Riggs",
+     0,
+     1,
+     2,
+     1
+    ]
+   ],
+   "totals": [
+    12,
+    16,
+    22,
+    41
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Bishop Carroll",
+   "pts": 61,
+   "quarters": [
+    14,
+    14,
+    18,
+    15
+   ],
+   "players": [
+    [
+     "McGreevy",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Gutschenritter",
+     3,
+     0,
+     0,
+     6
+    ],
+    [
+     "Glenn",
+     5,
+     0,
+     0,
+     10
+    ],
+    [
+     "Zeller",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Steven",
+     1,
+     4,
+     9,
+     7
+    ],
+    [
+     "Koehler",
+     5,
+     3,
+     4,
+     16
+    ],
+    [
+     "Williams",
+     1,
+     2,
+     2,
+     5
+    ],
+    [
+     "Tallman",
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     "Gross",
+     0,
+     3,
+     4,
+     3
+    ],
+    [
+     "Woodard",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Stuhlsatz",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Knauff",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    22,
+    12,
+    21,
+    61
+   ],
+   "fouled_out": []
+  }
+ ]
+}

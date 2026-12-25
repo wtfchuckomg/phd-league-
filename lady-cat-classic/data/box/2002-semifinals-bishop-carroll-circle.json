@@ -1,0 +1,212 @@
+{
+ "year": 2002,
+ "game": "Semifinals",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [
+  "The line score swaps the two teams' quarters; Carroll's players add to 57"
+ ],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2002-8e4f31a53b.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Bishop Carroll",
+   "pts": 57,
+   "quarters": [
+    19,
+    17,
+    9,
+    12
+   ],
+   "players": [
+    [
+     "Zeller",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Glen",
+     5,
+     4,
+     4,
+     14
+    ],
+    [
+     "Steven",
+     3,
+     4,
+     6,
+     11
+    ],
+    [
+     "McGreevy",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Gutschenritter",
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     "Koehler",
+     2,
+     1,
+     1,
+     5
+    ],
+    [
+     "Williams",
+     4,
+     2,
+     2,
+     14
+    ],
+    [
+     "Gross",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Woodard",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Tallman",
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     "Stuhlsatz",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Knauff",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    20,
+    12,
+    15,
+    57
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "Circle",
+   "pts": 42,
+   "quarters": [
+    11,
+    11,
+    10,
+    10
+   ],
+   "players": [
+    [
+     "Mills",
+     1,
+     3,
+     5,
+     5
+    ],
+    [
+     "Palmer",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Collins",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Kinder",
+     8,
+     1,
+     3,
+     18
+    ],
+    [
+     "Hendrix",
+     2,
+     2,
+     2,
+     7
+    ],
+    [
+     "Loeffler",
+     1,
+     2,
+     2,
+     4
+    ],
+    [
+     "Arasmith",
+     2,
+     1,
+     3,
+     6
+    ],
+    [
+     "Hogoboom",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Siemens",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Duethman",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    15,
+    9,
+    15,
+    42
+   ],
+   "fouled_out": []
+  }
+ ]
+}

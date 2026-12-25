@@ -1,0 +1,175 @@
+{
+ "year": 2002,
+ "game": "First Round",
+ "source": "Wichita Eagle via newspapers.com",
+ "fixes": [],
+ "columns": [
+  "name",
+  "fg",
+  "ftm",
+  "fta",
+  "pts"
+ ],
+ "clips": [
+  "clips/2002-894dfa1691.jpg"
+ ],
+ "teams": [
+  {
+   "name": "Circle",
+   "pts": 49,
+   "quarters": [
+    11,
+    20,
+    15,
+    3
+   ],
+   "players": [
+    [
+     "Kinder",
+     6,
+     0,
+     2,
+     12
+    ],
+    [
+     "Mills",
+     8,
+     2,
+     5,
+     18
+    ],
+    [
+     "Collins",
+     1,
+     0,
+     3,
+     2
+    ],
+    [
+     "Palmer",
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     "Hendrix",
+     3,
+     1,
+     2,
+     9
+    ],
+    [
+     "Loeffler",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Hogoboom",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Siemens",
+     0,
+     2,
+     2,
+     2
+    ],
+    [
+     "Arasmith",
+     1,
+     2,
+     4,
+     4
+    ]
+   ],
+   "totals": [
+    20,
+    7,
+    19,
+    49
+   ],
+   "fouled_out": []
+  },
+  {
+   "name": "El Dorado",
+   "pts": 46,
+   "quarters": [
+    10,
+    17,
+    6,
+    13
+   ],
+   "players": [
+    [
+     "Jones",
+     3,
+     4,
+     5,
+     10
+    ],
+    [
+     "Stewart",
+     3,
+     7,
+     10,
+     13
+    ],
+    [
+     "Cost",
+     3,
+     2,
+     4,
+     8
+    ],
+    [
+     "Hamilton",
+     2,
+     0,
+     0,
+     6
+    ],
+    [
+     "Demo",
+     3,
+     1,
+     2,
+     7
+    ],
+    [
+     "Bender",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Winkle",
+     1,
+     0,
+     0,
+     2
+    ],
+    [
+     "Ward",
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "totals": [
+    15,
+    14,
+    21,
+    46
+   ],
+   "fouled_out": []
+  }
+ ]
+}

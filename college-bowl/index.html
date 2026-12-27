@@ -2722,16 +2722,10 @@ const TPAD = { el: null, on: false, want: matchMedia('(pointer: coarse)').matche
   #tp > div { position: absolute; pointer-events: auto; touch-action: none; }
   #tp .deck { pointer-events: none; background: linear-gradient(#34343c, #22222a); border-top: 3px solid #50505a; display: none; }
   .tall #tp .deck { display: block; }
-  #tp .cross { width: var(--d); height: var(--d); }
-  #tp .cross i { position: absolute; background: #101014; border-radius: 9%/9%; box-shadow: 0 0 0 2px #5c5c66, inset 0 2px 0 #3c3c44; }
-  #tp .cross i:nth-child(1) { left: 33%; top: 0; width: 34%; height: 100%; }
-  #tp .cross i:nth-child(2) { left: 0; top: 33%; width: 100%; height: 34%; }
-  #tp .cross i:nth-child(3) { left: 33%; top: 33%; width: 34%; height: 34%; box-shadow: none; border-radius: 0; }
-  #tp .cross b { position: absolute; width: 0; height: 0; border: calc(var(--d) * .05) solid transparent; }
-  #tp .cross .u { left: 45%; top: 4%; border-bottom-color: #74747e; } #tp .cross .n { left: 45%; bottom: 4%; border-top-color: #74747e; }
-  #tp .cross .l { top: 45%; left: 4%; border-right-color: #74747e; } #tp .cross .r { top: 45%; right: 4%; border-left-color: #74747e; }
-  #tp .cross.lf .l { border-right-color: #fcd048; } #tp .cross.rt .r { border-left-color: #fcd048; } #tp .cross.up .u { border-bottom-color: #fcd048; } #tp .cross.dn .n { border-top-color: #fcd048; }
-  #tp .cross, #tp .ab, #tp .sm { opacity: .6; }
+  #tp .stick { width: var(--d); height: var(--d); border-radius: 50%; opacity: .6; background: radial-gradient(circle, #2c2c34 0 30%, #141418 72%); box-shadow: 0 0 0 3px #5c5c66, inset 0 4px 10px #000; }
+  #tp .stick i { position: absolute; left: 25%; top: 25%; width: 50%; height: 50%; border-radius: 50%; background: radial-gradient(circle at 38% 30%, #8c8c98, #4a4a54 55%, #26262c); box-shadow: 0 0 0 3px #101014, 0 5px 8px rgba(0,0,0,.6); will-change: transform; }
+  #tp .stick.hit i { box-shadow: 0 0 0 3px #fcd048, 0 5px 8px rgba(0,0,0,.6); }
+  #tp .ab, #tp .sm { opacity: .6; }
   #tp .ab { width: var(--w); height: var(--h); }
   #tp .ab span { position: absolute; width: var(--b); height: var(--b); border-radius: 50%; background: radial-gradient(circle at 35% 30%, #f05050, #b81020 60%, #800818); box-shadow: 0 0 0 4px #18181c, 0 0 0 6px #5c5c66; color: #fff; font-size: calc(var(--b) * .36); display: flex; align-items: center; justify-content: center; }
   #tp .ab .A { right: 6px; top: 6px; } #tp .ab .B { left: 6px; bottom: 6px; }
@@ -2739,17 +2733,31 @@ const TPAD = { el: null, on: false, want: matchMedia('(pointer: coarse)').matche
   #tp .sm { height: 44px; width: 78px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 7px; font-size: 10px; }
   #tp .sm::before { content: ''; width: 46px; height: 13px; border-radius: 7px; background: #101014; box-shadow: 0 0 0 2px #5c5c66; }
   #tp .sm.hit::before { background: #fcd048; }`; document.head.append(css);
-  const el = document.createElement('div'); el.id = 'tp'; el.innerHTML = '<div class="deck"></div><div class="cross"><i></i><i></i><i></i><b class="u"></b><b class="n"></b><b class="l"></b><b class="r"></b></div><div class="ab"><span class="B">B</span><span class="A">A</span></div><div class="sm se">SELECT</div><div class="sm st">START</div><div class="probe" style="visibility:hidden;pointer-events:none;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)"></div>';
-  document.body.append(el); TPAD.el = el; const q = c => el.querySelector(c), cross = q('.cross'), ab = q('.ab'), A = q('.A'), B = q('.B'), se = q('.se'), st = q('.st');
+  const el = document.createElement('div'); el.id = 'tp'; el.innerHTML = '<div class="deck"></div><div class="stick"><i></i></div><div class="ab"><span class="B">B</span><span class="A">A</span></div><div class="sm se">SELECT</div><div class="sm st">START</div><div class="probe" style="visibility:hidden;pointer-events:none;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)"></div>';
+  document.body.append(el); TPAD.el = el; const q = c => el.querySelector(c), cross = q('.stick'), knob = q('.stick i'), ab = q('.ab'), A = q('.A'), B = q('.B'), se = q('.se'), st = q('.st');
   const mid = e => { const r = e.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2, r.width]; };
   function sum() { // every finger that is down, added up
     const o = { dx: 0, dy: 0, a: 0, b: 0, start: 0, select: 0 }; TPAD.ptr.forEach(v => { for (const k in v) o[k] = v[k] || o[k]; }); ['a', 'b', 'start', 'select', 'dx', 'dy'].forEach(k => { if (o[k] && !TOUCH[k]) TOUCH.tap[k] = o[k]; TOUCH[k] = o[k]; });
-    A.classList.toggle('hit', !!o.a); B.classList.toggle('hit', !!o.b); se.classList.toggle('hit', !!o.select); st.classList.toggle('hit', !!o.start); [['lf', o.dx < 0], ['rt', o.dx > 0], ['up', o.dy < 0], ['dn', o.dy > 0]].forEach(([k, v]) => cross.classList.toggle(k, v));
+    A.classList.toggle('hit', !!o.a); B.classList.toggle('hit', !!o.b); se.classList.toggle('hit', !!o.select); st.classList.toggle('hit', !!o.start); cross.classList.toggle('hit', !!(o.dx || o.dy)); knob.style.transform = `translate(${o.kx || 0}px, ${o.ky || 0}px)`;
   }
-  function aim(e) { const [x, y, w] = mid(cross), dx = e.clientX - x, dy = e.clientY - y; if (Math.hypot(dx, dy) < w * 0.11) return { dx: 0, dy: 0 }; const a = Math.round(Math.atan2(dy, dx) / (Math.PI / 4)) & 7; return { dx: [1, 1, 0, -1, -1, -1, 0, 1][a], dy: [0, 1, 1, 1, 0, -1, -1, -1][a] }; }
+  function aim(e) { // the knob follows the thumb to the rim; the game gets one of eight directions
+    const [x, y, w] = mid(cross), dx = e.clientX - x, dy = e.clientY - y, n = Math.hypot(dx, dy), k = Math.min(1, w * 0.3 / (n || 1)), at = { kx: dx * k, ky: dy * k }; if (n < w * 0.13) return { dx: 0, dy: 0, ...at };
+    const a = Math.round(Math.atan2(dy, dx) / (Math.PI / 4)) & 7; return { dx: [1, 1, 0, -1, -1, -1, 0, 1][a], dy: [0, 1, 1, 1, 0, -1, -1, -1][a], ...at };
+  }
   function press(e) { const [ax, ay] = mid(A), [bx, by] = mid(B); return Math.hypot(e.clientX - ax, e.clientY - ay) <= Math.hypot(e.clientX - bx, e.clientY - by) ? { a: 1 } : { b: 1 }; } // the nearer button, so a thumb can roll from one to the other
-  const zone = (node, f) => { node.addEventListener('pointerdown', e => { e.preventDefault(); try { node.setPointerCapture(e.pointerId); } catch (x) {} audioStart(); TPAD.ptr.set(e.pointerId, f(e)); sum(); if (navigator.vibrate && node !== cross) try { navigator.vibrate(8); } catch (x) {} }); node.addEventListener('pointermove', e => { if (TPAD.ptr.has(e.pointerId)) { TPAD.ptr.set(e.pointerId, f(e)); sum(); } }); ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(k => node.addEventListener(k, e => { if (TPAD.ptr.delete(e.pointerId)) sum(); audioStart(); })); };
-  zone(cross, aim); zone(ab, press); zone(se, () => ({ select: 1 })); zone(st, () => ({ start: 1 }));
+  // Fingers come from the browser's own list of what is on the glass right now, rebuilt on every touch, so a lift the phone never reports can't leave a button stuck.
+  const zones = [[cross, aim], [ab, press], [se, () => ({ select: 1 })], [st, () => ({ start: 1 })]], find = t => zones.find(z => z[0].contains(t));
+  function fingers(e) {
+    if (!e.touches.length) MOUSE.down = false; if (!TPAD.on) return; const m = new Map(), seen = new Set(); let hit = false;
+    [...e.touches].reverse().forEach(t => { const z = find(t.target); if (!z || (z[0] === cross && seen.has(cross))) return; seen.add(z[0]); m.set(t.identifier, z[1](t)); }); // only the newest finger on the stick steers
+    if (e.type === 'touchstart') for (const t of e.changedTouches) if (find(t.target)) hit = true; if (hit) e.preventDefault(); TPAD.ptr = m; sum(); if (e.type !== 'touchmove') audioStart();
+    if (hit && navigator.vibrate && ![...e.changedTouches].every(t => cross.contains(t.target))) try { navigator.vibrate(8); } catch (x) {}
+  }
+  ['touchstart', 'touchmove', 'touchend', 'touchcancel'].forEach(k => document.addEventListener(k, fingers, { passive: false, capture: true }));
+  let mouse = null; const drop = () => { if (mouse) { mouse = null; TPAD.ptr.delete('mouse'); sum(); } }; // the same controls worked with a mouse
+  zones.forEach(z => z[0].addEventListener('pointerdown', e => { if (e.pointerType === 'touch') return; e.preventDefault(); mouse = z; TPAD.ptr.set('mouse', z[1](e)); sum(); audioStart(); }));
+  addEventListener('pointermove', e => { if (mouse && e.pointerType !== 'touch') { if (!e.buttons) return drop(); TPAD.ptr.set('mouse', mouse[1](e)); sum(); } }); addEventListener('pointerup', e => { if (e.pointerType !== 'touch') drop(); });
+  addEventListener('pagehide', () => { TPAD.ptr.clear(); sum(); });
   addEventListener('blur', () => { TPAD.ptr.clear(); sum(); }); document.addEventListener('visibilitychange', () => { TPAD.ptr.clear(); sum(); }); ['contextmenu', 'gesturestart', 'dblclick'].forEach(k => document.addEventListener(k, e => { if (TPAD.on) e.preventDefault(); })); document.addEventListener('touchmove', e => { if (TPAD.on) e.preventDefault(); }, { passive: false });
   TPAD.fit = cv => { // sizes the picture and the controls together: beside it when sideways, below it when upright
     const W2 = innerWidth, H2 = innerHeight, on = TPAD.want && !pads().length, tall = H2 > W2, body = document.body.classList; if (on !== TPAD.on) { TPAD.on = on; TPAD.ptr.clear(); sum(); } body.toggle('pad', on); body.toggle('tall', on && tall);

@@ -999,7 +999,7 @@ function tone(f, t, d, type = 'square', v = 0.3, f2) { const a = SND.ctx; if (!a
 function hiss(t, d, v = 0.3, freq = 3000) { const a = SND.ctx; if (!a || !SND.on) return; const s = a.createBufferSource(), g = a.createGain(), f = a.createBiquadFilter(), T = a.currentTime + t; s.buffer = SND.noise; f.type = 'lowpass'; f.frequency.value = freq; g.gain.setValueAtTime(v, T); g.gain.linearRampToValueAtTime(0.0001, T + d); s.connect(f); f.connect(g); g.connect(SND.g); s.start(T, Math.random() * 0.4, d); }
 const nf = n => 440 * Math.pow(2, (n - 69) / 12);
 const SFX = {
-  move: () => tone(880, 0, 0.05), ok: () => { tone(660, 0, 0.06); tone(990, 0.06, 0.1); }, no: () => tone(160, 0, 0.18),
+  move: () => tone(620, 0, 0.035, 'triangle', 0.45, 540), ok: () => { tone(520, 0, 0.05, 'triangle', 0.5); tone(780, 0.05, 0.09, 'triangle', 0.5); }, no: () => tone(150, 0, 0.14, 'triangle', 0.6, 110),
   snap: () => { tone(300, 0, 0.05); hiss(0, 0.08, 0.3); }, hit: () => { hiss(0, 0.14, 0.7, 1200); tone(120, 0, 0.1, 'square', 0.3, 50); }, dive: () => tone(500, 0, 0.12, 'square', 0.15, 200),
   thr: () => tone(400, 0, 0.25, 'triangle', 0.5, 1100), cat: () => { tone(784, 0, 0.06); tone(1175, 0.06, 0.1); }, kick: () => { hiss(0, 0.1, 0.8, 900); tone(200, 0.02, 0.5, 'triangle', 0.4, 900); },
   whistle: () => { for (let i = 0; i < 8; i++) tone(i % 2 ? 2300 : 2100, i * 0.035, 0.035, 'square', 0.12); }, bad: () => [60, 58, 55, 48].forEach((n, i) => tone(nf(n), i * 0.12, 0.12)),
@@ -1009,8 +1009,6 @@ const sfx = n => { if (SND.ctx && SND.on && SFX[n]) SFX[n](); };
 // melody / bass strings: one token per 8th note, '-' = rest, '=' = hold
 const SONGS = {
   title: { bpm: 152, m: '69 - 69 72 = 76 = 74 72 = 69 = 67 69 = - 69 - 69 72 = 76 = 79 77 = 76 = 72 74 = - 77 = 76 74 = 72 = 74 76 = 72 = 69 = - - 77 = 76 74 = 76 = 79 81 = = = 80 = 76 =', b: '45 57 45 57 45 57 45 57 41 53 41 53 43 55 43 55 45 57 45 57 45 57 45 57 41 53 41 53 43 55 43 55 41 53 41 53 43 55 43 55 45 57 45 57 45 57 45 57 41 53 41 53 43 55 43 55 40 52 40 52 40 52 44 47' },
-  menu: { bpm: 132, m: '64 = 67 = 71 = 67 = 69 = 67 64 = - - - 62 = 66 = 69 = 66 = 67 = 66 62 = - - -', b: '40 - 52 40 - 40 52 - 45 - 57 45 - 45 57 - 38 - 50 38 - 38 50 - 43 - 55 43 - 47 50 47' },
-  call: { bpm: 144, m: '- - 64 - 67 - 64 69 = - 67 - 64 - 62 - - - 64 - 67 - 64 71 = - 69 - 67 - 69 -', b: '40 40 52 40 43 40 45 46 40 40 52 40 38 38 50 38 40 40 52 40 43 40 45 46 45 45 57 45 47 47 59 47' },
   play: { bpm: 168, m: '52 52 - 55 - 52 57 - 52 52 - 58 57 - 55 - 52 52 - 55 - 52 59 - 57 57 - 55 54 - 50 -', b: '40 40 40 40 43 43 45 45 40 40 40 40 46 46 45 45 40 40 40 40 43 43 47 47 45 45 45 45 42 42 38 38' },
 };
 function synth(name) {
@@ -2459,10 +2457,10 @@ function clipBuf(n, done) {
 function buses() { if (MU.music) return; const a = SND.ctx, mk1 = v => { const g = a.createGain(); g.gain.value = v; return g; }; MU.out = mk1(1); MU.out.connect(a.destination); MU.music = mk1(0.42); MU.jingle = mk1(0.5); MU.voice = mk1(0.4); [MU.music, MU.jingle, MU.voice].forEach(g => g.connect(MU.out)); }
 function clipNode(b, bus) { const s = SND.ctx.createBufferSource(), g = SND.ctx.createGain(); s.buffer = b; s.connect(g); g.connect(bus); return { s, g }; }
 function hush(x) { if (!x) return; const t = SND.ctx.currentTime; x.g.gain.setValueAtTime(1, t); x.g.gain.linearRampToValueAtTime(0.0001, t + 0.06); try { x.s.stop(t + 0.08); } catch (e) { /* already over */ } }
-function song(n) { // n is a clip, or 'menu' for the synth tune
+function song(n) {
   const real = n && hasClip(n), key = n && (real ? n : '~' + n); if (MU.song === key || !SND.ctx) return; MU.song = key; const id = MU.sid = (MU.sid || 0) + 1; if (MU.log) MU.log.push('song ' + key); hush(MU.src); MU.src = null;
-  synth(!n || real ? null : n === 'menu' ? 'menu' : /^open/.test(n) ? 'title' : /[12]$/.test(n) ? 'play' : null); if (!real) return;
-  clipBuf(n, b => { if (MU.sid !== id) return; const c = window.CLIPS[n], x = clipNode(b, MU.music); if (c.b) { x.s.loop = true; x.s.loopStart = c.a; x.s.loopEnd = c.b; } else if (n === 'open2') x.s.loop = true; x.s.start(); MU.src = x; });
+  synth(!n || real ? null : /^open/.test(n) ? 'title' : /[12]$/.test(n) ? 'play' : null); if (!real) return;
+  clipBuf(n, b => { if (MU.sid !== id) return; const c = window.CLIPS[n], x = clipNode(b, MU.music); if (c.b) { x.s.loop = true; x.s.loopStart = c.a; x.s.loopEnd = c.b; } x.s.start(); MU.src = x; });
 }
 function jingle(n, fallback) {
   if (!SND.ctx) return; if (!hasClip(n)) { if (fallback) sfx(fallback); return; } if (MU.log) MU.log.push('jingle ' + n); const id = MU.jid = (MU.jid || 0) + 1; hush(MU.jing); MU.jing = null; MU.jEnd = SND.ctx.currentTime + window.CLIPS[n].d;
@@ -2471,7 +2469,9 @@ function jingle(n, fallback) {
 function voice(n) { if (!SND.ctx || !hasClip(n) || !SND.on) return; if (MU.log) MU.log.push('voice ' + n); clipBuf(n, b => clipNode(b, MU.voice).s.start()); }
 function wantSong() {
   const s = UI.s; if (s === 'boot') return null; if (s === 'logo') return 'open1'; if (s === 'title') return 'open2'; if (s === 'match' || s === 'champ') return null;
-  if (s !== 'game' || !G) return SEA && SEA.w === WK_TITLE && ['season', 'scores', 'sched', 'standings', 'top25', 'bracket'].includes(s) ? 'regend' : 'menu';
+  if (s !== 'game' || !G) { // the title song carries on through the menus; season screens have their own; team pages keep whichever is playing
+    if (['season', 'scores', 'sched', 'top25', 'bracket'].includes(s)) return SEA && SEA.w === WK_TITLE ? 'regend' : 'stats';
+    return ['standings', 'tdata', 'team', 'starters', 'card', 'book'].includes(s) && ['stats', 'regend'].includes(MU.song) ? MU.song : 'open2'; }
   const c = UI.queue[0]; if (c) { if (c.k === 'trainers' || c.k === 'hurt') return 'injured'; if (c.k === 'recovered') return 'healed'; if (['td', 'fg', 'fgblock', 'board', 'safety', 'text'].includes(c.k)) return null; }
   if (G.ph === 'half') return 'half'; if (G.ph === 'over') return 'stats'; if (UI.sub && MU.song === 'injured') return 'injured'; if (G.ph === 'dead' && UI.td) return null;
   const w = UI.sea ? UI.sea.w : -1; return (w < 0 ? 'pre' : w === WK_NC ? 'nc' : w === WK_TITLE || w >= WK_R1 ? 'po' : 'sea') + (G.poss + 1);
@@ -2482,7 +2482,7 @@ function soundTick() { // once a frame: the right song for this moment, plus jin
   if (c !== MU.cut) { MU.cut = c; const n = c === 'match' ? 'start' : c === 'champ' ? 'champ' : c && { td: 'fanfare', safety: 'safety', board: 'quarter' }[c.k]; if (n) jingle(n, c === 'champ' || c.k === 'safety' ? 'td' : null); }
   if (SEA && (UI.s === 'season' || UI.s === 'scores')) { const k = SEA.me + SEA.yr + SEA.w; if (MU.said !== k) { MU.said = k; if (SEA.w === WK_R1 && SEA.seeds && SEA.seeds.includes(SEA.me)) jingle('inplayoffs'); if (SEA.w === WK_NC && myGame() >= 0) jingle('infinal'); } }
   const t = SND.ctx.currentTime, set = (g, v) => { if (g.want !== v) { g.want = v; g.gain.setTargetAtTime(v, t, v ? 0.05 : 0.02); } };
-  set(MU.out, !SND.on ? 0 : UI.paused ? 0.25 : 1); set(MU.music, t < MU.jEnd ? 0 : 0.42);
+  set(MU.out, !SND.on ? 0 : UI.paused ? 0.25 : 1); set(MU.music, t < MU.jEnd ? 0 : UI.s === 'game' || UI.s === 'title' || UI.s === 'logo' ? 0.42 : 0.26); // softer behind the menus
 }
 document.addEventListener('visibilitychange', () => { if (SND.ctx) document.hidden ? SND.ctx.suspend() : SND.ctx.resume(); });
 </script>

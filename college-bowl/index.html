@@ -2469,9 +2469,7 @@ function jingle(n, fallback) {
 function voice(n) { if (!SND.ctx || !hasClip(n) || !SND.on) return; if (MU.log) MU.log.push('voice ' + n); clipBuf(n, b => clipNode(b, MU.voice).s.start()); }
 function wantSong() {
   const s = UI.s; if (s === 'boot') return null; if (s === 'logo') return 'open1'; if (s === 'title') return 'open2'; if (s === 'match' || s === 'champ') return null;
-  if (s !== 'game' || !G) { // the title song carries on through the menus; season screens have their own; team pages keep whichever is playing
-    if (['season', 'scores', 'sched', 'top25', 'bracket'].includes(s)) return SEA && SEA.w === WK_TITLE ? 'regend' : 'stats';
-    return ['standings', 'tdata', 'team', 'starters', 'card', 'book'].includes(s) && ['stats', 'regend'].includes(MU.song) ? MU.song : 'open2'; }
+  if (s !== 'game' || !G) return SEA && SEA.w === WK_TITLE && ['season', 'scores', 'sched', 'standings', 'top25', 'bracket'].includes(s) ? 'regend' : null; // menus are silent, like the original
   const c = UI.queue[0]; if (c) { if (c.k === 'trainers' || c.k === 'hurt') return 'injured'; if (c.k === 'recovered') return 'healed'; if (['td', 'fg', 'fgblock', 'board', 'safety', 'text'].includes(c.k)) return null; }
   if (G.ph === 'half') return 'half'; if (G.ph === 'over') return 'stats'; if (UI.sub && MU.song === 'injured') return 'injured'; if (G.ph === 'dead' && UI.td) return null;
   const w = UI.sea ? UI.sea.w : -1; return (w < 0 ? 'pre' : w === WK_NC ? 'nc' : w === WK_TITLE || w >= WK_R1 ? 'po' : 'sea') + (G.poss + 1);
@@ -2482,7 +2480,7 @@ function soundTick() { // once a frame: the right song for this moment, plus jin
   if (c !== MU.cut) { MU.cut = c; const n = c === 'match' ? 'start' : c === 'champ' ? 'champ' : c && { td: 'fanfare', safety: 'safety', board: 'quarter' }[c.k]; if (n) jingle(n, c === 'champ' || c.k === 'safety' ? 'td' : null); }
   if (SEA && (UI.s === 'season' || UI.s === 'scores')) { const k = SEA.me + SEA.yr + SEA.w; if (MU.said !== k) { MU.said = k; if (SEA.w === WK_R1 && SEA.seeds && SEA.seeds.includes(SEA.me)) jingle('inplayoffs'); if (SEA.w === WK_NC && myGame() >= 0) jingle('infinal'); } }
   const t = SND.ctx.currentTime, set = (g, v) => { if (g.want !== v) { g.want = v; g.gain.setTargetAtTime(v, t, v ? 0.05 : 0.02); } };
-  set(MU.out, !SND.on ? 0 : UI.paused ? 0.25 : 1); set(MU.music, t < MU.jEnd ? 0 : UI.s === 'game' || UI.s === 'title' || UI.s === 'logo' ? 0.42 : 0.26); // softer behind the menus
+  set(MU.out, !SND.on ? 0 : UI.paused ? 0.25 : 1); set(MU.music, t < MU.jEnd ? 0 : 0.42);
 }
 document.addEventListener('visibilitychange', () => { if (SND.ctx) document.hidden ? SND.ctx.suspend() : SND.ctx.resume(); });
 </script>

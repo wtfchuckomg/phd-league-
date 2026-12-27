@@ -158,6 +158,141 @@ const byId = id => TEAMS.find(t => t.id === id);
 const CONFS = [{ id: 'SEC', name: 'SOUTHEASTERN', teams: ['ALA', 'ARK', 'AUB', 'FLA', 'UGA', 'UK', 'LSU', 'MSST', 'MIZ', 'OU', 'MISS', 'SC', 'TENN', 'TEX', 'TAMU', 'VAN'].map(byId) }];
 </script>
 <script>
+// The bigger playbook: more formations, option football, and every pass family. js/books.js says who runs what.
+// 8 px = 1 yard. x is downfield from the ball, y is toward the bottom sideline. Every play also has a mirror image, named with _L.
+Object.assign(FORMS, {
+  ACE:    { ...LINE, QB: [-20, 0], RB: [-54, 0],   TE: [-9, 39],   WRX: [-6, -68], WRZ: [-6, 68], WRH: [-12, -46] }, // one back, under center
+  ACE2:   { ...LINE, QB: [-20, 0], RB: [-54, 0],   TE: [-9, 39],   WRX: [-6, -68], WRZ: [-6, 68], WRH: [-12, -38] }, // two tight ends
+  IFB:    { ...LINE, QB: [-20, 0], RB: [-56, 0],   TE: [-9, 39],   WRX: [-6, -66], WRZ: [-6, 68], WRH: [-38, 0] },   // fullback in front of the tailback
+  FLEX:   { ...LINE, QB: [-20, 0], RB: [-38, 0],   TE: [-14, 41],  WRX: [-6, -68], WRZ: [-6, 68], WRH: [-14, -41] }, // flexbone
+  FLEXM:  { ...LINE, QB: [-20, 0], RB: [-38, 0],   TE: [-14, 41],  WRX: [-6, -68], WRZ: [-6, 68], WRH: [-40, -16] }, // slot in motion to be the pitch man
+  FLEXR:  { ...LINE, QB: [-20, 0], RB: [-38, 0],   TE: [-14, 41],  WRX: [-6, -68], WRZ: [-6, 68], WRH: [-36, -30] }, // deeper motion for the toss
+  BONE:   { ...LINE, QB: [-20, 0], RB: [-38, 0],   TE: [-52, 15],  WRX: [-6, -66], WRZ: [-6, 66], WRH: [-52, -15] }, // wishbone
+  PISTOL: { ...LINE, QB: [-36, 0], RB: [-58, 0],   TE: [-9, 39],   WRX: [-6, -68], WRZ: [-6, 68], WRH: [-12, -46] },
+  PISTM:  { ...LINE, QB: [-36, 0], RB: [-58, 0],   TE: [-9, 39],   WRX: [-6, -68], WRZ: [-6, 68], WRH: [-50, -22] },
+  GUN2:   { ...LINE, QB: [-42, 0], RB: [-42, 18],  TE: [-9, 39],   WRX: [-6, -68], WRZ: [-6, 68], WRH: [-48, -18] }, // back on each side
+  JETM:   { ...LINE, QB: [-42, 0], RB: [-42, 18],  TE: [-9, 39],   WRX: [-6, -68], WRZ: [-6, 68], WRH: [-54, -30] }, // slot in jet motion
+  TRIPS:  { ...LINE, QB: [-42, 0], RB: [-42, -18], TE: [-12, 40],  WRX: [-6, -68], WRZ: [-6, 72], WRH: [-12, 56] },
+  EMPTY:  { ...LINE, QB: [-42, 0], RB: [-10, -44], TE: [-10, 39],  WRX: [-6, -70], WRZ: [-6, 72], WRH: [-12, 55] },
+  SHOOT:  { ...LINE, QB: [-42, 0], RB: [-42, 16],  TE: [-12, 44],  WRX: [-6, -72], WRZ: [-6, 72], WRH: [-12, -44] }, // four wide, balanced
+  WIDE:   { ...LINE, QB: [-42, 0], RB: [-42, 18],  TE: [-12, 52],  WRX: [-6, -80], WRZ: [-6, 80], WRH: [-12, -54] }, // receivers split to the numbers and beyond
+  BUNCH:  { ...LINE, QB: [-42, 0], RB: [-42, -18], TE: [-9, 39],   WRX: [-6, -68], WRZ: [-14, 60], WRH: [-6, 49] },
+});
+// More runs. back = who carries when it isn't the RB, key = the end nobody blocks, keep = where the QB goes if he pulls it,
+// delay = frames before the handoff, lag = extra frames the linebackers are fooled.
+// hand 'read': the back or the QB. hand 'triple': the dive back, the QB, or the pitch man.
+Object.assign(PLAYS, {
+  TRIPLE:   { name: 'TRIPLE OPTION', type: 'run', form: 'FLEXM', hand: 'triple', back: 'WRH', aim: [24, 8], keep: [8, 40], key: 'RE', lag: 8 },
+  MIDLINE:  { name: 'MIDLINE',       type: 'run', form: 'FLEX', hand: 'read', aim: [26, -2], keep: [22, 14], key: 'DT2', lead: 'TE', lag: 8 },
+  ROCKET:   { name: 'ROCKET TOSS',   type: 'run', form: 'FLEXR', hand: 'toss', back: 'WRH', aim: [4, 58], lead: 'TE' },
+  FBTRAP:   { name: 'FB TRAP',       type: 'run', form: 'FLEX', hand: 'give', aim: [28, -4], pull: ['RG'], lag: 8 },
+  FBDIVE:   { name: 'FB DIVE',       type: 'run', form: 'BONE', hand: 'give', aim: [26, 4], lead: 'WRH', lag: 10 },
+  BONEOPT:  { name: 'BONE TRIPLE',   type: 'run', form: 'BONE', hand: 'triple', back: 'WRH', aim: [24, 8], keep: [8, 40], key: 'RE', lead: 'TE', lag: 8 },
+  LOADOPT:  { name: 'LOAD OPTION',   type: 'run', form: 'FLEXM', hand: 'option', back: 'WRH', aim: [6, 46], lead: 'RB', lag: 4 },
+  QBFOLLOW: { name: 'QB FOLLOW',     type: 'run', form: 'FLEX', hand: 'keep', aim: [20, 12], lead: 'RB', pull: ['LG'], lag: 4 },
+  GTRIPLE:  { name: 'GUN TRIPLE',    type: 'run', form: 'GUN2', hand: 'triple', back: 'WRH', aim: [22, -6], keep: [8, 40], key: 'RE', lag: 8 },
+  PTRIPLE:  { name: 'PISTOL TRIPLE', type: 'run', form: 'PISTM', hand: 'triple', back: 'WRH', aim: [24, 8], keep: [8, 40], key: 'RE', lag: 8 },
+  ZREAD:    { name: 'ZONE READ',     type: 'run', form: 'GUN', hand: 'read', aim: [20, -14], keep: [10, 42], key: 'RE', lag: 8 },
+  PREAD:    { name: 'PISTOL READ',   type: 'run', form: 'PISTOL', hand: 'read', aim: [22, -10], keep: [10, 42], key: 'RE', lag: 8 },
+  INVEER:   { name: 'INVERTED VEER', type: 'run', form: 'GUNL', hand: 'read', aim: [8, 46], keep: [22, 12], key: 'RE', pull: ['LG'], lag: 8 },
+  MIDREAD:  { name: 'MIDZONE READ',  type: 'run', form: 'TRIPS', hand: 'read', aim: [22, 14], keep: [10, -42], key: 'LE', lag: 8 },
+  SPDOPT:   { name: 'TRIPS OPTION',  type: 'run', form: 'TRIPS', hand: 'option', aim: [6, 46], lag: 2 },
+  QBDRAW:   { name: 'QB DRAW',       type: 'run', form: 'EMPTY', hand: 'keep', aim: [26, 2], delay: 14, lag: 20 },
+  QBSWEEP:  { name: 'QB SWEEP',      type: 'run', form: 'GUNL', hand: 'keep', aim: [10, 48], lead: 'RB', pull: ['RG', 'C'] },
+  QBCTR:    { name: 'QB COUNTER',    type: 'run', form: 'GUN', hand: 'keep', aim: [18, -22], lead: 'RB', pull: ['RG', 'RT'], lag: 6 },
+  INZONE:   { name: 'INSIDE ZONE',   type: 'run', form: 'GUN', hand: 'give', aim: [22, -6] },
+  SPLITZ:   { name: 'SPLIT ZONE',    type: 'run', form: 'PISTOL', hand: 'give', aim: [22, 8], lead: 'WRH', lag: 4 },
+  OUTZONE:  { name: 'OUTSIDE ZONE',  type: 'run', form: 'ACE', hand: 'give', aim: [10, 40], lag: 2 },
+  STRETCH:  { name: 'STRETCH',       type: 'run', form: 'PISTOL', hand: 'give', aim: [12, 38] },
+  DUO:      { name: 'DUO',           type: 'run', form: 'ACE2', hand: 'give', aim: [24, 10] },
+  POWER:    { name: 'POWER O',       type: 'run', form: 'IFB', hand: 'give', aim: [20, 22], lead: 'WRH', pull: ['LG'] },
+  ISO:      { name: 'ISO',           type: 'run', form: 'IFB', hand: 'give', aim: [26, 8], lead: 'WRH' },
+  FBGIVE:   { name: 'FB GIVE',       type: 'run', form: 'IFB', hand: 'give', back: 'WRH', aim: [26, -4], lag: 6 },
+  CRACK:    { name: 'CRACK TOSS',    type: 'run', form: 'IFB', hand: 'toss', aim: [12, 42], lag: -14, lead: 'WRH', pull: ['RT'] },
+  GUNPWR:   { name: 'GUN POWER',     type: 'run', form: 'GUNL', hand: 'give', aim: [18, 22], pull: ['LG'] },
+  CTREY:    { name: 'COUNTER TREY',  type: 'run', form: 'PISTOL', hand: 'give', aim: [18, -24], pull: ['RG', 'RT'], lag: 8 },
+  GTCTR:    { name: 'GT COUNTER',    type: 'run', form: 'WIDE', hand: 'give', aim: [18, -22], pull: ['RG', 'RT'], lag: 6 },
+  TRAP:     { name: 'TRAP',          type: 'run', form: 'GUN', hand: 'give', aim: [26, 0], pull: ['LG'], lag: 6 },
+  PINPULL:  { name: 'PIN & PULL',    type: 'run', form: 'ACE2', hand: 'give', aim: [12, 42], pull: ['RT', 'C'], lag: -8 },
+  BUCK:     { name: 'BUCK SWEEP',    type: 'run', form: 'JETM', hand: 'give', aim: [10, -48], pull: ['LG', 'RG'], lag: 6 },
+  DRAW:     { name: 'DRAW',          type: 'run', form: 'SHOOT', hand: 'give', aim: [26, 0], delay: 14, lag: 22 },
+  WIDEZ:    { name: 'WIDE ZONE',     type: 'run', form: 'WIDE', hand: 'give', aim: [16, -30] },
+  JET:      { name: 'JET SWEEP',     type: 'run', form: 'JETM', hand: 'give', back: 'WRH', aim: [0, 46], lag: -30 },
+  GUNTOSS:  { name: 'GUN TOSS',      type: 'run', form: 'GUNL', hand: 'toss', aim: [12, -46], pull: ['LT', 'LG'], lag: 8 },
+  // ---- quick game ----
+  STICK:    { name: 'STICK',         type: 'pass', form: 'TRIPS', quick: 1, routes: { TE: [[42, 0], [42, 10]], WRH: [[8, 0], [22, 22]], WRZ: [[210, 0]], WRX: [[36, 0], [100, 50]], RB: [[12, -30], [36, -34]] } },
+  SPACING:  { name: 'SPACING',       type: 'pass', form: 'BUNCH', quick: 1, routes: { TE: [[40, -14], [38, -18]], WRH: [[40, 0], [40, 4]], WRZ: [[14, 12], [34, 22]], WRX: [[56, 0], [48, 12]], RB: [[8, -22], [34, -28]] } },
+  SNAG:     { name: 'SNAG',          type: 'pass', form: 'BUNCH', quick: 1, routes: { TE: [[72, 0], [130, 40]], WRH: [[10, 14], [26, 30]], WRZ: [[34, -14], [38, -20]], WRX: [[44, 0], [110, 56]], RB: [[10, -26], [38, -32]] } },
+  HITCHES:  { name: 'HITCHES',       type: 'pass', form: 'SHOOT', quick: 1, routes: { WRX: [[48, 0], [40, 6]], WRZ: [[48, 0], [40, -6]], WRH: [[170, 4]], TE: [[170, -4]], RB: [[14, 20], [36, 28]] } },
+  QOUTS:    { name: 'QUICK OUTS',    type: 'pass', form: 'SHOOT', quick: 1, routes: { WRX: [[190, 0]], WRZ: [[190, 0]], WRH: [[40, 0], [44, -26]], TE: [[40, 0], [44, 26]], RB: [[24, 4], [40, 0]] } },
+  GLANCE:   { name: 'PA GLANCE',     type: 'pass', form: 'GUNL', quick: 1, fake: 1, routes: { WRX: [[44, 0], [150, 50]], WRZ: [[50, 0], [42, -6]], WRH: [[10, 6], [18, 16]], TE: [[30, 0], [60, -24]] } },
+  FADES:    { name: 'FADE & SLANT',  type: 'pass', form: 'WIDE', quick: 1, routes: { WRX: [[24, 0], [100, 56]], WRZ: [[80, 2], [240, 4]], WRH: [[30, 0], [36, -20]], TE: [[36, 0], [44, 16]], RB: [[18, 12], [36, 6]] } },
+  // ---- air raid ----
+  MESH:     { name: 'MESH',          type: 'pass', form: 'SHOOT', routes: { WRH: [[26, 24], [36, 84], [44, 112]], TE: [[34, -24], [30, -84], [38, -112]], WRX: [[80, 0], [180, 40]], WRZ: [[90, 0], [160, 6]], RB: [[8, 26], [50, 44]] } },
+  YCROSS:   { name: 'Y CROSS',       type: 'pass', form: 'GUN',  routes: { TE: [[34, -14], [100, -80], [110, -110]], WRX: [[220, 2]], WRH: [[44, 0], [48, -22]], WRZ: [[90, 0], [96, -34]], RB: [[12, 28], [36, 36]] } },
+  FOURV:    { name: 'FOUR GO',       type: 'pass', form: 'SHOOT', routes: { WRX: [[250, 0]], WRZ: [[250, 0]], WRH: [[70, 6], [230, 18]], TE: [[70, -6], [150, -30], [230, -40]], RB: [[24, 0], [44, 0]] } },
+  YSTICKGO: { name: 'STICK & GO',    type: 'pass', form: 'TRIPS', routes: { TE: [[42, 0], [42, 8], [200, 14]], WRH: [[10, 6], [30, 20]], WRZ: [[84, 0], [80, -26]], WRX: [[70, 0], [64, 10]], RB: [[14, -26], [40, -30]] } },
+  SHALLOW:  { name: 'SHALLOW CROSS', type: 'pass', form: 'SHOOT', routes: { WRH: [[16, 20], [28, 80], [36, 112]], TE: [[76, 0], [88, -40]], WRX: [[110, 0], [210, 44]], WRZ: [[84, 0], [76, -10]], RB: [[10, 24], [44, 40]] } },
+  CORNERS:  { name: 'Y CORNER',      type: 'pass', form: 'TRIPS', routes: { TE: [[80, 0], [160, 38]], WRH: [[14, 8], [30, 18]], WRZ: [[52, 0], [46, -8]], WRX: [[90, 0], [96, 40]], RB: [[14, -26], [40, -32]] } },
+  // ---- run and shoot / vertical spread ----
+  SWITCH:   { name: 'SWITCH',        type: 'pass', form: 'SHOOT', routes: { WRX: [[34, 22], [230, 34]], WRH: [[26, -20], [96, -30], [88, -31]], WRZ: [[34, -22], [90, -28], [84, -20]], TE: [[26, 20], [230, 30]], RB: [[14, 22], [36, 28]] } },
+  CHOICE:   { name: 'CHOICE',        type: 'pass', form: 'SHOOT', routes: { WRH: [[60, 0], [92, -26], [96, -34]], WRX: [[100, 0], [92, 8]], WRZ: [[130, 0], [118, 8]], TE: [[50, 0], [54, 22]], RB: [[14, -20], [30, -34]] } },
+  GOBALL:   { name: 'DEEP CHOICE',   type: 'pass', form: 'WIDE', routes: { WRZ: [[250, 2]], WRX: [[120, 0], [112, 10]], WRH: [[80, 0], [220, 40]], TE: [[60, 0], [56, -8]], RB: [[16, 20], [36, 30]] } },
+  DBLPOST:  { name: 'DOUBLE POST',   type: 'pass', form: 'WIDE', fake: 1, routes: { WRX: [[90, 0], [230, 60]], WRH: [[70, 0], [140, 30]], WRZ: [[110, 0], [104, -14]], TE: [[40, 0], [46, 18]] } },
+  SLOTFADE: { name: 'SLOT FADE',     type: 'pass', form: 'TRIPS', routes: { WRH: [[50, 4], [230, 14]], WRZ: [[46, 0], [40, -8]], TE: [[60, 0], [110, -50]], WRX: [[80, 0], [170, 44]], RB: [[14, -26], [40, -32]] } },
+  HITCHGO:  { name: 'HITCH & GO',    type: 'pass', form: 'WIDE', routes: { WRX: [[48, 0], [42, 5], [250, -2]], WRZ: [[70, 0], [64, -8]], WRH: [[60, 0], [100, 30]], TE: [[40, 0], [44, 20]], RB: [[18, 18], [38, 26]] } },
+  // ---- drop back ----
+  SMASH:    { name: 'SMASH',         type: 'pass', form: 'SHOOT', routes: { WRX: [[40, 0], [34, 6]], WRH: [[78, 0], [150, -38]], WRZ: [[40, 0], [34, -6]], TE: [[78, 0], [150, 38]], RB: [[24, 0], [42, -4]] } },
+  DAGGER:   { name: 'DAGGER',        type: 'pass', form: 'TRIPS', routes: { WRH: [[230, -10]], WRZ: [[112, 0], [118, -60]], TE: [[20, -20], [34, -90]], WRX: [[90, 0], [82, 10]], RB: [[14, -24], [40, -30]] } },
+  LEVELS:   { name: 'LEVELS',        type: 'pass', form: 'TRIPS', routes: { WRZ: [[36, 0], [44, -60]], WRH: [[80, 0], [88, -70]], TE: [[90, 0], [170, 40]], WRX: [[200, 0]], RB: [[14, -24], [42, -28]] } },
+  DRIVE:    { name: 'DRIVE',         type: 'pass', form: 'BUNCH', routes: { WRZ: [[18, -20], [30, -90], [36, -124]], TE: [[78, 0], [90, -50]], WRH: [[80, 0], [170, 30]], WRX: [[90, 0], [180, 44]], RB: [[10, 40], [34, 60]] } },
+  SAIL:     { name: 'SAIL',          type: 'pass', form: 'BUNCH', routes: { WRZ: [[230, 6]], TE: [[84, 0], [96, 36]], WRH: [[14, 14], [28, 30]], WRX: [[60, 0], [120, 70]], RB: [[16, -14], [38, -20]] } },
+  SCISSORS: { name: 'SCISSORS',      type: 'pass', form: 'TRIPS', routes: { WRZ: [[80, 0], [210, -56]], WRH: [[78, 0], [170, 28]], TE: [[40, 0], [36, -10]], WRX: [[70, 0], [62, 10]], RB: [[14, -24], [40, -30]] } },
+  COMEBACK: { name: 'COMEBACKS',     type: 'pass', form: 'ACE', routes: { WRX: [[120, 0], [106, -10]], WRZ: [[120, 0], [106, 10]], TE: [[70, 0], [80, -40]], WRH: [[180, 24]], RB: [[30, 24], [48, 34]] } },
+  DEEPOUT:  { name: 'DEEP OUTS',     type: 'pass', form: 'ACE', routes: { WRX: [[92, 6], [96, -14]], WRZ: [[92, -6], [96, 14]], WRH: [[190, 30]], TE: [[52, 0], [46, -8]], RB: [[30, -24], [46, -34]] } },
+  CURLFLAT: { name: 'CURL FLAT',     type: 'pass', form: 'ACE2', routes: { WRX: [[92, 0], [80, 12]], WRZ: [[92, 0], [80, -12]], TE: [[14, 10], [30, 28]], WRH: [[14, -10], [30, -28]], RB: [[40, 0], [58, 0]] } },
+  POSTDIG:  { name: 'POST DIG',      type: 'pass', form: 'GUN', routes: { WRX: [[110, 0], [230, 46]], WRZ: [[100, 0], [106, -64]], WRH: [[60, 0], [70, 40]], TE: [[40, 0], [46, 18]], RB: [[14, 20], [40, 28]] } },
+  TEXAS:    { name: 'ANGLE',         type: 'pass', form: 'GUN', routes: { RB: [[22, 24], [80, -22]], TE: [[180, 6]], WRX: [[90, 0], [82, 10]], WRZ: [[84, 0], [92, -30]], WRH: [[40, 0], [46, -20]] } },
+  WHEEL:    { name: 'RB WHEEL',      type: 'pass', form: 'GUN', routes: { RB: [[8, 40], [60, 58], [210, 58]], WRZ: [[70, 0], [200, -60]], TE: [[40, 0], [48, -40]], WRX: [[90, 0], [82, 10]], WRH: [[60, 0], [66, 20]] } },
+  TESEAM:   { name: 'TE SEAM',       type: 'pass', form: 'GUN2', routes: { TE: [[210, -14]], WRX: [[84, 0], [76, 10]], WRZ: [[84, 0], [76, -10]], RB: [[14, 28], [40, 38]], WRH: [[14, -28], [40, -38]] } },
+  // ---- play action and movement ----
+  BOOT:     { name: 'BOOTLEG',       type: 'pass', form: 'ACE', fake: 1, roll: -44, routes: { WRX: [[110, 0], [104, -10]], WRH: [[14, -4], [34, -26]], TE: [[40, -20], [90, -90]], WRZ: [[90, 0], [200, -70]] } },
+  WAGGLE:   { name: 'WAGGLE',        type: 'pass', form: 'IFB', fake: 1, roll: 44, routes: { WRZ: [[110, 0], [104, 8]], WRH: [[14, 34], [36, 60]], TE: [[90, 0], [160, 30]], WRX: [[70, 0], [110, 70]] } },
+  SPRINT:   { name: 'SPRINT OUT',    type: 'pass', form: 'TRIPS', roll: 42, routes: { WRZ: [[62, 0], [56, 6]], WRH: [[14, 8], [30, 22]], TE: [[80, 0], [150, 36]], WRX: [[80, 0], [100, 70]] } },
+  PACROSS:  { name: 'PA CROSSERS',   type: 'pass', form: 'PISTOL', fake: 1, routes: { WRX: [[90, 0], [220, 46]], WRZ: [[70, -6], [120, -90]], TE: [[40, 0], [60, -60]], WRH: [[60, 0], [66, -14]] } },
+  PABOMB:   { name: 'PA BOMB',       type: 'pass', form: 'ACE2', fake: 1, routes: { WRX: [[110, 0], [250, 44]], WRZ: [[250, 0]], TE: [[60, 0], [70, -50]], WRH: [[30, 0], [40, -24]] } },
+  YPOP:     { name: 'TE POP',        type: 'pass', form: 'PISTOL', quick: 1, fake: 1, routes: { TE: [[60, -8], [170, -14]], WRX: [[50, 0], [44, 8]], WRZ: [[50, 0], [44, -8]], WRH: [[30, 0], [36, -18]] } },
+  PASEAMS:  { name: 'PA SEAMS',      type: 'pass', form: 'WIDE', fake: 1, routes: { WRH: [[220, 14]], TE: [[220, -14]], WRX: [[80, 0], [72, 8]], WRZ: [[80, 0], [72, -8]] } },
+  PAFLOOD:  { name: 'PA FLOOD',      type: 'pass', form: 'GUNL', fake: 1, roll: 30, routes: { WRZ: [[220, 4]], WRH: [[80, 0], [90, 26]], TE: [[20, 8], [34, 30]], WRX: [[70, 0], [130, 70]] } },
+  // ---- option teams' passes: they look exactly like the runs ----
+  OPTPASS:  { name: 'OPTION PASS',   type: 'pass', form: 'FLEXM', fake: 1, roll: 34, routes: { WRZ: [[60, 0], [220, 4]], TE: [[24, 4], [44, 26]], WRX: [[80, 0], [190, 60]], WRH: [[-6, 46], [14, 74]] } },
+  FLEXV:    { name: 'FLEX VERTS',    type: 'pass', form: 'FLEX', fake: 1, routes: { WRH: [[210, 14]], TE: [[210, -14]], WRX: [[60, 0], [54, 10]], WRZ: [[240, 0]] } },
+  FBWHEEL:  { name: 'SLOT WHEEL',    type: 'pass', form: 'FLEX', fake: 1, routes: { TE: [[14, 20], [60, 32], [210, 32]], WRZ: [[60, 0], [180, -60]], WRX: [[90, 0], [180, 50]], WRH: [[40, 0], [60, 40]] } },
+  BONEPOST: { name: 'BONE POST',     type: 'pass', form: 'BONE', fake: 1, routes: { WRX: [[80, 0], [220, 56]], WRZ: [[90, 0], [84, -14]], TE: [[40, 24], [60, 44]], WRH: [[40, -24], [60, -44]] } },
+  READPASS: { name: 'READ PASS',     type: 'pass', form: 'GUN2', fake: 1, routes: { TE: [[40, 0], [190, 10]], WRZ: [[50, 0], [44, -8]], WRX: [[60, 0], [180, 56]], WRH: [[10, -30], [36, -46]] } },
+  // ---- screens ----
+  BUBBLE:   { name: 'BUBBLE',        type: 'pass', form: 'TRIPS', quick: 1, screen: 1, to: 'WRH', ol: ['RT'], routes: { WRH: [[-8, 8], [2, 16]], WRX: [[100, 0], [180, 30]], RB: [[14, -20], [40, -24]] } },
+  TUNNEL:   { name: 'TUNNEL SCREEN', type: 'pass', form: 'WIDE', quick: 1, screen: 1, to: 'WRX', ol: ['LG', 'LT', 'C'], routes: { WRX: [[6, 0], [-4, 26]], WRZ: [[160, 0]], TE: [[80, 0], [120, 10]], RB: [[10, 26], [34, 34]] } },
+  TESCREEN: { name: 'TE SCREEN',     type: 'pass', form: 'ACE2', quick: 1, screen: 1, to: 'TE', ol: ['RG', 'RT', 'C'], routes: { TE: [[2, 2], [-6, 4]], WRX: [[130, 0], [190, 30]], WRZ: [[150, 0]], WRH: [[60, 0], [70, 30]], RB: [[14, -24], [34, -34]] } },
+  SLIPSCR:  { name: 'SLIP SCREEN',   type: 'pass', form: 'PISTOL', quick: 1, screen: 1, ol: ['LG', 'LT', 'C'], routes: { RB: [[14, -14], [18, -32]], WRX: [[140, 0]], WRZ: [[110, 0], [180, -20]], WRH: [[90, 0], [96, 24]], TE: [[60, 0], [100, -10]] } },
+});
+for (const id of ['CORNERS', 'HITCHGO', 'SCISSORS', 'SAIL', 'GOBALL', 'POSTDIG', 'TEXAS', 'QOUTS', 'TUNNEL', 'DBLPOST', 'PABOMB', 'PACROSS', 'BOOT', 'LEVELS', 'FBWHEEL', 'FOURV', 'DAGGER', 'WAGGLE', 'YCROSS', 'CHOICE', 'COMEBACK']) PLAYS[id].tight = 9; // coverage reacts faster to these
+for (const id in PLAYS) if (PLAYS[id].type === 'pass' && !['SLANTS', 'PAPOST', 'FLOOD', 'VERTS', 'CURLS', 'SCREEN'].includes(id) && !PLAYS[id].tight) PLAYS[id].tight = 15;
+const SWAP = { LG: 'RG', RG: 'LG', LT: 'RT', RT: 'LT', LE: 'RE', RE: 'LE', DT1: 'DT2', DT2: 'DT1' }, swp = q => SWAP[q] || q, flipY = a => a && [a[0], -a[1]];
+for (const f of Object.keys(FORMS)) { const F = FORMS[f], M = {}; for (const q in F) M[swp(q)] = flipY(F[q]); if (F.WRX && F.WRZ) { M.WRX = flipY(F.WRX); M.WRZ = flipY(F.WRZ); } FORMS[f + '_L'] = M; }
+for (const id of Object.keys(PLAYS)) {
+  const P = PLAYS[id], M = Object.assign({}, P, { form: P.form + '_L', aim: flipY(P.aim), keep: flipY(P.keep), key: P.key && swp(P.key), pull: P.pull && P.pull.map(swp), ol: (P.ol || (P.screen ? ['RG', 'RT', 'C'] : undefined)), roll: P.roll ? -P.roll : undefined });
+  if (M.ol) M.ol = M.ol.map(swp); if (P.routes) { M.routes = {}; for (const q in P.routes) M.routes[q] = P.routes[q].map(flipY); } if (/ RT$/.test(P.name)) M.name = P.name.replace(/ RT$/, ' LT'); PLAYS[id + '_L'] = M;
+}
+// Names that fit the little boxes on the call screen (six letters)
+const SHORT = { DIVE: 'DIVE', SWEEP: 'SWEEP', TOSS: 'TOSS', COUNTER: 'CNTR', QBPOWER: 'QB PWR', OPTION: 'OPTION', SLANTS: 'SLANT', PAPOST: 'PA PST', FLOOD: 'FLOOD', VERTS: '4 VERT', CURLS: 'CURLS', SCREEN: 'SCREEN',
+  TRIPLE: 'TRIPLE', MIDLINE: 'MIDLIN', ROCKET: 'ROCKET', FBTRAP: 'FB TRP', FBDIVE: 'FB DIV', BONEOPT: 'BONE 3', LOADOPT: 'LOAD', QBFOLLOW: 'FOLLOW', GTRIPLE: 'GUN 3', PTRIPLE: 'PSTL 3', ZREAD: 'Z READ', PREAD: 'P READ', INVEER: 'INVEER', MIDREAD: 'M READ', SPDOPT: 'TR OPT', QBDRAW: 'QB DRW', QBSWEEP: 'QB SWP', QBCTR: 'QB CTR',
+  INZONE: 'IN ZON', SPLITZ: 'SPLIT', OUTZONE: 'O ZONE', STRETCH: 'STRTCH', DUO: 'DUO', POWER: 'POWER', ISO: 'ISO', FBGIVE: 'FB GIV', CRACK: 'CRACK', GUNPWR: 'G PWR', CTREY: 'C TREY', GTCTR: 'GT CTR', TRAP: 'TRAP', PINPULL: 'PIN PL', BUCK: 'BUCK', DRAW: 'DRAW', WIDEZ: 'W ZONE', JET: 'JET', GUNTOSS: 'G TOSS',
+  STICK: 'STICK', SPACING: 'SPACE', SNAG: 'SNAG', HITCHES: 'HITCH', QOUTS: 'Q OUTS', GLANCE: 'GLANCE', FADES: 'FADE', MESH: 'MESH', YCROSS: 'Y CROS', FOURV: '4 GO', YSTICKGO: 'STK GO', SHALLOW: 'SHALLO', CORNERS: 'Y CRNR', SWITCH: 'SWITCH', CHOICE: 'CHOICE', GOBALL: 'D CHCE', DBLPOST: '2 POST', SLOTFADE: 'S FADE', HITCHGO: 'HTCHGO',
+  SMASH: 'SMASH', DAGGER: 'DAGGER', LEVELS: 'LEVELS', DRIVE: 'DRIVE', SAIL: 'SAIL', SCISSORS: 'SCISSR', COMEBACK: 'CMBACK', DEEPOUT: 'D OUTS', CURLFLAT: 'CRLFLT', POSTDIG: 'PSTDIG', TEXAS: 'ANGLE', WHEEL: 'WHEEL', TESEAM: 'TE SM', BOOT: 'BOOT', WAGGLE: 'WAGGLE', SPRINT: 'SPRINT', PACROSS: 'PA CRS', PABOMB: 'PABOMB', YPOP: 'TE POP', PASEAMS: 'PA SMS', PAFLOOD: 'PA FLD',
+  OPTPASS: 'OPT PS', FLEXV: 'FLEX V', FBWHEEL: 'SWHEEL', BONEPOST: 'BNPOST', READPASS: 'RD PAS', BUBBLE: 'BUBBLE', TUNNEL: 'TUNNEL', TESCREEN: 'TE SCR', SLIPSCR: 'SLIP' };
+</script>
+<script>
 // The other 122 FBS schools, made by art/fbs.py from art/schools.txt. Real names, colors and conferences; placeholder players.
 // str follows the 2026 record and conference: 0 is an average SEC team.
 [
@@ -435,6 +570,150 @@ TEAMS.forEach(t => {
   t.bench = r.b.map((a, i) => i < 6 ? [a[0], a[1], rosterMan(['QB', 'RB', 'WRX', 'WRZ', 'WRH', 'TE'][i], [a[0], a[1], ...a[2]])] : a);
   if (t.stub) t.kr = t.pr = ['WRX', 'WRZ', 'WRH'].reduce((a, b) => t.starters[b].MS + t.starters[b].RS > t.starters[a].MS + t.starters[a].RS ? b : a, 'WRH'); t.stub = false;
 });
+</script>
+<script>
+// Who runs what. Made by art/books.py from real 2026 stats and scheme notes: 4 runs, 4 passes, then how often the school threw.
+// _L is the same play flipped to the other side.
+const BOOKS = {
+  TEX: [["OUTZONE_L", "STRETCH_L", "DUO_L", "SPLITZ", "CURLFLAT_L", "PABOMB", "PACROSS", "BOOT"], 0.508],
+  ALA: [["DUO_L", "PINPULL_L", "POWER", "STRETCH", "SNAG", "SCISSORS_L", "BOOT_L", "DRIVE"], 0.491],
+  ARK: [["ZREAD", "GTCTR", "INZONE", "WIDEZ_L", "FADES", "GOBALL_L", "PASEAMS", "TUNNEL_L"], 0.523],
+  AUB: [["ZREAD_L", "QBDRAW", "MIDREAD_L", "QBCTR", "GLANCE", "GOBALL", "CHOICE_L", "PASEAMS"], 0.5],
+  FLA: [["QBDRAW_L", "CTREY", "INZONE_L", "JET_L", "STICK_L", "PABOMB", "PACROSS", "SCREEN"], 0.442],
+  UGA: [["POWER", "ISO", "CRACK_L", "DUO", "CURLFLAT_L", "PABOMB", "TEXAS", "DEEPOUT_L"], 0.434],
+  UK: [["SWEEP_L", "CTREY_L", "BUCK", "TRAP", "SPACING_L", "FLOOD", "YPOP_L", "TESEAM_L"], 0.495],
+  LSU: [["ZREAD", "QBDRAW", "WIDEZ_L", "INZONE", "GLANCE_L", "GOBALL_L", "DBLPOST_L", "FADES_L"], 0.522],
+  MSST: [["GTCTR", "WIDEZ_L", "INZONE", "DRAW", "FADES", "GOBALL", "DBLPOST", "HITCHGO"], 0.52],
+  MIZ: [["OUTZONE", "STRETCH_L", "SPLITZ", "DUO", "DAGGER_L", "BOOT", "PACROSS", "WAGGLE_L"], 0.504],
+  MISS: [["ZREAD", "GTCTR_L", "INZONE", "WIDEZ", "GLANCE", "PASEAMS_L", "BUBBLE", "HITCHGO"], 0.539],
+  SC: [["ZREAD", "QBPOWER_L", "QBSWEEP", "GTCTR_L", "GLANCE", "PASEAMS", "HITCHGO_L", "DBLPOST"], 0.501],
+  TENN: [["GTCTR", "INZONE_L", "WIDEZ", "TRAP", "GLANCE_L", "GOBALL_L", "CHOICE", "DBLPOST"], 0.402],
+  TAMU: [["SPLITZ_L", "INZONE_L", "COUNTER", "JET", "SNAG", "SLOTFADE", "PACROSS", "STICK_L"], 0.494],
+  VAN: [["QBPOWER", "PREAD_L", "CTREY", "BUCK_L", "SNAG", "DAGGER", "PACROSS", "TESEAM_L"], 0.541],
+  ARMY: [["TRIPLE", "FBTRAP_L", "LOADOPT", "QBCTR_L", "OPTPASS", "FBWHEEL_L", "BONEPOST_L", "SPRINT_L"], 0.174],
+  CLT: [["MIDREAD_L", "OPTION_L", "INVEER", "SPDOPT_L", "YPOP_L", "PASEAMS_L", "BUBBLE", "SPRINT_L"], 0.537],
+  ECU: [["DRAW", "GUNTOSS_L", "TRAP_L", "WIDEZ_L", "HITCHES", "FOURV_L", "MESH_L", "SHALLOW_L"], 0.492],
+  FAU: [["DRAW_L", "GUNTOSS", "WIDEZ", "COUNTER_L", "HITCHES_L", "FOURV", "SHALLOW_L", "MESH_L"], 0.563],
+  MEM: [["INZONE", "GTCTR", "WIDEZ_L", "GUNTOSS_L", "GLANCE", "PASEAMS", "DBLPOST", "SLOTFADE"], 0.443],
+  NAVY: [["MIDLINE", "ROCKET", "GTRIPLE", "QBFOLLOW_L", "OPTPASS_L", "FLEXV", "READPASS", "WAGGLE_L"], 0.206],
+  UNT: [["QBDRAW", "DRAW_L", "TRAP", "SWEEP_L", "STICK", "FOURV", "CORNERS", "YCROSS_L"], 0.465],
+  RICE: [["GTRIPLE", "ZREAD", "PTRIPLE_L", "SPDOPT", "READPASS", "GLANCE", "BUBBLE", "WHEEL_L"], 0.257],
+  USF: [["MIDREAD_L", "INVEER", "SPDOPT", "QBCTR_L", "SNAG_L", "VERTS_L", "READPASS_L", "WHEEL"], 0.486],
+  TEM: [["QBPOWER_L", "ZREAD_L", "GUNPWR", "CTREY", "GLANCE", "PABOMB_L", "PACROSS", "VERTS_L"], 0.436],
+  TULN: [["OUTZONE_L", "TOSS", "TRAP_L", "SPLITZ_L", "SPACING_L", "FLOOD", "WAGGLE_L", "TEXAS"], 0.53],
+  TLSA: [["JET", "CTREY_L", "SWEEP_L", "TRAP_L", "CURLS_L", "FLOOD_L", "PACROSS_L", "SMASH_L"], 0.508],
+  UAB: [["GUNPWR_L", "INZONE", "TRAP_L", "GTCTR_L", "GLANCE", "DAGGER_L", "STICK", "SMASH"], 0.417],
+  UTSA: [["DRAW", "TRAP_L", "GUNTOSS_L", "JET_L", "HITCHES", "FOURV_L", "MESH_L", "YCROSS"], 0.488],
+  BC: [["MIDREAD_L", "INVEER", "QBCTR", "SPDOPT", "CURLFLAT", "PAPOST", "COMEBACK", "DEEPOUT"], 0.466],
+  CAL: [["TOSS", "CRACK_L", "DIVE", "POWER_L", "CURLFLAT", "DAGGER_L", "DEEPOUT_L", "TEXAS"], 0.623],
+  CLEM: [["ZREAD_L", "QBPOWER", "GUNPWR", "INZONE_L", "GLANCE", "PABOMB", "STICK", "BUBBLE_L"], 0.484],
+  DUKE: [["GUNPWR_L", "BUCK", "TOSS", "TRAP", "SPACING_L", "PABOMB_L", "TESEAM_L", "SCREEN_L"], 0.508],
+  FSU: [["PREAD", "ZREAD_L", "CTREY", "INZONE_L", "SNAG", "DAGGER_L", "PACROSS_L", "PAFLOOD_L"], 0.48],
+  GT: [["DUO", "POWER_L", "OUTZONE_L", "ISO", "CURLFLAT_L", "PABOMB", "TESEAM_L", "COMEBACK_L"], 0.507],
+  LOU: [["QBSWEEP_L", "OUTZONE", "STRETCH_L", "COUNTER", "CURLS", "DAGGER_L", "BOOT_L", "POSTDIG"], 0.47],
+  MIA: [["GUNPWR", "BUCK_L", "SWEEP_L", "SPLITZ", "STICK", "DAGGER", "PAFLOOD_L", "POSTDIG_L"], 0.529],
+  NCSU: [["QBSWEEP", "QBPOWER_L", "CTREY_L", "TRAP", "YPOP", "FLOOD_L", "TESEAM_L", "SLIPSCR_L"], 0.509],
+  UNC: [["CRACK_L", "TOSS", "POWER", "DUO", "CURLFLAT", "DAGGER_L", "PAPOST", "DRIVE"], 0.543],
+  PITT: [["DRAW_L", "INZONE", "WIDEZ_L", "GUNTOSS", "STICK", "FOURV_L", "MESH", "YCROSS"], 0.508],
+  SMU: [["INZONE_L", "GTCTR", "JET", "SWEEP_L", "SLANTS", "SLOTFADE_L", "GLANCE", "BUBBLE"], 0.536],
+  STAN: [["POWER_L", "DUO", "ISO", "CRACK_L", "CURLFLAT", "PABOMB", "TESEAM_L", "DEEPOUT_L"], 0.545],
+  SYR: [["POWER_L", "DIVE", "ISO_L", "TOSS", "CURLFLAT", "PAPOST", "COMEBACK", "DRIVE"], 0.519],
+  UVA: [["QBPOWER_L", "CTREY_L", "BUCK", "PINPULL_L", "STICK", "DAGGER_L", "PACROSS_L", "WHEEL"], 0.452],
+  VT: [["DUO", "POWER", "ISO_L", "CRACK", "YPOP_L", "PABOMB_L", "TESEAM", "TEXAS"], 0.554],
+  WAKE: [["QBPOWER", "GTCTR_L", "GUNPWR", "INZONE", "GLANCE_L", "VERTS_L", "PAFLOOD_L", "BUBBLE_L"], 0.45],
+  APP: [["ZREAD_L", "INVEER", "INZONE", "OPTION_L", "GLANCE_L", "PASEAMS_L", "BUBBLE", "YPOP_L"], 0.51],
+  CCU: [["OUTZONE", "POWER_L", "DUO", "ISO_L", "CURLFLAT_L", "PABOMB", "COMEBACK_L", "DRIVE"], 0.518],
+  GASO: [["QBDRAW", "GUNTOSS", "WIDEZ_L", "DRAW_L", "STICK_L", "FOURV", "SHALLOW", "MESH"], 0.571],
+  GAST: [["ISO_L", "TOSS_L", "POWER", "OUTZONE_L", "CURLFLAT", "PABOMB_L", "COMEBACK", "WAGGLE_L"], 0.451],
+  JMU: [["ZREAD_L", "GTCTR", "INZONE_L", "SPLITZ", "GLANCE", "SLOTFADE_L", "BUBBLE_L", "SLANTS"], 0.471],
+  MRSH: [["ZREAD_L", "PREAD", "QBSWEEP", "QBPOWER_L", "GLANCE", "PASEAMS", "BUBBLE", "YPOP_L"], 0.458],
+  ODU: [["INVEER", "PREAD", "OPTION", "SPDOPT_L", "GLANCE_L", "PASEAMS_L", "YPOP_L", "WHEEL_L"], 0.55],
+  ARST: [["PREAD", "MIDREAD", "JET_L", "PINPULL", "SNAG_L", "FLOOD_L", "PAFLOOD", "SMASH_L"], 0.509],
+  UL: [["QBPOWER_L", "QBSWEEP_L", "ZREAD", "GUNPWR_L", "GLANCE", "VERTS_L", "PAFLOOD", "PACROSS_L"], 0.37],
+  LT: [["QBPOWER_L", "QBDRAW_L", "GUNPWR", "GTCTR_L", "STICK_L", "DAGGER", "PACROSS", "SMASH"], 0.496],
+  USA: [["PINPULL_L", "GUNPWR_L", "DUO_L", "CTREY", "SLANTS", "DAGGER_L", "PABOMB", "POSTDIG_L"], 0.41],
+  USM: [["SWEEP_L", "INZONE_L", "WIDEZ_L", "SPLITZ", "GLANCE_L", "PASEAMS", "STICK_L", "BUBBLE"], 0.541],
+  TROY: [["QBDRAW_L", "GTCTR", "WIDEZ_L", "GUNTOSS", "FADES", "GOBALL", "DBLPOST", "CHOICE_L"], 0.479],
+  ULM: [["QBPOWER", "ZREAD_L", "OPTION", "CTREY", "SNAG", "VERTS", "PAFLOOD", "BUBBLE_L"], 0.484],
+  ILL: [["CRACK_L", "PINPULL_L", "DUO", "COUNTER_L", "CURLS_L", "SCISSORS", "BOOT", "DRIVE"], 0.534],
+  IU: [["INZONE", "GTCTR", "SWEEP_L", "WIDEZ", "GLANCE_L", "PASEAMS", "SLOTFADE", "BUBBLE"], 0.437],
+  IOWA: [["DUO", "PINPULL", "SPLITZ", "CRACK_L", "YPOP", "PABOMB_L", "PACROSS", "BOOT_L"], 0.446],
+  MD: [["ZREAD_L", "JET", "INZONE_L", "DRAW_L", "STICK", "FOURV_L", "YCROSS", "MESH"], 0.553],
+  MICH: [["QBPOWER_L", "QBSWEEP", "ZREAD_L", "INVEER_L", "GLANCE_L", "VERTS", "BUBBLE_L", "PAFLOOD_L"], 0.434],
+  MSU: [["OUTZONE", "COUNTER", "STRETCH_L", "DUO_L", "SPACING_L", "SCISSORS_L", "BOOT_L", "SCREEN_L"], 0.481],
+  MINN: [["PINPULL_L", "STRETCH", "DUO_L", "COUNTER_L", "SNAG_L", "DAGGER_L", "TEXAS", "POSTDIG_L"], 0.574],
+  NEB: [["QBSWEEP", "QBPOWER_L", "JET", "DRAW_L", "QOUTS", "FOURV", "YCROSS", "MESH_L"], 0.498],
+  NU: [["PREAD_L", "BUCK", "JET_L", "CTREY", "SNAG", "DAGGER_L", "PACROSS", "PAFLOOD_L"], 0.451],
+  OSU: [["OUTZONE", "STRETCH", "DUO_L", "SPLITZ", "CURLFLAT", "PABOMB", "BOOT_L", "WAGGLE"], 0.508],
+  ORE: [["OUTZONE_L", "COUNTER_L", "TOSS", "ISO_L", "CURLFLAT", "PABOMB", "POSTDIG", "COMEBACK"], 0.536],
+  PSU: [["DUO_L", "POWER", "ISO_L", "CRACK_L", "CURLFLAT_L", "PABOMB", "TESEAM_L", "TESCREEN"], 0.473],
+  PUR: [["TRAP_L", "COUNTER_L", "DRAW", "SWEEP", "HITCHES_L", "FOURV_L", "SHALLOW", "MESH_L"], 0.537],
+  RUTG: [["DIVE_L", "ISO", "POWER", "CRACK_L", "CURLFLAT", "PAPOST", "DEEPOUT_L", "LEVELS"], 0.486],
+  UCLA: [["GUNPWR", "INZONE", "GTCTR", "SWEEP_L", "GLANCE", "PABOMB_L", "WHEEL_L", "PACROSS"], 0.461],
+  USC: [["INZONE_L", "GTCTR", "SWEEP_L", "DRAW", "STICK_L", "FOURV_L", "MESH", "SHALLOW_L"], 0.518],
+  WASH: [["OUTZONE", "TOSS", "DIVE", "ISO_L", "CURLFLAT_L", "SCISSORS", "DRIVE_L", "LEVELS"], 0.608],
+  WIS: [["ZREAD_L", "PREAD", "OUTZONE_L", "STRETCH", "GLANCE", "DAGGER", "PACROSS_L", "WAGGLE_L"], 0.425],
+  ARIZ: [["QBDRAW", "DRAW_L", "GUNTOSS_L", "JET", "QOUTS", "FOURV", "YCROSS", "MESH"], 0.571],
+  ASU: [["PREAD", "STRETCH_L", "OUTZONE_L", "COUNTER", "CURLS", "SCISSORS", "BOOT", "POSTDIG_L"], 0.539],
+  BYU: [["QBCTR", "SPDOPT", "JET", "OUTZONE_L", "YPOP_L", "DAGGER", "PACROSS", "PAFLOOD_L"], 0.441],
+  BAY: [["DRAW_L", "GUNTOSS", "WIDEZ", "INZONE", "STICK", "FOURV_L", "YCROSS", "SHALLOW_L"], 0.557],
+  CIN: [["INVEER_L", "MIDREAD", "OUTZONE_L", "STRETCH_L", "YPOP", "DAGGER_L", "BOOT_L", "PACROSS"], 0.44],
+  COLO: [["GUNPWR", "GTCTR_L", "INZONE_L", "BUCK", "GLANCE", "PABOMB_L", "PACROSS_L", "STICK"], 0.479],
+  HOU: [["PREAD", "SPDOPT", "JET_L", "CTREY", "SNAG_L", "FLOOD", "PAFLOOD_L", "SMASH"], 0.446],
+  ISU: [["DUO_L", "ISO_L", "POWER", "CRACK_L", "CURLFLAT_L", "PAPOST_L", "WAGGLE_L", "PABOMB"], 0.436],
+  KU: [["PREAD_L", "QBCTR_L", "GUNPWR", "JET", "SNAG", "SCISSORS_L", "PAFLOOD_L", "SMASH_L"], 0.409],
+  KSU: [["OPTION_L", "MIDREAD_L", "ZREAD_L", "SPDOPT", "GLANCE_L", "VERTS_L", "BUBBLE_L", "YPOP"], 0.472],
+  OKST: [["WIDEZ", "DRAW_L", "GUNTOSS_L", "COUNTER", "HITCHES", "FOURV", "YCROSS", "SHALLOW_L"], 0.533],
+  TCU: [["POWER", "ISO_L", "DUO", "OUTZONE_L", "CURLFLAT", "PABOMB", "TESEAM_L", "WAGGLE_L"], 0.551],
+  TTU: [["ZREAD_L", "INZONE", "GTCTR_L", "SWEEP_L", "GLANCE", "SLOTFADE_L", "BUBBLE_L", "SLANTS"], 0.452],
+  UCF: [["INVEER", "ZREAD", "OPTION", "JET_L", "GLANCE_L", "PASEAMS", "BUBBLE_L", "SNAG"], 0.524],
+  UTAH: [["QBPOWER_L", "QBSWEEP", "PREAD_L", "INVEER_L", "GLANCE", "PASEAMS", "WHEEL", "PAFLOOD_L"], 0.471],
+  WVU: [["ZREAD_L", "PREAD", "QBPOWER_L", "OPTION_L", "GLANCE_L", "VERTS", "PAFLOOD_L", "BUBBLE"], 0.323],
+  ND: [["DRAW", "DUO_L", "PINPULL", "TOSS", "SPACING", "PABOMB", "POSTDIG_L", "TEXAS"], 0.473],
+  CONN: [["PREAD_L", "SWEEP_L", "SPLITZ_L", "INZONE", "STICK_L", "SLOTFADE", "PASEAMS", "LEVELS"], 0.455],
+  AKR: [["PREAD_L", "INZONE", "SPLITZ_L", "JET_L", "STICK_L", "SLOTFADE", "GLANCE_L", "LEVELS"], 0.509],
+  BALL: [["QBSWEEP_L", "QBPOWER", "JET", "PREAD", "SNAG_L", "SCISSORS_L", "PAFLOOD", "WHEEL"], 0.516],
+  BGSU: [["DUO", "CTREY_L", "POWER_L", "ISO", "YPOP", "PABOMB", "TESEAM", "TESCREEN"], 0.46],
+  BUFF: [["BUCK", "CTREY_L", "STRETCH", "TRAP", "SNAG", "SCISSORS", "PAFLOOD", "TESEAM_L"], 0.443],
+  CMU: [["QBPOWER_L", "QBSWEEP", "DUO_L", "POWER_L", "CURLFLAT", "PABOMB_L", "WAGGLE_L", "BOOT"], 0.367],
+  EMU: [["SPLITZ", "WIDEZ_L", "INZONE", "GUNPWR_L", "SLANTS_L", "SLOTFADE_L", "STICK", "LEVELS_L"], 0.554],
+  KENT: [["ZREAD_L", "JET", "SPLITZ_L", "INZONE", "SLANTS", "PASEAMS", "BUBBLE", "WHEEL_L"], 0.526],
+  MASS: [["PREAD_L", "DUO_L", "STRETCH", "POWER_L", "CURLFLAT", "DAGGER", "BOOT", "DRIVE"], 0.446],
+  M_OH: [["STRETCH", "COUNTER_L", "TOSS_L", "DUO_L", "STICK", "DAGGER_L", "PAPOST", "SCISSORS"], 0.437],
+  OHIO: [["PREAD", "ZREAD", "QBPOWER_L", "QBSWEEP_L", "YPOP", "PASEAMS", "SPRINT", "READPASS_L"], 0.43],
+  SAC: [["GUNPWR", "SWEEP", "SPLITZ_L", "INZONE_L", "SNAG", "SLOTFADE", "PAFLOOD", "SPACING"], 0.549],
+  TOL: [["JET", "GUNTOSS_L", "SPLITZ", "INZONE", "GLANCE_L", "SLOTFADE", "SLANTS", "TUNNEL_L"], 0.454],
+  WMU: [["MIDREAD", "SPDOPT", "INVEER", "QBCTR_L", "YPOP", "VERTS_L", "PAFLOOD_L", "READPASS_L"], 0.393],
+  AFA: [["TRIPLE_L", "MIDLINE_L", "ROCKET", "INVEER_L", "OPTPASS", "FBWHEEL_L", "FLEXV", "YPOP"], 0.138],
+  HAW: [["DRAW", "TRAP_L", "WIDEZ_L", "GUNTOSS", "QOUTS", "SWITCH_L", "CHOICE_L", "HITCHES_L"], 0.652],
+  NEV: [["DRAW_L", "INZONE_L", "JET_L", "GUNTOSS", "STICK", "FOURV", "MESH", "YCROSS_L"], 0.444],
+  UNM: [["ZREAD_L", "SPLITZ", "INZONE", "JET_L", "GLANCE_L", "SLOTFADE", "YPOP_L", "POSTDIG"], 0.388],
+  NDSU: [["POWER_L", "ISO", "OUTZONE", "DUO", "CURLFLAT", "PABOMB", "BOOT", "COMEBACK"], 0.427],
+  NIU: [["PREAD", "SWEEP", "GUNPWR", "SPLITZ_L", "STICK_L", "SLOTFADE_L", "SPACING", "LEVELS"], 0.569],
+  SJSU: [["DRAW_L", "TRAP", "GUNTOSS", "WIDEZ", "HITCHES_L", "FOURV_L", "CHOICE", "SWITCH"], 0.549],
+  UNLV: [["ZREAD_L", "QBPOWER", "OPTION_L", "QBCTR_L", "GLANCE", "VERTS_L", "SPRINT_L", "WHEEL_L"], 0.444],
+  UTEP: [["INVEER", "ZREAD", "QBCTR", "SPDOPT_L", "GLANCE", "PASEAMS_L", "BUBBLE_L", "WHEEL_L"], 0.466],
+  WYO: [["PREAD", "POWER_L", "DUO_L", "PINPULL_L", "YPOP_L", "FLOOD_L", "TESEAM_L", "TESCREEN_L"], 0.427],
+  BOIS: [["STRETCH", "OUTZONE_L", "COUNTER", "DUO", "SPACING_L", "SCISSORS_L", "PACROSS", "SAIL"], 0.45],
+  CSU: [["PREAD", "GUNPWR_L", "SPLITZ", "SWEEP", "SPACING_L", "SLOTFADE", "PAFLOOD", "WHEEL_L"], 0.542],
+  FRES: [["DUO", "CTREY_L", "CRACK", "SPLITZ", "SPACING_L", "PABOMB_L", "TESEAM", "TEXAS"], 0.494],
+  ORST: [["OUTZONE_L", "TOSS", "TRAP", "SPLITZ_L", "SPACING_L", "FLOOD_L", "DRIVE_L", "TEXAS"], 0.6],
+  SDSU: [["GTCTR", "WIDEZ", "INZONE_L", "TRAP_L", "FADES", "GOBALL_L", "DBLPOST_L", "TUNNEL"], 0.458],
+  TXST: [["ZREAD_L", "SWEEP", "INZONE", "JET_L", "STICK", "PASEAMS", "TUNNEL", "SLANTS"], 0.415],
+  USU: [["QBPOWER_L", "ZREAD_L", "INVEER", "QBCTR_L", "GLANCE", "VERTS", "WHEEL_L", "BUBBLE_L"], 0.512],
+  WSU: [["INVEER", "PREAD_L", "QBSWEEP_L", "SPDOPT", "GLANCE", "PASEAMS", "STICK_L", "BUBBLE"], 0.504],
+  DEL: [["QBPOWER", "QBSWEEP_L", "DRAW", "WIDEZ_L", "STICK", "FOURV", "MESH_L", "SHALLOW"], 0.605],
+  FIU: [["GTCTR", "SPLITZ_L", "JET", "WIDEZ", "SNAG", "PASEAMS_L", "BUBBLE", "STICK"], 0.529],
+  JXST: [["QBPOWER", "QBSWEEP_L", "ZREAD_L", "MIDREAD_L", "GLANCE", "VERTS", "PAFLOOD", "READPASS_L"], 0.484],
+  KENN: [["ZREAD_L", "QBDRAW_L", "GTCTR", "WIDEZ", "FADES", "GOBALL", "CHOICE", "HITCHGO_L"], 0.555],
+  LIB: [["ZREAD_L", "PREAD", "OPTION_L", "SPDOPT", "GLANCE", "PASEAMS_L", "READPASS_L", "SPRINT"], 0.391],
+  MTSU: [["PINPULL_L", "GUNPWR", "BUCK_L", "TRAP_L", "SPACING_L", "SCISSORS_L", "BOOT", "SCREEN"], 0.534],
+  MOST: [["SPLITZ_L", "COUNTER", "JET", "INZONE", "SLANTS", "SLOTFADE", "GLANCE", "TUNNEL_L"], 0.527],
+  NMSU: [["INZONE", "SWEEP_L", "GUNTOSS", "DRAW", "STICK", "PASEAMS", "TUNNEL", "GLANCE"], 0.525],
+  SHSU: [["DRAW", "GUNTOSS_L", "TRAP_L", "SWEEP_L", "QOUTS_L", "FOURV", "SHALLOW_L", "MESH"], 0.575],
+  WKU: [["QBDRAW", "OPTION_L", "INVEER", "JET", "STICK_L", "FOURV", "YCROSS", "SHALLOW_L"], 0.531],
+};
+TEAMS.forEach(t => { const b = BOOKS[t.id]; if (b) { t.book = b[0]; t.passLean = b[1]; } });
 </script>
 <script>
 // The real 2026 regular season, one line a week: home team, visitor, neutral site, conference game. Week 14 is the conference title games, set by the standings.
@@ -1101,6 +1380,11 @@ function maybeHurt(c) {
   return { team: c.team, p: c.r, x: c.x, y: c.y, face: c.face };
 }
 const ratingOf = (team, pos) => { const s = G.teams[team].starters; return s[pos] || s.WRH; };
+// Jumping: a man's speed plus his own spring (the rosters don't list it, so this is our estimate). High jump and high hands = he can go up over people.
+const LEAPERS = ['RB', 'WRX', 'WRZ', 'WRH', 'TE'];
+function jumpRate(r) { let h = 7; for (const c of r.name + r.num) h = (h * 31 + c.charCodeAt(0)) % 9973; const v = r.MS * 0.4 + r.RS * 0.2 + (h % 100) * 0.55 - 3; return [6, 13, 19, 25, 31, 38, 44, 50, 56, 63, 69, 75, 81, 88, 94, 100].reduce((a, b) => Math.abs(b - v) < Math.abs(a - v) ? b : a); }
+TEAMS.forEach(t => { LEAPERS.forEach(k => { t.starters[k].JP = t.fcs ? 40 : jumpRate(t.starters[k]); }); t.bench.forEach((b, i) => { if (b[2] && i > 0 && i < 6) b[2].JP = t.fcs ? 40 : jumpRate(b[2]); }); });
+const leaper = r => r.JP >= 69 && r.REC >= 69;
 function mkP(team, pos, r, x, y, face) { return { team, pos, r, x, y, vx: 0, vy: 0, dvx: 0, dvy: 0, face, st: 'run', t: 0, sp: 1, eng: null, inv: 0, wp: 0, ax: 0, ay: 0, moving: 0 }; }
 const SPD = 0.81; // sets the pace: a fast man covers about 7.5 yards a second, timed from the original
 const topSp = p => (0.95 + p.r.MS * 0.0032 + p.r.RS * 0.0010) * SPD;
@@ -1126,7 +1410,8 @@ function lineUp() {
   const o = G.poss, df = other(o), d = dirOf(o), bx = G.losX, F = FORMS[G.play.form], S = G.teams[o].starters, D = G.teams[df].starters; G.ps = [];
   OFF_POS.forEach(q => { const p = mkP(o, q, S[q], bx + d * F[q][0], FC + F[q][1], d); p.hx = p.x; p.hy = p.y; G.ps.push(p); });
   const room = (100 - G.yl) * 8 + 64;
-  DEF_POS.forEach(q => { let [ox, oy] = DEF_SET[q]; const m = COVER[q]; if (q === 'LCB' || q === 'RCB' || q === 'NB') oy = F[m][1]; if (G.dcall === 'run' && (q === 'SS' || q === 'WLB' || q === 'MLB')) ox -= 10; ox = Math.min(ox, Math.max(12, room - (q === 'FS' ? 0 : 10))); const p = mkP(df, q, D[q], bx + d * ox, FC + oy, -d); p.hx = p.x; p.hy = p.y; G.ps.push(p); });
+  const side = Math.sign(F.TE[1]) || 1, wide = q => Math.abs(F[q][1]) >= 40;
+  DEF_POS.forEach(q => { let [ox, oy] = DEF_SET[q]; const m = COVER[q]; if (q === 'MLB') { oy = wide('TE') ? F.TE[1] * 0.95 : oy * side; } if (q === 'WLB') oy = wide('RB') ? F.RB[1] * 0.6 : oy * side; if (q === 'LCB' || q === 'RCB' || q === 'NB') oy = F[m][1]; if (G.dcall === 'run' && (q === 'SS' || q === 'WLB' || q === 'MLB')) ox -= 10; ox = Math.min(ox, Math.max(12, room - (q === 'FS' ? 0 : 10))); const p = mkP(df, q, D[q], bx + d * ox, FC + oy, -d); p.hx = p.x; p.hy = p.y; G.ps.push(p); });
 }
 const at = q => G.ps.find(p => p.pos === q && p.team === G.poss), dat = q => G.ps.find(p => p.pos === q && p.team !== G.poss && DEF_POS.includes(q));
 function startSet() {
@@ -1209,12 +1494,12 @@ function stepCall(inp) {
 function snap() {
   G.ph = 'live'; G.lt = 0; G.frac = 0; G.stats[G.poss].plays++; const qb = at('QB'); ev('snap');
   G.car = qb; G.ball.st = 'held'; G.sel[G.poss] = qb;
-  const P = G.play; if (P.type === 'run') G.ex = { kind: P.hand, back: P.hand === 'keep' ? qb : at('RB'), done: P.hand === 'keep' };
+  const P = G.play; G.aim = P.aim; if (P.type === 'run') { const two = P.hand === 'read' || P.hand === 'triple'; G.ex = { kind: P.hand, back: P.hand === 'keep' ? qb : P.hand === 'read' ? null : at(P.back || 'RB'), dive: two ? at('RB') : null, mesh: two, done: P.hand === 'keep' }; }
   assignBlocks();
 }
 function assignBlocks() {
-  const P = G.play, bl = ['C', 'LG', 'RG', 'LT', 'RT', 'TE', 'RB', 'WRH', 'WRX', 'WRZ'].map(at).filter(p => p && !(P.routes && P.routes[p.pos]) && p !== (G.ex && G.ex.back)); const used = new Set();
-  bl.forEach(b => { b.job = 'block'; if (P.pull && P.pull.includes(b.pos)) { b.job = 'pull'; return; } if (b.pos === P.lead) { b.job = 'pull'; return; } let best = null, bs = 1e9; G.ps.forEach(q => { if (q.team === b.team || used.has(q)) return; const s = dist(b, q) + (q.pos === 'SS' || q.pos === 'FS' ? 60 : 0) + (['LE', 'DT1', 'DT2', 'RE'].includes(q.pos) ? -20 : 0); if (s < bs) { bs = s; best = q; } }); if (best) { used.add(best); b.mark = best; } });
+  const P = G.play, bl = ['C', 'LG', 'RG', 'LT', 'RT', 'TE', 'RB', 'WRH', 'WRX', 'WRZ'].map(at).filter(p => p && !(P.routes && P.routes[p.pos]) && !(G.ex && (p === G.ex.back || p === G.ex.dive))); const used = new Set();
+  bl.forEach(b => { b.job = 'block'; if (P.pull && P.pull.includes(b.pos)) { b.job = 'pull'; return; } if (b.pos === P.lead) { b.job = 'pull'; return; } let best = null, bs = 1e9; G.ps.forEach(q => { if (q.team === b.team || used.has(q) || q.pos === P.key) return; const s = dist(b, q) + (q.pos === 'SS' || q.pos === 'FS' ? 60 : 0) + (['LE', 'DT1', 'DT2', 'RE'].includes(q.pos) ? -20 : 0); if (s < bs) { bs = s; best = q; } }); if (best) { used.add(best); b.mark = best; } });
 }
 
 // ---------- per-frame AI ----------
@@ -1230,7 +1515,7 @@ function human(p, i) { // returns true when the player is under direct control
   const t = p.team, c = G.car; if (!free(p)) return true;
   let dx = i.dx, dy = i.dy; if (!dx && !dy && i.m && i.m.down && i.mx != null) { const a = i.mx - p.x, b = i.my - p.y; if (hyp(a, b) > 6) { dx = a; dy = b; } }
   if (p === c) {
-    if (G.ex && !G.ex.done && G.ex.kind !== 'option') return false; // handoff in progress
+    if (G.ex && !G.ex.done && G.ex.kind !== 'option') { if (G.ex.mesh && i.aP) G.ex.want = true; if (G.ex.mesh) G.ex.held = !!(i.a || (i.m && i.m.l)); return false; } // handoff in progress
     if (G.ex && G.ex.kind === 'option' && !G.ex.done && i.aP) { pitch(); return true; }
     if (canPass() && p.pos === 'QB') { if (i.bP) { G.tgt = (G.tgt + 1) % G.tgts.length; ev('ui'); }
       if (i.m && i.m.l && i.mx != null) { let b = -1, bd = 18; G.tgts.forEach((q, n) => { const d = hyp(q.x - i.mx, q.y - i.my); if (d < bd) { bd = d; b = n; } }); if (b >= 0) { G.tgt = b; G.chg = 1; return true; } }
@@ -1239,7 +1524,7 @@ function human(p, i) { // returns true when the player is under direct control
   }
   if (c && c.team !== t || bt() === 'air' || bt() === 'loose' || bt() === 'kick') {
     if (bt() === 'kick' && p === G.ret) return false;
-    if (bt() === 'air' && G.car == null && t === G.poss) return false;
+    if (bt() === 'air' && G.car == null && t === G.poss) { const b = G.ball; if (p === b.to && b.t > 4 && (i.aP || (i.m && i.m.l))) { if (b.a1 && b.t - b.a1 < 18) b.a2 = 1; b.a1 = b.t; } return false; }
     if (i.bP) { nearSwitch(t, p); return true; }
     if (i.aP || (i.m && i.m.l && c && dist(p, c) < 34)) { p.st = 'dive'; p.t = 16; if (dx || dy) head(p, dx, dy, 1.75); else if (c) head(p, c.x + c.vx * 8 - p.x, c.y + c.vy * 8 - p.y, 1.75); else head(p, p.face, 0, 1.75); p.vx = p.dvx; p.vy = p.dvy; ev('dive'); return true; }
     if (dx || dy) head(p, dx, dy); return true;
@@ -1272,15 +1557,15 @@ function ai(p) {
 function route(p) {
   const r = G.play && G.play.routes && G.play.routes[p.pos]; if (!r) return passBlock(p); const d = dirOf(p.team); if (p.pos === 'RB' && G.lt < (G.play.fake ? 26 : 10)) { if (G.play.fake) go(p, at('QB').x, at('QB').y + 6); return; }
   while (p.wp < r.length) { const tx = clamp(p.hx + d * r[p.wp][0], 60, WORLD - 60), ty = clamp(p.hy + r[p.wp][1], FT + 8, FB - 8); if (hyp(tx - p.x, ty - p.y) < 7) { p.wp++; continue; } go(p, tx, ty); if (p.pos !== 'RB' || !G.play.screen) { const v = topSp(p) / (hyp(p.dvx, p.dvy) || 1); p.dvx *= v; p.dvy *= v; } return; }
-  if (G.play.screen && p.pos === 'RB') return; // settle and wait for the screen
+  if (G.play.screen && p.pos === (G.play.to || 'RB')) return; // settle and wait for the screen
   const z = G.lt * 0.035 + p.hy; go(p, p.x + d * 8, clamp(p.y + Math.sin(z) * 14, FT + 10, FB - 10), 0.5); // improvise after the route
 }
 function passBlock(p) {
-  const d = dirOf(p.team), qb = at('QB'); if (G.play.screen && G.lt > 55 && ['RG', 'RT', 'C'].includes(p.pos)) return escort(p); let m = p.mark; if (!m || m.st === 'down' || m.eng) { let bd = 1e9; m = null; G.ps.forEach(q => { if (q.team !== p.team && !q.eng && free(q)) { const e = dist(q, qb) + dist(q, p) * 0.5; if (e < bd && dist(q, qb) < 110) { bd = e; m = q; } } }); }
+  const d = dirOf(p.team), qb = at('QB'); if (G.play.screen && G.lt > 55 && (G.play.ol || ['RG', 'RT', 'C']).includes(p.pos)) return escort(p); let m = p.mark; if (!m || m.st === 'down' || m.eng) { let bd = 1e9; m = null; G.ps.forEach(q => { if (q.team !== p.team && !q.eng && free(q)) { const e = dist(q, qb) + dist(q, p) * 0.5; if (e < bd && dist(q, qb) < 110) { bd = e; m = q; } } }); }
   if (m && dist(m, p) < 44) go(p, m.x - d * 7, m.y, 1); else go(p, p.hx - d * 14, p.hy, 0.4);
 }
 function runBlock(p) {
-  const d = dirOf(p.team); if (p === (G.ex && G.ex.back)) return backPath(p); const P = G.play;
+  const d = dirOf(p.team); if (G.ex && p === G.ex.dive && G.ex.mesh) return meshPath(p); if (G.ex && p === G.ex.back && !(G.ex.done && G.ex.dive)) return backPath(p); const P = G.play;
   if (p.job === 'pull') { const ax = G.losX + d * (P.aim[0] + 6), ay = FC + P.aim[1]; if (!p.rel && hyp(ax - p.x, ay - p.y) > 14 && G.lt < 80) { const n = nearestFoe(p, 15); if (n) go(p, n.x, n.y); else go(p, ax, ay, 1.15); return; } p.rel = 1; return escort(p); }
   const m = p.mark; if (m && m.st !== 'down' && !(m.eng && m.eng !== p) && G.lt < 110) go(p, m.x - d * 3, m.y + Math.sign(FC + P.aim[1] - m.y) * 3); else escort(p);
 }
@@ -1292,18 +1577,26 @@ function escort(p) { // open-field blocking for whoever has the ball
 }
 function backPath(p) { // running back before he has the ball
   const d = dirOf(p.team), qb = at('QB'), k = G.ex.kind;
-  if (k === 'option') { go(p, qb.x - d * 14, clamp(qb.y + Math.sign(G.play.aim[1]) * 34, FT + 8, FB - 8), 1.1); return; }
+  if (k === 'option' || k === 'triple') { const y = (G.play.keep || G.play.aim)[1]; go(p, qb.x - d * 14, clamp(qb.y + Math.sign(y) * 34, FT + 8, FB - 8), 1.1); return; }
   if (k === 'toss') { go(p, p.hx + d * 4, FC + G.play.aim[1] * 0.8); if (G.lt > 16) toss(p); return; }
-  go(p, qb.x + d * 2, qb.y + Math.sign(p.hy - qb.y || 1) * 4); if (dist(p, qb) < 10) { G.ex.done = true; give(p); }
+  if (G.lt < (G.play.delay || 0)) return; go(p, qb.x + d * 2, qb.y + Math.sign(p.hy - qb.y || 1) * 4); if (dist(p, qb) < 10) { G.ex.done = true; give(p); }
+}
+// Option football: the first back dives at the QB, who gives it to him or pulls it and runs. A = give; do nothing and the QB keeps it.
+// The computer reads the end nobody blocked: if he chases the back, the QB keeps it.
+function meshPath(p) {
+  const d = dirOf(p.team), qb = at('QB'), x = G.ex, P = G.play; go(p, qb.x + d * 2, qb.y + Math.sign(p.hy - qb.y || 1) * 4); if (G.lt < 20 || (dist(p, qb) > 10 && G.lt < 44)) return;
+  let g = x.want || x.held; if (!G.hum[p.team]) { const k = dat(P.key); g = !(k && k.crash); if (R() < (G.match === 2 ? 0.5 : 0.15)) g = !g; }
+  x.mesh = false; if (g) { x.done = true; p.inv = 8; return give(p); }
+  G.aim = P.keep; if (x.kind === 'triple') x.kind = 'option'; else x.done = true; ev('ui');
 }
 function toss(p) { G.ex.done = true; const q = G.car; G.car = null; G.ball = { st: 'pitch', x: q.x, y: q.y, x0: q.x, y0: q.y, z: 4, t: 0, T: 16, to: p }; if (G.hum[p.team]) G.sel[p.team] = p; ev('toss'); }
 function pitch() { const rb = G.ex.back; if (!free(rb)) return; toss(rb); }
 function give(p, how) { G.car = p; G.ball.st = 'held'; G.ball.z = 0; G.sel[p.team] = p; G.lastCar = p; p.inv = Math.max(p.inv, 6); ev(how || 'handoff', { p }); }
 function carrierAI(p) {
   const d = dirOf(p.team);
-  if (G.ex && !G.ex.done) { if (G.ex.kind === 'option') { const e = nearestFoe(p, 24); if (e && G.lt > 26 && dist(e, G.ex.back) > 26 && R() < 0.14) return pitch(); if (G.pastLOS) G.ex.done = true; if (G.lt < 34) return void go(p, G.losX - d * 6, FC + G.play.aim[1] * 0.8); return freeRun(p); } if (p.pos === 'QB') { if (G.ex.kind === 'give') go(p, p.hx - d * 4, p.hy, 0.3); return; } }
+  if (G.ex && !G.ex.done) { if (G.ex.kind === 'option') { const e = nearestFoe(p, 24); if (e && G.lt > 26 && dist(e, G.ex.back) > 26 && R() < (G.play.back ? 0.24 : 0.14)) return pitch(); if (G.pastLOS) G.ex.done = true; if (G.lt < 34) return void go(p, G.losX - d * 6, FC + G.aim[1] * 0.8); return freeRun(p); } if (p.pos === 'QB') { if (G.ex.kind === 'give' || G.ex.mesh) go(p, p.hx - d * 4, p.hy, 0.3); return; } }
   if (canPass() && !G.scr) return qbAI(p);
-  if (G.play && G.play.type === 'run' && !G.turned && !G.pastLOS && !p.hit && G.lt < 90 && !G.isKick) { const ax = G.losX + d * G.play.aim[0], ay = FC + G.play.aim[1]; const f = nearestFoe(p, 18); if (!f && hyp(ax - p.x, ay - p.y) > 12) return void go(p, ax, ay); p.hit = 1; }
+  if (G.play && G.play.type === 'run' && !G.turned && !G.pastLOS && !p.hit && G.lt < 90 && !G.isKick) { if (p.pos === 'QB' && G.lt < (G.play.delay || 0)) return void go(p, p.hx - d * 8, p.hy, 0.4); const ax = G.losX + d * G.aim[0], ay = FC + G.aim[1]; const f = nearestFoe(p, 18); if (!f && hyp(ax - p.x, ay - p.y) > 12) return void go(p, ax, ay); p.hit = 1; }
   if (G.isKick && !G.ezOut && ylOf(p.x, d) < -6 && G.kickType === 'KO') { return; }
   freeRun(p);
 }
@@ -1329,8 +1622,8 @@ function charge(i, to) { // A or the mouse button is down; letting go picks the 
   if (i.a || (i.m && i.m.down)) { if (++G.chg >= HOLD) throwBall(to, 'bullet'); } else throwBall(to, G.chg < TAP ? 'lob' : 'norm');
 }
 function qbAI(p) {
-  const d = dirOf(p.team), P = G.play, ready = (P.quick ? (P.screen ? 50 : 50) : (P.fake ? 72 : 70)) + (p.wait === undefined ? (p.wait = rr(-8, 44) + (R() < 0.3 ? 78 : 0)) : p.wait), back = P.form === 'I' ? 50 : 56; const e = nearestFoe(p, 34);
-  if (e) { const ax = p.x - e.x, ay = p.y - e.y; head(p, ax * 0.6 - d, ay || 1, 0.5); if (Math.abs(p.y - FC) > 70) p.dvy *= 0.2; } else go(p, G.losX - d * back, FC, 0.8);
+  const d = dirOf(p.team), P = G.play, ready = (P.quick ? (P.screen ? 50 : 50) : (P.fake ? 72 : 70)) + (p.wait === undefined ? (p.wait = rr(-8, 44) + (R() < 0.3 ? 78 : 0)) : p.wait), back = FORMS[P.form].QB[0] > -30 ? 50 : 56, ry = FC + (P.roll || 0); const e = nearestFoe(p, 34);
+  if (e) { const ax = p.x - e.x, ay = p.y - e.y; head(p, ax * 0.6 - d, ay || 1, 0.5); if (Math.abs(p.y - FC) > 70) p.dvy *= 0.2; } else go(p, G.losX - d * (P.roll ? 40 : back), G.lt < (P.fake ? 24 : 0) ? FC : ry, P.roll ? 1 : 0.8);
   if (G.lt < ready) { if (!(e && dist(e, p) < 26 && G.lt > 20 && R() < 0.016)) return; }
   else if (G.lt % 6 || (e && dist(e, p) < 20 && R() < 0.55)) return;
   let b = null, bv = -1; G.tgts.forEach(q => { if (!free(q)) return; const pl = passPlan(p, q); let o = 60; G.ps.forEach(f => { if (f.team === p.team || f.st === 'down') return; o = Math.min(o, hyp(f.x + f.vx * pl.T * 0.7 - pl.x, f.y + f.vy * pl.T * 0.7 - pl.y)); }); const gain = (pl.x - G.losX) * d; const v = Math.min(o, 34) + clamp(gain, -40, 200) * 0.05 + ((G.fdX && (pl.x - G.fdX) * d > 0) ? 3 : 0) + rr(-20, 20); if (v > bv) { bv = v; b = q; } });
@@ -1345,7 +1638,7 @@ function throwBall(to, kind = 'norm') {
 }
 // ---------- defense ----------
 function cover(p) {
-  const d = dirOf(G.poss), P = G.play; if (!P) return; const lag = G.match === 2 ? 5 : 20 + (100 - p.r.QU) * 0.09 + (G.match === 0 ? 7 : 0); const m = COVER[p.pos] && at(COVER[p.pos]);
+  const d = dirOf(G.poss), P = G.play; if (!P) return; const lag = G.match === 2 ? 5 : (P.tight || 20) + (100 - p.r.QU) * 0.09 + (G.match === 0 ? 7 : 0); const m = COVER[p.pos] && at(COVER[p.pos]);
   if (m && P.type === 'pass') { if (p.pos === 'WLB' && G.match && G.lt > 20 && !P.screen) return rush(p); const tx = m.x - m.vx * lag + d * 9, ty = m.y - m.vy * lag; if (G.lt < 14 && Math.abs(m.x - p.x) > 26) return void go(p, p.x + d * 3, ty, 0.6); return void go(p, tx, ty, G.match === 2 ? 1.08 : 1); }
   if (p.pos === 'SS' || p.pos === 'FS') { const half = p.pos === 'SS' ? 1 : -1; let deep = null, dx = -1e9; G.ps.forEach(q => { if (q.team !== G.poss || !P.routes || !P.routes[q.pos] || (q.y - FC) * half < -12) return; const e = (q.x - G.losX) * d; if (e > dx) { dx = e; deep = q; } }); const X = G.losX + d * clamp(Math.max(76, dx + (G.match === 2 ? 26 : 20)), 0, (100 - G.yl) * 8 + 68); return void go(p, X, deep ? FC + half * 34 + (deep.y - (FC + half * 34)) * (G.match === 2 ? 0.7 : 0.5) : p.hy); }
   rush(p);
@@ -1356,7 +1649,9 @@ function pursue(p, c) { const s = topSp(p), rel = dist(p, c); let t = rel / (s +
 function defend(p) {
   const c = G.car, P = G.play, dl = ['LE', 'DT1', 'DT2', 'RE'].includes(p.pos); if (G.isKick || G.turned || G.passTo || !P) return pursue(p, c);
   if (P.type === 'pass' && !G.pastLOS && !G.scr) { if (P.fake && !dl && G.lt < 44 - p.r.QU * 0.2 && G.match !== 2 && COVER[p.pos] !== 'WRX' && COVER[p.pos] !== 'WRZ') return void go(p, G.losX + dirOf(G.poss) * 14, p.y, 0.6); return dl ? rush(p) : cover(p); }
-  if (P.type === 'run' && !G.pastLOS) { const re = (G.match === 2 ? 4 : G.match === 1 ? 38 : 58) + (100 - p.r.QU) * 0.16 + (['SS', 'FS'].includes(p.pos) ? 34 : 0); if (!dl && G.lt < re) { if (G.match === 0 && G.lt > 8) go(p, p.x + dirOf(G.poss) * 6, p.y, 0.5); return; } if (dl && G.lt < 16) return void go(p, G.losX - dirOf(G.poss) * 20, p.y); 
+  if (P.key === p.pos && G.ex && G.ex.mesh) { // the man being read has to pick: chase the back or wait for the QB
+    if (p.crash === undefined) p.crash = R() < 0.5; const dv = G.ex.dive; return p.crash ? void go(p, dv.x, dv.y) : void go(p, G.losX + dirOf(G.poss) * 5, p.hy + Math.sign(p.hy - FC) * 5, 0.6); }
+  if (P.type === 'run' && !G.pastLOS) { const re = (G.match === 2 ? 4 : G.match === 1 ? 38 : 58) + (100 - p.r.QU) * 0.16 + (['SS', 'FS'].includes(p.pos) ? 34 : 0) + (G.match === 2 ? 0 : (P.lag || 0) * 0.6); if (!dl && G.lt < re) { if (G.match === 0 && G.lt > 8) go(p, p.x + dirOf(G.poss) * 6, p.y, 0.5); return; } if (dl && G.lt < 16) return void go(p, G.losX - dirOf(G.poss) * 20, p.y); 
     if ((p.pos === 'LCB' || p.pos === 'RCB') && (p.y - FC) * (c.y - FC) < 0 && dist(p, c) > 90) return void go(p, G.losX + dirOf(G.poss) * 26, p.y * 0.7 + FC * 0.3, 0.7); }
   pursue(p, c);
 }
@@ -1411,8 +1706,9 @@ function stepBall() {
   if (b.st === 'held' && c) { const e = b.gl > 0 ? 1 / b.gl-- : 1; b.x += (c.x + c.face * 4 - b.x) * e; b.y += (c.y - b.y) * e; b.z = (b.z || 0) * (1 - e); const d = dirOf(c.team); if (!G.pastLOS && !G.isKick && !G.turned && (c.x - G.losX) * d > 6) { G.pastLOS = true; if (c.pos === 'QB') ev('scramble'); } return; }
   if (b.st === 'pitch') { b.t++; const k = b.t / b.T; b.x = b.x0 + (b.to.x - b.x0) * k; b.y = b.y0 + (b.to.y - b.y0) * k; b.z = Math.sin(k * 3.14) * 5; if (k >= 1) give(b.to, 'caught'); return; }
   if (b.st === 'air') { b.t++; const k = Math.min(1, b.t / b.T); b.x = b.x0 + (b.tx - b.x0) * k; b.y = b.y0 + (b.ty - b.y0) * k; b.z = 8 - 2 * k + 4 * k * (1 - k) * b.h;
-    if (b.kind === 'bullet' && b.t > 4 && b.T - b.t > 5) for (const p of G.ps) if (p.team !== G.poss && !p.tip && free(p) && !p.eng && hyp(p.x - b.x, p.y - b.y) < 6) { p.tip = true; if (R() < 0.14) { p.st = 'jump'; p.t = 20; G.ball.st = 'dead'; ev('hit', {}); return endPlay('inc'); } }
-    if (b.T - b.t < 9 && !b.j && b.to.st === 'run' && dist(b.to, { x: b.tx, y: b.ty }) < 16) { b.j = 1; if (G.ps.some(p => p.team !== G.poss && free(p) && dist(p, b.to) < 14)) { b.to.st = 'jump'; b.to.t = 14; } else b.to.reach = true; } if (k >= 1) resolvePass(); return; }
+    if (b.a2 && b.T - b.t < 15) { const q = b.to, n = Math.max(1, b.T - b.t); if (!b.a3) { b.a3 = 1; if (q.eng) release(q, q.eng); b.ty = clamp(b.ty, FT + 5, FB - 5); b.tx = clamp(b.tx, 56, WORLD - 56); if (Math.abs(b.tx - q.x) > 1) q.face = Math.sign(b.tx - q.x); } q.st = 'dive'; q.t = 20; q.vx = q.vy = 0; q.x += (b.tx - q.x) / n; q.y += (b.ty - q.y) / n; if (k >= 1) resolvePass(); return; }
+    if (b.kind === 'bullet' && !b.a2 && b.t > 4 && b.T - b.t > 5) for (const p of G.ps) if (p.team !== G.poss && !p.tip && free(p) && !p.eng && hyp(p.x - b.x, p.y - b.y) < 6) { p.tip = true; if (R() < 0.14) { p.st = 'jump'; p.t = 20; G.ball.st = 'dead'; ev('hit', {}); return endPlay('inc'); } }
+    if (b.T - b.t < 9 && !b.j && b.to.st === 'run' && dist(b.to, { x: b.tx, y: b.ty }) < (leaper(b.to.r) ? 21 : 16)) { b.j = 1; const up = leaper(b.to.r); if (G.ps.some(p => p.team !== G.poss && free(p) && dist(p, b.to) < 14) || (up && dist(b.to, { x: b.tx, y: b.ty }) > 9)) { b.to.st = 'jump'; b.to.t = 14; b.to.hop = up ? 11 : 5; b.up = up; } else b.to.reach = true; } if (k >= 1) resolvePass(); return; }
   if (b.st === 'kick') { b.t++; const k = b.t / b.T; b.x = b.x0 + (b.tx - b.x0) * k; b.y = b.y0 + (b.ty - b.y0) * k; b.z = Math.sin(k * Math.PI) * b.h; if (k >= 1) landKick(); return; }
   if (b.st === 'loose') { b.t++; b.x += b.vx; b.y += b.vy; b.vx *= 0.975; b.vy *= 0.975; b.z = Math.abs(Math.sin(b.t * 0.25)) * 6 * Math.max(0, 1 - b.t / 70); if (b.t === 13 || b.t === 25 || b.t === 38) ev('bounce'); G.turned = G.turned || !G.isKick;
     if (b.y < FT || b.y > FB) return endPlay('looseOut'); const e = ylOf(b.x, dirOf(other(b.from))); if (G.isKick && !b.fum && e < 0 && b.t > 20) return endPlay('touchback'); if (b.x < 56 || b.x > WORLD - 56) return endPlay(G.isKick ? 'touchback' : 'looseOut');
@@ -1422,8 +1718,10 @@ function stepBall() {
 function resolvePass() {
   G.ps.forEach(p => { p.reach = false; });
   const b = G.ball, t = b.to, L = { x: b.tx, y: b.ty }, ds = G.ps.filter(p => p.team !== G.poss && (free(p) || p.st === 'dive') && !p.eng && dist(p, L) < 15).sort((p, q) => dist(p, L) - dist(q, L)), rd = dist(t, L); const inb = L.y > FT + 1 && L.y < FB - 1 && L.x > 52 && L.x < WORLD - 52;
+  if (b.a2) { G.passTo = t; G.car = t; t.x = b.tx; t.y = b.ty; b.st = 'held'; b.gl = 0; G.sel[t.team] = t; G.stats[t.team].passC++; pst(t.team, G.passer.r).pc++; pst(t.team, t.r).rc++; ev('caught', { p: t, far: 0 }); const y = ylOf(t.x, dirOf(t.team)); return endPlay(y >= 100 ? 'td' : 'tackle', {}); }
+  const reach = b.up ? 21 : 15;
   // open men hold on nearly every time, so most incompletions come from coverage
-  let pc = free(t) && rd < 15 ? (ds.length ? 0.61 + t.r.REC * 0.0034 + (b.kind === 'lob' ? 0.1 : 0) : 0.84 + t.r.REC * 0.0016) - (rd > 9 ? 0.08 : 0) - (b.kind === 'bullet' ? 0.04 : 0) : 0, pi = 0; ds.forEach(d => { const h = G.hum[d.team] && d === G.sel[d.team]; pc -= 0.15 + d.r.INT * 0.0024 + (G.match === 2 ? 0.12 : 0) + (h ? 0.08 : 0); pi += 0.03 + d.r.INT * 0.0010 + (h ? 0.05 : 0); }); if (!inb) pc = 0; pc = clamp(pc, rd < 15 && inb ? 0.06 : 0, 0.98);
+  let pc = free(t) && rd < reach ? (b.up ? 0.16 : 0) + (ds.length ? 0.61 + t.r.REC * 0.0034 + (b.kind === 'lob' ? 0.1 : 0) : 0.84 + t.r.REC * 0.0016) - (rd > 9 ? 0.08 : 0) - (b.kind === 'bullet' ? 0.04 : 0) : 0, pi = 0; ds.forEach(d => { const h = G.hum[d.team] && d === G.sel[d.team]; pc -= 0.15 + d.r.INT * 0.0024 + (G.match === 2 ? 0.12 : 0) + (h ? 0.08 : 0); pi += 0.03 + d.r.INT * 0.0010 + (h ? 0.05 : 0); }); if (b.up) pi *= 0.6; if (!inb) pc = 0; pc = clamp(pc, rd < reach && inb ? 0.06 : 0, 0.98);
   const x = R(); let out = 'inc', who = t; if (ds.length && inb && x < pi) { out = 'int'; who = ds[0]; } else if (x < pi + pc * (1 - pi)) out = 'cat';
   const contested = ds.length > 0 && dist(ds[0], L) < 8 && b.L > 130 && rd < 15 && R() < 0.5; if (contested) ev('jumpball', { p: t, d: ds[0], out });
   if (out === 'cat') { G.passTo = t; G.car = t; t.st = 'run'; t.inv = 7; G.ball.st = 'held'; G.ball.gl = 6; G.sel[t.team] = t; G.stats[t.team].passC++; pst(t.team, G.passer.r).pc++; pst(t.team, t.r).rc++; if (!contested) ev('caught', { p: t, far: b.L }); }
@@ -1792,7 +2090,7 @@ function drawPlay() {
     rect(X - 1, 27, 4, 4, '#582800'); rect(X, 28, 2, 3, '#fcbc9c'); rect(X - 1, 31, 4, 4, col); rect(X - 2, 35, 6, 2, col); rect(X - 1, 37, 1, 4, '#fcbc9c'); rect(X + 2, 37, 1, 4, '#fcbc9c'); const y = up ? 24 : side ? 31 : 34, w = up ? 4 : side ? 7 : 5; [X - w - 2, X + w].forEach(q => { rect(q, y, 4, 3, pom); rect(q + 1, y - 1, 2, 5, pom); }); }
   if (G.fdX && !G.isKick && G.ph !== 'fg') rect(G.fdX - cx - 1, FT, 2, FB - FT, Array.isArray((FIELDS[HOMEID] || {}).turf) ? '#f8d800' : '#0038fc');
   const L = G.ps.slice().sort((p, q) => (p.st === 'down') - (q.st === 'down') ? ((p.st === 'down') ? -1 : 1) : p.y - q.y);
-  L.forEach(p => { const x = Math.round(p.x) - cx; if (x < -14 || x > 270) return; const joy = joyful(p), jump = joy ? (joyBeat(p) < 15 ? Math.round(Math.sin(joyBeat(p) / 15 * Math.PI) * 8) : 0) : p.st === 'jump' ? 5 : 0; putMan(SPRITES[p.team], frameFor(p), p.face < 0, x, Math.round(p.y) - jump); if (p === c && p.st !== 'down' && !(b.gl > 0)) { const up = joy && joyBeat(p) < 15, bx = joy ? x + 6 : x + p.face * 3, by = Math.round(p.y) - (joy ? (up ? 18 + jump : 4) : 6); rect(bx - 2, by, 5, 3, COL.brown); rect(bx - 1, by - 1, 3, 5, COL.brown); } });
+  L.forEach(p => { const x = Math.round(p.x) - cx; if (x < -14 || x > 270) return; const joy = joyful(p), jump = joy ? (joyBeat(p) < 15 ? Math.round(Math.sin(joyBeat(p) / 15 * Math.PI) * 8) : 0) : p.st === 'jump' ? p.hop || 5 : 0; putMan(SPRITES[p.team], frameFor(p), p.face < 0, x, Math.round(p.y) - jump); if (p === c && p.st !== 'down' && !(b.gl > 0)) { const up = joy && joyBeat(p) < 15, bx = joy ? x + 6 : x + p.face * 3, by = Math.round(p.y) - (joy ? (up ? 18 + jump : 4) : 6); rect(bx - 2, by, 5, 3, COL.brown); rect(bx - 1, by - 1, 3, 5, COL.brown); } });
   if ((!c || b.gl > 0) && b.st !== 'dead') drawBall(Math.round(b.x) - cx, Math.round(b.y), b.z || 0); if (b.st === 'dead') drawBall(Math.round(b.x) - cx, Math.round(b.y), 0);
   // "1" and "2" over the selected players, arrows when off screen
   [0, 1].forEach(t => { const p = G.ph === 'fg' && t === G.poss ? G.ps.find(q => q.pos === 'H') : G.sel[t]; if (!p) return; const x = Math.round(p.x) - cx, n = String(t + 1); if (x < 4 || x > 252) { const X = x < 4 ? 4 : 252, s = x < 4 ? -1 : 1; poly([[X + s * 1, p.y - 6], [X - s * 8, p.y - 12], [X - s * 8, p.y]], '#fff'); poly([[X - s * 1, p.y - 6], [X - s * 7, p.y - 10], [X - s * 7, p.y - 2]], teamCol(t)); return; } const y = Math.round(p.y) - 24; [[-1, 0], [1, 0], [0, -1], [0, 1]].forEach(o => txt(n, x - 4 + o[0], y + o[1], '#fff')); txt(n, x - 4, y, teamCol(t) === '#3cbcfc' ? '#0038fc' : '#d82800'); });
@@ -1800,6 +2098,8 @@ function drawPlay() {
   if (G.ph === 'live' && G.chg && c && G.hum[c.team] && canPass()) { // fills while A is down: float, normal, bullet
     const x = Math.round(c.x) - cx - 11, y = Math.round(c.y) + 5, n = G.chg; rect(x - 1, y - 1, 24, 6, '#000'); rect(x, y, Math.round(22 * Math.min(1, n / HOLD)), 4, n < TAP ? COL.cyan : n < HOLD - 4 ? '#fcfcfc' : COL.gold); rect(x + Math.round(22 * TAP / HOLD), y, 1, 4, '#000'); }
   if (G.hum[other(G.poss)] && G.huts && ((G.ph === 'set' && G.kick !== 'punt') || (G.ph === 'fg' && !G.fg.sn))) { rect(80, 217, 96, 11, '#000'); ctr('A = SWITCH', 219, COL.cyan); }
+  const P = G.play, pitchman = P && (P.hand === 'option' || P.hand === 'triple'); if (P && P.type === 'run' && G.hum[G.poss] && !G.hum[other(G.poss)] && !G.isKick) { // option plays: say what A does, before the snap and while there's still a choice
+    const mesh = P.hand === 'read' || P.hand === 'triple', s = G.ph === 'set' ? (mesh ? 'A = HAND OFF' : pitchman ? 'A = PITCH' : '') : G.ph === 'live' && G.ex ? (G.ex.mesh ? 'A = HAND OFF' : G.ex.kind === 'option' && !G.ex.done && c && c.pos === 'QB' ? 'A = PITCH' : '') : ''; if (s) { rect(76, 217, 104, 11, '#000'); ctr(s, 219, COL.cyan); } }
   hud(); if (!c && b.st !== 'dead' && (b.z || 0) > 40) skyBall(Math.round(b.x) - cx, Math.round(b.y), b.z); if (G.ph === 'kick' || (G.ph === 'set' && G.kick === 'punt')) kickMeter(); if (G.ph === 'fg') fgAim(cx);
   if (G.grap && (G.hum[G.grap.c.team] && G.grap.c === G.sel[G.grap.c.team] || G.hum[G.grap.d.team] && G.grap.d === G.sel[G.grap.d.team]) && UI.t % 8 < 5) { const x = clamp(Math.round(G.grap.c.x) - cx, 28, 228); rect(x - 26, G.grap.c.y - 40, 52, 11, '#000'); txt('MASH A', x - 24, G.grap.c.y - 38, COL.gold); }
 }
@@ -2187,7 +2487,7 @@ const SCREENS = {
   },
   card(inp) {
     const t = TEAMS[UI.team], keys = [...OFF_POS, ...DEF_POS, 'K', 'PT'], k = keys[UI.ci], p = t.starters[k];  rect(0, 0, W, H, t.id === 'OU' ? '#901018' : t.id === 'TEX' ? '#a04800' : t.col.main); txt(t.city + ' ' + t.nick, 12, 14); rgt(k === 'PT' ? 'P' : k, 248, 14); rect(30, 30, 40, 40, '#000'); rect(26, 26, 40, 40, COL.cyan); C.drawImage(bigHelmet(t), 29, 32, 34, 29); txt(p.num + '-' + p.name, 78, 30); txt('PHYSICAL', 78, 44); txt('CONDITION: AVERAGE', 78, 53); ctr('ABILITY', 84); rect(100, 93, 56, 1, COL.cyan);
-    const base = [['RUNNING SPEED', 'RS'], ['RUSHING POWER', 'RP'], ['MAXIMUM SPEED', 'MS'], ['HITTING POWER', 'HP']], ex = k === 'QB' ? [['PASSING SPEED', 'PS'], ['PASS CONTROL', 'PC']] : k === 'K' || k === 'PT' ? [['KICK POWER', 'KP'], ['KICK ACCURACY', 'KA']] : DEF_POS.includes(k) ? [['INTERCEPTIONS', 'INT'], ['QUICKNESS', 'QU']] : ['LT', 'LG', 'C', 'RG', 'RT'].includes(k) ? [] : [['BALL CONTROL', 'BC'], ['RECEPTIONS', 'REC']];
+    const base = [['RUNNING SPEED', 'RS'], ['RUSHING POWER', 'RP'], ['MAXIMUM SPEED', 'MS'], ['HITTING POWER', 'HP']], ex = k === 'QB' ? [['PASSING SPEED', 'PS'], ['PASS CONTROL', 'PC']] : k === 'K' || k === 'PT' ? [['KICK POWER', 'KP'], ['KICK ACCURACY', 'KA']] : DEF_POS.includes(k) ? [['INTERCEPTIONS', 'INT'], ['QUICKNESS', 'QU']] : ['LT', 'LG', 'C', 'RG', 'RT'].includes(k) ? [] : [['BALL CONTROL', 'BC'], ['RECEPTIONS', 'REC'], ['JUMPING', 'JP']];
     [...base, ...ex].forEach((b, i) => { const y = 104 + i * 14, v = p[b[1]]; txt(b[0], 12, y); rect(124, y, 84, 7, '#fff'); rect(125, y + 1, 82, 5, '#000'); rect(125, y + 1, Math.round(v * 0.82), 5, i < 4 ? COL.pink : COL.cyan); rgt(v, 244, y); }); ctr('< > PLAYERS     B = BACK', 218, COL.white);
     if (UI.st > 6) { const n = keys.length; if (inp[0].rt || inp[0].dn || inp[0].aP || (inp[inp.mouse].m && inp[inp.mouse].m.l)) { UI.ci = (UI.ci + 1) % n; sfx('move'); } if (inp[0].lf || inp[0].up) { UI.ci = (UI.ci + n - 1) % n; sfx('move'); } if (back(inp)) go2(UI.from || 'team'); }
   },
@@ -2215,15 +2515,14 @@ function teamGrid(inp, title, done, prev, who) {
   if (UI.st < 10) return; if (i.aP || i.stP || (m && m.l && hit >= 0)) { sfx('ok'); if (hit >= 0 && m.l) UI.cur = hit; return done(UI.cur); } if (i.bP || (m && m.r) || (who && inp[0].bP)) prev();
 }
 // ---------- play calling ----------
-const SHORT = { DIVE: 'DIVE', SWEEP: 'SWEEP', TOSS: 'TOSS', COUNTER: 'CNTR', QBPOWER: 'QB PWR', OPTION: 'OPTION', SLANTS: 'SLANT', PAPOST: 'PA PST', FLOOD: 'FLOOD', VERTS: '4 VERT', CURLS: 'CURLS', SCREEN: 'SCREEN' };
 const cell = i => [26 + (i % 4) * 57, 26 + (i >> 2) * 96, 54, 92];
 const PDIR = [[-1, 0], [0, -1], [0, 1], [1, 0]]; // left, up, down, right pick columns 1-4
 function padIcon(x, y, i) { rect(x, y, 34, 13, '#fcfcfc'); rect(x + 1, y + 1, 32, 11, '#585858'); rect(x + 6, y + 2, 3, 9, '#000'); rect(x + 3, y + 5, 9, 3, '#000'); const d = PDIR[i % 4]; rect(x + 6 + d[0] * 3, y + 5 + d[1] * 3, 3, 3, COL.gold); rect(x + 17, y + 5, 5, 5, i < 4 ? COL.gold : '#000'); rect(x + 25, y + 5, 5, 5, i < 4 ? '#000' : COL.gold); }
 function playGrid(t, hi, who) {
   [['RUN', 26], ['PASS', 122]].forEach(([s, y]) => { rect(10, y, 12, 2, COL.pink); rect(10, y, 2, 18, COL.pink); rect(10, y + 90, 12, 2, COL.pink); rect(10, y + 74, 2, 18, COL.pink); [...s].forEach((c, i) => txt(c, 12, y + 46 - s.length * 5 + i * 10)); });
-  t.book.forEach((id, i) => { const [x, y, w, h] = cell(i), P = PLAYS[id], F = FORMS[P.form]; rect(x, y, w, h, hi === i ? COL.gold : '#fcfcfc'); rect(x + 1, y + 1, w - 2, 10, '#000'); txt(SHORT[id], x + 3, y + 2); rect(x + 1, y + 12, w - 2, h - 13, COL.green);
+  t.book.forEach((id, i) => { const [x, y, w, h] = cell(i), P = PLAYS[id], F = FORMS[P.form]; rect(x, y, w, h, hi === i ? COL.gold : '#fcfcfc'); rect(x + 1, y + 1, w - 2, 10, '#000'); txt(SHORT[id.replace('_L', '')], x + 3, y + 2); rect(x + 1, y + 12, w - 2, h - 13, COL.green);
     C.save(); C.beginPath(); C.rect(x + 1, y + 12, w - 2, 63); C.clip(); const lx = x + 21, cy = y + 43, sx = 0.26, sy = 0.4, pt = (a, b) => [lx + a * sx * (a < 0 ? 1.15 : 0.72), cy + b * sy]; const path = (q, r, col) => { let a = pt(...q); r.forEach(z => { const b = pt(q[0] + z[0], q[1] + z[1]); line(a[0], a[1], b[0], b[1], col); a = b; }); rect(a[0] - 1, a[1] - 1, 3, 3, col); };
-    if (P.routes) for (const k in P.routes) path(F[k], P.routes[k], '#f8a0c0'); else { const k = P.hand === 'keep' ? 'QB' : 'RB', a = F[k]; path(a, [[P.aim[0] - a[0] - 20, P.aim[1] - a[1]], [P.aim[0] - a[0] + 60, P.aim[1] - a[1]]], '#f8a0c0'); } for (const k in F) { const a = pt(...F[k]); rect(a[0] - 1, a[1] - 1, 3, 3, '#fcfcfc'); } C.restore(); padIcon(x + 10, y + h - 16, i); });
+    if (P.routes) for (const k in P.routes) path(F[k], P.routes[k], '#f8a0c0'); else { const two = P.hand === 'read' || P.hand === 'triple', run = (k, m) => { const a = F[k]; path(a, [[m[0] - a[0] - 20, m[1] - a[1]], [m[0] - a[0] + 60, m[1] - a[1]]], '#f8a0c0'); }; run(P.hand === 'keep' ? 'QB' : two ? 'RB' : P.back || 'RB', P.aim); if (P.keep) run('QB', P.keep); if (P.back && two) { const a = F[P.back], y = Math.sign(P.keep[1]) * 66 - a[1]; path(a, [[-6, y * 0.6], [40, y], [90, y]], '#f8a0c0'); } } for (const k in F) { const a = pt(...F[k]); rect(a[0] - 1, a[1] - 1, 3, 3, '#fcfcfc'); } C.restore(); padIcon(x + 10, y + h - 16, i); });
 }
 const menuBox = t => [t === 0 ? 30 : 140, 32, 106]; // drops under the kicking team's name
 function drawCall(inp) {
@@ -2458,20 +2757,24 @@ function clipBuf(n, done) {
 }
 function buses() { if (MU.music) return; const a = SND.ctx, mk1 = v => { const g = a.createGain(); g.gain.value = v; return g; }; MU.out = mk1(1); MU.out.connect(a.destination); MU.music = mk1(0.42); MU.jingle = mk1(0.5); MU.voice = mk1(0.4); MU.fx = mk1(0.45); [MU.music, MU.jingle, MU.voice, MU.fx].forEach(g => g.connect(MU.out)); }
 function clipNode(b, bus) { const s = SND.ctx.createBufferSource(), g = SND.ctx.createGain(); s.buffer = b; s.connect(g); g.connect(bus); return { s, g }; }
-function hush(x) { if (!x) return; const t = SND.ctx.currentTime; x.g.gain.setValueAtTime(1, t); x.g.gain.linearRampToValueAtTime(0.0001, t + 0.06); try { x.s.stop(t + 0.08); } catch (e) { /* already over */ } }
+function hush(x, f = 0.06) { if (!x) return; const t = SND.ctx.currentTime; x.g.gain.setValueAtTime(1, t); x.g.gain.linearRampToValueAtTime(0.0001, t + f); try { x.s.stop(t + f + 0.02); } catch (e) { /* already over */ } }
+// Room to breathe: game songs play only while the ball is live and pick up where they left off, so the huddle and the line-up are quiet.
+const GAMESONG = /^(pre|sea|po|nc)[12]$/, ONCE = ['half', 'stats', 'regend'], MINOR = ['side', 'first1', 'first2', 'touchback'];
+function leaveSong() { const x = MU.src; if (!x) return; if (x.n && x.t0 != null) { const c = window.CLIPS[x.n]; let p = x.off + Math.max(0, SND.ctx.currentTime - x.t0); if (c.b) while (p >= c.b) p -= c.b - c.a; (MU.pos = MU.pos || {})[x.n] = p; } hush(x, GAMESONG.test(x.n) ? 0.4 : 0.06); MU.src = null; }
 function song(n) {
-  const real = n && hasClip(n), key = n && (real ? n : '~' + n); if (MU.song === key || !SND.ctx) return; MU.song = key; const id = MU.sid = (MU.sid || 0) + 1; if (MU.log) MU.log.push('song ' + key); hush(MU.src); MU.src = null;
+  const real = n && hasClip(n), key = n && (real ? n : '~' + n); if (MU.song === key || !SND.ctx) return; MU.song = key; const id = MU.sid = (MU.sid || 0) + 1; if (MU.log) MU.log.push('song ' + key); leaveSong();
   synth(!n || real ? null : /^open/.test(n) ? 'title' : /[12]$/.test(n) ? 'play' : null); if (!real) return;
-  clipBuf(n, b => { if (MU.sid !== id) return; const c = window.CLIPS[n], x = clipNode(b, MU.music); if (c.b) { x.s.loop = true; x.s.loopStart = c.a; x.s.loopEnd = c.b; } x.s.start(); MU.src = x; });
+  clipBuf(n, b => { if (MU.sid !== id) return; const c = window.CLIPS[n], x = clipNode(b, MU.music); const g = GAMESONG.test(n), off = g && MU.pos && MU.pos[n] || 0, at = SND.ctx.currentTime + (g ? 0.25 : 0); if (c.b && !ONCE.includes(n)) { x.s.loop = true; x.s.loopStart = c.a; x.s.loopEnd = c.b; } x.s.start(at, off); x.n = n; x.off = off; x.t0 = at; MU.src = x; });
 }
 function jingle(n, fallback) {
-  if (!SND.ctx) return; if (!hasClip(n)) { if (fallback) sfx(fallback); return; } if (MU.log) MU.log.push('jingle ' + n); const id = MU.jid = (MU.jid || 0) + 1; hush(MU.jing); MU.jing = null; MU.jEnd = SND.ctx.currentTime + window.CLIPS[n].d;
-  clipBuf(n, b => { if (MU.jid !== id) return; MU.jing = clipNode(b, MU.jingle); MU.jing.s.start(); });
+  if (!SND.ctx) return; if (!hasClip(n)) { if (fallback) sfx(fallback); return; } const minor = MINOR.includes(n), wait = minor ? 0.5 : 0; if (minor && SND.ctx.currentTime < MU.jEnd) return; if (MU.log) MU.log.push('jingle ' + n); const id = MU.jid = (MU.jid || 0) + 1; hush(MU.jing); MU.jing = null; MU.jEnd = SND.ctx.currentTime + wait + window.CLIPS[n].d;
+  clipBuf(n, b => { if (MU.jid !== id) return; MU.jing = clipNode(b, MU.jingle); MU.jing.s.start(SND.ctx.currentTime + wait); });
 }
 function voice(n) { if (!SND.ctx || !hasClip(n) || !SND.on) return; if (MU.log) MU.log.push('voice ' + n); clipBuf(n, b => clipNode(b, MU.voice).s.start()); }
 // a recorded effect over the top of everything, optionally softer or a moment later; the synth covers for it until the recordings load
+const GAP = { collision: 0.45, cheer: 3, whistlecheer: 3, longcheer: 3, bounce: 0.25 };
 function fx(n, fallback, vol = 1, delay = 0) {
-  if (!SND.ctx || !SND.on) return; if (!hasClip(n)) { if (fallback) sfx(fallback); return; } buses(); if (MU.log) MU.log.push('fx ' + n); const at = SND.ctx.currentTime + delay;
+  if (!SND.ctx || !SND.on) return; { const t = SND.ctx.currentTime, L = MU.last = MU.last || {}; if (GAP[n] && t + delay < (L[n] || -9) + GAP[n]) return; if (n === 'cheer' && t + delay < MU.jEnd) return; if (n === 'collision' && t < (L.any || -9) + 0.12) return; L[n] = L.any = t + delay; } if (!hasClip(n)) { if (fallback) sfx(fallback); return; } buses(); if (MU.log) MU.log.push('fx ' + n); const at = SND.ctx.currentTime + delay;
   clipBuf(n, b => { const s = SND.ctx.createBufferSource(), g = SND.ctx.createGain(); s.buffer = b; g.gain.value = vol; s.connect(g); g.connect(MU.fx); s.start(Math.max(at, SND.ctx.currentTime)); });
 }
 const FXS = ['pass', 'shotgun', 'kick', 'catch', 'bounce', 'whistle', 'hands', 'twomin', 'tick', 'gun', 'crossbar', 'press', 'choose', 'select', 'skip', 'collision', 'face', 'down', 'hut'];
@@ -2484,6 +2787,7 @@ function wantSong() {
   if (s !== 'game' || !G) return SEA && SEA.w === WK_TITLE && ['season', 'scores', 'sched', 'standings', 'top25', 'bracket'].includes(s) ? 'regend' : null; // menus are silent, like the original
   const c = UI.queue[0]; if (c) { if (c.k === 'trainers' || c.k === 'hurt') return 'injured'; if (c.k === 'recovered') return 'healed'; if (['td', 'fg', 'fgblock', 'board', 'safety', 'text'].includes(c.k)) return null; }
   if (G.ph === 'half') return 'half'; if (G.ph === 'over') return 'stats'; if (UI.sub && MU.song === 'injured') return 'injured'; if (G.ph === 'dead' && UI.td) return null;
+  if (G.ph !== 'live' && G.ph !== 'kick') return null; if (c) return null;
   const w = UI.sea ? UI.sea.w : -1; return (w < 0 ? 'pre' : w === WK_NC ? 'nc' : w === WK_TITLE || w >= WK_R1 ? 'po' : 'sea') + (G.poss + 1);
 }
 function soundTick() { // once a frame: the right song for this moment, plus jingles tied to scenes
@@ -2492,7 +2796,7 @@ function soundTick() { // once a frame: the right song for this moment, plus jin
   if (c !== MU.cut) { MU.cut = c; const n = c && c.k === 'td' && !c.d.by && hasClip('tdcheer') ? null : c === 'match' ? 'start' : c === 'champ' ? 'champ' : c && { td: 'fanfare', safety: 'safety', board: 'quarter' }[c.k]; if (n) jingle(n, c === 'champ' || c.k === 'safety' ? 'td' : null); }
   if (SEA && (UI.s === 'season' || UI.s === 'scores')) { const k = SEA.me + SEA.yr + SEA.w; if (MU.said !== k) { MU.said = k; if (SEA.w === WK_R1 && SEA.seeds && SEA.seeds.includes(SEA.me)) jingle('inplayoffs'); if (SEA.w === WK_NC && myGame() >= 0) jingle('infinal'); } }
   const t = SND.ctx.currentTime, set = (g, v) => { if (g.want !== v) { g.want = v; g.gain.setTargetAtTime(v, t, v ? 0.05 : 0.02); } };
-  set(MU.out, !SND.on ? 0 : UI.paused ? 0.25 : 1); set(MU.music, t < MU.jEnd ? 0 : 0.42);
+  set(MU.out, !SND.on ? 0 : UI.paused ? 0.25 : 1); set(MU.music, t < MU.jEnd + 0.6 ? 0 : UI.s === 'game' && G && G.ph === 'live' ? 0.32 : 0.42);
 }
 document.addEventListener('visibilitychange', () => { if (SND.ctx) document.hidden ? SND.ctx.suspend() : SND.ctx.resume(); });
 </script>

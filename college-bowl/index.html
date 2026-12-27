@@ -164,12 +164,12 @@ Object.assign(FORMS, {
   ACE:    { ...LINE, QB: [-20, 0], RB: [-54, 0],   TE: [-9, 39],   WRX: [-6, -68], WRZ: [-6, 68], WRH: [-12, -46] }, // one back, under center
   ACE2:   { ...LINE, QB: [-20, 0], RB: [-54, 0],   TE: [-9, 39],   WRX: [-6, -68], WRZ: [-6, 68], WRH: [-12, -38] }, // two tight ends
   IFB:    { ...LINE, QB: [-20, 0], RB: [-56, 0],   TE: [-9, 39],   WRX: [-6, -66], WRZ: [-6, 68], WRH: [-38, 0] },   // fullback in front of the tailback
-  FLEX:   { ...LINE, QB: [-20, 0], RB: [-38, 0],   TE: [-14, 41],  WRX: [-6, -68], WRZ: [-6, 68], WRH: [-14, -41] }, // flexbone
-  FLEXM:  { ...LINE, QB: [-20, 0], RB: [-38, 0],   TE: [-14, 41],  WRX: [-6, -68], WRZ: [-6, 68], WRH: [-40, -16] }, // slot in motion to be the pitch man
-  FLEXR:  { ...LINE, QB: [-20, 0], RB: [-38, 0],   TE: [-14, 41],  WRX: [-6, -68], WRZ: [-6, 68], WRH: [-36, -30] }, // deeper motion for the toss
+  FLEX:   { ...LINE, QB: [-20, 0], RB: [-42, 0],   TE: [-16, 37],  WRX: [-6, -68], WRZ: [-6, 68], WRH: [-16, -37] }, // flexbone: fullback behind the QB, a wingback off each tackle
+  GFLEX:  { ...LINE, QB: [-42, 0], RB: [-42, 17],  TE: [-16, 37],  WRX: [-6, -68], WRZ: [-6, 68], WRH: [-16, -37] }, // flexbone from the shotgun
+  VEER:   { ...LINE, QB: [-20, 0], RB: [-46, 15],  TE: [-9, 39],   WRX: [-6, -68], WRZ: [-6, 68], WRH: [-46, -15] }, // split backs
+  WINGT:  { ...LINE, QB: [-20, 0], RB: [-42, 0],   TE: [-9, 39],   WRX: [-6, -68], WRZ: [-15, 52], WRH: [-46, -20] }, // wing-T: fullback, halfback and a wing outside the tight end
   BONE:   { ...LINE, QB: [-20, 0], RB: [-38, 0],   TE: [-52, 15],  WRX: [-6, -66], WRZ: [-6, 66], WRH: [-52, -15] }, // wishbone
   PISTOL: { ...LINE, QB: [-36, 0], RB: [-58, 0],   TE: [-9, 39],   WRX: [-6, -68], WRZ: [-6, 68], WRH: [-12, -46] },
-  PISTM:  { ...LINE, QB: [-36, 0], RB: [-58, 0],   TE: [-9, 39],   WRX: [-6, -68], WRZ: [-6, 68], WRH: [-50, -22] },
   GUN2:   { ...LINE, QB: [-42, 0], RB: [-42, 18],  TE: [-9, 39],   WRX: [-6, -68], WRZ: [-6, 68], WRH: [-48, -18] }, // back on each side
   JETM:   { ...LINE, QB: [-42, 0], RB: [-42, 18],  TE: [-9, 39],   WRX: [-6, -68], WRZ: [-6, 68], WRH: [-54, -30] }, // slot in jet motion
   TRIPS:  { ...LINE, QB: [-42, 0], RB: [-42, -18], TE: [-12, 40],  WRX: [-6, -68], WRZ: [-6, 72], WRH: [-12, 56] },
@@ -182,16 +182,19 @@ Object.assign(FORMS, {
 // delay = frames before the handoff, lag = extra frames the linebackers are fooled.
 // hand 'read': the back or the QB. hand 'triple': the dive back, the QB, or the pitch man.
 Object.assign(PLAYS, {
-  TRIPLE:   { name: 'TRIPLE OPTION', type: 'run', form: 'FLEXM', hand: 'triple', back: 'WRH', aim: [24, 8], keep: [8, 40], key: 'RE', lag: 8 },
-  MIDLINE:  { name: 'MIDLINE',       type: 'run', form: 'FLEX', hand: 'read', aim: [26, -2], keep: [22, 14], key: 'DT2', lead: 'TE', lag: 8 },
-  ROCKET:   { name: 'ROCKET TOSS',   type: 'run', form: 'FLEXR', hand: 'toss', back: 'WRH', aim: [4, 58], lead: 'TE' },
-  FBTRAP:   { name: 'FB TRAP',       type: 'run', form: 'FLEX', hand: 'give', aim: [28, -4], pull: ['RG'], lag: 8 },
+  TRIPLE:   { name: 'TRIPLE OPTION', type: 'run', cut: 1, form: 'FLEX', mo: [-40, -16], hand: 'triple', back: 'WRH', aim: [24, 8], keep: [8, 40], key: 'RE', lag: 30 },
+  MIDLINE:  { name: 'MIDLINE',       type: 'run', cut: 1, form: 'FLEX', hand: 'read', aim: [26, -2], keep: [22, 14], key: 'DT2', lead: 'TE', lag: 30 },
+  ROCKET:   { name: 'ROCKET TOSS',   type: 'run', form: 'FLEX', mo: [-36, -30], hand: 'toss', back: 'WRH', aim: [4, 58], lead: 'TE' },
+  FBTRAP:   { name: 'FB TRAP',       type: 'run', cut: 1, form: 'FLEX', hand: 'give', aim: [28, -4], pull: ['RG'], lag: 20 },
   FBDIVE:   { name: 'FB DIVE',       type: 'run', form: 'BONE', hand: 'give', aim: [26, 4], lead: 'WRH', lag: 10 },
-  BONEOPT:  { name: 'BONE TRIPLE',   type: 'run', form: 'BONE', hand: 'triple', back: 'WRH', aim: [24, 8], keep: [8, 40], key: 'RE', lead: 'TE', lag: 8 },
-  LOADOPT:  { name: 'LOAD OPTION',   type: 'run', form: 'FLEXM', hand: 'option', back: 'WRH', aim: [6, 46], lead: 'RB', lag: 4 },
-  QBFOLLOW: { name: 'QB FOLLOW',     type: 'run', form: 'FLEX', hand: 'keep', aim: [20, 12], lead: 'RB', pull: ['LG'], lag: 4 },
-  GTRIPLE:  { name: 'GUN TRIPLE',    type: 'run', form: 'GUN2', hand: 'triple', back: 'WRH', aim: [22, -6], keep: [8, 40], key: 'RE', lag: 8 },
-  PTRIPLE:  { name: 'PISTOL TRIPLE', type: 'run', form: 'PISTM', hand: 'triple', back: 'WRH', aim: [24, 8], keep: [8, 40], key: 'RE', lag: 8 },
+  BONEOPT:  { name: 'BONE TRIPLE',   type: 'run', cut: 1, form: 'BONE', hand: 'triple', back: 'WRH', aim: [24, 8], keep: [8, 40], key: 'RE', lead: 'TE', lag: 30 },
+  LOADOPT:  { name: 'LOAD OPTION',   type: 'run', cut: 1, form: 'FLEX', mo: [-40, -16], hand: 'option', back: 'WRH', aim: [6, 46], lead: 'RB', lag: 4 },
+  QBFOLLOW: { name: 'QB FOLLOW',     type: 'run', cut: 1, form: 'FLEX', hand: 'keep', aim: [20, 12], lead: 'RB', pull: ['LG'], lag: 4 },
+  GTRIPLE:  { name: 'GUN TRIPLE',    type: 'run', cut: 1, form: 'GUN2', hand: 'triple', back: 'WRH', aim: [22, -6], keep: [8, 40], key: 'RE', lag: 20 },
+  PTRIPLE:  { name: 'PISTOL TRIPLE', type: 'run', cut: 1, form: 'PISTOL', mo: [-50, -22], hand: 'triple', back: 'WRH', aim: [24, 8], keep: [8, 40], key: 'RE', lag: 20 },
+  GFTRIPLE: { name: 'FLEX GUN OPTION', type: 'run', cut: 1, form: 'GFLEX', mo: [-48, -18], hand: 'triple', back: 'WRH', aim: [22, -6], keep: [8, 40], key: 'RE', lag: 8 },
+  VEER:     { name: 'SPLIT VEER',    type: 'run', cut: 1, form: 'VEER', hand: 'triple', back: 'WRH', aim: [24, 14], keep: [8, 42], key: 'RE', lag: 8 },
+  BELLY:    { name: 'BELLY OPTION',  type: 'run', cut: 1, form: 'WINGT', hand: 'triple', back: 'WRH', aim: [24, 14], keep: [8, 42], key: 'RE', lag: 8 },
   ZREAD:    { name: 'ZONE READ',     type: 'run', form: 'GUN', hand: 'read', aim: [20, -14], keep: [10, 42], key: 'RE', lag: 8 },
   PREAD:    { name: 'PISTOL READ',   type: 'run', form: 'PISTOL', hand: 'read', aim: [22, -10], keep: [10, 42], key: 'RE', lag: 8 },
   INVEER:   { name: 'INVERTED VEER', type: 'run', form: 'GUNL', hand: 'read', aim: [8, 46], keep: [22, 12], key: 'RE', pull: ['LG'], lag: 8 },
@@ -265,10 +268,13 @@ Object.assign(PLAYS, {
   PASEAMS:  { name: 'PA SEAMS',      type: 'pass', form: 'WIDE', fake: 1, routes: { WRH: [[220, 14]], TE: [[220, -14]], WRX: [[80, 0], [72, 8]], WRZ: [[80, 0], [72, -8]] } },
   PAFLOOD:  { name: 'PA FLOOD',      type: 'pass', form: 'GUNL', fake: 1, roll: 30, routes: { WRZ: [[220, 4]], WRH: [[80, 0], [90, 26]], TE: [[20, 8], [34, 30]], WRX: [[70, 0], [130, 70]] } },
   // ---- option teams' passes: they look exactly like the runs ----
-  OPTPASS:  { name: 'OPTION PASS',   type: 'pass', form: 'FLEXM', fake: 1, roll: 34, routes: { WRZ: [[60, 0], [220, 4]], TE: [[24, 4], [44, 26]], WRX: [[80, 0], [190, 60]], WRH: [[-6, 46], [14, 74]] } },
+  OPTPASS:  { name: 'OPTION PASS',   type: 'pass', form: 'FLEX', mo: [-40, -16], fake: 1, roll: 34, routes: { WRZ: [[60, 0], [220, 4]], TE: [[24, 4], [44, 26]], WRX: [[80, 0], [190, 60]], WRH: [[-6, 46], [14, 74]] } },
   FLEXV:    { name: 'FLEX VERTS',    type: 'pass', form: 'FLEX', fake: 1, routes: { WRH: [[210, 14]], TE: [[210, -14]], WRX: [[60, 0], [54, 10]], WRZ: [[240, 0]] } },
   FBWHEEL:  { name: 'SLOT WHEEL',    type: 'pass', form: 'FLEX', fake: 1, routes: { TE: [[14, 20], [60, 32], [210, 32]], WRZ: [[60, 0], [180, -60]], WRX: [[90, 0], [180, 50]], WRH: [[40, 0], [60, 40]] } },
   BONEPOST: { name: 'BONE POST',     type: 'pass', form: 'BONE', fake: 1, routes: { WRX: [[80, 0], [220, 56]], WRZ: [[90, 0], [84, -14]], TE: [[40, 24], [60, 44]], WRH: [[40, -24], [60, -44]] } },
+  GFPASS:   { name: 'FLEX GUN PASS', type: 'pass', form: 'GFLEX', fake: 1, routes: { WRH: [[200, 12]], TE: [[80, 0], [150, 34]], WRX: [[60, 0], [54, 10]], WRZ: [[90, 0], [180, -56]] } },
+  VEERPASS: { name: 'VEER PASS',     type: 'pass', form: 'VEER', fake: 1, routes: { WRX: [[70, 0], [200, 60]], TE: [[60, -6], [190, -10]], WRZ: [[56, 0], [50, -8]], WRH: [[10, -28], [36, -44]] } },
+  WTWAG:    { name: 'WING-T WAGGLE', type: 'pass', form: 'WINGT', fake: 1, roll: -40, routes: { WRZ: [[56, -10], [84, -100]], WRX: [[110, 0], [104, -8]], TE: [[90, 0], [200, -30]], WRH: [[10, -20], [34, -36]] } },
   READPASS: { name: 'READ PASS',     type: 'pass', form: 'GUN2', fake: 1, routes: { TE: [[40, 0], [190, 10]], WRZ: [[50, 0], [44, -8]], WRX: [[60, 0], [180, 56]], WRH: [[10, -30], [36, -46]] } },
   // ---- screens ----
   BUBBLE:   { name: 'BUBBLE',        type: 'pass', form: 'TRIPS', quick: 1, screen: 1, to: 'WRH', ol: ['RT'], routes: { WRH: [[-8, 8], [2, 16]], WRX: [[100, 0], [180, 30]], RB: [[14, -20], [40, -24]] } },
@@ -281,7 +287,7 @@ for (const id in PLAYS) if (PLAYS[id].type === 'pass' && !['SLANTS', 'PAPOST', '
 const SWAP = { LG: 'RG', RG: 'LG', LT: 'RT', RT: 'LT', LE: 'RE', RE: 'LE', DT1: 'DT2', DT2: 'DT1' }, swp = q => SWAP[q] || q, flipY = a => a && [a[0], -a[1]];
 for (const f of Object.keys(FORMS)) { const F = FORMS[f], M = {}; for (const q in F) M[swp(q)] = flipY(F[q]); if (F.WRX && F.WRZ) { M.WRX = flipY(F.WRX); M.WRZ = flipY(F.WRZ); } FORMS[f + '_L'] = M; }
 for (const id of Object.keys(PLAYS)) {
-  const P = PLAYS[id], M = Object.assign({}, P, { form: P.form + '_L', aim: flipY(P.aim), keep: flipY(P.keep), key: P.key && swp(P.key), pull: P.pull && P.pull.map(swp), ol: (P.ol || (P.screen ? ['RG', 'RT', 'C'] : undefined)), roll: P.roll ? -P.roll : undefined });
+  const P = PLAYS[id], M = Object.assign({}, P, { form: P.form + '_L', aim: flipY(P.aim), mo: flipY(P.mo), keep: flipY(P.keep), key: P.key && swp(P.key), pull: P.pull && P.pull.map(swp), ol: (P.ol || (P.screen ? ['RG', 'RT', 'C'] : undefined)), roll: P.roll ? -P.roll : undefined });
   if (M.ol) M.ol = M.ol.map(swp); if (P.routes) { M.routes = {}; for (const q in P.routes) M.routes[q] = P.routes[q].map(flipY); } if (/ RT$/.test(P.name)) M.name = P.name.replace(/ RT$/, ' LT'); PLAYS[id + '_L'] = M;
 }
 // Names that fit the little boxes on the call screen (six letters)
@@ -290,7 +296,7 @@ const SHORT = { DIVE: 'DIVE', SWEEP: 'SWEEP', TOSS: 'TOSS', COUNTER: 'CNTR', QBP
   INZONE: 'IN ZON', SPLITZ: 'SPLIT', OUTZONE: 'O ZONE', STRETCH: 'STRTCH', DUO: 'DUO', POWER: 'POWER', ISO: 'ISO', FBGIVE: 'FB GIV', CRACK: 'CRACK', GUNPWR: 'G PWR', CTREY: 'C TREY', GTCTR: 'GT CTR', TRAP: 'TRAP', PINPULL: 'PIN PL', BUCK: 'BUCK', DRAW: 'DRAW', WIDEZ: 'W ZONE', JET: 'JET', GUNTOSS: 'G TOSS',
   STICK: 'STICK', SPACING: 'SPACE', SNAG: 'SNAG', HITCHES: 'HITCH', QOUTS: 'Q OUTS', GLANCE: 'GLANCE', FADES: 'FADE', MESH: 'MESH', YCROSS: 'Y CROS', FOURV: '4 GO', YSTICKGO: 'STK GO', SHALLOW: 'SHALLO', CORNERS: 'Y CRNR', SWITCH: 'SWITCH', CHOICE: 'CHOICE', GOBALL: 'D CHCE', DBLPOST: '2 POST', SLOTFADE: 'S FADE', HITCHGO: 'HTCHGO',
   SMASH: 'SMASH', DAGGER: 'DAGGER', LEVELS: 'LEVELS', DRIVE: 'DRIVE', SAIL: 'SAIL', SCISSORS: 'SCISSR', COMEBACK: 'CMBACK', DEEPOUT: 'D OUTS', CURLFLAT: 'CRLFLT', POSTDIG: 'PSTDIG', TEXAS: 'ANGLE', WHEEL: 'WHEEL', TESEAM: 'TE SM', BOOT: 'BOOT', WAGGLE: 'WAGGLE', SPRINT: 'SPRINT', PACROSS: 'PA CRS', PABOMB: 'PABOMB', YPOP: 'TE POP', PASEAMS: 'PA SMS', PAFLOOD: 'PA FLD',
-  OPTPASS: 'OPT PS', FLEXV: 'FLEX V', FBWHEEL: 'SWHEEL', BONEPOST: 'BNPOST', READPASS: 'RD PAS', BUBBLE: 'BUBBLE', TUNNEL: 'TUNNEL', TESCREEN: 'TE SCR', SLIPSCR: 'SLIP' };
+  GFTRIPLE: 'FLEX G', VEER: 'VEER', BELLY: 'BELLY', GFPASS: 'FG PAS', VEERPASS: 'V PASS', WTWAG: 'WNGWAG', OPTPASS: 'OPT PS', FLEXV: 'FLEX V', FBWHEEL: 'SWHEEL', BONEPOST: 'BNPOST', READPASS: 'RD PAS', BUBBLE: 'BUBBLE', TUNNEL: 'TUNNEL', TESCREEN: 'TE SCR', SLIPSCR: 'SLIP' };
 </script>
 <script>
 // The other 122 FBS schools, made by art/fbs.py from art/schools.txt. Real names, colors and conferences; placeholder players.
@@ -590,14 +596,14 @@ const BOOKS = {
   TENN: [["GTCTR", "INZONE_L", "WIDEZ", "TRAP", "GLANCE_L", "GOBALL_L", "CHOICE", "DBLPOST"], 0.402],
   TAMU: [["SPLITZ_L", "INZONE_L", "COUNTER", "JET", "SNAG", "SLOTFADE", "PACROSS", "STICK_L"], 0.494],
   VAN: [["QBPOWER", "PREAD_L", "CTREY", "BUCK_L", "SNAG", "DAGGER", "PACROSS", "TESEAM_L"], 0.541],
-  ARMY: [["TRIPLE", "FBTRAP_L", "LOADOPT", "QBCTR_L", "OPTPASS", "FBWHEEL_L", "BONEPOST_L", "SPRINT_L"], 0.174],
+  ARMY: [["TRIPLE", "FBTRAP_L", "LOADOPT", "GFTRIPLE_L", "OPTPASS", "FBWHEEL_L", "GFPASS", "BONEPOST_L"], 0.174],
   CLT: [["MIDREAD_L", "OPTION_L", "INVEER", "SPDOPT_L", "YPOP_L", "PASEAMS_L", "BUBBLE", "SPRINT_L"], 0.537],
   ECU: [["DRAW", "GUNTOSS_L", "TRAP_L", "WIDEZ_L", "HITCHES", "FOURV_L", "MESH_L", "SHALLOW_L"], 0.492],
   FAU: [["DRAW_L", "GUNTOSS", "WIDEZ", "COUNTER_L", "HITCHES_L", "FOURV", "SHALLOW_L", "MESH_L"], 0.563],
   MEM: [["INZONE", "GTCTR", "WIDEZ_L", "GUNTOSS_L", "GLANCE", "PASEAMS", "DBLPOST", "SLOTFADE"], 0.443],
-  NAVY: [["MIDLINE", "ROCKET", "GTRIPLE", "QBFOLLOW_L", "OPTPASS_L", "FLEXV", "READPASS", "WAGGLE_L"], 0.206],
+  NAVY: [["TRIPLE_L", "MIDLINE", "ROCKET", "BELLY", "OPTPASS_L", "FLEXV", "FBWHEEL", "WTWAG"], 0.206],
   UNT: [["QBDRAW", "DRAW_L", "TRAP", "SWEEP_L", "STICK", "FOURV", "CORNERS", "YCROSS_L"], 0.465],
-  RICE: [["GTRIPLE", "ZREAD", "PTRIPLE_L", "SPDOPT", "READPASS", "GLANCE", "BUBBLE", "WHEEL_L"], 0.257],
+  RICE: [["GTRIPLE", "GFTRIPLE_L", "VEER", "PTRIPLE_L", "READPASS", "GFPASS", "VEERPASS_L", "WHEEL_L"], 0.257],
   USF: [["MIDREAD_L", "INVEER", "SPDOPT", "QBCTR_L", "SNAG_L", "VERTS_L", "READPASS_L", "WHEEL"], 0.486],
   TEM: [["QBPOWER_L", "ZREAD_L", "GUNPWR", "CTREY", "GLANCE", "PABOMB_L", "PACROSS", "VERTS_L"], 0.436],
   TULN: [["OUTZONE_L", "TOSS", "TRAP_L", "SPLITZ_L", "SPACING_L", "FLOOD", "WAGGLE_L", "TEXAS"], 0.53],
@@ -684,7 +690,7 @@ const BOOKS = {
   SAC: [["GUNPWR", "SWEEP", "SPLITZ_L", "INZONE_L", "SNAG", "SLOTFADE", "PAFLOOD", "SPACING"], 0.549],
   TOL: [["JET", "GUNTOSS_L", "SPLITZ", "INZONE", "GLANCE_L", "SLOTFADE", "SLANTS", "TUNNEL_L"], 0.454],
   WMU: [["MIDREAD", "SPDOPT", "INVEER", "QBCTR_L", "YPOP", "VERTS_L", "PAFLOOD_L", "READPASS_L"], 0.393],
-  AFA: [["TRIPLE_L", "MIDLINE_L", "ROCKET", "INVEER_L", "OPTPASS", "FBWHEEL_L", "FLEXV", "YPOP"], 0.138],
+  AFA: [["LOADOPT_L", "MIDLINE_L", "ROCKET", "BONEOPT", "OPTPASS", "FBWHEEL_L", "FLEXV", "BONEPOST"], 0.138],
   HAW: [["DRAW", "TRAP_L", "WIDEZ_L", "GUNTOSS", "QOUTS", "SWITCH_L", "CHOICE_L", "HITCHES_L"], 0.652],
   NEV: [["DRAW_L", "INZONE_L", "JET_L", "GUNTOSS", "STICK", "FOURV", "MESH", "YCROSS_L"], 0.444],
   UNM: [["ZREAD_L", "SPLITZ", "INZONE", "JET_L", "GLANCE_L", "SLOTFADE", "YPOP_L", "POSTDIG"], 0.388],
@@ -1415,7 +1421,7 @@ function lineUp() {
 }
 const at = q => G.ps.find(p => p.pos === q && p.team === G.poss), dat = q => G.ps.find(p => p.pos === q && p.team !== G.poss && DEF_POS.includes(q));
 function startSet() {
-  G.ph = 'set'; G.preT = 0; const df = other(G.poss);
+  G.ph = 'set'; G.preT = 0; G.mot = 0; const df = other(G.poss);
   if (G.kick === 'punt') return startPunt();
   if (G.kick === 'fg') return startFG();
   G.play = PLAYS[G.teams[G.poss].book[G.pick[G.poss]]]; const dp = PLAYS[G.teams[G.poss].book[G.pick[df]]]; G.dcall = dp.type;
@@ -1644,7 +1650,11 @@ function cover(p) {
   rush(p);
 }
 function rush(p) { const c = G.car || at('QB'); if (c) go(p, c.x + c.vx * 6, c.y + c.vy * 6); }
-function pursue(p, c) { const s = topSp(p), rel = dist(p, c); let t = rel / (s + 0.3); t = Math.min(t, 80); if (p.read === undefined) p.read = rr(-0.1, 0.95); const k = rel < 14 ? 0.4 : p.read; const tx = c.x + c.vx * t * k, ty = clamp(c.y + c.vy * t * k, FT, FB); go(p, tx, ty, 1); const v = s * 0.97 / (hyp(p.dvx, p.dvy) || 1); p.dvx *= v; p.dvy *= v; 
+// The old quirk: chasers run down a man going straight upfield, but fall behind one cutting across the field at an angle.
+function slant(c) { // 0 = running straight, 1 = a steady diagonal; it builds over about a third of a second and survives a cut back the other way
+  if (c.slT === G.lt) return c.sl; const v = hyp(c.vx, c.vy), a = v > 0.3 ? Math.atan2(Math.abs(c.vy), Math.abs(c.vx)) * 180 / Math.PI : 0, now = a < 12 ? 0 : a < 28 ? (a - 12) / 16 : a <= 62 ? 1 : Math.max(0, (80 - a) / 18); if (c.sl === undefined) c.sl = 0.4; c.sl += (now - c.sl) * 0.09; c.slT = G.lt; return c.sl; }
+const STRAIGHT = 0.07, SLANT = -0.13;
+function pursue(p, c) { const s = topSp(p), rel = dist(p, c); let t = rel / (s + 0.3); t = Math.min(t, 80); if (p.read === undefined) p.read = rr(-0.1, 0.95); const sl = slant(c), chase = (p.x - c.x) * dirOf(c.team) < 10, k = (rel < 14 ? 0.4 : p.read) * (chase ? 1 - 0.9 * sl : 1); const tx = c.x + c.vx * t * k, ty = clamp(c.y + c.vy * t * k, FT, FB); go(p, tx, ty, 1); const v = s * (0.97 + (chase ? STRAIGHT + (SLANT - STRAIGHT) * sl : 0)) / (hyp(p.dvx, p.dvy) || 1); p.dvx *= v; p.dvy *= v; 
   if (!G.hum[p.team] || p !== G.sel[p.team]) if (rel < 19 && rel > 9 && R() < 0.006 + p.r.HP * 0.00006 && !c.inv) { p.st = 'dive'; p.t = 14; head(p, c.x + c.vx * 9 - p.x, c.y + c.vy * 9 - p.y, 1.7); p.vx = p.dvx; p.vy = p.dvy; } }
 function defend(p) {
   const c = G.car, P = G.play, dl = ['LE', 'DT1', 'DT2', 'RE'].includes(p.pos); if (G.isKick || G.turned || G.passTo || !P) return pursue(p, c);
@@ -1668,6 +1678,7 @@ function move(p) {
   p.x += p.vx; p.y += p.vy; const s = hyp(p.vx, p.vy); p.moving = s > 0.12 ? s : 0; if (Math.abs(p.vx) > 0.15) p.face = Math.sign(p.vx); if (p !== G.car) p.y = clamp(p.y, FT - 6, FB + 2); p.x = clamp(p.x, 30, WORLD - 30); if (p.moving) p.an = (p.an || 0) + s;
 }
 function separate() { const a = G.ps; for (let i = 0; i < a.length; i++) for (let j = i + 1; j < a.length; j++) { const p = a[i], q = a[j]; if (p.team !== q.team || p.st === 'down' || q.st === 'down' || p === G.car || q === G.car) continue; const dx = q.x - p.x, dy = q.y - p.y, d = hyp(dx, dy); if (d < 8 && d > 0) { const k = (8 - d) * 0.12; if (!p.eng) { p.x -= dx / d * k; p.y -= dy / d * k; } if (!q.eng) { q.x += dx / d * k; q.y += dy / d * k; } } } }
+const CUT = 0.7, CHOP = 2.2;
 function stepEng(inp) {
   const c = G.car, off = c ? c.team : G.poss, passing = G.play && G.play.type === 'pass' && !G.thrown && !G.pastLOS;
   if (c || bt() === 'air' || bt() === 'pitch' || bt() === 'kick') G.ps.forEach(b => { if (b.team !== off || b === c || !free(b) || b.eng || b.cool > G.lt) return; if (G.play && G.play.routes && G.play.routes[b.pos] && !G.passTo && !G.pastLOS && !G.scr) return; if (bt() === 'kick' && b.team === G.kt && G.kickType === 'KO') return;
@@ -1675,9 +1686,10 @@ function stepEng(inp) {
   G.ps.forEach(b => { if (!b.eng || !b.isB) return; const q = b.eng; b.et++; const d = dirOf(b.team), df = b.r.HP - q.r.HP; const open = G.isKick || G.turned || G.passTo || G.pastLOS;
     let push = passing ? -0.10 + df * 0.002 : 0.2 + df * 0.005; if (G.match === 2 && !open) push = -0.3; b.x += push * d; q.x += push * d; b.face = d; q.face = -d; const hold = d * 9; q.x += clamp(b.x + hold - q.x, -0.6, 0.6); q.y += (b.y - q.y) * 0.1;
     let pr = 0; const minT = G.match === 2 && !open ? (passing ? 34 : 6) : passing ? 80 : open ? 32 : 62; if (b.et > minT) pr = (passing ? 0.008 : open ? 0.018 : 0.0066) * Math.exp(-df / 38); if (G.match === 2 && !open) pr *= passing ? 2 : 3.5;
+    const cut = G.play && G.play.cut && !G.turned && !G.isKick && G.match !== 2; if (cut) pr *= CUT; // option lines cut block: defenders stay tied up longer and get put on the ground
     if (G.hum[q.team] && q === G.sel[q.team] && inp[q.team].aP) pr += 0.09; const mate = c && dist(q, c) < 11 && !c.inv; if (mate) pr += b.et > 20 ? 0.014 : 0;
     if (R() < pr) { release(b, q); if (R() < 0.35 || G.match === 2) { b.st = 'down'; b.t = 60; } else { b.st = 'stun'; b.t = 26; } b.cool = G.lt + 60; q.cool = G.lt + (passing ? 45 : 18); }
-    else if (R() < 0.00308 * Math.exp(df / 32) && b.et > 12) { release(b, q); q.st = 'down'; q.t = 130; b.cool = G.lt + 14; ev('hit', { soft: 1 }); }
+    else if (R() < 0.00308 * (cut ? CHOP : 1) * Math.exp(df / 32) && b.et > 12) { release(b, q); q.st = 'down'; q.t = 130; b.cool = G.lt + 14; ev('hit', { soft: 1 }); }
     else if (b.et > 210) { release(b, q); b.cool = q.cool = G.lt + 20; } });
 }
 const release = (b, q) => { b.eng = q.eng = null; };
@@ -1855,13 +1867,17 @@ function stepKickSetup(inp, punt) {
   const t = G.kt, i = inp[t]; G.preT++; if (!G.mset) { const u = (G.preT % 104) / 52; G.meter = u < 1 ? u : 2 - u; const live = G.preT > (punt ? 20 : 30); if (G.hum[t] ? live && (i.aP || (i.m && i.m.l)) : live && G.meter > (G.cpuK || (G.cpuK = rr(0.72, 0.99)))) { G.mset = true; G.kaim = G.hum[t] ? i.dy * 0.8 : 0; G.mt = 0; G.cpuK = 0; ev('snap'); } return; }
   G.mt++; const k = G.kicker, d = dirOf(t); if (punt) { if (G.mt < 18) G.ball.x += (k.x - G.ball.x) * 0.25; if (G.mt >= 30) { G.ph = 'live'; G.lt = 0; doKick(G.meter); } } else { k.x += d * 1.0; k.moving = 1; k.an = (k.an || 0) + 1; if (G.mt >= 26) { G.ph = 'live'; G.lt = 0; doKick(G.meter); } }
 }
+function motion() { // on option plays the wingback goes in motion and the ball is snapped as he gets there
+  const m = G.play && G.play.mo, p = m && at('WRH'); if (!p) return true; const d = dirOf(G.poss), tx = G.losX + d * m[0], ty = FC + m[1], L = hyp(tx - p.x, ty - p.y); G.mot = (G.mot || 0) + 1;
+  if (L < 1.7) { p.x = p.hx = tx; p.y = p.hy = ty; p.face = d; G.mot = 0; return true; } p.x += (tx - p.x) / L * 1.6; p.y += (ty - p.y) / L * 1.6; p.moving = 1.4; p.an = (p.an || 0) + 1.4; return false;
+}
 function step(inp) {
   G.tick++; switch (G.ph) {
     case 'kick': return stepKickSetup(inp, false);
     case 'call': return stepCall(inp);
     case 'set': { G.preT++; if (G.kick === 'punt' && G.preT < 45 && G.preT % 20 === 4) ev({ 4: 'face', 24: 'down', 44: 'hutt' }[G.preT]); if (G.kick === 'punt') return stepKickSetup(inp, true); const o = G.poss, d = other(o), ready = pickDefender(inp, G.preT, G.ps.filter(p => p.team === d));
       if (G.hum[d] && (inp[d].dx || inp[d].dy)) { const p = G.sel[d]; p.x += inp[d].dx * 0.7; p.y = clamp(p.y + inp[d].dy * 0.7, FT + 4, FB - 4); if ((p.x - G.losX) * dirOf(o) < 8) p.x = G.losX + dirOf(o) * 8; }
-      if (G.preT > 14 && (inp[o].aP || (inp[o].m && inp[o].m.l))) G.want = true; if (ready && (G.hum[o] ? G.want : G.preT > G.snapAt)) snap(); return; }
+      if (G.preT > 14 && (inp[o].aP || (inp[o].m && inp[o].m.l))) G.want = true; if ((ready && (G.hum[o] ? G.want : G.preT > G.snapAt)) || G.mot) { if (motion()) snap(); } return; }
     case 'live': return stepLive(inp);
     case 'dead': G.ps.forEach(p => { p.vx *= 0.86; p.vy *= 0.86; if (p.st !== 'down') { p.x += p.vx; p.y += p.vy; } p.moving = hyp(p.vx, p.vy) > 0.2 ? 1 : 0; }); if (--G.dt <= 0) resolve(); return;
     case 'conv': return stepConv(inp);
@@ -2074,7 +2090,7 @@ const joyful = p => G.ph === 'dead' && UI.td && UI.td.t > 14 && p.team === UI.td
 function frameFor(p) {
   if (joyful(p)) return joyBeat(p) < 15 ? 'joyA' : 'joyB';
   if (p.st === 'down') return 'down'; if (p.st === 'dive') return 'dive'; if (p.st === 'throw') return 'thr'; if (p.st === 'jump' || (p.reach && G.ball.st === 'air')) return 'cat'; if (p.eng || p.st === 'grap') return 'blk';
-  const line = ['LT', 'LG', 'C', 'RG', 'RT', 'LE', 'DT1', 'DT2', 'RE', 'TE'].includes(p.pos); if (p.st === 'set' || (G.ph === 'set' && G.preT > 7 && line)) return 'set';
+  const line = ['LT', 'LG', 'C', 'RG', 'RT', 'LE', 'DT1', 'DT2', 'RE', 'TE'].includes(p.pos); if (p.st === 'set' || (G.ph === 'set' && G.preT > 7 && line && !(p.pos === 'TE' && Math.abs(p.x - G.losX) > 11))) return 'set';
   if (!p.moving) return 'stand'; const s4 = Math.floor((p.an || 0) / 6) % 4, a = s4 < 2; if (Math.abs(p.vy) > Math.abs(p.vx) * 1.7) return (p.vy < 0 ? 'up' : 'dn') + (a ? 'A' : 'B'); return 'run' + 'ABCD'[s4];
 }
 function drawBall(x, y, z) { // high balls: a red ball marks the spot on the ground, skyBall draws the real one over the scoreboard

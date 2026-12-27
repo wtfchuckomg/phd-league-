@@ -994,7 +994,7 @@ function emblem(x, y, s = 1, c = C) { // original shield for the college game
 const SND = { on: true, ctx: null, song: null, timer: null };
 function audioStart() { if (!SND.ctx) { const A = window.AudioContext || window.webkitAudioContext; if (!A) return; SND.ctx = new A(); SND.g = SND.ctx.createGain(); SND.g.gain.value = 0.22; SND.g.connect(SND.ctx.destination);
     const n = SND.ctx.createBuffer(1, SND.ctx.sampleRate, SND.ctx.sampleRate), d = n.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; SND.noise = n; }
-  if (SND.ctx.state === 'suspended') SND.ctx.resume(); }
+  if (SND.ctx.state !== 'running') SND.ctx.resume(); }
 function tone(f, t, d, type = 'square', v = 0.3, f2) { const a = SND.ctx; if (!a || !SND.on) return; const o = a.createOscillator(), g = a.createGain(), s = a.currentTime + t; o.type = type; o.frequency.setValueAtTime(f, s); if (f2) o.frequency.linearRampToValueAtTime(f2, s + d); g.gain.setValueAtTime(v, s); g.gain.linearRampToValueAtTime(0.0001, s + d); o.connect(g); g.connect(SND.g); o.start(s); o.stop(s + d); }
 function hiss(t, d, v = 0.3, freq = 3000) { const a = SND.ctx; if (!a || !SND.on) return; const s = a.createBufferSource(), g = a.createGain(), f = a.createBiquadFilter(), T = a.currentTime + t; s.buffer = SND.noise; f.type = 'lowpass'; f.frequency.value = freq; g.gain.setValueAtTime(v, T); g.gain.linearRampToValueAtTime(0.0001, T + d); s.connect(f); f.connect(g); g.connect(SND.g); s.start(T, Math.random() * 0.4, d); }
 const nf = n => 440 * Math.pow(2, (n - 69) / 12);
@@ -2070,7 +2070,7 @@ function hurtScene(c) { // two trainers walk him off: a slow limp toward his own
 </script>
 <script>
 // Title, menus, team data, play calling and stats screens.
-const UI = { s: 'logo', t: 0, cur: 0, msg: null, cut: null, mode: 0, team: 0, team2: 1, stars: [], paused: false };
+const UI = { s: 'boot', t: 0, cur: 0, msg: null, cut: null, mode: 0, team: 0, team2: 1, stars: [], paused: false };
 const go2 = (s, o) => { Object.assign(UI, { s, cur: 0, st: 0 }, o || {}); };
 const inBox = (m, r) => m.x >= r[0] && m.x < r[0] + r[2] && m.y >= r[1] && m.y < r[1] + r[3];
 // Vertical (or grid) cursor menu that works with pad, keys and mouse. Returns the chosen index or -1.
@@ -2098,7 +2098,10 @@ function tossScreen(inp, T, M, q, any, next) {
   if (!UI.tossSpr || UI.tossKey !== UI.team + '-' + UI.team2 + (UI.sea ? UI.sea.flip : '')) { UI.tossKey = UI.team + '-' + UI.team2 + (UI.sea ? UI.sea.flip : ''); const aw = UI.sea && UI.sea.flip ? 0 : 1; UI.tossSpr = [makeSprites(uniforms(T[0], aw === 0)), makeSprites(uniforms(T[1], aw === 1))]; }
   if (q < 2) { UI.toss = { flip: 0, stop: 0, pick: 0, done: 0 }; } const z = UI.toss, u = Math.min(1, q / 80), X = [8 + u * 98, 248 - u * 98], run = q < 80, f = run ? 'run' + 'ABCD'[Math.floor(q / 6) % 4] : 'stand', gone = z.stop && q > z.stop + 60;
   if (!gone) { rect(125, 84, 7, 7, '#e09868'); rect(124, 82, 9, 3, '#fcfcfc'); rect(123, 91, 11, 9, '#fcfcfc'); for (let i = 0; i < 4; i++) rect(124 + i * 3, 91, 1, 9, '#000'); rect(125, 100, 3, 6, '#000'); rect(129, 100, 3, 6, '#000'); [0, 1].forEach(t => putMan(UI.tossSpr[t], f, t, Math.round(X[t]), 105)); }
-  if (q > 100 && !z.stop) { z.flip = Math.floor((q - 100) / 9); const a = 122 - Math.abs(Math.sin((q - 100) * 0.12)) * 44, w = Math.abs(Math.cos(q * 0.4)) * 4 + 1; ell(128, a - 22, w, 4, COL.gold); if (q > 196 || (any && q > 112)) { z.stop = q; UI.win = R() < 0.5 ? 0 : 1; z.head = z.flip % 2; sfx('ok'); } else if (q % 9 === 0) sfx('move'); }
+  if (q > 100 && !z.stop) { // one toss: up from the referee's hand, over the top, and back down
+    const e = Math.min(1, (q - 100) / 90); z.flip = Math.floor((q - 100) / 9); ell(128, 96 - 4 * e * (1 - e) * 80, Math.abs(Math.cos(q * 0.4)) * 4 + 1, 4, COL.gold);
+    if (e === 1) { z.stop = q; UI.win = R() < 0.5 ? 0 : 1; z.head = z.flip % 2; sfx('ok'); } else if (q % 9 === 0) sfx('move'); }
+  else if (z.stop && !gone) ell(128, 96, 5, 4, COL.gold);
   if (q > 80) ctr('COIN TOSS', 122); const cx = [62, 194]; ctr('VS', 156); [0, 1].forEach(t => { ctr((t + 1) + 'P', 134, COL.white, 1, 1, cx[t]); ctr(T[t].city, 148, COL.white, 1, 1, cx[t]); ctr(T[t].nick, 157, COL.white, 1, 1, cx[t]);
     const me = z.stop && UI.win === t, choose = me && q > z.stop + 60; ctr(choose ? '(CHOOSE TO)' : '(' + M[t] + ')', 172, COL.white, 1, 1, cx[t]);
     if (q > 100 && (!z.stop ? true : me) && !choose) ctr((z.stop ? z.head : z.flip % 2) === t ? 'HEAD' : 'TAIL', 186, me && UI.t % 16 < 8 ? COL.gold : COL.white, 1, 1, cx[t]);
@@ -2115,6 +2118,13 @@ function scoreboard(T, g) { // the stadium board with a score for each quarter
   rect(0, 180, 256, 60, '#000'); const k = Math.floor(UI.t / 20) % 2; for (let i = 0; i < 128; i++) for (let j = 0; j < 22; j++) { const h = (i * 31 + j * 67 + ((i * j) % 13) * 7 + k * 5) % 17; if (h < 8 && j !== 6 && j !== 7) rect(i * 2, 190 + j * 2, 2, 2, ['#d83868', '#bcbcbc', '#fcbc9c', '#0058f8'][h % 4]); } rect(0, 202, 256, 3, '#3cbcfc');
 }
 const SCREENS = {
+  boot(inp) { // holds the logo until its music can start with it. Browsers that allow sound right away go straight through.
+    rect(0, 0, W, H, '#000'); if (UI.st === 1) audioStart(); const live = SND.ctx && SND.ctx.state === 'running', i = inp[0], pad = i.aP || i.bP || i.stP || i.seP; if (live && !UI.live) UI.live = UI.st; if (pad) UI.tries = (UI.tries || 0) + 1;
+    if (SND.ctx && hasClip('open1') && !UI.pre) { UI.pre = 1; clipBuf('open1', () => { UI.pre = 2; clipBuf('open2', () => {}); }); } // unpack the first songs ahead of time
+    if ((live && (UI.pre === 2 || UI.st - UI.live > 360)) || (!live && UI.tries > 1 && pad)) return go2('logo');
+    if (live) { if (UI.st - UI.live > 20) ctr('LOADING' + '...'.slice(0, 1 + (UI.st >> 4) % 3), 116); return; }
+    if (UI.st > 20 && UI.st % 60 < 44) ctr(UI.tries ? 'TAP OR PRESS A KEY FOR SOUND' : TPAD.on ? 'TAP TO START' : 'PRESS ANY KEY TO START', 116);
+  },
   logo(inp) { // badge before the title
     rect(0, 0, W, H, '#000'); rect(56, 92, 144, 52, '#fcfcfc'); rect(58, 94, 140, 48, '#0058f8'); thin('COLLEGE', 63, 103, COL.white, 11, 14); thin('BALL', 80, 121, COL.white, 11, 14); emblem(150, 80, 1); const m = inp[inp.mouse].m; if (UI.st > 170 || (UI.st > 12 && (inp[0].aP || inp[0].stP || (m && m.l)))) go2('title');
   },
@@ -2460,7 +2470,7 @@ function jingle(n, fallback) {
 }
 function voice(n) { if (!SND.ctx || !hasClip(n) || !SND.on) return; if (MU.log) MU.log.push('voice ' + n); clipBuf(n, b => clipNode(b, MU.voice).s.start()); }
 function wantSong() {
-  const s = UI.s; if (s === 'logo') return 'open1'; if (s === 'title') return 'open2'; if (s === 'match' || s === 'champ') return null;
+  const s = UI.s; if (s === 'boot') return null; if (s === 'logo') return 'open1'; if (s === 'title') return 'open2'; if (s === 'match' || s === 'champ') return null;
   if (s !== 'game' || !G) return SEA && SEA.w === WK_TITLE && ['season', 'scores', 'sched', 'standings', 'top25', 'bracket'].includes(s) ? 'regend' : 'menu';
   const c = UI.queue[0]; if (c) { if (c.k === 'trainers' || c.k === 'hurt') return 'injured'; if (c.k === 'recovered') return 'healed'; if (['td', 'fg', 'fgblock', 'board', 'safety', 'text'].includes(c.k)) return null; }
   if (G.ph === 'half') return 'half'; if (G.ph === 'over') return 'stats'; if (UI.sub && MU.song === 'injured') return 'injured'; if (G.ph === 'dead' && UI.td) return null;

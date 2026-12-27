@@ -1426,9 +1426,10 @@ function startSet() {
   if (G.kick === 'fg') return startFG();
   G.play = PLAYS[G.teams[G.poss].book[G.pick[G.poss]]]; const dp = PLAYS[G.teams[G.poss].book[G.pick[df]]]; G.dcall = dp.type;
   G.match = G.pick[0] === G.pick[1] ? 2 : dp.type === G.play.type ? 1 : 0;
+  if (G.match === 2 && G.play.cut && G.play.hand !== 'give' && G.play.hand !== 'keep' && R() < WRONGMAN) G.match = 1; // the defense called the right option play but covered the wrong man
   lineUp(); G.sel[G.poss] = at('QB'); G.sel[df] = dat('MLB'); G.ball = { st: 'center', x: G.losX, y: FC, z: 0 };
   if (G.play.type === 'pass') G.tgts = Object.keys(G.play.routes).map(at).sort((a, b) => a.y - b.y); else G.tgts = [];
-  G.tgt = Math.max(0, G.tgts.findIndex(p => p.pos === 'WRX')); G.snapAt = 50 + R() * 40;
+  G.tgt = Math.max(0, G.tgts.findIndex(p => p.pos === 'WRX')); G.snapAt = (R() < 0.5 ? 44 : 66) - (G.play.mo ? 16 : 0); // on one hut or two
 }
 function startPunt() {
   G.isKick = true; G.kickType = 'PUNT'; G.kt = G.poss; G.play = null; G.match = 0; G.ps = []; const o = G.poss, df = other(o), d = dirOf(o), bx = G.losX, S = G.teams[o].starters, D = G.teams[df].starters;
@@ -1662,6 +1663,9 @@ function defend(p) {
   if (P.key === p.pos && G.ex && G.ex.mesh) { // the man being read has to pick: chase the back or wait for the QB
     if (p.crash === undefined) p.crash = R() < 0.5; const dv = G.ex.dive; return p.crash ? void go(p, dv.x, dv.y) : void go(p, G.losX + dirOf(G.poss) * 5, p.hy + Math.sign(p.hy - FC) * 5, 0.6); }
   if (P.type === 'run' && !G.pastLOS) { const re = (G.match === 2 ? 4 : G.match === 1 ? 38 : 58) + (100 - p.r.QU) * 0.16 + (['SS', 'FS'].includes(p.pos) ? 34 : 0) + (G.match === 2 ? 0 : (P.lag || 0) * 0.6); if (!dl && G.lt < re) { if (G.match === 0 && G.lt > 8) go(p, p.x + dirOf(G.poss) * 6, p.y, 0.5); return; } if (dl && G.lt < 16) return void go(p, G.losX - dirOf(G.poss) * 20, p.y); 
+    if (P.cut && !dl && !['LCB', 'RCB', 'FS'].includes(p.pos)) { // misdirection: each man picks somebody to chase, and he may be chasing a man without the ball
+      if (p.bite === undefined) { const r = R(); p.bite = P.hand === 'give' ? (r < 0.5 ? 'QB' : 'RB') : P.hand === 'keep' ? (r < 0.5 ? 'RB' : 'QB') : r < 0.45 ? 'RB' : r < 0.7 ? 'QB' : P.back || 'WRH'; p.fool = re + BITE * (1.3 - p.r.QU * 0.006) * (0.6 + R() * 0.8); }
+      const m = at(p.bite); if (m && m !== c && m.st === 'run' && G.lt < p.fool) return void go(p, m.x + m.vx * 8, m.y + m.vy * 8); }
     if ((p.pos === 'LCB' || p.pos === 'RCB') && (p.y - FC) * (c.y - FC) < 0 && dist(p, c) > 90) return void go(p, G.losX + dirOf(G.poss) * 26, p.y * 0.7 + FC * 0.3, 0.7); }
   pursue(p, c);
 }
@@ -1678,7 +1682,7 @@ function move(p) {
   p.x += p.vx; p.y += p.vy; const s = hyp(p.vx, p.vy); p.moving = s > 0.12 ? s : 0; if (Math.abs(p.vx) > 0.15) p.face = Math.sign(p.vx); if (p !== G.car) p.y = clamp(p.y, FT - 6, FB + 2); p.x = clamp(p.x, 30, WORLD - 30); if (p.moving) p.an = (p.an || 0) + s;
 }
 function separate() { const a = G.ps; for (let i = 0; i < a.length; i++) for (let j = i + 1; j < a.length; j++) { const p = a[i], q = a[j]; if (p.team !== q.team || p.st === 'down' || q.st === 'down' || p === G.car || q === G.car) continue; const dx = q.x - p.x, dy = q.y - p.y, d = hyp(dx, dy); if (d < 8 && d > 0) { const k = (8 - d) * 0.12; if (!p.eng) { p.x -= dx / d * k; p.y -= dy / d * k; } if (!q.eng) { q.x += dx / d * k; q.y += dy / d * k; } } } }
-const CUT = 0.7, CHOP = 2.2;
+const CUT = 0.72, CHOP = 1.9, WRONGMAN = 0.7, BITE = 55;
 function stepEng(inp) {
   const c = G.car, off = c ? c.team : G.poss, passing = G.play && G.play.type === 'pass' && !G.thrown && !G.pastLOS;
   if (c || bt() === 'air' || bt() === 'pitch' || bt() === 'kick') G.ps.forEach(b => { if (b.team !== off || b === c || !free(b) || b.eng || b.cool > G.lt) return; if (G.play && G.play.routes && G.play.routes[b.pos] && !G.passTo && !G.pastLOS && !G.scr) return; if (bt() === 'kick' && b.team === G.kt && G.kickType === 'KO') return;
@@ -1686,7 +1690,7 @@ function stepEng(inp) {
   G.ps.forEach(b => { if (!b.eng || !b.isB) return; const q = b.eng; b.et++; const d = dirOf(b.team), df = b.r.HP - q.r.HP; const open = G.isKick || G.turned || G.passTo || G.pastLOS;
     let push = passing ? -0.10 + df * 0.002 : 0.2 + df * 0.005; if (G.match === 2 && !open) push = -0.3; b.x += push * d; q.x += push * d; b.face = d; q.face = -d; const hold = d * 9; q.x += clamp(b.x + hold - q.x, -0.6, 0.6); q.y += (b.y - q.y) * 0.1;
     let pr = 0; const minT = G.match === 2 && !open ? (passing ? 34 : 6) : passing ? 80 : open ? 32 : 62; if (b.et > minT) pr = (passing ? 0.008 : open ? 0.018 : 0.0066) * Math.exp(-df / 38); if (G.match === 2 && !open) pr *= passing ? 2 : 3.5;
-    const cut = G.play && G.play.cut && !G.turned && !G.isKick && G.match !== 2; if (cut) pr *= CUT; // option lines cut block: defenders stay tied up longer and get put on the ground
+    const cut = G.play && G.play.cut && !G.turned && !G.isKick && !G.pastLOS && G.match !== 2; if (cut) pr *= CUT; // option lines cut block: defenders stay tied up longer and get put on the ground
     if (G.hum[q.team] && q === G.sel[q.team] && inp[q.team].aP) pr += 0.09; const mate = c && dist(q, c) < 11 && !c.inv; if (mate) pr += b.et > 20 ? 0.014 : 0;
     if (R() < pr) { release(b, q); if (R() < 0.35 || G.match === 2) { b.st = 'down'; b.t = 60; } else { b.st = 'stun'; b.t = 26; } b.cool = G.lt + 60; q.cool = G.lt + (passing ? 45 : 18); }
     else if (R() < 0.00308 * (cut ? CHOP : 1) * Math.exp(df / 32) && b.et > 12) { release(b, q); q.st = 'down'; q.t = 130; b.cool = G.lt + 14; ev('hit', { soft: 1 }); }
@@ -1813,7 +1817,7 @@ const DGROUP = { LE: 0, DT1: 0, DT2: 0, RE: 0, WLB: 1, MLB: 1 }, dgroup = p => G
 function pickDefender(inp, n, men) {
   const df = other(G.poss), i = inp[df]; if (n === 4) { G.huts++; ev('face'); } if (n === 24) ev('down'); if (!G.hum[df]) return true; G.order = G.order || men.slice().sort((a, b) => dgroup(a) - dgroup(b) || a.y - b.y); const go1 = i.aP || (i.m && i.m.l) ? 1 : i.bP ? -1 : 0;
   if (go1 && n > 1) { const l = G.order; const at = l.indexOf(G.sel[df]); G.sel[df] = !G.sw && go1 > 0 && at !== 0 ? l[0] : l[(at + go1 + l.length) % l.length]; G.sw = n; ev('ui'); }
-  if (n >= 44 && n % 22 === 0) ev('hutt'); return n - G.sw >= SETTLE;
+  if (n >= 44 && n % 22 === 0 && !(G.ph === 'set' && !G.sw && !G.hum[G.poss] && (G.mot || n >= G.snapAt))) ev('hutt'); return !G.sw && G.ph === 'set' ? true : n - G.sw >= SETTLE; // no waiting unless the defense is switching men
 }
 // ---------- field goals ----------
 // The two middle rushers can shoot the gaps beside the center. People steer one (B switches, A dives or fights off a blocker); the computer sometimes breaks through.

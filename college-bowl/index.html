@@ -887,7 +887,7 @@ const SAVE_KEY = 'tcb.season';
 const wkGames = w => (w === WK_TITLE || w >= WK_R1 ? SEA.x[w] : SCHED[w]) || []; // each game: home, visitor, neutral, conference, name
 const myGame = (w = SEA.w) => wkGames(w).findIndex(g => g[0] === SEA.me || g[1] === SEA.me);
 const wonBy = (w, i) => { const r = SEA.r[w] && SEA.r[w][i], g = wkGames(w)[i]; return r ? (r[0] > r[1] ? g[0] : g[1]) : null; };
-function newSeason(me) { SEA = { v: 1, yr: 2026, me, w: 0, r: [], x: {}, poll: [], prev: [], champs: {}, seeds: null, st: {} }; RECS = null; SEA.poll = rankings(); SEA.prev = SEA.poll.slice(); while (SEA.w < 1 && myGame() < 0) playWeek(null); saveSeason(); }
+function newSeason(me) { SEA = { v: 1, yr: 2026, me, w: 0, r: [], x: {}, poll: [], prev: [], champs: {}, seeds: null, st: {} }; RECS = null; SEA.poll = rankings(); SEA.prev = SEA.poll.slice(); while (SEA.w < 1 && myGame() < 0) playWeek(null); saveSeason(); dropGame(true); }
 function saveSeason() { try { localStorage.setItem(SAVE_KEY, JSON.stringify(SEA)); return SEA.saved = true; } catch (e) { return SEA.saved = false; } }
 function loadSeason() { try { const s = JSON.parse(localStorage.getItem(SAVE_KEY)); if (s && s.v === 1 && TMAP[s.me] && s.w >= 0 && Array.isArray(s.r)) { SEA = s; SEA.saved = true; RECS = null; } } catch (e) {} return SEA; }
 function records() { // wins, losses, conference wins and losses, points for and against, and every game played
@@ -931,7 +931,7 @@ function playWeek(mine, box) { // mine: your game's score as [home, visitor, ot]
   if (w === WK_NC) { SEA.won = wonBy(w, 0); SEA.poll = [SEA.won].concat(SEA.poll.filter(i => i !== SEA.won)); }
   if (w === WK_TITLE) SEA.seeds = playoffField(SEA.champs); SEA.w++; setGames(SEA.w);
 }
-function advanceSeason(mine, box) { playWeek(mine, box); while (SEA.w === 15 && myGame() < 0) playWeek(null); saveSeason(); }
+function advanceSeason(mine, box) { playWeek(mine, box); while (SEA.w === 15 && myGame() < 0) playWeek(null); saveSeason(); dropGame(true); }
 const seasonOver = () => SEA.w >= WK_END;
 </script>
 <script>
@@ -2464,8 +2464,8 @@ const SCREENS = {
     ctr('A = SELECT   B = BACK', 206); ctr('M = SOUND ' + (SND.on ? 'ON' : 'OFF'), 218); const p = pick(inp, rs); if (p === 0) go2('mode'); if (p === 1) go2(SEA ? 'spick' : 'steam'); if (p === 2) go2('standings', { top: 0, from: 'menu' }); if (p === 3) go2('tdata', { from2: 'menu' }); if (p === 4) go2('pads'); if (back(inp)) go2('title');
   },
   mode(inp) { // opens on top of the main menu box, like the original
-    menuBack(90); rect(40, 72, 121, 121, MENU_BG); box(42, 75, 116, 116, 'EXHIBITION', COL.white, MENU_BG); const rs = MODES.map((q, i) => [46, 87 + i * 16, 108, 14]); MODES.forEach((q, i) => txt(q[0] + ' VS ' + q[1], 56, 90 + i * 16)); arrow(47, 90 + UI.cur * 16);
-    const say2 = { MAN: 'MAN = YOU PLAY', COA: 'COA = YOU CALL THE PLAYS', COM: 'COM = COMPUTER' }; [...new Set(MODES[UI.cur])].forEach((k, i) => ctr(say2[k], 206 + i * 12)); const p = pick(inp, rs); if (p >= 0) go2('teams', { mode: p }); if (back(inp)) go2('menu');
+    menuBack(90); rect(40, 72, 121, 121, MENU_BG); box(42, 75, 116, 116, 'EXHIBITION', COL.white, MENU_BG); if (UI.st < 2) UI.mid = !!savedGame(false); const n = UI.mid ? 1 : 0, L = MODES.map(q => q[0] + ' VS ' + q[1]); if (n) L.unshift('RESUME GAME'); const g = n ? 14 : 16, rs = L.map((q, i) => [46, 87 + i * g, 108, g - 2]); L.forEach((q, i) => txt(q, 56, 90 + i * g)); arrow(47, 90 + UI.cur * g);
+    const say2 = { MAN: 'MAN = YOU PLAY', COA: 'COA = YOU CALL THE PLAYS', COM: 'COM = COMPUTER' }; if (UI.cur < n) { const d = savedGame(false); if (d) ctr(d.men.map((m, i) => TMAP[m.id].small + ' ' + d.G.score[i]).join('  '), 206, COL.gold); } else [...new Set(MODES[UI.cur - n])].forEach((k, i) => ctr(say2[k], 206 + i * 12)); const p = pick(inp, rs); if (p >= 0 && p < n) { if (resumeGame(false)) return; UI.st = 0; return; } if (p >= n) go2('teams', { mode: p - n }); if (back(inp)) go2('menu');
   },
   teams(inp) { // side 1 picks, then side 2; in two-person modes side 2 uses its own controls
     if (UI.st < 2) { UI.side = 0; aimAt(TEAMS[0]); UI.team = null; }
@@ -2591,10 +2591,30 @@ function statsScreen(title, final) {
   box(46, 72, 76, 30, 'RUNS'); box(126, 72, 56, 30, 'PASS'); box(186, 72, 62, 30, '1ST DN'); G.teams.forEach((t, i) => { const s = G.stats[i], y = 82 + i * 9; txt(t.small, 12, y, COL.cream); rgt(s.rushA, 72, y); rgt(s.rushY, 116, y); rgt(s.passY, 172, y); rgt(s.fd, 224, y); }); txt('TEAM LEADERS', 50, 110); box(4, 126, 248, 106);
   const best = (i, k) => Object.values(G.stats[i].p).filter(p => p[k] > 0).sort((a, b) => b[k] - a[k]); [['RUNS', 'ra', p => [p.ra, p.ry + ' YD', p.rtd + 'TD'], 'ry'], ['PASS', 'pa', p => [p.pc + '/' + p.pa, p.py + ' YD', p.ptd + 'TD'], 'py'], ['RECEIVE', 'rc', p => [p.rc, p.cy + ' YD', p.ctd + 'TD'], 'cy'], ['DEFENSE', 'tk', p => [p.tk + ' TK', p.sk + ' SK', p.di + ' IN'], 'tk']].forEach((q, r) => { const y = 130 + r * 25; txt(q[0], 14, y, COL.cyan); G.teams.forEach((t, i) => { const p = best(i, q[1]).sort((a, b) => b[q[3]] - a[q[3]])[0], Y = y + 8 + i * 8; txt(t.small, 10, Y, COL.cream); if (p) { const c = q[2](p); txt(last(p.r).slice(0, 9), 44, Y); rgt(c[0], 160, Y); rgt(c[1], 212, Y); rgt(c[2], 248, Y); } }); });
 }
+// ---------- a game in progress, saved before every play so closing the window never loses it ----------
+// Only what outlives a play is kept. Coming back sets up the next kickoff, play call, extra point or halftime from it.
+const GAME_KEY = sea => sea ? 'tcb.game.season' : 'tcb.game.exhibition', SAVE_AT = ['kick', 'call', 'conv', 'half'];
+let savedPh = null;
+function dropGame(sea) { try { localStorage.removeItem(GAME_KEY(sea)); } catch (e) {} }
+function saveGame() {
+  const keep = {}, T = G.teams; for (const k in G) if (['string', 'number', 'boolean'].includes(typeof G[k])) keep[k] = G[k]; ['score', 'line', 'to', 'hum', 'calls', 'ot', 'next'].forEach(k => { keep[k] = G[k]; });
+  const men = T.map(t => { const all = SKILL.map(k => t.starters[k]).concat(t.subs), ret = {}; for (const k in t.ret) ret[k] = all.indexOf(t.ret[k]); return { id: t.id, all, ret }; });
+  try { localStorage.setItem(GAME_KEY(!!UI.sea), JSON.stringify({ v: 1, G: keep, men, stats: G.stats, sea: UI.sea, me: UI.sea ? SEA.me : null, mode: UI.mode })); } catch (e) {}
+}
+function savedGame(sea) { // the game waiting to be finished, if it still fits the season it came from
+  try { const d = JSON.parse(localStorage.getItem(GAME_KEY(sea))); return d && d.v === 1 && SAVE_AT.includes(d.G.ph) && d.men.every(m => TMAP[m.id]) && (!sea || (SEA && d.me === SEA.me && d.sea.w === SEA.w)) ? d : null; } catch (e) { return null; }
+}
+function resumeGame(sea) {
+  const d = savedGame(sea); if (!d) return false; const T = d.men.map(m => TMAP[m.id]); UI.sea = d.sea;
+  Object.assign(UI, { mode: d.mode, team: TEAMS.indexOf(T[0]), team2: TEAMS.indexOf(T[1]), cut: null, queue: [], msg: null, paused: false, sub: null, subNext: null, done: 0, ph2: null, td: null }); UI.sea ? setupLook(T[0], T[1], UI.sea.flip, UI.sea.site) : setupLook(T[0], T[1]);
+  newGame({ teams: T, hum: d.G.hum, calls: d.G.calls, recv: d.G.recv, ev: () => {} }); resetLive(); Object.assign(G, d.G); G.stats = d.stats; G.ev = onEvent;
+  G.teams.forEach((t, i) => { const m = d.men[i]; SKILL.forEach((k, j) => { t.starters[k] = m.all[j]; }); t.subs = m.all.slice(SKILL.length); for (const k in m.ret) if (m.all[m.ret[k]]) t.ret[k] = m.all[m.ret[k]]; });
+  savedPh = G.ph; go2('game'); if (G.ph === 'kick') startKick(G.kt, G.from); else if (G.ph === 'call') startCall(); else if (G.ph === 'conv') G.ct = 0; return true;
+}
 // ---------- running a game ----------
 function startGame() {
   const a = TEAMS[UI.team], b = TEAMS[UI.team2]; UI.sea ? setupLook(a, b, UI.sea.flip, UI.sea.site) : setupLook(a, b); UI.cut = null; UI.queue = []; UI.msg = null; UI.paused = false; UI.sub = null; UI.subNext = null; UI.done = 0; UI.ph2 = null;
-  go2('game'); newGame({ teams: [a, b], hum: MODES[UI.mode].map(k => k === 'MAN'), calls: MODES[UI.mode].map(k => k !== 'COM'), recv: UI.coin, ev: onEvent });
+  go2('game'); newGame({ teams: [a, b], hum: MODES[UI.mode].map(k => k === 'MAN'), calls: MODES[UI.mode].map(k => k !== 'COM'), recv: UI.coin, ev: onEvent }); savedPh = null;
 }
 const cut = (k, d, len) => UI.queue.push({ k, d, len, t: 0 }), say = (s, t = 90, o) => { UI.msg = Object.assign({ s, t }, o); };
 function onEvent(n, d) {
@@ -2617,7 +2637,7 @@ function gameScreen(inp) {
   if (UI.paused) { // the frozen picture stays behind the menu, whatever was on screen
     C.drawImage(UI.frozen, 0, 0); C.boxBg = COL.blue; const t = UI.pby, can = G.ph === 'call' && !UI.queue.length && G.calls[t] && !G.conv && G.to[t] > 0 && G.clockRun, it = ['RESUME', 'STATS', UI.sea ? 'QUIT = SIM' : 'QUIT GAME'].concat(can ? ['TIMEOUT ' + G.to[t]] : []); box(68, 84, 120, 72 + (can ? 16 : 0), 'PAUSE', COL.white, COL.blue); it.forEach((s, i) => txt(s, 92, 100 + i * 16));
     if (UI.pstat) { statsScreen('PAUSED'); if (UI.st > 12 && (any || back(inp))) { UI.pstat = false; UI.st = 0; } return; }
-    arrow(78, 100 + UI.cur * 16); if (UI.st > 8 && [0, 1].some(k => inp[k].stP)) { UI.paused = false; return; } const p = pick(inp, it.map((s, i) => [72, 96 + i * 16, 112, 15])); if (p === 0 || back(inp)) UI.paused = false; if (p === 1) { UI.pstat = true; UI.st = 0; } if (p === 2) { UI.paused = false; if (UI.sea) seaQuit(); else { go2('menu'); G = null; } } if (p === 3) { UI.paused = false; UI.callTO = t; } return; }
+    arrow(78, 100 + UI.cur * 16); if (UI.st > 8 && [0, 1].some(k => inp[k].stP)) { UI.paused = false; return; } const p = pick(inp, it.map((s, i) => [72, 96 + i * 16, 112, 15])); if (p === 0 || back(inp)) UI.paused = false; if (p === 1) { UI.pstat = true; UI.st = 0; } if (p === 2) { UI.paused = false; if (UI.sea) seaQuit(); else { dropGame(false); go2('menu'); G = null; } } if (p === 3) { UI.paused = false; UI.callTO = t; } return; }
   if (G.ph !== 'half' && G.ph !== 'over') { const m = inp[inp.mouse].m, hit = m && m.l && inBox(m, [112, 0, 32, 11]), who = [0, 1].find(k => inp[k].stP); if (hit || who !== undefined) { const f = mk(256, 240); f.drawImage(document.getElementById('screen'), 0, 0); UI.frozen = f.canvas; UI.paused = true; UI.pby = hit ? inp.mouse : who; UI.cur = 0; UI.st = 0; UI.pstat = false; sfx('ok'); return; } }
   gameFrame(inp, any); if (G && !UI.paused && G.ph !== 'half' && G.ph !== 'over' && !(G.ph === 'dead' && UI.td)) { rect(125, 1, 2, 6, COL.ltgray); rect(129, 1, 2, 6, COL.ltgray); } // pause button
 }
@@ -2626,11 +2646,12 @@ function gameFrame(inp, any) {
   if (UI.queue.length) { const c = UI.queue[0]; c.t++; drawCut(c); if (c.t > c.len || (c.t > 24 && any)) UI.queue.shift(); return; }
   if (UI.subNext != null) { if (G.ph !== 'over') { UI.sub = { t: UI.subNext, slot: null }; UI.cur = 0; UI.st = 0; } UI.subNext = null; } if (UI.sub) return subScreen(inp);
   if (UI.msg && --UI.msg.t <= 0) { const q = UI.msg.next; UI.msg = q && q.length ? Object.assign({ next: q.slice(1) }, q[0]) : null; }
-  if (G.ph === 'half' || G.ph === 'over') { if (UI.ph2 !== G.ph) { UI.ph2 = G.ph; UI.done = 0; if (G.ph === 'over' && UI.sea && !UI.sea.done) seaResult(); } UI.done++; if (G.ph === 'over' && UI.done < 120) { rect(0, 0, W, H, '#000'); const w = G.score[0] > G.score[1] ? 0 : 1; C.drawImage(bigHelmet(G.teams[w]), 80, 40); wide('FINAL', 138); wide(G.teams[w].nick, 164, COL.gold); wide('WIN ' + G.score[w] + '-' + G.score[1 - w], 192); if (UI.done === 2 && !hasClip('stats')) sfx('td'); return; }
+  if (G.ph === 'half' || G.ph === 'over') { if (UI.ph2 !== G.ph) { UI.ph2 = G.ph; UI.done = 0; if (G.ph === 'over') { if (!UI.sea) dropGame(false); else if (!UI.sea.done) seaResult(); } } UI.done++; if (G.ph === 'over' && UI.done < 120) { rect(0, 0, W, H, '#000'); const w = G.score[0] > G.score[1] ? 0 : 1; C.drawImage(bigHelmet(G.teams[w]), 80, 40); wide('FINAL', 138); wide(G.teams[w].nick, 164, COL.gold); wide('WIN ' + G.score[w] + '-' + G.score[1 - w], 192); if (UI.done === 2 && !hasClip('stats')) sfx('td'); return; }
     statsScreen(G.ph === 'half' ? 'HALFTIME' : 'FINAL'); const wait = G.ph === 'half' ? 45 : 170; if (UI.t % 40 < 26) ctr('PRESS A', 232, COL.gold); if (UI.done > wait && any || (!G.calls[0] && !G.calls[1] && UI.done > 600)) { if (G.ph === 'half') { endHalf(); } else { G = null; if (UI.sea) go2(SEA.w === WK_END ? 'champ' : 'scores', { top: 0, wk: UI.sea.w }); else go2('menu'); } } return; }
   [0, 1].forEach(t => { const i = inp[t]; if (i.m) { i.mx = i.m.x + CAM; i.my = i.m.y; } }); if (!G.hum[1] && inp[0].m) inp[0].m = inp[0].m;
   if (G.ph === 'call') callInput(inp); if (G.ph === 'conv') { const m = inp[inp.mouse].m; if (m && m.l) inp[G.poss].kpick = m.y < 122 ? 'fg' : 'punt'; }
-  step(inp); if (UI.queue.length) return drawCut(UI.queue[0]);
+  if (G.ph !== savedPh) { savedPh = G.ph; if (SAVE_AT.includes(G.ph)) saveGame(); }
+  step(inp); if (G.ph !== savedPh) { savedPh = G.ph; if (SAVE_AT.includes(G.ph)) saveGame(); } if (UI.queue.length) return drawCut(UI.queue[0]);
   if (G.ph === 'call') drawCall(inp); else if (G.ph === 'conv') { rect(0, 0, W, H, '#000'); ctr(G.teams[G.poss].nick, 60, COL.gold); ctr(G.convMust ? 'MUST GO FOR 2' : 'EXTRA POINT', 76); if (!G.convMust) { ctr('A = KICK FOR 1', 108); ctr('B = GO FOR 2', 128); } clockBox(); } else if (G.ph !== 'half' && G.ph !== 'over') drawPlay();
 }
 </script>
@@ -2662,13 +2683,13 @@ Object.assign(SCREENS, {
     if (over) { ctr('CHAMPIONS', 48, COL.gold, 1, 1, 168); C.drawImage(bigHelmet(TMAP[SEA.won]), 140, 56, 46, 40); ctr(TMAP[SEA.won].city, 97, COL.white, 1, 1, 176); }
     else if (p) { const o = TMAP[p.opp]; C.save(); C.translate(230, 42); C.scale(-1, 1); C.drawImage(bigHelmet(o, true), 0, 0, 58, 50); C.restore(); ctr('VS', 58); ctr(p.n ? 'NEUTRAL' : p.home ? 'HOME' : 'AWAY', 74, SKYC); ctr(rk(p.opp) + o.small + (o.fcs ? ' FCS' : ' ' + recOf(p.opp)), 96, COL.white, 1, 1, 194); }
     else { ctr(SEA.w <= 13 ? 'OPEN WEEK' : SEA.w === WK_TITLE ? 'NOT PLAYING' : SEA.w < WK_QF && SEA.seeds && SEA.seeds.indexOf(SEA.me) >= 0 && SEA.seeds.indexOf(SEA.me) < 4 ? 'FIRST ROUND BYE' : 'NOT PLAYING', 62, COL.white, 1, 1, 168); ctr('PRESS NEXT WEEK', 78, SKYC, 1, 1, 168); }
-    const it = [over ? 'CHAMPION' : p ? 'PLAY GAME' : 'NEXT WEEK', 'SCHEDULE', 'SCORES', 'STANDINGS', 'TOP 25', 'PLAYOFF', 'TEAM DATA', 'STATISTICS']; box(10, 118, 122, 112, 'SEASON'); it.forEach((s, i) => txt(s, 32, 127 + i * 12));
+    if (UI.st < 2) UI.mid = !!savedGame(true); const it = [over ? 'CHAMPION' : p ? UI.mid ? 'RESUME GAME' : 'PLAY GAME' : 'NEXT WEEK', 'SCHEDULE', 'SCORES', 'STANDINGS', 'TOP 25', 'PLAYOFF', 'TEAM DATA', 'STATISTICS']; box(10, 118, 122, 112, 'SEASON'); it.forEach((s, i) => txt(s, 32, 127 + i * 12));
     box(138, 118, 108, 112, over ? 'FINAL TOP 4' : 'THIS WEEK'); if (over) SEA.poll.slice(0, 4).forEach((id, i) => { const y = 128 + i * 24; txt(i + 1, 150, y + 4, COL.gold); smallHelmet(TMAP[id], 164, y); txt(TMAP[id].small, 184, y + 4); });
     else { const v = i => { const k = SEA.poll.indexOf(i); return k < 0 ? 200 : k; }; wkGames(SEA.w).filter(g => g[0] !== SEA.me && g[1] !== SEA.me).sort((a, b) => v(a[0]) + v(a[1]) - v(b[0]) - v(b[1])).slice(0, 4).forEach((g, i) => { const y = 127 + i * 23; [[1, 142], [0, 192]].forEach(([k, x]) => { const T = TMAP[g[k]]; smallHelmet(T, x, y); txt(T.small, x + 16, y + 4); }); }); }
     if (SEA.saved === false) ctr("THIS BROWSER CAN'T SAVE", 232, COL.gold);
     if (UI.pop) { const a = UI.pop === 'play' ? [['MAN', 'YOU PLAY'], ['COA', 'YOU CALL THE PLAYS'], ['COM', 'WATCH THE COMPUTER'], ['SKIP', 'JUST SHOW THE SCORE']] : [['INDIVIDUAL LEADERS', 'BEST PLAYERS'], ['TEAM OFFENSE', 'YARDS GAINED'], ['TEAM DEFENSE', 'YARDS ALLOWED'], [nmFit(me, 14) + ' STATS', 'YOUR TEAM AND PLAYERS']], h = a.length * 15 + 26, x0 = 24; rect(0, 114, W, 126, MENU_BG); box(x0, 126, 208, h, UI.pop === 'play' ? 'PLAY GAME' : 'STATISTICS'); a.forEach((s, i) => { txt(s[0], 48, 138 + i * 15); }); arrow(36, 138 + UI.cur * 15); ctr(a[UI.cur][1], 128 + h - 13, COL.gold);
       const q = pick(inp, a.map((s, i) => [x0 + 4, 135 + i * 15, 200, 14])); if (back(inp)) { UI.cur = UI.pop === 'play' ? 0 : 7; UI.pop = null; UI.st = 0; return; } if (q < 0) return; const w = UI.pop; UI.pop = null; if (w === 'play') { if (q === 3) seaSkip(); else seaStart(a[q][0]); } else if (q === 0) go2('ilead'); else if (q === 3) go2('mystats', { pg: 0 }); else go2('tcho', { side2: q === 1 ? 'o' : 'd' }); return; }
-    arrow(20, 127 + UI.cur * 12); const q = pick(inp, it.map((s, i) => [14, 125 + i * 12, 114, 12])); if (q === 0) { if (over) go2('champ'); else if (p) { UI.pop = 'play'; UI.cur = 0; UI.st = 0; } else seaSkip(); } if (q === 1) go2('sched', { top: Math.max(0, seaRows().findIndex(r => r.w === SEA.w) - 7) }); if (q === 2) go2('scores', { top: 0, wk: Math.max(0, SEA.w - 1) }); if (q === 3) go2('standings', { top: 0, from: 'season' }); if (q === 4) go2('top25'); if (q === 5) go2('bracket', { bx: SEA.seeds && [2, 5, 10, 6, 9, 1].includes(SEA.seeds.indexOf(SEA.me)) ? 256 : 0 }); if (q === 6) { UI.team = TEAMS.indexOf(me); go2('tdata', { from2: 'season' }); } if (q === 7) { UI.pop = 'stat'; UI.cur = 0; UI.st = 0; } if (back(inp)) go2('menu');
+    arrow(20, 127 + UI.cur * 12); const q = pick(inp, it.map((s, i) => [14, 125 + i * 12, 114, 12])); if (q === 0) { if (over) go2('champ'); else if (p && UI.mid && resumeGame(true)) return; else if (p) { UI.pop = 'play'; UI.cur = 0; UI.st = 0; } else seaSkip(); } if (q === 1) go2('sched', { top: Math.max(0, seaRows().findIndex(r => r.w === SEA.w) - 7) }); if (q === 2) go2('scores', { top: 0, wk: Math.max(0, SEA.w - 1) }); if (q === 3) go2('standings', { top: 0, from: 'season' }); if (q === 4) go2('top25'); if (q === 5) go2('bracket', { bx: SEA.seeds && [2, 5, 10, 6, 9, 1].includes(SEA.seeds.indexOf(SEA.me)) ? 256 : 0 }); if (q === 6) { UI.team = TEAMS.indexOf(me); go2('tdata', { from2: 'season' }); } if (q === 7) { UI.pop = 'stat'; UI.cur = 0; UI.st = 0; } if (back(inp)) go2('menu');
   },
   sched(inp) {
     const R = seaRows(), max = Math.max(0, R.length - 13), r = records()[SEA.me], me = meT(); UI.top = clamp(UI.top || 0, 0, max); seaHead((me.city + ' ' + me.nick).length <= 24 ? me.city + ' ' + me.nick : me.city, recOf(SEA.me) + (me.conf === 'IND' ? '' : '   ' + me.conf + ' ' + r.cw + '-' + r.cl) + (rankOf(SEA.me) ? '   RANK ' + rankOf(SEA.me) : '')); rect(8, 32, 240, 1, COL.pink);
@@ -2714,6 +2735,7 @@ function bracketArt(s, proj) { // Tecmo's layout: seeds 1, 8-9, 5-12, 4 on the l
   ctr('NATIONAL', 108, w, 1, 1, 256); ctr('CHAMP', 117, w, 1, 1, 256); rect(236, 126, 40, 1, p); if (proj) { ctr('IF IT', 172, COL.gold, 1, 1, 256); ctr('ENDED', 182, COL.gold, 1, 1, 256); ctr('TODAY', 192, COL.gold, 1, 1, 256); } else if (nc) { ctr('CHAMPIONS', 178, COL.gold, 1, 1, 256); ctr(nmFit(TMAP[nc.win], 9), 188, COL.gold, 1, 1, 256); } C = keep; return c.canvas;
 }
 loadSeason();
+if (navigator.storage && navigator.storage.persist && !/Firefox/.test(navigator.userAgent)) navigator.storage.persist().catch(() => {}); // asks the browser not to clear saves on its own
 </script>
 <script>
 // Season statistics: every player and team, every game. Games somebody played or the engine finished use their real box score;

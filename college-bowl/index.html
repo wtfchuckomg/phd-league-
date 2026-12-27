@@ -990,10 +990,10 @@ function emblem(x, y, s = 1, c = C) { // original shield for the college game
 }
 </script>
 <script>
-// Tiny square/triangle/noise synth. All tunes are original.
+// Tiny square/triangle/noise synth. Plays menu blips and hits, and stands in until the recorded sounds load.
 const SND = { on: true, ctx: null, song: null, timer: null };
 function audioStart() { if (!SND.ctx) { const A = window.AudioContext || window.webkitAudioContext; if (!A) return; SND.ctx = new A(); SND.g = SND.ctx.createGain(); SND.g.gain.value = 0.22; SND.g.connect(SND.ctx.destination);
-    const n = SND.ctx.createBuffer(1, SND.ctx.sampleRate, SND.ctx.sampleRate), d = n.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; SND.noise = n; if (SND.want) music(SND.want); }
+    const n = SND.ctx.createBuffer(1, SND.ctx.sampleRate, SND.ctx.sampleRate), d = n.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; SND.noise = n; }
   if (SND.ctx.state === 'suspended') SND.ctx.resume(); }
 function tone(f, t, d, type = 'square', v = 0.3, f2) { const a = SND.ctx; if (!a || !SND.on) return; const o = a.createOscillator(), g = a.createGain(), s = a.currentTime + t; o.type = type; o.frequency.setValueAtTime(f, s); if (f2) o.frequency.linearRampToValueAtTime(f2, s + d); g.gain.setValueAtTime(v, s); g.gain.linearRampToValueAtTime(0.0001, s + d); o.connect(g); g.connect(SND.g); o.start(s); o.stop(s + d); }
 function hiss(t, d, v = 0.3, freq = 3000) { const a = SND.ctx; if (!a || !SND.on) return; const s = a.createBufferSource(), g = a.createGain(), f = a.createBiquadFilter(), T = a.currentTime + t; s.buffer = SND.noise; f.type = 'lowpass'; f.frequency.value = freq; g.gain.setValueAtTime(v, T); g.gain.linearRampToValueAtTime(0.0001, T + d); s.connect(f); f.connect(g); g.connect(SND.g); s.start(T, Math.random() * 0.4, d); }
@@ -1005,9 +1005,6 @@ const SFX = {
   whistle: () => { for (let i = 0; i < 8; i++) tone(i % 2 ? 2300 : 2100, i * 0.035, 0.035, 'square', 0.12); }, bad: () => [60, 58, 55, 48].forEach((n, i) => tone(nf(n), i * 0.12, 0.12)),
   crowd: () => hiss(0, 0.95, 0.35, 1500), first: () => [72, 76, 79].forEach((n, i) => tone(nf(n), i * 0.08, 0.1)), td: () => [67, 67, 67, 72, 71, 72, 76, 79].forEach((n, i) => { tone(nf(n), i * 0.13, 0.15); tone(nf(n - 12), i * 0.13, 0.15, 'triangle', 0.5); }),
 };
-// "Hut!": a short spoken clip, 8-bit at 22 kHz
-const HUT = 'f39/f39/f39/f39/f39/f3+AgICAgYGCgoF/fX1+f359fH6AgoKAfn5/f318fX+BgX99foCBgYB/f39+fXx8fX19fX1+f3+AgIB/fn18fH1+fn5+fn6AgYKDgoGAgICBgYKBgH99fH1+gIB/fXx7e3t8fX+BgoKBgYGDhIOCgH59fH19f4CBgH58fHx9fn18e3x9foCBgoODg4KDg4SDgYB/f4CAgYKCgX58e3p6enp7e3p6e36DhoaFg4KBgH9+f4CAfnt6fYGDgoB+f4CAf35/gIGAfn1+f39+fXx9f39/fX19fX19e3t8fH19fn+Bg4WFhYSCgH+AgIB/fHx9f4GBf39/f39+fX1/gH57ent/goF+fHx+f4CAgIKDgoB+fX6AgYB/fn5/f35+fn+AgH58e3x/gYGBgYKEhYSDgoKCgX99fH1+fHt7fH19e3p7fH18e3t9f4B/fn+Bg4SCgoKEhIF+fX+BgYB+foCAf318fX9+fHp7foB/fn6Bg4SEg4SFhIJ/fX5/f318e3x8e3t7fH19fHx8fH19fX5/gIKDhYWEg4GAgIKCgYB/f4B/fXx8fHx7eXh6fX5+fHx+gYOCgICBgoF/fn6AgYGAgICAgH99fHt5eHd3eHp7fH1/gYKDhIWGhYOAfn+BgoGAf39/fnx6enp5d3Z3e3+CgYCAgYOEgoB/gIB/fXx+gYODgX+AgoODgYB/f318fH1/gICAgYKDgoB/f35+fn5/f39/gIGCg4GAfn5+fn59fX1+f39/f3+Af357enl6fH1+fn5/f4CBgoOCf319f4GDhISEhIOAfn1+fn15dnZ4e35+fn9/f359f4GDgoGBgoSEg4ODhISCgH+AgYGAfXx7fHx9fHt8fX19fXx9f4GBgH9/gICAf4CCgoB9fX5/gH57ent9fX19fn9/fXx9gIGAfXx9f4CAf4CCg4F/fn+Cg4J/fX19fX1+gYKDgoB/f4B/f359fHx9f4GBgYGBgoF/f3+AgH99fX1+fn5+foCBgYGAf35+fn18fHx/goSEg4OCgoB/fn5/f359fX5/gICBgYGBf358enp6enx+gIKEhYWFhYSEgoB/fn1+fn5/gIGCg4KBgH59fHx8e3t7fH6AgoOEhISDgYB/f359fX6Bg4ODgoKCgoF/fHp5eHl6fH19fX1/gIGAf31+f4B/f3+AgoF/fX6Bg4OBf35/f359foGCgH59foCBgH9/gIGAgICCg4KAfn5/gYF/fXx9fX19fX5/gH9+f4GCgX9+f4GCgX99fHx8fX1+f358fH1/gH9+f4GDgoGBg4WEgn9+gIKCgH9/gYKBgH+AgH57eXp9f399e3t9fn18fH1+fn1+f4GCgYCAgICAgIGCg4KCgoKDgoB+fX19fHt6fH1+fn5+f39/fn6AgYGAgICBgYB/f39/gICBgICAgICAf39/gIB/fXt8fX5+fXx9f4CAfn5/gYKBgICAgIB/f4CBgYB9e3t8fX5+fn5/f35+f4CBgYGAgICBgYGAf359fX18fH1/gYGBf39/f39/f39/fXt6e31/f39/f3+AgYGCgX9+fX1+gIGBgX99fHx8fXx7e3x+f4CBgoKDgoB+fX5/gIGAf319f4GDg4GAgICAfn1+f39/fn+AgYCAf39/fXt6enx9fHp7fX+Af3+Bg4SDgYGBgYB+fX5+f359fX5/fn5+f4CAf3+Bg4OCgH+AgICAgICBgYB+fn59fHp6e319fX1+gIKCgYGBgYB/fn5/f39/f4CCg4OBgH9/f318e3t8fX18fX6AgYGBgICAgH9+fn1+fn5+fn9/f3+AgH99fHx9fn59fX5/gIGCg4KBf35+f4GBgICAgYF/fn+AgYB+fHt8fX5+fn+AgICBgoODgoCAgYOGio+Tl5ueoaSnqKinpqWlpKSlpqalo6KhoaCem5iVlJOSkpOVl5eWlZSUlZSRjouJiYiHhoWDgX15dXJwbGhjX1xaWVZUUlBNSUVCPz06NjIuLCglIh8aExUqVoy50Njg7/3+79jFuKeNc2duf4mCcWNdWlNGOTMzNTc8TGaFnaqws7a4ta6noJmSi4eJjpKTj4Z8cWdeV1JPTk5SW2d1gYuSlpaUkpGSlZeZm5+lrLG1trSvp56WkIyKiYmJjI+UmJuen52ZlZKRkpSWmJueoKKioJ6alI6Gf3p3dXR0c3Nzc3FvbWpmYl1aWFdXV1dWVFJQTUlFPzkzLSgkIR0XFSRIe6nEztTf7PDm1MK1qJV+cXSCjot8bGNfWU1AODY4Oj5KYHuSoairra+tqaOdmJKMiouPlJWSi4J3bGNcV1RSUlVcZ3J9h42Rk5OSlJebn6Klqa6zt7q5tq+nn5eRjImHh4eJjI+SlZeXlpORkJCRkpSWmZudnZybmJSOiIF8d3Rxb25sa2loZWJeWlZSTkxKSUhISEdFREI/OTMuKSIcHjRekLbJz9bl8fDfyLeqmoNvaXODioN0amVjWk1BOzo7PUNTbYmdp6yusbGtp5+YkYuGhIeNkZKOh350amJbVlNSU1dgbHmFjZOWmJmZmpyfoqSmqq6ztri3s62lnJWPioeFhYWHio6SlpiYl5WUlJSUlZaZm52enp2bmJOMhX96dnJubGppaGdmZWNgXVlWU1BOTk1NTUxKR0VCPTgxKiUfGBQiRnmoxM7U3+3y6NPAsaOOeGtvgI2MfW1lY11RQzo3ODk9SmB8laSqra+xr6qjnJWOiYaIjZOVkoyCeG5lXlhUUVBTW2Zzf4iPk5STk5SXmpydoKSqsLS3uLWwp5+XkY2Jh4aHiY2Slpqbm5mWlJOSkpOVmJyfoaOko6Cak42Hg397eHd2dnV0c3JxbmplYV9dXFxbW1tbWllXVVBKRT85NDArJyUjIBoWHz5wocDLz9np8u3cyr2wnYV0cn6Li31sYV5aT0I5Nzk6PEVYc42epqmtsLCtqKKclo+KiY2SlZKMg3lvZV5ZVVJRU1hibnmEi5CSkpCPj5GTlZean6Sqr7GxraegmJKOi4mIiImMkZWanZ6enJqYlpaXmZudnqCipaalop6YkoyIhYOBgH9/f39/f316d3NwbWtqa2tsa2tqaWhmYl5YU05JREA+PTw5NjMwLSomIRoVHj5wosPR2OPy+fLfy7ysl31raneFhnprYl9bUEI5NjY3OkRZdZCirLCztbWwqaGak4uGhYmPkpGLgnhuZV1XU1BQUlhjb3yHkJWWlZKQj46Mi4qMkJacoaSlo56ZlI+LiIWEhYmOlJqfo6WlpKGenJuampucnqGjpaalop6alZGNioiGhoeIiYqLjIyKiISBf359e3p5ent8e3l2c29qZWBcWVZUUlBPTkxKSEZDPzs3NDEvLCkoKCUhIzhilLzP1Nrm8vLjzr2yootzaXB/h39uYVtYUkc9ODk8PkVUbomeqa2vsrOwq6Sdl5CKh4mNkI+Lg3pwZl5ZVlRSUldgbHiDi5GUlJOQj5CPjoyLi46QkpOUk5GNiIWDg4SFh4qOkpeboKOlpaOhoKGhoKCgoaKioqGhoZ+bl5KPjo2NjY2PkZKTlJWVlJKPjIuLi4qKiYmJiIaEgn97d3Jua2lnZWRjY2NiYV9dWldUUU9OTEpIRkVDQD07ODQvKyciHR0tU4WwyNHX4u/y5tG+sKGLdGhuf4qGd2liX1pOQjo4OjxBT2aCmKarrrCxr6qim5SOiYaHjJGTkIh/dWtjXFZTUVFVXWh1gYuRlJSSkI6NjIuKiYqMj5KTko6IgHlzcG9wcnR4foWNlZufoqKgnp2dn6CgoKGjpqiop6SfmpSOioiIiImJi46SlpiampmXlZSTlJSVlpaWlpaWlZKOioaDf3x5d3d3d3d3d3h5eHVycG5tbWxramloZ2VkYmBcWVVRTUtJSEVCPz48PDo4NTIxLikmLUdyoL/M0Njm7+rYw7SnlX9taXOAg3psYl9dVUpBPT5AQ0tddo+gqKyusLCtp5+YkYqFhIeMj46JgXhvZ2BbV1RUVlxlcX2HjpOUlJKQjo2MioiIiYyOkJCOiYN8dXBraGdnaW51fISMkpeanJycnJ2dnZ2foaOlpqalo5+blpCMiYiHh4iLjpKVmJmampmYl5aWl5iam52foKGgnpuXko2JhoOCgYGChIWGhoWEg4J/fHp5eHl5eXp7fHx7eXZzb2xoZWJgX11cW1pZWFZTUU5MSkdGRENCQT8/Pjw5NjQxLSkvSXWjws3P1uTs5tS/sKSTfWtoc4GEemxjYF5WSkE+QEJFTV94kKGprK2vrqqknZaPiYSEh4uOjYiBeG9nYFxZVlVXXWdyfYeOkpSTkY+NjYyKiIiJjI6QkI6KhH12cGxpZ2ZnaW5zeX+DhoiJiouNkJOVmJqdoaSlpqWjoJuWkpCOjYuKi4yOkJGSk5OTkpKTlJaYm52goqOkpaSin5yZlpSSkZCQkI+Ojo2NjIuKiYiIh4eIiYuMjY2Mi4qJh4aEgX58enl5eHd2dXRxbmxqaWhnZmVkZGNiYWFgXlxZVlRSUVBOTEpIRkZFQ0A9Ojc0MTAuKiguRWyVs8DFzNjg287Atq6gjoGBjJaViXpvaGBUR0A9PTw9RVVrfYmPkpSWl5aWlpeYmJmcoaanpJ2UiX50bWhkYV9fYmZrcHR1dXNxcHF1eX2BhouQlZiam5mVj4mFgoF/f35+fn18enl4dXFubG1ucXR3e3+Dh4qNj5GTlJSVl5qcnqCgoKCfnpyamZeVlJKSkpKSkpKSkZGRkJGRkpOUlZeYmpudnp6enp2cm5ubmpqYl5aWlpSSkI+OjIqJiIiIh4aFhYaFhIOCgoGBgIB/f39+fX19fHt5d3V0cnFvbm1raWdmZGNhX11bWVdVVFNSUU9NS0pIRkRDQT89Ozo5NzY0Mi0tN09sg46SmaSsraqprrKvp6WsusLAtq2mnpCCeHRwamJcXWJmZmNgXVlUUlNYX2VpbnV9hIqOkJCPjY2PkpaZm52dnJuZlpKNh4J+fHt6enp6eHVycG9ta2pqamxucXV4e3x8fHx9fn+BgoSGiIqMjY6NjIqJh4aGhoeIiYmKiouKiYiHh4eHiYuNj5CSk5SVlZWWlpaXmJmbnZ6fn5+enp6dnZycnJycnJycnJuZmJaWlpWUlJSUlJOTk5KRkI+Pj4+Ojo2Ojo2NjIuLiomIh4eHhoWEhISDgoB/fn18enl4d3Z0c3JxcG5sa2poZmRjYmFfXVxbWlhVVFNRT01MS0pIRkRDQUA+Ozk4NzUxLzVFVmFkZ210d3V2fYaLi4yUoKmtra2urKagn6KlpKGfn6CempaTjoeAe3l5eXh3dnRxb2xqaWdkY2NkZ2lsbm9vb29vcHJzdXh6fH+ChYaGhoaGhoeIioyNjY6Ojo6NjIuJiIeHh4eHh4aEg4KAf359fHt6ent7e3p6eXh3d3Z3d3h4eXl6ent7e3t7e3x8fX5/gICBgYGBgYGBgYKCg4ODhISDg4OCgoKBgYGBgYGBgYGAgH9/fn5+fn5+fn5+fn19fX19fX19fX19fn5+fn5+fn5+fn5/f39/f4CAgIB/f4CAgICAgICAgICAgICAgICAgICAgIB/f39/f39/f39/f39/f39/fn5+fn5+fn5/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/fn5/gIB/fn9/f35/f39+fn+AgH9+f4CAf359foCBf319gIKBfn1/gIB+fn+AgH9+fn9/f35+f4CAf35+gIB+fX6AgH59f4GAfn1/gX99fYCBf319f4B/f39/f39/f39/gH9/fn9/f36AgX99foCAfn1/gYF/fn+Bf31+gYF+fH+BgH19gIGAfX1/gH9+fn9/f39/f39/f39/f4CAf39+f4CAf35/gYB+fX+BgH5+fn99fH6BgoB+fn9/fHx/goKAf4GDgX58foCAfn2Ag4SCgIGBgX+AgYF/fX6AgoKCg4OAe3p9goOBfn+BgoGAgIGBgICAgYB/fn9/gIB/f4B/fXx8fn9/fXx+f39/foCBgH9+f4GBgIGDhIKAgIKEg4KCg4WFhIOCgX+AgYODg4ODg4B9fH1/f35/gYJ/fHt8fXx7enyAgYB9e3p7fHx9fX18fHt8fX5/f399fH2AgoOAfn6AgoGBg4WDf3x/hIaEgYCBgX9+gIOEgX59gIKDgoGAgH59fYCDhIF9fH6Af359fn98enp+goF9eXh6fHx7e3x8e3p7fX59fHt8fH1/gYGAf3+Bg4OBgYKDgoGAgoWFgn+AgoKAfn+BgX57en1/f3x6ent7e3p5ent7enp6fH5+fXx9fn9+fn+AgH9+gIOEg4KDhIOCgYKDgoB/gIKCgYCCg4F+e3yAgYB9fYCDg4B9fX5+fXx+gYOBfnx8fn9/fn9/fXx+gYKBfXt8foCAgIKDgn9+fn+AgICAf3+Ag4WEgoGBgoKCgoODgX+AhIeGgn58fX5/gICAf359fHt7e3t6eHh6fX58eXd4e3x8fH6AgHx6e3+CgYB/gYKBgH+AgYKCgoSFhoaFg4GAf4CAgICAgIB+fXx+f399fHx/gH99fHx7enl7fX59e3t8fn58e3x+fn59foCAfnt7fX5+fX1+f39+fXx9fn18fH6BgoB9ent9fn18fH+Cgn99fH19e3p7fn9/fn6AgH15d3p+gYGAgIGBf35/gYKBgIGDhYWCgYGBgH59gISGhYKAf39+fn19fX5/f3+BgoF+enl6foKDgoB/gIGAfn6AgoGBgYOFhIF+f4GCgH19gIODgH6AgYB8eHh8gIGAfn19fXx7e3x9fXx9fn9+fHt7fX9/fXx9fn+AgH9+fX1+gICAgIGBf359f4GBfn1+gYF/fX1/gH57enyAgoF/gIGCgH19f4GCgH5/g4WEgHx8fn9/f4GDg398fH6Af3x8foGCgH59fn59fH2Ag4OAfn6AgoF+fX6Bg4SDgoGBgX9+f4CCgoB9fX+Cg4J/fX1+f4CAgIB/fXx9gIODgHx7fYGDg4KCgYB9e32BhIN/fH2BhIJ/foCCgX57fYKFhYF+f4GDgX9+f4GAfn+BhIN/fHx+fn18foCBfnt6e35+fHp6fH5+e3p7fX17eHh8f398enp7fX5+fX19fX5/gYKBgH9/f4CBgoOCgoGBgYB/f4GCg4KAf4GDhIJ/fX1/gIGBgIGBgIB/gIGBgYB/f4CCgoB9e32Bg4J/f4GBf3x8f4KBfXp8gYWFgXx6fH5/fn5+f359e3x+gH58ent+goOBfn19foCBgYKDg4ODg4SEgoB+foGFh4aDf319f4GAf319fn9/fn5+fXx6e31/gH99e3t8fn9+fX1+f4B/fn5/gIB/gICAgICAgoSEgn99fX+BgoKBgH9/gIGAfnx8fH5/f359fX1+fn5/gH99e3p8gIOCf31+f39+foCCg4F+foCCgoF+fX5+f3+AgIGAf359fn+Af318fYCDg4B8enyAgYB9fH5/fnt8f4KCfnp6fH+AgICAf318fYGEhIF+fH5/f3+AgoSCf3x9gYWEgHx8f4SGhYOCgYGAf3+Bg4SCf36AgoOBfn5/gICAgIKDgHx7fYGBfnx9gIF+e3p8f398enp9f398eXp+gIB+fH2AgH17fICCgX58fX+Afnx8fn99e3t+gH57eXyAgX56eXx/f3x6e4CDgX17fYKEg4B/gYOEgn9/gYSEhIODg4KAf4GEhoN+fH6ChYSAfHx/gX98e36Cgn98fH+Bf3x7fYCAfn1+gYF+enl8gYOAfXx+gYF+fX6AgH99foCCgoB9fX6AgIB/gICAgH9/gIB/fn5/gICAgH9/f35+f39/f39/f39/f39+fn5+f39/f39/fg==';
-SFX.hutt = () => { const a = SND.ctx; if (!SND.hut) { const d = atob(HUT), b = a.createBuffer(1, d.length, 22050), c = b.getChannelData(0); for (let i = 0; i < d.length; i++) c[i] = (d.charCodeAt(i) - 127) / 127; SND.hut = b; } const s = a.createBufferSource(), g = a.createGain(); g.gain.value = 1.3; s.buffer = SND.hut; s.connect(g); g.connect(SND.g); s.start(); };
 const sfx = n => { if (SND.ctx && SND.on && SFX[n]) SFX[n](); };
 // melody / bass strings: one token per 8th note, '-' = rest, '=' = hold
 const SONGS = {
@@ -1016,7 +1013,7 @@ const SONGS = {
   call: { bpm: 144, m: '- - 64 - 67 - 64 69 = - 67 - 64 - 62 - - - 64 - 67 - 64 71 = - 69 - 67 - 69 -', b: '40 40 52 40 43 40 45 46 40 40 52 40 38 38 50 38 40 40 52 40 43 40 45 46 45 45 57 45 47 47 59 47' },
   play: { bpm: 168, m: '52 52 - 55 - 52 57 - 52 52 - 58 57 - 55 - 52 52 - 55 - 52 59 - 57 57 - 55 54 - 50 -', b: '40 40 40 40 43 43 45 45 40 40 40 40 46 46 45 45 40 40 40 40 43 43 47 47 45 45 45 45 42 42 38 38' },
 };
-function music(name) {
+function synth(name) {
   SND.want = name; if (SND.song === name && SND.timer) return; clearInterval(SND.timer); SND.timer = null; SND.song = name; if (!name || !SND.ctx) { SND.song = null; return; }
   const s = SONGS[name], m = s.m.split(' '), b = s.b.split(' '), st = 30 / s.bpm; let i = 0, next = SND.ctx.currentTime + 0.05; const v = name === 'play' ? 0.5 : 1;
   SND.timer = setInterval(() => { if (next < SND.ctx.currentTime - 0.5) next = SND.ctx.currentTime; while (next < SND.ctx.currentTime + 0.15) { const t = Math.max(0, next - SND.ctx.currentTime), a = m[i % m.length], c = b[i % b.length]; let h = 1; while (m[(i + h) % m.length] === '=' && h < 6) h++;
@@ -1501,14 +1498,14 @@ function startOT() { G.q = 5; G.ot = { r: 1, n: 0, first: R() < 0.5 ? 0 : 1 }; G
 function otPoss() { G.poss = (G.ot.first + G.ot.r - 1 + G.ot.n) % 2; G.clockRun = false; G.snapTeam = G.poss; if (G.ot.r >= 3) { G.conv = true; G.yl = 97; G.fd = 100; G.down = 1; return startCall(); } G.conv = false; G.yl = 75; G.fd = 85; G.down = 1; startCall(); }
 function otEnd() { G.conv = false; G.ot.n++; if (G.ot.n === 2) { if (G.score[0] !== G.score[1]) return gameOver(); G.ot.r++; G.ot.n = 0; ev('ot', { r: G.ot.r }); } otPoss(); }
 
-// Before the snap a person on defense presses A for the next man (B goes back). The ball stays put until a full second after the last switch.
+// Before the snap a person on defense presses A for the next man (B goes back). The call is FACE, DOWN, then HUT over and over while he chooses. The ball stays put until a full second after the last switch.
 const SETTLE = 60;
 // Switching runs top to bottom along the line, then the linebackers, then the backs. The first press always lands on the line.
 const DGROUP = { LE: 0, DT1: 0, DT2: 0, RE: 0, WLB: 1, MLB: 1 }, dgroup = p => G.ph === 'fg' ? 0 : DGROUP[p.pos] ?? 2;
 function pickDefender(inp, n, men) {
-  const df = other(G.poss), i = inp[df]; if (!G.hum[df]) return true; G.order = G.order || men.slice().sort((a, b) => dgroup(a) - dgroup(b) || a.y - b.y); const go1 = i.aP || (i.m && i.m.l) ? 1 : i.bP ? -1 : 0;
+  const df = other(G.poss), i = inp[df]; if (n === 4) { G.huts++; ev('face'); } if (n === 24) ev('down'); if (!G.hum[df]) return true; G.order = G.order || men.slice().sort((a, b) => dgroup(a) - dgroup(b) || a.y - b.y); const go1 = i.aP || (i.m && i.m.l) ? 1 : i.bP ? -1 : 0;
   if (go1 && n > 1) { const l = G.order; const at = l.indexOf(G.sel[df]); G.sel[df] = !G.sw && go1 > 0 && at !== 0 ? l[0] : l[(at + go1 + l.length) % l.length]; G.sw = n; ev('ui'); }
-  if (n % 22 === 4) { G.huts++; ev('hutt'); } return n - G.sw >= SETTLE;
+  if (n >= 44 && n % 22 === 0) ev('hutt'); return n - G.sw >= SETTLE;
 }
 // ---------- field goals ----------
 // The two middle rushers can shoot the gaps beside the center. People steer one (B switches, A dives or fights off a blocker); the computer sometimes breaks through.
@@ -1566,7 +1563,7 @@ function step(inp) {
   G.tick++; switch (G.ph) {
     case 'kick': return stepKickSetup(inp, false);
     case 'call': return stepCall(inp);
-    case 'set': { G.preT++; if (G.kick === 'punt') return stepKickSetup(inp, true); const o = G.poss, d = other(o), ready = pickDefender(inp, G.preT, G.ps.filter(p => p.team === d));
+    case 'set': { G.preT++; if (G.kick === 'punt' && G.preT < 45 && G.preT % 20 === 4) ev({ 4: 'face', 24: 'down', 44: 'hutt' }[G.preT]); if (G.kick === 'punt') return stepKickSetup(inp, true); const o = G.poss, d = other(o), ready = pickDefender(inp, G.preT, G.ps.filter(p => p.team === d));
       if (G.hum[d] && (inp[d].dx || inp[d].dy)) { const p = G.sel[d]; p.x += inp[d].dx * 0.7; p.y = clamp(p.y + inp[d].dy * 0.7, FT + 4, FB - 4); if ((p.x - G.losX) * dirOf(o) < 8) p.x = G.losX + dirOf(o) * 8; }
       if (G.preT > 14 && (inp[o].aP || (inp[o].m && inp[o].m.l))) G.want = true; if (ready && (G.hum[o] ? G.want : G.preT > G.snapAt)) snap(); return; }
     case 'live': return stepLive(inp);
@@ -1781,7 +1778,7 @@ const joyful = p => G.ph === 'dead' && UI.td && UI.td.t > 14 && p.team === UI.td
 function frameFor(p) {
   if (joyful(p)) return joyBeat(p) < 15 ? 'joyA' : 'joyB';
   if (p.st === 'down') return 'down'; if (p.st === 'dive') return 'dive'; if (p.st === 'throw') return 'thr'; if (p.st === 'jump' || (p.reach && G.ball.st === 'air')) return 'cat'; if (p.eng || p.st === 'grap') return 'blk';
-  const line = ['LT', 'LG', 'C', 'RG', 'RT', 'LE', 'DT1', 'DT2', 'RE', 'TE'].includes(p.pos); if (p.st === 'set' || ((G.ph === 'set') && line)) return 'set';
+  const line = ['LT', 'LG', 'C', 'RG', 'RT', 'LE', 'DT1', 'DT2', 'RE', 'TE'].includes(p.pos); if (p.st === 'set' || (G.ph === 'set' && G.preT > 7 && line)) return 'set';
   if (!p.moving) return 'stand'; const s4 = Math.floor((p.an || 0) / 6) % 4, a = s4 < 2; if (Math.abs(p.vy) > Math.abs(p.vx) * 1.7) return (p.vy < 0 ? 'up' : 'dn') + (a ? 'A' : 'B'); return 'run' + 'ABCD'[s4];
 }
 function drawBall(x, y, z) { // high balls: a red ball marks the spot on the ground, skyBall draws the real one over the scoreboard
@@ -1902,14 +1899,14 @@ function drawCut(c) {
       rect(0, 74, 256, 2, '#fcfcfc'); rect(0, 76, 256, 58, '#000'); rect(0, 92, 256, 2, '#6e6e78'); rect(0, 96, 256, 3, '#3cbcfc'); for (let i = 0; i < 8; i++) rect(Math.round(((i * 38 - D * sh) % 304 + 304) % 304 - 20), 76, 3, 42, '#6e6e78'); C.drawImage(UI.crowdImg[UI.t % 20 < 10 ? 0 : 1], 0, 0, 256, 15, 0, 119, 256, 15);
       const Y = '#fcd800', S2 = '#a87800', wideBy = d.good ? clamp((d.off || 0) * 0.5, -6, 6) : d.short ? 0 : Math.sign(d.off || 1) * 34, bx = X(20) + (gap + wideBy - X(20)) * k, by = 26 + k * (d.short ? 74 : 36) - Math.sin(k * Math.PI) * 14, fell = Math.max(0, u - 34), pass = () => { if (fell < 24) ballAt(bx + D * fell * 0.5, by + fell * fell * 0.05, Math.max(2, 9 - k * 5 - fell * 0.1), u * 0.4); };
       const post = (x, y, w, h) => { rect(x - 1, y - 1, w + 2, h + 2, '#000'); rect(x, y, w, h, Y); w < h ? rect(x + w - 1, y, 1, h, S2) : rect(x, y + h - 1, w, 1, S2); }; if (fell) pass(); post(gap - 1, 102, 4, 32); post(gap - 15, 30, 3, 70); post(gap + 13, 22, 3, 78); post(gap - 15, 98, 31, 4); if (!fell) pass(); }
-    else { const u = t - 118, g = d.good; if (g) bigRef(u); else { stadium(); refMan(u < 14 ? 'refdn' : u % 24 < 12 ? 'refnoA' : 'refnoB'); under(); } if (u === 21) sfx(d.good ? 'first' : 'bad'); wide(d.good ? d.pat ? 'SUCCESSFUL TRY' : 'FIELD GOAL!' : 'NO GOOD!', g ? 200 : 158); wide(!d.pat && u < 70 ? d.d + ' YARDS' : d.sc, g ? 220 : 194); } }
+    else { const u = t - 118, g = d.good; if (g) bigRef(u); else { stadium(); refMan(u < 14 ? 'refdn' : u % 24 < 12 ? 'refnoA' : 'refnoB'); under(); } if (u === 14) jingle(d.good ? 'good' : 'nogood', d.good ? 'first' : 'bad'); wide(d.good ? d.pat ? 'SUCCESSFUL TRY' : 'FIELD GOAL!' : 'NO GOOD!', g ? 200 : 158); wide(!d.pat && u < 70 ? d.d + ' YARDS' : d.sc, g ? 220 : 194); } }
   else if (c.k === 'board') scoreboard(G.teams, d.g);
   else if (c.k === 'fgblock') { // foot on the ball, the kick, the leap and tip, the ball tumbling away, no good
     rect(0, 0, 256, H, '#000');
     if (t < 26) footShot(t, D, d.team);
     else if (t < 56) boot(t - 19);
     else if (t < 60) { /* black */ }
-    else bigBlock(t - 60, d, D);
+    else { if (t === 132) jingle('nogood', 'bad'); bigBlock(t - 60, d, D); }
   }
   else if (c.k === 'text') { rect(0, 0, 256, H, '#000'); wide(d.s, 86, d.c || COL.white); if (d.s2) wide(d.s2, 122); }
 }
@@ -2074,7 +2071,7 @@ function hurtScene(c) { // two trainers walk him off: a slow limp toward his own
 <script>
 // Title, menus, team data, play calling and stats screens.
 const UI = { s: 'logo', t: 0, cur: 0, msg: null, cut: null, mode: 0, team: 0, team2: 1, stars: [], paused: false };
-const go2 = (s, o) => { Object.assign(UI, { s, cur: 0, st: 0 }, o || {}); if (s === 'title') music('title'); else if (['menu', 'mode', 'teams', 'pads', 'tdata', 'team', 'starters', 'card', 'standings', 'season', 'steam', 'sched', 'scores', 'top25', 'bracket'].includes(s)) music('menu'); };
+const go2 = (s, o) => { Object.assign(UI, { s, cur: 0, st: 0 }, o || {}); };
 const inBox = (m, r) => m.x >= r[0] && m.x < r[0] + r[2] && m.y >= r[1] && m.y < r[1] + r[3];
 // Vertical (or grid) cursor menu that works with pad, keys and mouse. Returns the chosen index or -1.
 function pick(inp, rects, cols = 1) {
@@ -2138,7 +2135,7 @@ const SCREENS = {
   },
   teams(inp) { // side 1 picks, then side 2; in two-person modes side 2 uses its own controls
     if (UI.st < 2) { UI.side = 0; aimAt(TEAMS[0]); UI.team = null; }
-    teamGrid(inp, 'EXHIBITION', p => { const k = TEAMS.indexOf(CONFS[UI.conf].teams[p]); if (UI.side === 0) { UI.team = k; UI.side = 1; UI.st = 2; const L = CONFS[UI.conf].teams; aimAt(k === 1 ? TEAMS[0] : k === 0 || L[0].conf === 'SEC' ? TEAMS[1] : L[(p + 1) % L.length]); } else if (k === UI.team) sfx('no'); else { UI.team2 = k; go2('match', { coin: R() < 0.5 ? 0 : 1 }); music(null); } }, () => { if (UI.side === 1) { UI.side = 0; UI.st = 2; aimAt(TEAMS[UI.team]); UI.team = null; } else go2('mode'); }, TWO() && UI.side ? 1 : 0);
+    teamGrid(inp, 'EXHIBITION', p => { const k = TEAMS.indexOf(CONFS[UI.conf].teams[p]); if (UI.side === 0) { UI.team = k; UI.side = 1; UI.st = 2; const L = CONFS[UI.conf].teams; aimAt(k === 1 ? TEAMS[0] : k === 0 || L[0].conf === 'SEC' ? TEAMS[1] : L[(p + 1) % L.length]); } else if (k === UI.team) sfx('no'); else { UI.team2 = k; go2('match', { coin: R() < 0.5 ? 0 : 1 }); } }, () => { if (UI.side === 1) { UI.side = 0; UI.st = 2; aimAt(TEAMS[UI.team]); UI.team = null; } else go2('mode'); }, TWO() && UI.side ? 1 : 0);
   },
   tdata(inp) { if (UI.st < 2) { UI.side = 0; aimAt(TEAMS[UI.team || 0]); } teamGrid(inp, 'TEAM DATA', p => go2('team', { team: TEAMS.indexOf(CONFS[UI.conf].teams[p]) }), () => go2(UI.from2 || 'menu'), 0); },
   match(inp) { // title card, both helmets, the coin toss at midfield, the scoreboard, then kickoff
@@ -2264,19 +2261,19 @@ function statsScreen(title, final) {
 // ---------- running a game ----------
 function startGame() {
   const a = TEAMS[UI.team], b = TEAMS[UI.team2]; UI.sea ? setupLook(a, b, UI.sea.flip, UI.sea.site) : setupLook(a, b); UI.cut = null; UI.queue = []; UI.msg = null; UI.paused = false; UI.sub = null; UI.subNext = null; UI.done = 0; UI.ph2 = null;
-  go2('game'); newGame({ teams: [a, b], hum: MODES[UI.mode].map(k => k === 'MAN'), calls: MODES[UI.mode].map(k => k !== 'COM'), recv: UI.coin, ev: onEvent }); music('play');
+  go2('game'); newGame({ teams: [a, b], hum: MODES[UI.mode].map(k => k === 'MAN'), calls: MODES[UI.mode].map(k => k !== 'COM'), recv: UI.coin, ev: onEvent });
 }
 const cut = (k, d, len) => UI.queue.push({ k, d, len, t: 0 }), say = (s, t = 90, o) => { UI.msg = Object.assign({ s, t }, o); };
 function onEvent(n, d) {
   if (n === 'subs') { UI.sub = { t: d.team, slot: null }; UI.cur = 0; UI.st = 0; return; } if (n === 'hurt') { cut('trainers', d, 170); cut('hurt', d, 170); if (G.calls[d.team]) UI.subNext = d.team; return; }
-  const S = { snap: 'snap', throw: 'thr', caught: 'cat', boot: 'kick', hit: 'hit', dive: 'dive', ui: 'move', pick: 'ok', no: 'no', toss: 'thr', 'break': 'hit', grab: 'snap', hutt: 'hutt' }[n]; if (S) sfx(S);
-  if (n === 'boot' && d.punt) cut('punt', d, 84); if (n === 'dead') { UI.side = sideChange(); if (UI.side != null) G.dt = 96; UI.td = null; if (d.kind === 'td' && !G.conv) { UI.td = { t: 0, team: d.p.team }; G.dt = 150; sfx('td'); } }
+  const S = { snap: 'snap', throw: 'thr', caught: 'cat', boot: 'kick', hit: 'hit', dive: 'dive', ui: 'move', pick: 'ok', no: 'no', toss: 'thr', 'break': 'hit', grab: 'snap' }[n]; if (S) sfx(S); const V = { face: 'face', down: 'down', hutt: 'hut', snap: 'hut' }[n]; if (V) voice(V);
+  if (n === 'boot' && d.punt) cut('punt', d, 84); if (n === 'dead') { UI.side = sideChange(); if (UI.side != null) { G.dt = 96; jingle('side'); } UI.td = null; if (d.kind === 'td' && !G.conv) { UI.td = { t: 0, team: d.p.team }; G.dt = 150; jingle('tdcheer', 'td'); } }
   switch (n) {
-    case 'kickoff': cut('kickoff', d, 88); break; case 'td': cut('td', Object.assign({ sc: G.score.join('-') }, d), d.by ? 420 : 262); sfx('crowd'); break;
+    case 'kickoff': cut('kickoff', d, 88); break; case 'td': cut('td', Object.assign({ sc: G.score.join('-') }, d), d.by ? 420 : 262); if (!hasClip('tdcheer')) sfx('crowd'); break;
     case 'jumpball': cut('jumpball', d, d.out === 'cat' || d.out === 'int' ? 145 : 112); break; case 'dead': if (d.kind !== 'td') sfx('whistle'); if (d.sack && d.by) cut('sack', d, 146); break;
-    case 'caught': if (d.far > 176) cut('catch', d, 84); break; case 'int': if (!d.quick) cut('pick', d, 84); say('INTERCEPTION', 100); sfx('bad'); break; case 'fumble': say('FUMBLE', 150, { ball: 1 }); sfx('bad'); break; case 'recovery': say('RECOVER', 45, { next: [{ s: G.teams[d.p.team].nick, t: 45, big: 1 }, { s: d.p.r.name, t: 50, big: 1 }] }); break; case 'muff': say('MUFFED!'); break;
-    case 'fg': if (d.block) cut('fgblock', d, 205); else cut('fg', d, 256); if (d.block) sfx('bad'); break; case 'conv': if (d.two) cut('text', { s: d.good ? '2 POINTS!' : 'NO GOOD!', c: d.good ? COL.gold : null }, 70); else if (d.block) cut('fgblock', d, 205); else cut('fg', { ...d, pat: true }, 256); break;
-    case 'firstdown': say('FIRST DOWN'); sfx('first'); break; case 'downs': say('TURNOVER ON DOWNS'); break; case 'turnover': say(G.teams[d.team].nick + ' BALL'); break; case 'touchback': say('TOUCHBACK'); break; case 'timeout': say('TIME OUT'); break;
+    case 'caught': if (d.far > 176) cut('catch', d, 84); break; case 'int': if (!d.quick) cut('pick', d, 84); say('INTERCEPTION', 100); jingle('int', 'bad'); break; case 'fumble': say('FUMBLE', 150, { ball: 1 }); sfx('bad'); break; case 'recovery': say('RECOVER', 45, { next: [{ s: G.teams[d.p.team].nick, t: 45, big: 1 }, { s: d.p.r.name, t: 50, big: 1 }] }); break; case 'muff': say('MUFFED!'); break;
+    case 'fg': if (d.block) cut('fgblock', d, 205); else cut('fg', d, 256); if (d.block) sfx('bad'); break; case 'conv': if (d.two) jingle(d.good ? 'good' : 'nogood', d.good ? 'first' : 'bad'), cut('text', { s: d.good ? '2 POINTS!' : 'NO GOOD!', c: d.good ? COL.gold : null }, 70); else if (d.block) cut('fgblock', d, 205); else cut('fg', { ...d, pat: true }, 256); break;
+    case 'firstdown': say('FIRST DOWN'); jingle('first' + (G.poss + 1), 'first'); break; case 'downs': say('TURNOVER ON DOWNS'); break; case 'turnover': say(G.teams[d.team].nick + ' BALL'); break; case 'touchback': say('TOUCHBACK'); jingle('touchback'); break; case 'timeout': say('TIME OUT'); break;
     case 'safety': cut('safety', d, 130); break; case 'quarter': if (G.q < 4 && G.q !== 2) cut('board', { g: { q: d.q, line: G.line.map(l => l.slice()), score: G.score.slice() } }, 120); break; case 'ot': cut('text', { s: 'OVERTIME', s2: d.r > 1 ? 'ROUND ' + d.r : null, c: COL.gold }, 90); break;
   }
 }
@@ -2294,11 +2291,11 @@ function gameFrame(inp, any) {
   if (UI.queue.length) { const c = UI.queue[0]; c.t++; drawCut(c); if (c.t > c.len || (c.t > 24 && any)) UI.queue.shift(); return; }
   if (UI.subNext != null) { if (G.ph !== 'over') { UI.sub = { t: UI.subNext, slot: null }; UI.cur = 0; UI.st = 0; } UI.subNext = null; } if (UI.sub) return subScreen(inp);
   if (UI.msg && --UI.msg.t <= 0) { const q = UI.msg.next; UI.msg = q && q.length ? Object.assign({ next: q.slice(1) }, q[0]) : null; }
-  if (G.ph === 'half' || G.ph === 'over') { music(null); if (UI.ph2 !== G.ph) { UI.ph2 = G.ph; UI.done = 0; if (G.ph === 'over' && UI.sea && !UI.sea.done) seaResult(); } UI.done++; if (G.ph === 'over' && UI.done < 120) { rect(0, 0, W, H, '#000'); const w = G.score[0] > G.score[1] ? 0 : 1; C.drawImage(bigHelmet(G.teams[w]), 80, 40); wide('FINAL', 138); wide(G.teams[w].nick, 164, COL.gold); wide('WIN ' + G.score[w] + '-' + G.score[1 - w], 192); if (UI.done === 2) sfx('td'); return; }
-    statsScreen(G.ph === 'half' ? 'HALFTIME' : 'FINAL'); const wait = G.ph === 'half' ? 45 : 170; if (UI.t % 40 < 26) ctr('PRESS A', 232, COL.gold); if (UI.done > wait && any || (!G.calls[0] && !G.calls[1] && UI.done > 600)) { if (G.ph === 'half') { endHalf(); music('play'); } else { G = null; if (UI.sea) go2(SEA.w === WK_END ? 'champ' : 'scores', { top: 0, wk: UI.sea.w }); else go2('menu'); } } return; }
+  if (G.ph === 'half' || G.ph === 'over') { if (UI.ph2 !== G.ph) { UI.ph2 = G.ph; UI.done = 0; if (G.ph === 'over' && UI.sea && !UI.sea.done) seaResult(); } UI.done++; if (G.ph === 'over' && UI.done < 120) { rect(0, 0, W, H, '#000'); const w = G.score[0] > G.score[1] ? 0 : 1; C.drawImage(bigHelmet(G.teams[w]), 80, 40); wide('FINAL', 138); wide(G.teams[w].nick, 164, COL.gold); wide('WIN ' + G.score[w] + '-' + G.score[1 - w], 192); if (UI.done === 2 && !hasClip('stats')) sfx('td'); return; }
+    statsScreen(G.ph === 'half' ? 'HALFTIME' : 'FINAL'); const wait = G.ph === 'half' ? 45 : 170; if (UI.t % 40 < 26) ctr('PRESS A', 232, COL.gold); if (UI.done > wait && any || (!G.calls[0] && !G.calls[1] && UI.done > 600)) { if (G.ph === 'half') { endHalf(); } else { G = null; if (UI.sea) go2(SEA.w === WK_END ? 'champ' : 'scores', { top: 0, wk: UI.sea.w }); else go2('menu'); } } return; }
   [0, 1].forEach(t => { const i = inp[t]; if (i.m) { i.mx = i.m.x + CAM; i.my = i.m.y; } }); if (!G.hum[1] && inp[0].m) inp[0].m = inp[0].m;
   if (G.ph === 'call') callInput(inp); if (G.ph === 'conv') { const m = inp[inp.mouse].m; if (m && m.l) inp[G.poss].kpick = m.y < 122 ? 'fg' : 'punt'; }
-  music(G.ph === 'call' ? 'call' : 'play'); step(inp); if (UI.queue.length) return drawCut(UI.queue[0]);
+  step(inp); if (UI.queue.length) return drawCut(UI.queue[0]);
   if (G.ph === 'call') drawCall(inp); else if (G.ph === 'conv') { rect(0, 0, W, H, '#000'); ctr(G.teams[G.poss].nick, 60, COL.gold); ctr(G.convMust ? 'MUST GO FOR 2' : 'EXTRA POINT', 76); if (!G.convMust) { ctr('A = KICK FOR 1', 108); ctr('B = GO FOR 2', 128); } clockBox(); } else if (G.ph !== 'half' && G.ph !== 'over') drawPlay();
 }
 </script>
@@ -2312,7 +2309,7 @@ const seaHead = (a, b) => { rect(0, 0, W, H, '#000'); C.boxBg = '#000'; stars(8,
 function seaPrep() { // what this week's game looks like from your side
   const k = myGame(); if (k < 0) return null; const g = wkGames(SEA.w)[k], home = g[0] === SEA.me; return { g, opp: g[home ? 1 : 0], home, n: g[2], name: g[4] || (g[0] === 'OU' && g[1] === 'TEX' ? 'RED RIVER' : wkName(SEA.w)), where: g[2] ? 'NEUTRAL FIELD' : home ? 'HOME' : 'AT ' + TMAP[g[0]].city };
 }
-function seaStart(mode) { const p = seaPrep(); UI.sea = { flip: !p.home, site: p.n ? (SEA.w >= WK_R1 ? 'CFP' : 'CFB') : null, name: p.name, where: p.where, w: SEA.w, done: false }; go2('match', { mode: MODES.findIndex(m => m[0] === mode && m[1] === 'COM'), team: TEAMS.indexOf(meT()), team2: TEAMS.indexOf(TMAP[p.opp]) }); music(null); }
+function seaStart(mode) { const p = seaPrep(); UI.sea = { flip: !p.home, site: p.n ? (SEA.w >= WK_R1 ? 'CFP' : 'CFB') : null, name: p.name, where: p.where, w: SEA.w, done: false }; go2('match', { mode: MODES.findIndex(m => m[0] === mode && m[1] === 'COM'), team: TEAMS.indexOf(meT()), team2: TEAMS.indexOf(TMAP[p.opp]) }); }
 function seaResult() { UI.sea.done = true; const s = G.score, r = UI.sea.flip ? [s[1], s[0]] : [s[0], s[1]]; if (G.ot) r.push(1); advanceSeason(r); }
 const seaEdge = (g, flip) => { const e = edges(g[0], g[1], g[2]); return flip ? [e[1], e[0]] : e; };
 function seaQuit() { // walking out: the computer finishes from this exact spot, then the normal final screens show
@@ -2365,7 +2362,7 @@ Object.assign(SCREENS, {
     const live = SEA.seeds, key = SEA.w + SEA.me; if (UI.brKey !== key) { UI.brKey = key; UI.brImg = bracketArt(live || playoffField(Object.fromEntries(POWER4.map(c => [c, SEA.champs[c] || confOrder(confIds(c))[0]]))), !live); } const i = inp[0], m = inp[inp.mouse].m; UI.bx = clamp((UI.bx || 0) + ((i.rt || i.dx > 0) ? 6 : 0) - ((i.lf || i.dx < 0) ? 6 : 0) + (m && m.down ? (m.x > 170 ? 6 : m.x < 86 ? -6 : 0) : 0), 0, 256); C.drawImage(UI.brImg, -UI.bx, 0); const k = UI.t % 40 < 20 ? 0 : 2; if (UI.bx < 256) poly([[246 + k, 114], [246 + k, 126], [253 + k, 120]], COL.gold); if (UI.bx > 0) poly([[10 - k, 114], [10 - k, 126], [3 - k, 120]], COL.gold); if (back(inp) || (UI.st > 8 && i.aP)) go2('season');
   },
   champ(inp) { // the title: helmet, name and a sky full of fireworks
-    const t = TMAP[SEA.won], q = UI.st, mine = SEA.won === SEA.me; if (q < 3) sfx('td'); rect(0, 0, W, H, '#000'); for (let b = 0; b < 6; b++) { const z = (q + b * 23) % 90, x = [40, 214, 90, 170, 24, 232][b], y = [50, 40, 26, 30, 120, 116][b], c = [t.col.main === '#181818' ? COL.gold : t.col.main, COL.gold, '#fcfcfc', COL.pink][b % 4]; if (z < 44) for (let a = 0; a < 14; a++) { const r = z * 0.9; rect(x + Math.cos(a * 0.449) * r, y + Math.sin(a * 0.449) * r * 0.8 + z * z * 0.008, 2, 2, z > 30 && a % 2 ? '#7c7c7c' : c); } }
+    const t = TMAP[SEA.won], q = UI.st, mine = SEA.won === SEA.me; rect(0, 0, W, H, '#000'); for (let b = 0; b < 6; b++) { const z = (q + b * 23) % 90, x = [40, 214, 90, 170, 24, 232][b], y = [50, 40, 26, 30, 120, 116][b], c = [t.col.main === '#181818' ? COL.gold : t.col.main, COL.gold, '#fcfcfc', COL.pink][b % 4]; if (z < 44) for (let a = 0; a < 14; a++) { const r = z * 0.9; rect(x + Math.cos(a * 0.449) * r, y + Math.sin(a * 0.449) * r * 0.8 + z * z * 0.008, 2, 2, z > 30 && a % 2 ? '#7c7c7c' : c); } }
     const G1 = wkGames(WK_NC)[0], s = SEA.r[WK_NC][0]; C.drawImage(bigHelmet(t), 80, 58 - Math.abs(Math.sin(q * 0.08)) * 6); thin(String(SEA.yr), 100, 12, COL.gold, 15, 15); wide('CHAMPIONS', 146); wide(t.city.length > 14 ? t.small : t.city, 168, COL.gold); ctr(TMAP[G1[0]].small + ' ' + s[0] + '   ' + TMAP[G1[1]].small + ' ' + s[1], 194); if (mine) ctr('YOU WON IT ALL!', 210, UI.t % 30 < 15 ? COL.gold : COL.white); else ctr('YOUR SEASON: ' + recOf(SEA.me), 210, SKYC); const m = inp[inp.mouse].m; if (q > 60) { if (UI.t % 40 < 26) ctr('PRESS A', 228, COL.gold); if (inp[0].aP || inp[0].stP || back(inp) || (m && m.l)) go2('season'); }
   },
 });
@@ -2440,6 +2437,46 @@ const TPAD = { el: null, on: false, want: matchMedia('(pointer: coarse)').matche
 })();
 </script>
 <script>
+// The recorded sounds (sounds.js): songs loop behind the action, jingles play once and hush the song. Falls back to the synth until they load.
+const MU = { song: null, src: null, bufs: new Map(), jing: null, jEnd: 0, cut: null, said: null, log: null };
+const hasClip = n => !!(window.CLIPS && window.CLIPS[n]);
+function clipBuf(n, done) {
+  const b = MU.bufs.get(n); if (b) { MU.bufs.delete(n); MU.bufs.set(n, b); return done(b); }
+  const raw = atob(window.CLIPS[n].s), u = new Uint8Array(raw.length); for (let i = 0; i < raw.length; i++) u[i] = raw.charCodeAt(i);
+  SND.ctx.decodeAudioData(u.buffer, buf => { const c = window.CLIPS[n]; if (c.b) { const d = buf.getChannelData(0), A = Math.round(c.a * buf.sampleRate), B = Math.round(c.b * buf.sampleRate), N = 600; for (let i = 0; i < N; i++) { const w = (i + 1) / N; d[B - N + i] = d[B - N + i] * (1 - w) + d[A - N + i] * w; } } // melt the end of the loop into its start
+    MU.bufs.set(n, buf); const big = [...MU.bufs.keys()].filter(k => window.CLIPS[k].d > 12); while (big.length > 3) MU.bufs.delete(big.shift()); done(buf); }, () => {});
+}
+function buses() { if (MU.music) return; const a = SND.ctx, mk1 = v => { const g = a.createGain(); g.gain.value = v; return g; }; MU.out = mk1(1); MU.out.connect(a.destination); MU.music = mk1(0.42); MU.jingle = mk1(0.5); MU.voice = mk1(0.4); [MU.music, MU.jingle, MU.voice].forEach(g => g.connect(MU.out)); }
+function clipNode(b, bus) { const s = SND.ctx.createBufferSource(), g = SND.ctx.createGain(); s.buffer = b; s.connect(g); g.connect(bus); return { s, g }; }
+function hush(x) { if (!x) return; const t = SND.ctx.currentTime; x.g.gain.setValueAtTime(1, t); x.g.gain.linearRampToValueAtTime(0.0001, t + 0.06); try { x.s.stop(t + 0.08); } catch (e) { /* already over */ } }
+function song(n) { // n is a clip, or 'menu' for the synth tune
+  const real = n && hasClip(n), key = n && (real ? n : '~' + n); if (MU.song === key || !SND.ctx) return; MU.song = key; const id = MU.sid = (MU.sid || 0) + 1; if (MU.log) MU.log.push('song ' + key); hush(MU.src); MU.src = null;
+  synth(!n || real ? null : n === 'menu' ? 'menu' : /^open/.test(n) ? 'title' : /[12]$/.test(n) ? 'play' : null); if (!real) return;
+  clipBuf(n, b => { if (MU.sid !== id) return; const c = window.CLIPS[n], x = clipNode(b, MU.music); if (c.b) { x.s.loop = true; x.s.loopStart = c.a; x.s.loopEnd = c.b; } else if (n === 'open2') x.s.loop = true; x.s.start(); MU.src = x; });
+}
+function jingle(n, fallback) {
+  if (!SND.ctx) return; if (!hasClip(n)) { if (fallback) sfx(fallback); return; } if (MU.log) MU.log.push('jingle ' + n); const id = MU.jid = (MU.jid || 0) + 1; hush(MU.jing); MU.jing = null; MU.jEnd = SND.ctx.currentTime + window.CLIPS[n].d;
+  clipBuf(n, b => { if (MU.jid !== id) return; MU.jing = clipNode(b, MU.jingle); MU.jing.s.start(); });
+}
+function voice(n) { if (!SND.ctx || !hasClip(n) || !SND.on) return; if (MU.log) MU.log.push('voice ' + n); clipBuf(n, b => clipNode(b, MU.voice).s.start()); }
+function wantSong() {
+  const s = UI.s; if (s === 'logo') return 'open1'; if (s === 'title') return 'open2'; if (s === 'match' || s === 'champ') return null;
+  if (s !== 'game' || !G) return SEA && SEA.w === WK_TITLE && ['season', 'scores', 'sched', 'standings', 'top25', 'bracket'].includes(s) ? 'regend' : 'menu';
+  const c = UI.queue[0]; if (c) { if (c.k === 'trainers' || c.k === 'hurt') return 'injured'; if (c.k === 'recovered') return 'healed'; if (['td', 'fg', 'fgblock', 'board', 'safety', 'text'].includes(c.k)) return null; }
+  if (G.ph === 'half') return 'half'; if (G.ph === 'over') return 'stats'; if (UI.sub && MU.song === 'injured') return 'injured'; if (G.ph === 'dead' && UI.td) return null;
+  const w = UI.sea ? UI.sea.w : -1; return (w < 0 ? 'pre' : w === WK_NC ? 'nc' : w === WK_TITLE || w >= WK_R1 ? 'po' : 'sea') + (G.poss + 1);
+}
+function soundTick() { // once a frame: the right song for this moment, plus jingles tied to scenes
+  if (!SND.ctx) return; buses(); song(wantSong());
+  const c = UI.s === 'game' && UI.queue[0] || (UI.s === 'match' ? 'match' : UI.s === 'champ' ? 'champ' : null);
+  if (c !== MU.cut) { MU.cut = c; const n = c === 'match' ? 'start' : c === 'champ' ? 'champ' : c && { td: 'fanfare', safety: 'safety', board: 'quarter' }[c.k]; if (n) jingle(n, c === 'champ' || c.k === 'safety' ? 'td' : null); }
+  if (SEA && (UI.s === 'season' || UI.s === 'scores')) { const k = SEA.me + SEA.yr + SEA.w; if (MU.said !== k) { MU.said = k; if (SEA.w === WK_R1 && SEA.seeds && SEA.seeds.includes(SEA.me)) jingle('inplayoffs'); if (SEA.w === WK_NC && myGame() >= 0) jingle('infinal'); } }
+  const t = SND.ctx.currentTime, set = (g, v) => { if (g.want !== v) { g.want = v; g.gain.setTargetAtTime(v, t, v ? 0.05 : 0.02); } };
+  set(MU.out, !SND.on ? 0 : UI.paused ? 0.25 : 1); set(MU.music, t < MU.jEnd ? 0 : 0.42);
+}
+document.addEventListener('visibilitychange', () => { if (SND.ctx) document.hidden ? SND.ctx.suspend() : SND.ctx.resume(); });
+</script>
+<script>
 // Boot, canvas scaling, mouse, and the fixed 60 Hz loop.
 (function () {
   const cv = document.getElementById('screen'); C = cv.getContext('2d'); C.imageSmoothingEnabled = false;
@@ -2456,11 +2493,12 @@ const TPAD = { el: null, on: false, want: matchMedia('(pointer: coarse)').matche
     UI.t++; const inp = readInput(['game', 'match', 'teams'].includes(UI.s) && TWO()); C.setTransform(1, 0, 0, 1, 0, 0);
     if (FX.hold > 0) { FX.hold--; C.drawImage(FX.old.canvas, 0, 0); shade(FX.hold > 12 ? 0.4 : FX.hold > 8 ? 0.75 : 1); return; }
     UI.st = (UI.st || 0) + 1; SCREENS[UI.s](inp); const k = scene(); if (!window.NOFADE && fades(FX.key, k)) { FX.hold = 16; FX.up = 10; FX.key = k; C.setTransform(1, 0, 0, 1, 0, 0); C.drawImage(FX.old.canvas, 0, 0); return; }
-    FX.key = k; if (!UI.paused) FX.old.drawImage(cv, 0, 0); if (FX.up > 0) { shade(FX.up > 6 ? 0.7 : 0.35); FX.up--; }
+    soundTick(); FX.key = k; if (!UI.paused) FX.old.drawImage(cv, 0, 0); if (FX.up > 0) { shade(FX.up > 6 ? 0.7 : 0.35); FX.up--; }
   };
   function loop(t) { requestAnimationFrame(loop); if (window.HOLD) return; acc += Math.min(100, t - lastT); lastT = t; let n = 0; while (acc >= 1000 / 60 - 0.5 && n < 4) { acc -= 1000 / 60; n++; tickOnce(); } }
-  music('title'); requestAnimationFrame(loop);
+  requestAnimationFrame(loop);
 })();
 </script>
+<script async src="sounds.js"></script>
 </body>
 </html>

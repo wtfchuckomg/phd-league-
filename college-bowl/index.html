@@ -1414,7 +1414,7 @@ function stepBall() {
     if (b.kind === 'bullet' && b.t > 4 && b.T - b.t > 5) for (const p of G.ps) if (p.team !== G.poss && !p.tip && free(p) && !p.eng && hyp(p.x - b.x, p.y - b.y) < 6) { p.tip = true; if (R() < 0.14) { p.st = 'jump'; p.t = 20; G.ball.st = 'dead'; ev('hit', {}); return endPlay('inc'); } }
     if (b.T - b.t < 9 && !b.j && b.to.st === 'run' && dist(b.to, { x: b.tx, y: b.ty }) < 16) { b.j = 1; if (G.ps.some(p => p.team !== G.poss && free(p) && dist(p, b.to) < 14)) { b.to.st = 'jump'; b.to.t = 14; } else b.to.reach = true; } if (k >= 1) resolvePass(); return; }
   if (b.st === 'kick') { b.t++; const k = b.t / b.T; b.x = b.x0 + (b.tx - b.x0) * k; b.y = b.y0 + (b.ty - b.y0) * k; b.z = Math.sin(k * Math.PI) * b.h; if (k >= 1) landKick(); return; }
-  if (b.st === 'loose') { b.t++; b.x += b.vx; b.y += b.vy; b.vx *= 0.975; b.vy *= 0.975; b.z = Math.abs(Math.sin(b.t * 0.25)) * 6 * Math.max(0, 1 - b.t / 70); G.turned = G.turned || !G.isKick;
+  if (b.st === 'loose') { b.t++; b.x += b.vx; b.y += b.vy; b.vx *= 0.975; b.vy *= 0.975; b.z = Math.abs(Math.sin(b.t * 0.25)) * 6 * Math.max(0, 1 - b.t / 70); if (b.t === 13 || b.t === 25 || b.t === 38) ev('bounce'); G.turned = G.turned || !G.isKick;
     if (b.y < FT || b.y > FB) return endPlay('looseOut'); const e = ylOf(b.x, dirOf(other(b.from))); if (G.isKick && !b.fum && e < 0 && b.t > 20) return endPlay('touchback'); if (b.x < 56 || b.x > WORLD - 56) return endPlay(G.isKick ? 'touchback' : 'looseOut');
     if (b.t < 12) return; let w = null, wd = 9; G.ps.forEach(p => { if (!free(p) || p.eng) return; if (b.on && p.team === G.kt && (b.x - G.losX) * dirOf(G.kt) < 80) return; const d = dist(p, b) + R() * 3; if (d < wd) { wd = d; w = p; } }); if (!w && b.t > 260) { w = G.ps.filter(free).sort((p, q) => dist(p, b) - dist(q, b))[0]; }
     if (w) { G.ezTB = ylOf(w.x, dirOf(w.team)) <= 0; if (G.isKick && !b.fum && w.team === G.kt && G.kickType === 'PUNT') { G.car = w; w.x = b.x; return endPlay('downed'); } give(w, 'recover'); if (w.team !== b.from && !G.isKick || b.fum) ev('recovery', { p: w }); G.credited = false; G.noStat = true; } }
@@ -1893,10 +1893,10 @@ function drawCut(c) {
     if (t < 24) footShot(t, D, d.team);
     else if (t < 50) boot(t - 17);
     else if (t < 54) { /* black */ }
-    else if (t < 118) { const u = t - 54, k = Math.min(1, u / 34), sh = u * 0.3, gap = X(150); stadium(); rect(0, 0, 256, 8, '#000'); sky(sh, D, 66);
+    else if (t < 118) { const doink = !d.good && (d.short ? d.d % 3 === 0 : Math.abs(d.off || 0) < 17), u = t - 54, k = Math.min(1, u / 34), sh = u * 0.3, gap = X(150); stadium(); rect(0, 0, 256, 8, '#000'); sky(sh, D, 66);
       rect(0, 74, 256, 2, '#fcfcfc'); rect(0, 76, 256, 58, '#000'); rect(0, 92, 256, 2, '#6e6e78'); rect(0, 96, 256, 3, '#3cbcfc'); for (let i = 0; i < 8; i++) rect(Math.round(((i * 38 - D * sh) % 304 + 304) % 304 - 20), 76, 3, 42, '#6e6e78'); C.drawImage(UI.crowdImg[UI.t % 20 < 10 ? 0 : 1], 0, 0, 256, 15, 0, 119, 256, 15);
-      const Y = '#fcd800', S2 = '#a87800', wideBy = d.good ? clamp((d.off || 0) * 0.5, -6, 6) : d.short ? 0 : Math.sign(d.off || 1) * 34, bx = X(20) + (gap + wideBy - X(20)) * k, by = 26 + k * (d.short ? 74 : 36) - Math.sin(k * Math.PI) * 14, fell = Math.max(0, u - 34), pass = () => { if (fell < 24) ballAt(bx + D * fell * 0.5, by + fell * fell * 0.05, Math.max(2, 9 - k * 5 - fell * 0.1), u * 0.4); };
-      const post = (x, y, w, h) => { rect(x - 1, y - 1, w + 2, h + 2, '#000'); rect(x, y, w, h, Y); w < h ? rect(x + w - 1, y, 1, h, S2) : rect(x, y + h - 1, w, 1, S2); }; if (fell) pass(); post(gap - 1, 102, 4, 32); post(gap - 15, 30, 3, 70); post(gap + 13, 22, 3, 78); post(gap - 15, 98, 31, 4); if (!fell) pass(); }
+      const Y = '#fcd800', S2 = '#a87800', wideBy = d.good ? clamp((d.off || 0) * 0.5, -6, 6) : d.short ? 0 : Math.sign(d.off || 1) * (doink ? 13 : 34), bx = X(20) + (gap + wideBy - X(20)) * k, by = 26 + k * (d.short ? doink ? 70 : 88 : 36) - Math.sin(k * Math.PI) * 14, fell = Math.max(0, u - 34), pass = () => { if (fell < 24) ballAt(bx + D * fell * (doink ? -0.6 : 0.5), by + fell * fell * 0.05, Math.max(2, 9 - k * 5 - fell * 0.1), u * 0.4); };
+      const post = (x, y, w, h) => { rect(x - 1, y - 1, w + 2, h + 2, '#000'); rect(x, y, w, h, Y); w < h ? rect(x + w - 1, y, 1, h, S2) : rect(x, y + h - 1, w, 1, S2); }; if (u === 34 && doink) fx('crossbar'); if (fell && !doink) pass(); post(gap - 1, 102, 4, 32); post(gap - 15, 30, 3, 70); post(gap + 13, 22, 3, 78); post(gap - 15, 98, 31, 4); if (!fell || doink) pass(); }
     else { const u = t - 118, g = d.good; if (g) bigRef(u); else { stadium(); refMan(u < 14 ? 'refdn' : u % 24 < 12 ? 'refnoA' : 'refnoB'); under(); } if (u === 14) jingle(d.good ? 'good' : 'nogood', d.good ? 'first' : 'bad'); wide(d.good ? d.pat ? 'SUCCESSFUL TRY' : 'FIELD GOAL!' : 'NO GOOD!', g ? 200 : 158); wide(!d.pat && u < 70 ? d.d + ' YARDS' : d.sc, g ? 220 : 194); } }
   else if (c.k === 'board') scoreboard(G.teams, d.g);
   else if (c.k === 'fgblock') { // foot on the ball, the kick, the leap and tip, the ball tumbling away, no good
@@ -2098,13 +2098,13 @@ function tossScreen(inp, T, M, q, any, next) {
   if (!gone) { rect(125, 84, 7, 7, '#e09868'); rect(124, 82, 9, 3, '#fcfcfc'); rect(123, 91, 11, 9, '#fcfcfc'); for (let i = 0; i < 4; i++) rect(124 + i * 3, 91, 1, 9, '#000'); rect(125, 100, 3, 6, '#000'); rect(129, 100, 3, 6, '#000'); [0, 1].forEach(t => putMan(UI.tossSpr[t], f, t, Math.round(X[t]), 105)); }
   if (q > 100 && !z.stop) { // one toss: up from the referee's hand, over the top, and back down
     const e = Math.min(1, (q - 100) / 90); z.flip = Math.floor((q - 100) / 9); ell(128, 96 - 4 * e * (1 - e) * 80, Math.abs(Math.cos(q * 0.4)) * 4 + 1, 4, COL.gold);
-    if (e === 1) { z.stop = q; UI.win = R() < 0.5 ? 0 : 1; z.head = z.flip % 2; sfx('ok'); } else if (q % 9 === 0) sfx('move'); }
+    if (e === 1) { z.stop = q; UI.win = R() < 0.5 ? 0 : 1; z.head = z.flip % 2; fx('select', 'ok'); } else if (q === 101 || q === 142) fx('choose'); }
   else if (z.stop && !gone) ell(128, 96, 5, 4, COL.gold);
   if (q > 80) ctr('COIN TOSS', 122); const cx = [62, 194]; ctr('VS', 156); [0, 1].forEach(t => { ctr((t + 1) + 'P', 134, COL.white, 1, 1, cx[t]); ctr(T[t].city, 148, COL.white, 1, 1, cx[t]); ctr(T[t].nick, 157, COL.white, 1, 1, cx[t]);
     const me = z.stop && UI.win === t, choose = me && q > z.stop + 60; ctr(choose ? '(CHOOSE TO)' : '(' + M[t] + ')', 172, COL.white, 1, 1, cx[t]);
     if (q > 100 && (!z.stop ? true : me) && !choose) ctr((z.stop ? z.head : z.flip % 2) === t ? 'HEAD' : 'TAIL', 186, me && UI.t % 16 < 8 ? COL.gold : COL.white, 1, 1, cx[t]);
     if (choose) { const it = ['RETURN', 'KICKOFF'], hum = M[t] !== 'COM', i = TWO() ? inp[t] : inp[0], e = q - z.stop - 60; it.forEach((s, k) => { if (!z.done || z.pick !== k || UI.t % 10 < 6) txt(s, cx[t] - 24, 186 + k * 14, z.done && z.pick === k ? COL.gold : COL.white); }); if (!z.done) arrow(cx[t] - 36, 186 + z.pick * 14);
-      if (!z.done && hum && e > 6) { if (i.up || i.dn) { z.pick = 1 - z.pick; sfx('move'); } const m = i.m && i.m.l ? i.m : null; let k = -1; if (m) [0, 1].forEach(j => { if (inBox(m, [cx[t] - 40, 183 + j * 14, 90, 13])) k = j; }); if (k >= 0) z.pick = k; if (i.aP || i.stP || k >= 0) { z.done = q; sfx('ok'); } } if (!z.done && !hum && e > 60) { z.done = q; sfx('ok'); }
+      if (!z.done && hum && e > 6) { if (i.up || i.dn) { z.pick = 1 - z.pick; sfx('move'); } const m = i.m && i.m.l ? i.m : null; let k = -1; if (m) [0, 1].forEach(j => { if (inBox(m, [cx[t] - 40, 183 + j * 14, 90, 13])) k = j; }); if (k >= 0) z.pick = k; if (i.aP || i.stP || k >= 0) { z.done = q; fx('select', 'ok'); } } if (!z.done && !hum && e > 60) { z.done = q; fx('select', 'ok'); }
       if (z.done && q > z.done + 40) { UI.coin = z.pick === 0 ? t : 1 - t; next(); } } });
 }
 function scoreboard(T, g) { // the stadium board with a score for each quarter
@@ -2118,7 +2118,7 @@ function scoreboard(T, g) { // the stadium board with a score for each quarter
 const SCREENS = {
   boot(inp) { // holds the logo until its music can start with it. Browsers that allow sound right away go straight through.
     rect(0, 0, W, H, '#000'); if (UI.st === 1) audioStart(); const live = SND.ctx && SND.ctx.state === 'running', i = inp[0], pad = i.aP || i.bP || i.stP || i.seP; if (live && !UI.live) UI.live = UI.st; if (pad) UI.tries = (UI.tries || 0) + 1;
-    if (SND.ctx && hasClip('open1') && !UI.pre) { UI.pre = 1; clipBuf('open1', () => { UI.pre = 2; clipBuf('open2', () => {}); }); } // unpack the first songs ahead of time
+    if (SND.ctx && hasClip('open1') && !UI.pre) { UI.pre = 1; clipBuf('open1', () => { UI.pre = 2; clipBuf('open2', () => {}); FXS.filter(hasClip).forEach(n => clipBuf(n, () => {})); }); } // unpack the first songs ahead of time
     if ((live && (UI.pre === 2 || UI.st - UI.live > 360)) || (!live && UI.tries > 1 && pad)) return go2('logo');
     if (live) { if (UI.st - UI.live > 20) ctr('LOADING' + '...'.slice(0, 1 + (UI.st >> 4) % 3), 116); return; }
     if (UI.st > 20 && UI.st % 60 < 44) ctr(UI.tries ? 'TAP OR PRESS A KEY FOR SOUND' : TPAD.on ? 'TAP TO START' : 'PRESS ANY KEY TO START', 116);
@@ -2131,7 +2131,7 @@ const SCREENS = {
     UI.stars.forEach(s => { s.x -= s.v; if (s.x < -2) { s.x = 257; s.y = R() * 190; } rect(s.x, s.y, 2, 2, s.c); });
     if (!TITLE_ART) TITLE_ART = titleArt(); const q = UI.st; const col = COL.mag; if (q > 10) { [[0, 0], [1, 0]].forEach(o => txt('TECMO', 88 + o[0], 30, col, 2, 2)); } if (q > 24) C.drawImage(TITLE_ART, 0, 46);
     if (q > 40) { if (UI.t % 40 < 28) txt('START GAME', 88, 146); stars(56, 146, '#f87858', '#3cbcfc'); stars(176, 146, '#3cbcfc', '#f87858'); ctr('2026 COLLEGE FOOTBALL', 176); }
-    const m = inp[inp.mouse].m; if (q > 8 && (inp[0].aP || inp[0].stP || inp[1].aP || (m && m.l))) { sfx('ok'); go2('menu'); }
+    const m = inp[inp.mouse].m; if (q > 8 && (inp[0].aP || inp[0].stP || inp[1].aP || (m && m.l))) { fx('press', 'ok'); go2('menu'); }
   },
   menu(inp) {
     UI.sea = null; menuBack(90); const it = ['EXHIBITION', 'SEASON', 'STANDINGS', 'TEAM DATA', 'CONTROLS'], rs = it.map((q, i) => [38, 69 + i * 15, 108, 14]); it.forEach((q, i) => txt(q, 50, 72 + i * 15)); arrow(41, 72 + UI.cur * 15);
@@ -2274,15 +2274,17 @@ function startGame() {
 const cut = (k, d, len) => UI.queue.push({ k, d, len, t: 0 }), say = (s, t = 90, o) => { UI.msg = Object.assign({ s, t }, o); };
 function onEvent(n, d) {
   if (n === 'subs') { UI.sub = { t: d.team, slot: null }; UI.cur = 0; UI.st = 0; return; } if (n === 'hurt') { cut('trainers', d, 170); cut('hurt', d, 170); if (G.calls[d.team]) UI.subNext = d.team; return; }
-  const S = { snap: 'snap', throw: 'thr', caught: 'cat', boot: 'kick', hit: 'hit', dive: 'dive', ui: 'move', pick: 'ok', no: 'no', toss: 'thr', 'break': 'hit', grab: 'snap' }[n]; if (S) sfx(S); const V = { face: 'face', down: 'down', hutt: 'hut', snap: 'hut' }[n]; if (V) voice(V);
+  const S = { dive: 'dive', ui: 'move', pick: 'ok', no: 'no' }[n], X = { throw: ['pass', 'thr'], toss: ['pass', 'thr'], caught: ['catch', 'cat'], boot: ['kick', 'kick'], hit: ['collision', 'hit'], 'break': ['collision', 'hit'], grab: ['collision', 'snap', 0.45], bounce: ['bounce', null, 0.8] }[n]; if (S) sfx(S); if (X) fx(...X);
+  if (n === 'snap') { const q = G.ps && G.ps.find(p => p.pos === 'QB' && p.team === G.poss); if (G.kick || (q && Math.abs(q.x - G.losX) > 30)) fx('shotgun', 'snap'); else if (!hasClip('hut')) sfx('snap'); } const V = { face: 'face', down: 'down', hutt: 'hut', snap: 'hut' }[n]; if (V) voice(V);
   if (n === 'boot' && d.punt) cut('punt', d, 84); if (n === 'dead') { UI.side = sideChange(); if (UI.side != null) { G.dt = 96; jingle('side'); } UI.td = null; if (d.kind === 'td' && !G.conv) { UI.td = { t: 0, team: d.p.team }; G.dt = 150; jingle('tdcheer', 'td'); } }
   switch (n) {
-    case 'kickoff': cut('kickoff', d, 88); break; case 'td': cut('td', Object.assign({ sc: G.score.join('-') }, d), d.by ? 420 : 262); if (!hasClip('tdcheer')) sfx('crowd'); break;
-    case 'jumpball': cut('jumpball', d, d.out === 'cat' || d.out === 'int' ? 145 : 112); break; case 'dead': if (d.kind !== 'td') sfx('whistle'); if (d.sack && d.by) cut('sack', d, 146); break;
-    case 'caught': if (d.far > 176) cut('catch', d, 84); break; case 'int': if (!d.quick) cut('pick', d, 84); say('INTERCEPTION', 100); jingle('int', 'bad'); break; case 'fumble': say('FUMBLE', 150, { ball: 1 }); sfx('bad'); break; case 'recovery': say('RECOVER', 45, { next: [{ s: G.teams[d.p.team].nick, t: 45, big: 1 }, { s: d.p.r.name, t: 50, big: 1 }] }); break; case 'muff': say('MUFFED!'); break;
+    case 'kickoff': cut('kickoff', d, 88); fx('longcheer', null, 0.8); break; case 'td': cut('td', Object.assign({ sc: G.score.join('-') }, d), d.by ? 420 : 262); if (!hasClip('tdcheer')) sfx('crowd'); break;
+    case 'jumpball': cut('jumpball', d, d.out === 'cat' || d.out === 'int' ? 145 : 112); fx(d.out === 'inc' ? 'hands' : 'catch', 'cat', 1, 0.75); if (d.out === 'cat') fx('cheer', null, 0.8, 0.9); break; case 'dead': { const b = G.ball, late = UI.queue.length && UI.queue[0].k === 'jumpball' ? 1.9 : 0; if (d.kind === 'inc' && b.to && !late) fx(Math.hypot(b.to.x - b.x, b.to.y - b.y) < 15 ? 'hands' : 'bounce');
+      if (d.kind !== 'td') { const big = !G.isKick && !d.sack && G.gain >= 15 && hasClip('whistlecheer'); fx(big ? 'whistlecheer' : 'whistle', 'whistle', 1, late || (d.kind === 'inc' ? 0.2 : 0)); } if (d.sack && d.by) { cut('sack', d, 146); jingle('sack'); } break; }
+    case 'caught': if (d.far > 176) { cut('catch', d, 84); fx('cheer', null, 0.8, 0.3); } break; case 'int': if (!d.quick) cut('pick', d, 84); say('INTERCEPTION', 100); jingle('int', 'bad'); break; case 'fumble': say('FUMBLE', 150, { ball: 1 }); jingle('fumble', 'bad'); break; case 'recovery': say('RECOVER', 45, { next: [{ s: G.teams[d.p.team].nick, t: 45, big: 1 }, { s: d.p.r.name, t: 50, big: 1 }] }); break; case 'muff': say('MUFFED!'); break;
     case 'fg': if (d.block) cut('fgblock', d, 205); else cut('fg', d, 256); if (d.block) sfx('bad'); break; case 'conv': if (d.two) jingle(d.good ? 'good' : 'nogood', d.good ? 'first' : 'bad'), cut('text', { s: d.good ? '2 POINTS!' : 'NO GOOD!', c: d.good ? COL.gold : null }, 70); else if (d.block) cut('fgblock', d, 205); else cut('fg', { ...d, pat: true }, 256); break;
     case 'firstdown': say('FIRST DOWN'); jingle('first' + (G.poss + 1), 'first'); break; case 'downs': say('TURNOVER ON DOWNS'); break; case 'turnover': say(G.teams[d.team].nick + ' BALL'); break; case 'touchback': say('TOUCHBACK'); jingle('touchback'); break; case 'timeout': say('TIME OUT'); break;
-    case 'safety': cut('safety', d, 130); break; case 'quarter': if (G.q < 4 && G.q !== 2) cut('board', { g: { q: d.q, line: G.line.map(l => l.slice()), score: G.score.slice() } }, 120); break; case 'ot': cut('text', { s: 'OVERTIME', s2: d.r > 1 ? 'ROUND ' + d.r : null, c: COL.gold }, 90); break;
+    case 'safety': cut('safety', d, 130); break; case 'quarter': if (G.q % 2 === 0) fx('gun'); if (G.q < 4 && G.q !== 2) cut('board', { g: { q: d.q, line: G.line.map(l => l.slice()), score: G.score.slice() } }, 120); break; case 'ot': cut('text', { s: 'OVERTIME', s2: d.r > 1 ? 'ROUND ' + d.r : null, c: COL.gold }, 90); break;
   }
 }
 function gameScreen(inp) {
@@ -2323,7 +2325,7 @@ const seaEdge = (g, flip) => { const e = edges(g[0], g[1], g[2]); return flip ? 
 function seaQuit() { // walking out: the computer finishes from this exact spot, then the normal final screens show
   UI.queue = []; UI.cut = UI.msg = UI.sub = UI.subNext = UI.td = null; UI.ph2 = null; UI.done = 0; const ok = finishGame(seaEdge(wkGames(SEA.w)[myGame()], UI.sea.flip)); G.calls = [true, false]; if (!ok) { if (G.score[0] === G.score[1]) G.score[strength(G.teams[0].id) >= strength(G.teams[1].id) ? 0 : 1] += 3; G.ph = 'over'; }
 }
-function seaSkip() { const w = SEA.w, k = myGame(); let mine = null; if (k >= 0) { const g = wkGames(w)[k]; newGame({ teams: [TMAP[g[0]], TMAP[g[1]]], hum: [false, false], ev: () => {} }); if (finishGame(seaEdge(g, false))) { mine = [G.score[0], G.score[1]]; if (G.ot) mine.push(1); } G = null; } advanceSeason(mine); go2(seasonOver() ? 'champ' : 'scores', { top: 0, wk: w }); }
+function seaSkip() { fx('skip', 'ok'); const w = SEA.w, k = myGame(); let mine = null; if (k >= 0) { const g = wkGames(w)[k]; newGame({ teams: [TMAP[g[0]], TMAP[g[1]]], hum: [false, false], ev: () => {} }); if (finishGame(seaEdge(g, false))) { mine = [G.score[0], G.score[1]]; if (G.ot) mine.push(1); } G = null; } advanceSeason(mine); go2(seasonOver() ? 'champ' : 'scores', { top: 0, wk: w }); }
 const scrollBy = (inp, n, page) => { const m = inp[inp.mouse].m, mv = d => { const v = clamp(UI.top + d, 0, Math.max(0, n)); if (v !== UI.top) { UI.top = v; sfx('move'); } }; if (UI.st < 7) return; if (inp[0].dn) mv(1); if (inp[0].up) mv(-1); if (m && m.l && m.y > 26) mv(m.y < 130 ? -page : page); };
 const moreMarks = (top, max, y) => { if (top > 0) poly([[232, y + 5], [240, y + 5], [236, y]], COL.gold); if (top < max) poly([[244, y], [252, y], [248, y + 5]], COL.gold); };
 Object.assign(SCREENS, {
@@ -2454,7 +2456,7 @@ function clipBuf(n, done) {
   SND.ctx.decodeAudioData(u.buffer, buf => { const c = window.CLIPS[n]; if (c.b) { const d = buf.getChannelData(0), A = Math.round(c.a * buf.sampleRate), B = Math.round(c.b * buf.sampleRate), N = 600; for (let i = 0; i < N; i++) { const w = (i + 1) / N; d[B - N + i] = d[B - N + i] * (1 - w) + d[A - N + i] * w; } } // melt the end of the loop into its start
     MU.bufs.set(n, buf); const big = [...MU.bufs.keys()].filter(k => window.CLIPS[k].d > 12); while (big.length > 3) MU.bufs.delete(big.shift()); done(buf); }, () => {});
 }
-function buses() { if (MU.music) return; const a = SND.ctx, mk1 = v => { const g = a.createGain(); g.gain.value = v; return g; }; MU.out = mk1(1); MU.out.connect(a.destination); MU.music = mk1(0.42); MU.jingle = mk1(0.5); MU.voice = mk1(0.4); [MU.music, MU.jingle, MU.voice].forEach(g => g.connect(MU.out)); }
+function buses() { if (MU.music) return; const a = SND.ctx, mk1 = v => { const g = a.createGain(); g.gain.value = v; return g; }; MU.out = mk1(1); MU.out.connect(a.destination); MU.music = mk1(0.42); MU.jingle = mk1(0.5); MU.voice = mk1(0.4); MU.fx = mk1(0.45); [MU.music, MU.jingle, MU.voice, MU.fx].forEach(g => g.connect(MU.out)); }
 function clipNode(b, bus) { const s = SND.ctx.createBufferSource(), g = SND.ctx.createGain(); s.buffer = b; s.connect(g); g.connect(bus); return { s, g }; }
 function hush(x) { if (!x) return; const t = SND.ctx.currentTime; x.g.gain.setValueAtTime(1, t); x.g.gain.linearRampToValueAtTime(0.0001, t + 0.06); try { x.s.stop(t + 0.08); } catch (e) { /* already over */ } }
 function song(n) {
@@ -2467,6 +2469,16 @@ function jingle(n, fallback) {
   clipBuf(n, b => { if (MU.jid !== id) return; MU.jing = clipNode(b, MU.jingle); MU.jing.s.start(); });
 }
 function voice(n) { if (!SND.ctx || !hasClip(n) || !SND.on) return; if (MU.log) MU.log.push('voice ' + n); clipBuf(n, b => clipNode(b, MU.voice).s.start()); }
+// a recorded effect over the top of everything, optionally softer or a moment later; the synth covers for it until the recordings load
+function fx(n, fallback, vol = 1, delay = 0) {
+  if (!SND.ctx || !SND.on) return; if (!hasClip(n)) { if (fallback) sfx(fallback); return; } buses(); if (MU.log) MU.log.push('fx ' + n); const at = SND.ctx.currentTime + delay;
+  clipBuf(n, b => { const s = SND.ctx.createBufferSource(), g = SND.ctx.createGain(); s.buffer = b; g.gain.value = vol; s.connect(g); g.connect(MU.fx); s.start(Math.max(at, SND.ctx.currentTime)); });
+}
+const FXS = ['pass', 'shotgun', 'kick', 'catch', 'bounce', 'whistle', 'hands', 'twomin', 'tick', 'gun', 'crossbar', 'press', 'choose', 'select', 'skip', 'collision', 'face', 'down', 'hut'];
+function clockSounds() { // the two-minute warning, and a tick for each of the last ten seconds of a half
+  if (UI.s !== 'game' || !G || G.ot || G.q % 2 || G.ph === 'half' || G.ph === 'over') { MU.ck = null; return; } const c = G.clock, was = MU.ck; MU.ck = c; if (was == null || c >= was) return;
+  if (was > 120 && c <= 120) { fx('twomin'); if (!UI.msg) say('2 MINUTE WARNING', 80); } else if (c <= 10 && c > 0) fx('tick');
+}
 function wantSong() {
   const s = UI.s; if (s === 'boot') return null; if (s === 'logo') return 'open1'; if (s === 'title') return 'open2'; if (s === 'match' || s === 'champ') return null;
   if (s !== 'game' || !G) return SEA && SEA.w === WK_TITLE && ['season', 'scores', 'sched', 'standings', 'top25', 'bracket'].includes(s) ? 'regend' : null; // menus are silent, like the original
@@ -2475,9 +2487,9 @@ function wantSong() {
   const w = UI.sea ? UI.sea.w : -1; return (w < 0 ? 'pre' : w === WK_NC ? 'nc' : w === WK_TITLE || w >= WK_R1 ? 'po' : 'sea') + (G.poss + 1);
 }
 function soundTick() { // once a frame: the right song for this moment, plus jingles tied to scenes
-  if (!SND.ctx) return; buses(); song(wantSong());
+  if (!SND.ctx) return; buses(); song(wantSong()); clockSounds();
   const c = UI.s === 'game' && UI.queue[0] || (UI.s === 'match' ? 'match' : UI.s === 'champ' ? 'champ' : null);
-  if (c !== MU.cut) { MU.cut = c; const n = c === 'match' ? 'start' : c === 'champ' ? 'champ' : c && { td: 'fanfare', safety: 'safety', board: 'quarter' }[c.k]; if (n) jingle(n, c === 'champ' || c.k === 'safety' ? 'td' : null); }
+  if (c !== MU.cut) { MU.cut = c; const n = c && c.k === 'td' && !c.d.by && hasClip('tdcheer') ? null : c === 'match' ? 'start' : c === 'champ' ? 'champ' : c && { td: 'fanfare', safety: 'safety', board: 'quarter' }[c.k]; if (n) jingle(n, c === 'champ' || c.k === 'safety' ? 'td' : null); }
   if (SEA && (UI.s === 'season' || UI.s === 'scores')) { const k = SEA.me + SEA.yr + SEA.w; if (MU.said !== k) { MU.said = k; if (SEA.w === WK_R1 && SEA.seeds && SEA.seeds.includes(SEA.me)) jingle('inplayoffs'); if (SEA.w === WK_NC && myGame() >= 0) jingle('infinal'); } }
   const t = SND.ctx.currentTime, set = (g, v) => { if (g.want !== v) { g.want = v; g.gain.setTargetAtTime(v, t, v ? 0.05 : 0.02); } };
   set(MU.out, !SND.on ? 0 : UI.paused ? 0.25 : 1); set(MU.music, t < MU.jEnd ? 0 : 0.42);

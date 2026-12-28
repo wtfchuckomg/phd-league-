@@ -2491,8 +2491,8 @@ const SCREENS = {
     const m = inp[inp.mouse].m; if (q > 8 && (inp[0].aP || inp[0].stP || inp[1].aP || (m && m.l))) { fx('press', 'ok'); go2('menu'); }
   },
   menu(inp) {
-    UI.sea = null; useRosters('real'); menuBack(105); const it = ['EXHIBITION', 'SEASON', 'CAREER', 'STANDINGS', 'TEAM DATA', 'CONTROLS'], rs = it.map((q, i) => [38, 69 + i * 15, 108, 14]); it.forEach((q, i) => txt(q, 50, 72 + i * 15)); arrow(41, 72 + UI.cur * 15);
-    ctr('A = SELECT   B = BACK', 206); ctr('M = SOUND ' + (SND.on ? 'ON' : 'OFF'), 218); const p = pick(inp, rs); if (p === 0) go2('mode'); if (p === 1 || p === 2) { setMode(p === 1 ? 'season' : 'career'); go2(SEA ? 'spick' : 'steam'); } if (p === 3) go2('standings', { top: 0, from: 'menu', fcf: undefined }); if (p === 4) go2('tdata', { from2: 'menu' }); if (p === 5) go2('pads'); if (back(inp)) go2('title');
+    UI.sea = null; useRosters('real'); menuBack(120); const it = ['EXHIBITION', 'SEASON', 'CAREER', 'STANDINGS', 'TEAM DATA', 'CONTROLS', 'BACK UP'], rs = it.map((q, i) => [38, 69 + i * 15, 108, 14]); it.forEach((q, i) => txt(q, 50, 72 + i * 15)); arrow(41, 72 + UI.cur * 15);
+    ctr('A = SELECT   B = BACK', 206); ctr('M = SOUND ' + (SND.on ? 'ON' : 'OFF'), 218); const p = pick(inp, rs); if (p === 0) go2('mode'); if (p === 1 || p === 2) { setMode(p === 1 ? 'season' : 'career'); go2(SEA ? 'spick' : 'steam'); } if (p === 3) go2('standings', { top: 0, from: 'menu', fcf: undefined }); if (p === 4) go2('tdata', { from2: 'menu' }); if (p === 5) go2('pads'); if (p === 6) go2('bkup'); if (back(inp)) go2('title');
   },
   mode(inp) { // opens on top of the main menu box, like the original
     menuBack(90); rect(40, 72, 121, 121, MENU_BG); box(42, 75, 116, 116, 'EXHIBITION', COL.white, MENU_BG); if (UI.st < 2) UI.mid = !!savedGame(false); const n = UI.mid ? 1 : 0, L = MODES.map(q => q[0] + ' VS ' + q[1]); if (n) L.unshift('RESUME GAME'); const g = n ? 14 : 16, rs = L.map((q, i) => [46, 87 + i * g, 108, g - 2]); L.forEach((q, i) => txt(q, 56, 90 + i * g)); arrow(47, 90 + UI.cur * g);
@@ -3406,6 +3406,46 @@ function setMode(m) { // SEASON is one year. CAREER is 60 years of coaching. Eac
   if (m === SMODE) return; SMODE = m; SAVE_KEY = saveKey(); try { localStorage.setItem('tcb.mode', m); } catch (e) {} SEA = null; RECS = FREC = null; loadSeason(); bootSea();
 }
 bootSea();
+// ---------- back up and restore ----------
+// Real buttons, not the game's own menu: phones only allow saving and picking files from a true tap.
+const BK = { note: 'tcb.backup' }, bkWhen = s => s.off ? s.yr + ' OFFSEASON' : s.pre ? s.yr + ' PRESEASON' : s.w >= (s.yr >= 2027 ? 21 : 20) ? s.yr + ' FINAL' : s.yr + (s.w > 13 ? ' POSTSEASON' : ' WEEK ' + s.w);
+const bkName = s => TMAP[s.me].city + ', ' + bkWhen(s), bkGet = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+// One file holds both saves: { saves: { career: { season, game }, season: { season, game } } }. Files from before there were two hold only a career.
+const BKM = [['career', 'tcb.season', 'tcb.game.season'], ['season', 'tcb.single', 'tcb.game.single']], bkJ = k => { try { return JSON.parse(bkGet(k)); } catch (e) { return null; } };
+function bkAll() { const A = {}; if (SEA) saveSeason(); BKM.forEach(([m, k, g]) => { const s = SEA && m === SMODE ? packSEA() : bkJ(k); if (s && s.v === 1 && Object.hasOwn(TMAP, s.me)) A[m] = { season: s, game: bkJ(g) }; }); return A; }
+const bkText = () => JSON.stringify({ app: 'tecmo-college-bowl', v: 2, saves: bkAll() }), bkList = A => BKM.filter(([m]) => A[m]).map(([m]) => (m === 'career' ? 'Career: ' : 'Season: ') + bkName(A[m].season)).join('\n');
+function bkGood(s, one) { // can this game really open it?
+  if (!s || s.v !== 1 || !!s.one !== one || !Object.hasOwn(TMAP, s.me) || !(s.w >= 0 && s.yr >= 2026) || !Array.isArray(s.r) || !s.T || !FBS.every(id => Array.isArray(s.T[id]) && s.T[id].length)) return false; let ok = true;
+  const was = SEA; try { SEA = JSON.parse(JSON.stringify(s)); RECS = null; openSEA(); setRules(); FREC = null; if (!SEA.fcs) fcsStart(); fcsFix(); fRecs(); wkGames(Math.min(SEA.w, 13)); records(); FBS.forEach(id => SEA.T[id].forEach(p => { if (!(ovr(p) >= 0) || typeof p.name !== 'string') throw 0; })); } catch (e) { ok = false; } SEA = was; RECS = FREC = null; if (SEA) setRules(); return ok;
+}
+function bkCheck(text) { // the saves in a backup file, or null
+  let d; try { d = JSON.parse(text); } catch (e) { return null; } if (!d || d.app !== 'tecmo-college-bowl') return null; const A = d.v === 1 ? { career: { season: d.season, game: d.game } } : d.v === 2 && d.saves || {}, L = BKM.filter(([m]) => A[m]);
+  return L.length && L.every(([m]) => bkGood(A[m].season, m === 'season')) ? Object.fromEntries(L.map(([m]) => [m, A[m]])) : null;
+}
+function bkRestore(A) { // everything or nothing. A save the file doesn't have stays as it is
+  const L = BKM.filter(([m]) => A[m]), old = L.map(([, k, g]) => [bkGet(k), bkGet(g)]), put = (k, v) => v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v);
+  try { L.forEach(([, k, g]) => { put(k, null); put(g, null); }); L.forEach(([m, k, g]) => { put(k, JSON.stringify(A[m].season)); put(g, A[m].game ? JSON.stringify(A[m].game) : null); }); return true; } catch (e) { try { L.forEach(([, k, g]) => { put(k, null); put(g, null); }); L.forEach(([, k, g], i) => { put(k, old[i][0]); put(g, old[i][1]); }); } catch (x) {} return false; }
+}
+async function bkSave() {
+  const A = bkAll(), B = (A.career || A.season).season, f = new File([bkText()], 'college-bowl-' + B.me + '-' + bkWhen(B).toLowerCase().replace(/ /g, '-') + '.txt', { type: 'text/plain' }), done = m => { try { localStorage.setItem(BK.note, bkName(B)); } catch (e) {} BK.show(m); };
+  if (matchMedia('(pointer: coarse)').matches && navigator.canShare && navigator.canShare({ files: [f] })) { try { await navigator.share({ files: [f] }); return done('Backup sent. Keep that file somewhere safe.'); } catch (e) { if (e.name === 'AbortError') return BK.show('Not saved. Tap Back Up to try again.'); } }
+  const a = document.createElement('a'); a.href = URL.createObjectURL(f); a.download = f.name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 60000); done('Look in your downloads for ' + f.name);
+}
+(() => {
+  const css = document.createElement('style'); css.textContent = `#bk { position: fixed; inset: 0; z-index: 50; display: none; align-items: center; justify-content: center; background: rgba(0,0,0,.72); font: 700 16px/1.45 ui-monospace, Menlo, Consolas, monospace; color: #fff; touch-action: manipulation; }
+  #bk.on { display: flex; } #bk div { box-sizing: border-box; width: min(92vw, 400px); max-height: 94vh; overflow: auto; padding: 18px; background: #101838; border: 3px solid #fff; } #bk h2 { margin: 0 0 8px; font-size: 20px; color: #fcd048; } #bk p { margin: 0 0 12px; overflow-wrap: anywhere; white-space: pre-line; } #bk .last { color: #bcbcbc; font-size: 14px; } #bk .msg { color: #58d8f8; } #bk p:empty { display: none; }
+  #bk button { display: block; width: 100%; min-height: 48px; margin: 8px 0 0; font: inherit; color: #fff; background: #0038a0; border: 2px solid #5c8cf8; } #bk button:focus-visible { outline: 3px solid #fcd048; } #bk button:active { background: #0078f8; } #bk button[hidden] { display: none; }`; document.head.append(css);
+  const el = document.createElement('section'); el.id = 'bk'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', 'Back up'); el.innerHTML = '<div><h2></h2><p class="now"></p><p class="last"></p><p class="msg" role="status"></p><button class="s">Back Up</button><button class="l">Restore a Backup</button><button class="y">Yes, Replace It</button><button class="c">Close</button><input type="file" hidden></div>'; document.body.append(el);
+  const q = c => el.querySelector(c), S = q('.s'), L = q('.l'), Y = q('.y'), X = q('.c'), F = q('input'); let got = null;
+  BK.show = m => { const n = bkGet(BK.note), A = bkAll(), any = Object.keys(A).length, hit = got ? Object.fromEntries(Object.keys(got).filter(k => A[k]).map(k => [k, A[k]])) : {}, h = Object.keys(hit).length; q('h2').textContent = got ? 'Restore This?' : 'Back Up'; q('.now').textContent = got ? bkList(got) : any ? bkList(A) : 'Nothing saved on this device yet.'; q('.last').textContent = got ? h ? 'It replaces what is here now:\n' + bkList(hit) : '' : any ? 'Last backup: ' + (n || 'never') : ''; q('.msg').textContent = m || ''; S.hidden = !any || !!got; L.hidden = !!got; Y.hidden = !got; Y.textContent = h ? 'Yes, Replace It' : 'Load It'; X.textContent = got ? 'Cancel' : 'Close'; };
+  BK.open = () => { got = null; BK.show(); el.classList.add('on'); (S.hidden ? L : S).focus({ preventScroll: true }); }; BK.close = () => { el.classList.remove('on'); if (document.activeElement) document.activeElement.blur(); go2(UI.bkf || 'menu'); };
+  BK.move = d => { const B = [S, L, Y, X].filter(b => !b.hidden), i = B.indexOf(document.activeElement); B[(i + d + B.length) % B.length].focus(); }; BK.press = () => { const b = document.activeElement; if (el.contains(b)) b.click(); }; BK.cancel = () => X.click();
+  S.onclick = () => bkSave(); L.onclick = () => { F.value = ''; F.click(); }; X.onclick = () => { if (got) { got = null; BK.show(); L.focus(); } else BK.close(); };
+  F.onchange = async () => { const f = F.files[0]; if (!f) return; got = f.size < 2e7 ? bkCheck(await f.text()) : null; BK.show(got ? '' : 'That file is not a College Bowl backup, or it is damaged. Nothing changed.'); if (got) X.focus(); };
+  Y.onclick = () => { if (!got) return; if (bkRestore(got)) location.reload(); else { got = null; BK.show('This browser would not store it. Nothing here has changed.'); } };
+  el.addEventListener('keydown', e => { e.stopPropagation(); if (e.repeat) e.preventDefault(); else if (e.key === 'Escape') { e.preventDefault(); X.click(); } else if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); BK.move(e.key === 'ArrowDown' ? 1 : -1); } });
+})();
+SCREENS.bkup = inp => { rect(0, 0, W, H, BOARD_BG); if (UI.st < 2) BK.open(); if (UI.st < 10) return; const i = inp[0]; if (i.dn) BK.move(1); if (i.up) BK.move(-1); if (i.aP) BK.press(); else if (i.bP) BK.cancel(); };
 </script>
 <script>
 // On-screen controller for phones and tablets. It hides itself on computers and whenever a real controller is connected.

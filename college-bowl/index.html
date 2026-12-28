@@ -3897,7 +3897,7 @@ document.addEventListener('visibilitychange', () => { if (SND.ctx) document.hidd
 <script>
 // Boot, canvas scaling, mouse, and the fixed 60 Hz loop.
 (function () {
-  const cv = document.getElementById('screen'); C = LOOK.main = cv.getContext('2d'); C.imageSmoothingEnabled = false; if (LOOK.on) { cv.width = 512; cv.height = 480; C.imageSmoothingEnabled = false; }
+  const cv = document.getElementById('screen'); C = LOOK.main = cv.getContext('2d'); C.imageSmoothingEnabled = false; if (LOOK.on) { cv.width = 512; cv.height = 480; C.imageSmoothingEnabled = false; baseView(); }
   const fit = () => TPAD.fit(cv);
   ['resize', 'orientationchange', 'gamepadconnected', 'gamepaddisconnected'].forEach(k => addEventListener(k, () => { fit(); setTimeout(fit, 250); })); fit();
   const pos = e => { const r = cv.getBoundingClientRect(); MOUSE.x = (e.clientX - r.left) / r.width * 256; MOUSE.y = (e.clientY - r.top) / r.height * 240; };

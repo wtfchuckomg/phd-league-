@@ -2463,8 +2463,8 @@ const SCREENS = {
     const m = inp[inp.mouse].m; if (q > 8 && (inp[0].aP || inp[0].stP || inp[1].aP || (m && m.l))) { fx('press', 'ok'); go2('menu'); }
   },
   menu(inp) {
-    UI.sea = null; useRosters('real'); menuBack(90); const it = ['EXHIBITION', 'SEASON', 'STANDINGS', 'TEAM DATA', 'CONTROLS'], rs = it.map((q, i) => [38, 69 + i * 15, 108, 14]); it.forEach((q, i) => txt(q, 50, 72 + i * 15)); arrow(41, 72 + UI.cur * 15);
-    ctr('A = SELECT   B = BACK', 206); ctr('M = SOUND ' + (SND.on ? 'ON' : 'OFF'), 218); const p = pick(inp, rs); if (p === 0) go2('mode'); if (p === 1) go2(SEA ? 'spick' : 'steam'); if (p === 2) go2('standings', { top: 0, from: 'menu' }); if (p === 3) go2('tdata', { from2: 'menu' }); if (p === 4) go2('pads'); if (back(inp)) go2('title');
+    UI.sea = null; useRosters('real'); menuBack(105); const it = ['EXHIBITION', 'SEASON', 'STANDINGS', 'TEAM DATA', 'CONTROLS', 'BACK UP'], rs = it.map((q, i) => [38, 69 + i * 15, 108, 14]); it.forEach((q, i) => txt(q, 50, 72 + i * 15)); arrow(41, 72 + UI.cur * 15);
+    ctr('A = SELECT   B = BACK', 206); ctr('M = SOUND ' + (SND.on ? 'ON' : 'OFF'), 218); const p = pick(inp, rs); if (p === 0) go2('mode'); if (p === 1) go2(SEA ? 'spick' : 'steam'); if (p === 2) go2('standings', { top: 0, from: 'menu' }); if (p === 3) go2('tdata', { from2: 'menu' }); if (p === 4) go2('pads'); if (p === 5) go2('bkup', { bkf: 'menu' }); if (back(inp)) go2('title');
   },
   mode(inp) { // opens on top of the main menu box, like the original
     menuBack(90); rect(40, 72, 121, 121, MENU_BG); box(42, 75, 116, 116, 'EXHIBITION', COL.white, MENU_BG); if (UI.st < 2) UI.mid = !!savedGame(false); const n = UI.mid ? 1 : 0, L = MODES.map(q => q[0] + ' VS ' + q[1]); if (n) L.unshift('RESUME GAME'); const g = n ? 14 : 16, rs = L.map((q, i) => [46, 87 + i * g, 108, g - 2]); L.forEach((q, i) => txt(q, 56, 90 + i * g)); arrow(47, 90 + UI.cur * g);
@@ -3122,7 +3122,7 @@ Object.assign(SCREENS, {
   roster(inp) { const L = SEA.T[SEA.me].slice().sort((a, b) => a.g - b.g || ovr(b) - ovr(a)); dynHead('ROSTER', L.length + ' OF ' + DYN.max); rosterRows(L, 13); men(inp, L.length, 13, 44, 13); ctr('B = BACK', 226, COL.cyan); if (back(inp)) go2('season'); },
   hist(inp) { // every season so far, newest first
     const H0 = SEA.hist.slice().reverse(), t = SEA.hist.reduce((a, h) => [a[0] + h[1], a[1] + h[2], a[2] + (h[4] === SEA.me), a[3] + h[5]], [0, 0, 0, 0]); dynHead('DYNASTY', 'YEAR ' + (SEA.n + 1) + ' OF ' + DYN.years); ctr(t[0] + '-' + t[1] + '  TITLES ' + t[2] + '  CONF ' + t[3], 35, COL.cyan); txt('YEAR', 8, 48, COL.pink); txt('RECORD', 52, 48, COL.pink); txt('RANK', 112, 48, COL.pink); txt('CHAMPION', 154, 48, COL.pink);
-    H0.slice(UI.top || 0, (UI.top || 0) + 11).forEach((h, k) => { const y = 61 + k * 13, my = h[4] === SEA.me; txt(h[0], 8, y); txt(h[1] + '-' + h[2], 52, y); txt(h[3] <= 25 ? '#' + h[3] : '-', 112, y, h[3] <= 25 ? COL.white : COL.gray); smallHelmet(TMAP[h[4]], 154, y - 4); txt(TMAP[h[4]].small, 174, y, my ? COL.gold : COL.ltgray); if (h[5]) txt('*', 96, y, COL.gold); }); if (!H0.length) ctr('YOUR FIRST SEASON', 110, COL.ltgray); ctr('PROGRAM ' + grade(SEA.pz[SEA.me]) + '   COACH ' + grade(SEA.cz[SEA.me]), 214, COL.gold); men(inp, H0.length, 11, 61, 13); ctr('B = BACK', 226, COL.cyan); if (back(inp)) go2('season');
+    H0.slice(UI.top || 0, (UI.top || 0) + 10).forEach((h, k) => { const y = 61 + k * 13, my = h[4] === SEA.me; txt(h[0], 8, y); txt(h[1] + '-' + h[2], 52, y); txt(h[3] <= 25 ? '#' + h[3] : '-', 112, y, h[3] <= 25 ? COL.white : COL.gray); smallHelmet(TMAP[h[4]], 154, y - 4); txt(TMAP[h[4]].small, 174, y, my ? COL.gold : COL.ltgray); if (h[5]) txt('*', 96, y, COL.gold); }); if (!H0.length) ctr('YOUR FIRST SEASON', 110, COL.ltgray); ctr('PROGRAM ' + grade(SEA.pz[SEA.me]) + '   COACH ' + grade(SEA.cz[SEA.me]), 200, COL.gold); btn('BACK UP THIS DYNASTY', UI.cur === H0.length); const p = men(inp, H0.length, 10, 61, 13, 1); if (back(inp)) go2('season'); else if (p === H0.length) go2('bkup', { bkf: 'hist' });
   },
   pnews(inp) { // what happened to programs around the country after the season
     const N = SEA.pnews || [], M = movers(), nw = SEA.off && SEA.off.nw, me = SEA.me; dynHead('PROGRAM NEWS', SEA.pl && SEA.pl.length ? 'AFTER ' + (SEA.off ? SEA.yr : SEA.yr - 1) : null);
@@ -3164,6 +3164,39 @@ function bigBracket(inp) { // 24 teams, one round to a page
   ctr('B = BACK', 230, COL.cyan); const m = inp[inp.mouse].m, f = UI.st > 6 ? confFlip(inp[0], m, 118 - tx, 138 + tx, 8, true) : 0; if (f) { UI.brp = (UI.brp + 5 + f) % 5; sfx('move'); return; } if (back(inp) || (UI.st > 8 && inp[0].aP)) go2('season');
 }
 if (SEA) { if (SEA.T) openSEA(); else dynInit(SEA.w > 0); setRules(); if (!SEA.st) { ROST = ''; useRosters('dynasty'); fillStats(); } saveSeason(); useRosters('real'); }
+// ---------- back up and restore ----------
+// Real buttons, not the game's own menu: phones only allow saving and picking files from a true tap.
+const BK = { note: 'tcb.backup' }, bkWhen = s => s.off ? s.yr + ' OFFSEASON' : s.pre ? s.yr + ' PRESEASON' : s.w >= (s.yr >= 2027 ? 21 : 20) ? s.yr + ' FINAL' : s.yr + (s.w > 13 ? ' POSTSEASON' : ' WEEK ' + s.w);
+const bkName = s => TMAP[s.me].city + ', ' + bkWhen(s), bkGet = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+function bkText() { saveSeason(); return JSON.stringify({ app: 'tecmo-college-bowl', v: 1, season: packSEA(), game: savedGame(true) ? JSON.parse(bkGet(GAME_KEY(true))) : null }); }
+function bkCheck(text) { // gives back the backup if this game can really open it, or null
+  let d; try { d = JSON.parse(text); } catch (e) { return null; } const s = d && d.app === 'tecmo-college-bowl' && d.v === 1 && d.season; if (!s || s.v !== 1 || !Object.hasOwn(TMAP, s.me) || !(s.w >= 0 && s.yr >= 2026) || !Array.isArray(s.r) || !s.T || !FBS.every(id => Array.isArray(s.T[id]) && s.T[id].length)) return null;
+  const was = SEA; try { SEA = JSON.parse(JSON.stringify(s)); RECS = null; openSEA(); setRules(); wkGames(Math.min(SEA.w, 13)); records(); FBS.forEach(id => SEA.T[id].forEach(p => { if (!(ovr(p) >= 0) || typeof p.name !== 'string') throw 0; })); } catch (e) { d = null; } SEA = was; RECS = null; if (SEA) setRules(); return d;
+}
+function bkRestore(d) { // everything or nothing
+  const K = GAME_KEY(true), a = bkGet(SAVE_KEY), b = bkGet(K), put = (k, v) => v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v);
+  try { put(K, null); put(SAVE_KEY, JSON.stringify(d.season)); put(K, d.game ? JSON.stringify(d.game) : null); return true; } catch (e) { try { put(K, null); put(SAVE_KEY, a); put(K, b); } catch (x) {} return false; }
+}
+async function bkSave() {
+  const f = new File([bkText()], 'college-bowl-' + SEA.me + '-' + bkWhen(SEA).toLowerCase().replace(/ /g, '-') + '.txt', { type: 'text/plain' }), done = m => { try { localStorage.setItem(BK.note, bkName(SEA)); } catch (e) {} BK.show(m); };
+  if (matchMedia('(pointer: coarse)').matches && navigator.canShare && navigator.canShare({ files: [f] })) { try { await navigator.share({ files: [f] }); return done('Backup sent. Keep that file somewhere safe.'); } catch (e) { if (e.name === 'AbortError') return BK.show('Not saved. Tap Back Up to try again.'); } }
+  const a = document.createElement('a'); a.href = URL.createObjectURL(f); a.download = f.name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 60000); done('Look in your downloads for ' + f.name);
+}
+(() => {
+  const css = document.createElement('style'); css.textContent = `#bk { position: fixed; inset: 0; z-index: 50; display: none; align-items: center; justify-content: center; background: rgba(0,0,0,.72); font: 700 16px/1.45 ui-monospace, Menlo, Consolas, monospace; color: #fff; touch-action: manipulation; }
+  #bk.on { display: flex; } #bk div { box-sizing: border-box; width: min(92vw, 400px); max-height: 94vh; overflow: auto; padding: 18px; background: #101838; border: 3px solid #fff; } #bk h2 { margin: 0 0 8px; font-size: 20px; color: #fcd048; } #bk p { margin: 0 0 12px; overflow-wrap: anywhere; } #bk .last { color: #bcbcbc; font-size: 14px; } #bk .msg { color: #58d8f8; } #bk p:empty { display: none; }
+  #bk button { display: block; width: 100%; min-height: 48px; margin: 8px 0 0; font: inherit; color: #fff; background: #0038a0; border: 2px solid #5c8cf8; } #bk button:focus-visible { outline: 3px solid #fcd048; } #bk button:active { background: #0078f8; } #bk button[hidden] { display: none; }`; document.head.append(css);
+  const el = document.createElement('section'); el.id = 'bk'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', 'Season backup'); el.innerHTML = '<div><h2></h2><p class="now"></p><p class="last"></p><p class="msg" role="status"></p><button class="s">Back Up</button><button class="l">Restore a Backup</button><button class="y">Yes, Replace It</button><button class="c">Close</button><input type="file" hidden></div>'; document.body.append(el);
+  const q = c => el.querySelector(c), S = q('.s'), L = q('.l'), Y = q('.y'), X = q('.c'), F = q('input'); let got = null;
+  BK.show = m => { const n = bkGet(BK.note); q('h2').textContent = got ? 'Restore This?' : 'Season Backup'; q('.now').textContent = got ? bkName(got.season) : SEA ? 'Your season: ' + bkName(SEA) : 'No season on this device yet.'; q('.last').textContent = got ? SEA ? 'It replaces the season here now: ' + bkName(SEA) : '' : SEA ? 'Last backup: ' + (n || 'never') : ''; q('.msg').textContent = m || ''; S.hidden = !SEA || !!got; L.hidden = !!got; Y.hidden = !got; Y.textContent = SEA ? 'Yes, Replace It' : 'Load It'; X.textContent = got ? 'Cancel' : 'Close'; };
+  BK.open = () => { got = null; BK.show(); el.classList.add('on'); (SEA ? S : L).focus({ preventScroll: true }); }; BK.close = () => { el.classList.remove('on'); if (document.activeElement) document.activeElement.blur(); go2(UI.bkf || 'menu'); };
+  BK.move = d => { const B = [S, L, Y, X].filter(b => !b.hidden), i = B.indexOf(document.activeElement); B[(i + d + B.length) % B.length].focus(); }; BK.press = () => { const b = document.activeElement; if (el.contains(b)) b.click(); }; BK.cancel = () => X.click();
+  S.onclick = () => bkSave(); L.onclick = () => { F.value = ''; F.click(); }; X.onclick = () => { if (got) { got = null; BK.show(); L.focus(); } else BK.close(); };
+  F.onchange = async () => { const f = F.files[0]; if (!f) return; got = f.size < 2e7 ? bkCheck(await f.text()) : null; BK.show(got ? '' : 'That file is not a College Bowl backup, or it is damaged. Nothing changed.'); if (got) X.focus(); };
+  Y.onclick = () => { if (!got) return; if (bkRestore(got)) location.reload(); else { got = null; BK.show('This browser would not store it. Your season has not changed.'); } };
+  el.addEventListener('keydown', e => { e.stopPropagation(); if (e.repeat) e.preventDefault(); else if (e.key === 'Escape') { e.preventDefault(); X.click(); } else if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); BK.move(e.key === 'ArrowDown' ? 1 : -1); } });
+})();
+SCREENS.bkup = inp => { rect(0, 0, W, H, BOARD_BG); if (UI.st < 2) BK.open(); if (UI.st < 10) return; const i = inp[0]; if (i.dn) BK.move(1); if (i.up) BK.move(-1); if (i.aP) BK.press(); else if (i.bP) BK.cancel(); };
 </script>
 <script>
 // On-screen controller for phones and tablets. It hides itself on computers and whenever a real controller is connected.

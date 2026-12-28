@@ -3049,14 +3049,14 @@ const scoutRec = r => { SEA.rec.hrs -= DYN.hScout; r.sc++; };
 const sayRec = s => { SEA.rec.news.unshift(s); SEA.rec.news.length = Math.min(5, SEA.rec.news.length); };
 function signMe(r) { r.c = SEA.me; r.p.num = newNum(r.p.g, SEA.T[SEA.me].filter(p => p.yr < 3).concat(SEA.rec.mine)); SEA.rec.mine.push(r.p); }
 function pullOffer(r) { r.of = 0; r.me = Math.max(0, r.me - 6); if (r.vis === 1) r.vis = 0; saveSeason(); } // the hours are gone, and so is what the offer earned
-function assistants(calls) { // any hours you leave go to calls for the recruits you offered, though not as well as you would. Only you make offers (DYN.auto is for tests)
-  if (full()) return; const R = SEA.rec, need = needsNow(), wt = r => (need[r.p.g] > 0 ? 40 : 0) + r.me; openMine().forEach(r => { need[r.p.g]--; });
-  while (DYN.auto && paidOffers() < 9) { const some = openMine().length < 9, L = R.F.filter(r => R.hrs >= hrsFor(r) && (some || r.st > 1) && !r.c && !r.of && inTop(r) && canOffer(r)).sort((a, b) => (need[b.p.g] > 0) * 30 + b.st * 8 + b.me - (need[a.p.g] > 0) * 30 - a.st * 8 - a.me); if (!L.length) break; recOffer(L[0]); need[L[0].p.g]--; }
+function assistants(calls) { // nobody recruits but you: hours you leave are lost. This only runs in tests, to stand in for a player
+  if (!DYN.auto || full()) return; const R = SEA.rec, need = needsNow(), wt = r => (need[r.p.g] > 0 ? 40 : 0) + r.me; openMine().forEach(r => { need[r.p.g]--; });
+  while (paidOffers() < 9) { const some = openMine().length < 9, L = R.F.filter(r => R.hrs >= hrsFor(r) && (some || r.st > 1) && !r.c && !r.of && inTop(r) && canOffer(r)).sort((a, b) => (need[b.p.g] > 0) * 30 + b.st * 8 + b.me - (need[a.p.g] > 0) * 30 - a.st * 8 - a.me); if (!L.length) break; recOffer(L[0]); need[L[0].p.g]--; }
   if (calls) { const nd = needsNow(); openMine().filter(r => r.me < 100).sort((a, b) => (nd[b.p.g] > 0) * 40 + b.me - (nd[a.p.g] > 0) * 40 - a.me).forEach(r => { if (!loves(r) && R.hrs >= hrsFor(r)) { const left = [0, 1, 2, 3].filter(i => !r.k[i]); call(r, rnd() < 0.4 ? r.want : any1(left), 0.8); } if (canVisit(r) && R.hrs >= hrsVisit(r)) bookVisit(r); }); } // one call each, and a visit once they know what he loves
 }
 function endPre() { if (!SEA.pre) return; assistants(true); SEA.pre = 0; SEA.rec.hrs = weekHrs(); while (SEA.w < 1 && myGame() < 0) playWeek(null); saveSeason(); } // preseason is over: on to the first game
 const classCount = () => { const n = {}; SEA.rec.F.forEach(r => { if (r.c) n[r.c] = (n[r.c] || 0) + 1; }); return n; };
-function recWeek(w) { // runs after every week's games: assistants use the hours you left, every other staff keeps calling, and minds get made up
+function recWeek(w) { // runs after every week's games: every other staff keeps calling, and minds get made up
   const R = SEA.rec; if (SEA.pre) { assistants(true); SEA.pre = 0; } if (!R || R.done || w >= LAST_WK) return; const G = records()[SEA.me].g, k = myGame(w), g = k >= 0 ? G[G.length - 1] : null, n = classCount(), hf = {}; FBS.forEach(id => { hf[id] = weekHrs(id) / 180 * DYN.rival; }); assistants(true); R.news = [];
   const up = g ? g.win ? 3 + (SEA.prev.indexOf(g.o) >= 0 && SEA.prev.indexOf(g.o) < 25 ? 3 : 0) : -1 : 0;
   R.F.forEach(r => { if (r.c) return; if (g && r.me >= 0) r.me = clampN(r.me + (r.of ? up + (g.win && r.want === 1 ? 2 : 0) : up > 0 ? 1 : 0), 0, 100);
@@ -3180,7 +3180,8 @@ const worst = (id, g) => { const L = SEA.T[id].filter(p => p.g === g).map(zOf).s
 const offerOdds = q => { const z = zOf(q.p), me = SEA.me; if (isF(me)) return clampN(0.62 + 0.3 * (SEA.pz[me] - z) + (z > worst(me, q.p.g) ? 0.1 : -0.25), 0.03, 0.85); return clampN(0.55 + 0.45 * (SEA.pz[me] - 0.35 * z) + (z > worst(me, q.p.g) ? 0.15 : -0.25), 0.05, 0.92); };
 function offer(q) { if (full()) return false; SEA.off.left--; q.ask = 1; const ok = rnd() < offerOdds(q); if (ok) { if (isF(SEA.me)) capF(q.p); q.p.s = ''; q.p.num = SEA.T[SEA.me].some(p => p.num === q.p.num) ? newNum(q.p.g, SEA.T[SEA.me]) : q.p.num; SEA.T[SEA.me].push(q.p); SEA.off.got.push(q.p.name); SEA.off.pool = SEA.off.pool.filter(x => x !== q); } saveSeason(); return ok; }
 function cpuPortal(share) { const L = SEA.off.pool.sort((a, b) => zOf(b.p) - zOf(a.p)), stay = []; L.forEach((q, i) => { if (rnd() > share + (i < L.length * 0.3 ? 0.2 : 0)) return stay.push(q); const z = zOf(q.p); let best = null, bs = -9; for (let k = 0; k < 14; k++) { const id = any1(FBS); if (id === SEA.me || id === q.from || SEA.T[id].length > DYN.max) continue; const w = worst(id, q.p.g); if (z <= w) continue; const s = SEA.pz[id] - Math.abs(SEA.pz[id] - 0.6 * z) + (w < -3 ? 1.2 : 0) + 0.3 * rnd(); if (s > bs) { bs = s; best = id; } } if (best) { q.p.s = ''; SEA.T[best].push(q.p); } else stay.push(q); }); SEA.off.pool = stay; }
-function autoOffers() { // the assistants chase the biggest holes with any offers you left
+function autoOffers() { // only in tests: in the game, nobody signs a portal player for you
+  if (!DYN.auto) return;
   const f = SEA.off; let n = f.left; while (n-- > 0 && !full()) { const need = needsNow(), L = f.pool.filter(q => !q.ask && need[q.p.g] > 0).sort((a, b) => zOf(b.p) + 2 * offerOdds(b) - zOf(a.p) - 2 * offerOdds(a)); if (!L.length) break; offer(L[0]); } }
 function growUp() { // everyone gets a year older and better; then the freshmen show up
   const f = SEA.off, me = SEA.me; SCH().forEach(id => { SEA.T[id].forEach(p => { const a = ovr(p); bump(p, DYN.grow[p.dev] + (SEA.co[id] ? DYN.teach * SEA.co[id].t : 0) + 0.14 * gauss() + (p.bo || 0) + (p.g > 9 ? 0.05 : 0)); if (isF(id)) capF(p); p.yr++; if (id === me) f.prog.push([p.g, p.name, p.yr, a, ovr(p), p.dev]); }); }); f.prog.sort((a, b) => (b[4] - b[3]) - (a[4] - a[3]));

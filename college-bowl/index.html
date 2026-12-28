@@ -2968,7 +2968,9 @@ function oldRec(o) { // a save from before the whole country was on the board: k
   R.F.forEach(r => { r.rv.forEach(v => { v.v += Math.round(r.slp ? w : w * (2 + 5 * rnd())); }); if (r.me >= 0) r.me = Math.min(60, r.me + w); const top = lead(r); if (top.v >= 100 || o.done) r.c = top.id; });
   (o.lost || []).forEach(([id, p]) => { R.F.push({ ...base, p, st: 2, hs: 'TX', c: id }); }); (o.board || []).forEach(r => { R.F.push({ ...base, ...r, t: r.st, of: 1, k: r.k || [0, 0, 0, 0], c: '' }); }); R.F.sort((a, b) => b.st - a.st || (a.rk || 1e4) - (b.rk || 1e4)).forEach((r, i) => { r.rk = i + 1; });
 }
-const full = () => SEA.rec.mine.length >= DYN.sign, lead = r => r.rv.reduce((a, b) => b.v > a.v ? b : a), openMine = () => SEA.rec.F.filter(r => r.of && !r.c), inTop = r => r.me >= 0;
+// every player who left early for the NFL or another school opens an extra spot, on top of the class limit, until a portal signing fills it
+const leftEarly = () => SEA.off ? SEA.off.risk.filter(r => SEA.off.wk > 1 ? r.st !== 1 : r.st === 2).length : 0, extra = () => SEA.off ? Math.max(0, leftEarly() - SEA.off.got.length) : 0, classCap = () => DYN.sign + extra();
+const full = () => SEA.rec.mine.length >= classCap(), lead = r => r.rv.reduce((a, b) => b.v > a.v ? b : a), openMine = () => SEA.rec.F.filter(r => r.of && !r.c), inTop = r => r.me >= 0;
 function pitchPower(r, i) { // how much we really have to sell: about 1 is normal
   const T = SEA.T[SEA.me], g = r.p.g, rc = records()[SEA.me], n = rc.w + rc.l, lean = TMAP[SEA.me].passLean || 0.48;
   if (i === 0) return needsNow()[g] > 0 ? 1.25 : 0.7; if (i === 1) return clampN(0.6 + (n ? rc.w / n : 0.5) * 0.6 + (rankOf(SEA.me) ? 0.2 : 0), 0.6, 1.4); if (i === 2) return r.hs === HOME[SEA.me] ? 1.4 : 0.3;
@@ -3057,8 +3059,8 @@ function trim(id, skip) { if (skip) return; // a computer team keeps enough men 
   const T = SEA.T[id]; while (T.length > DYN.max) { const c = GRP.map((q, g) => T.filter(p => p.g === g).length), L = T.filter(p => c[p.g] > NEED[p.g]); T.splice(T.indexOf((L.length ? L : T).reduce((a, b) => zOf(b) < zOf(a) ? b : a)), 1); } }
 function nextOff() { // on to the next week
   const f = SEA.off, me = SEA.me;
-  if (f.wk === 1) { f.risk.forEach(r => { const p = riskMan(r); if (r.st === 1 || (r.st === 0 && rnd() < 0.3)) { r.st = 1; return; } SEA.T[me] = SEA.T[me].filter(q => q !== p); if (r.why === 'XFER') f.pool.push({ p, from: me, ask: 1 }); }); f.wk = 2; f.left = DYN.offers[0]; }
-  else if (f.wk === 2) { autoOffers(); cpuPortal(0.5); f.wk = 3; f.left = DYN.offers[1]; for (let i = 0; i < 45; i++) { const id = any1(FBS); if (id === me) continue; const L = SEA.T[id].filter(p => isB(p.s) && p.g < 10); if (!L.length) continue; const p = any1(L); SEA.T[id] = SEA.T[id].filter(q => q !== p); f.pool.push({ p, from: id, ask: 0, late: 1 }); } }
+  if (f.wk === 1) { f.risk.forEach(r => { const p = riskMan(r); if (r.st === 1 || (r.st === 0 && rnd() < 0.3)) { r.st = 1; return; } SEA.T[me] = SEA.T[me].filter(q => q !== p); if (r.why === 'XFER') f.pool.push({ p, from: me, ask: 1 }); }); f.wk = 2; f.left = DYN.offers[0] + extra(); }
+  else if (f.wk === 2) { autoOffers(); cpuPortal(0.5); f.wk = 3; f.left = DYN.offers[1] + extra(); for (let i = 0; i < 45; i++) { const id = any1(FBS); if (id === me) continue; const L = SEA.T[id].filter(p => isB(p.s) && p.g < 10); if (!L.length) continue; const p = any1(L); SEA.T[id] = SEA.T[id].filter(q => q !== p); f.pool.push({ p, from: id, ask: 0, late: 1 }); } }
   else if (f.wk === 3) { autoOffers(); cpuPortal(0.9); f.pool = []; f.wk = 3.5; }
   else if (f.wk === 3.5) { SEA.rec.done = 1; if (!SEA.rec.nat) signingDay(); growUp(); f.wk = 4; } // National Signing Day, then everyone grows up
   else if (f.wk === 4) { f.wk = 5; f.cut = []; }
@@ -3079,7 +3081,7 @@ function men(inp, n, vis, y0, h, extra = 0) { // a scrolling list with a button 
 const dynHead = (a, b, c) => { rect(0, 0, W, H, BOARD_BG); C.boxBg = BOARD_BG; rect(0, 0, W, 28, '#0038a0'); smallHelmet(meT(), 6, 7); ctr(a, 5); if (b) ctr(b, 17, COL.gold); if (c) rgt(c, 250, 5, COL.cyan); rect(0, 28, W, 1, COL.pink); };
 const btn = (s, on) => { rect(24, 217, 208, 15, on ? '#0078f8' : '#0038a0'); ctr(s, 221, on ? COL.white : COL.ltgray); };
 const btn2 = (a, b, k) => [a, b].forEach((s, i) => { rect(8 + i * 122, 217, 118, 15, k === i ? '#0078f8' : '#0038a0'); ctr(s, 221, k === i ? COL.white : COL.ltgray, 1, 1, 67 + i * 122); });
-const classOf = () => { const n = SEA.rec.mine.length; return n > DYN.sign ? String(n) : n + ' OF ' + DYN.sign; }; // a class signed before there was a limit can be bigger
+const classOf = () => { const n = SEA.rec.mine.length; return n > classCap() ? String(n) : n + ' OF ' + classCap(); }; // a class signed before there was a limit can be bigger
 const recStatus = () => { const R = SEA.rec; return R.nat ? 'CLASS SIGNED' : R.done ? full() ? 'YOUR CLASS IS FULL' : 'WAITING FOR NATIONAL DAY' : recOpen() ? full() ? 'YOUR CLASS IS FULL' : 'HOURS LEFT ' + R.hrs : 'EARLY SIGNING DAY IS NEXT'; }, topThree = r => r.rv.filter(v => v.v > r.me).length < 3;
 const starRow = (n, x, y, c = COL.gold) => { for (let i = 0; i < n; i++) poly([[x + i * 7 + 3, y], [x + i * 7 + 4, y + 2.4], [x + i * 7 + 6.5, y + 2.4], [x + i * 7 + 4.6, y + 4], [x + i * 7 + 5.4, y + 6.6], [x + i * 7 + 3, y + 5], [x + i * 7 + 0.6, y + 6.6], [x + i * 7 + 1.4, y + 4], [x + i * 7 - 0.5, y + 2.4], [x + i * 7 + 2, y + 2.4]], c); };
 const devTxt = p => p.yr === 0 ? ['?', COL.gray] : [DEVN[p.dev], DEVC[p.dev]];
@@ -3145,10 +3147,10 @@ Object.assign(SCREENS, {
     btn('ON TO THE PORTAL', UI.cur === L.length); const p = men(inp, L.length, 8, 48, 13, 1); if (p === L.length) { nextOff(); return go2('off'); } if (p >= 0) { const r = L[p]; if (r.st || !f.left) return sfx('no'); if (talk(r) === 1) fx('cheer', 'first', 0.6); else sfx('no'); } if (back(inp)) go2('season');
   },
   off2(inp) { // the transfer portal
-    const f = SEA.off; if (UI.st < 2) { UI.pf = UI.pf || 0; UI.plist = null; } const flt = ['NEEDS', 'ALL', ...GRP], nd = needsNow(); if (!UI.plist) UI.plist = f.pool.filter(q => q.from !== SEA.me && (UI.pf === 1 || (UI.pf ? q.p.g === UI.pf - 2 : nd[q.p.g] > 0))).map(q => ({ q, o: ovr(q.p), c: offerOdds(q) })).sort((a, b) => b.o - a.o).slice(0, 60); const L = UI.plist, vis = 11;
+    const f = SEA.off; if (UI.st < 2) { UI.pf = UI.pf || 0; UI.plist = null; } const flt = ['NEEDS', 'ALL', ...GRP], nd = needsNow(); if (!UI.plist) UI.plist = f.pool.filter(q => q.from !== SEA.me && (UI.pf === 1 || (UI.pf ? q.p.g === UI.pf - 2 : nd[q.p.g] > 0))).map(q => ({ q, o: ovr(q.p), c: offerOdds(q) })).sort((a, b) => b.o - a.o).slice(0, 60); const L = UI.plist, vis = 10, gone = leftEarly(), ex = extra();
     dynHead('WEEK ' + f.wk + ': PORTAL', 'OFFERS LEFT ' + f.left, null); const lab = flt[UI.pf]; ctr(lab, 35, COL.cyan); confArrows(118 - lab.length * 4, 138 + lab.length * 4, 35); txt('CHANCE', 178, 35, COL.pink);
     L.slice(UI.top || 0, (UI.top || 0) + vis).forEach(({ q, o, c }, k) => { const i = (UI.top || 0) + k, y = 50 + k * 13, g = f.got.includes(q.p.name) && SEA.T[SEA.me].includes(q.p); rowBg(i === UI.cur, y, 13); smallHelmet(TMAP[q.from], 6, y - 4); txt(GRP[q.p.g], 25, y, COL.cyan); txt(short(q.p).slice(0, 11), 46, y); txt(YRN[Math.min(3, q.p.yr + 1)], 138, y, COL.ltgray); rgt(o, 174, y, COL.gold); txt(g ? 'SIGNED' : q.ask ? 'NO' : c > 0.6 ? 'GOOD' : c > 0.35 ? 'FAIR' : 'LOW', 180, y, g ? WINC : q.ask ? LOSC : c > 0.6 ? WINC : c > 0.35 ? COL.white : COL.gray); });
-    if (!L.length) ctr('NOBODY HERE', 110, COL.ltgray); ctr(fitTxt(holes()), 200, COL.ltgray); btn(f.wk === 2 ? 'NEXT WEEK' : 'CLOSE THE PORTAL', UI.cur === L.length); const m = inp[inp.mouse].m, fl = UI.st > 6 ? confFlip(inp[0], m, 118 - lab.length * 4, 138 + lab.length * 4, 35, true) : 0; if (fl) { UI.pf = (UI.pf + flt.length + fl) % flt.length; UI.plist = null; UI.cur = UI.top = 0; sfx('move'); return; }
+    if (!L.length) ctr('NOBODY HERE', 110, COL.ltgray); if (gone) ctr(gone + ' LEFT EARLY. ' + (ex ? ex + ' EXTRA SPOT' + (ex > 1 ? 'S' : '') : 'ALL REPLACED'), 186, ex ? COL.gold : WINC); ctr(fitTxt(holes()), 200, COL.ltgray); btn(f.wk === 2 ? 'NEXT WEEK' : 'CLOSE THE PORTAL', UI.cur === L.length); const m = inp[inp.mouse].m, fl = UI.st > 6 ? confFlip(inp[0], m, 118 - lab.length * 4, 138 + lab.length * 4, 35, true) : 0; if (fl) { UI.pf = (UI.pf + flt.length + fl) % flt.length; UI.plist = null; UI.cur = UI.top = 0; sfx('move'); return; }
     const p = men(inp, L.length, vis, 50, 13, 1); if (p === L.length) { nextOff(); UI.pf = 0; return go2('off'); } if (p >= 0) { const { q } = L[p]; if (q.ask || !f.left) return sfx('no'); if (offer(q)) fx('cheer', 'first', 0.6); else sfx('no'); } if (back(inp)) go2('season');
   },
   off3(inp) { SCREENS.off2(inp); },

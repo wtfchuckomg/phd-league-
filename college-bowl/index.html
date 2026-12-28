@@ -842,7 +842,35 @@ const FCS = [["F2000","ACU","ABILENE CHR","WILDCATS","#592d82","#b1b3b3",""],
 ["F2710","WIU","W ILLINOIS","NECKS","#4e1e8a","#ffc90a","LEATHERNECKS"],
 ["F2729","W&M","WILLIAM & MARY","TRIBE","#115740","#f0b323",""],
 ["F2747","WOF","WOFFORD","TERRIERS","#533b23","#f0f0f0",""],
-["F2754","YSU","YOUNGSTOWN ST","PENGUINS","#e51936","#690717",""]];
+["F2754","YSU","YOUNGSTOWN ST","PENGUINS","#e51936","#690717",""],
+["FBRWN","BRWN","BROWN","BEARS","#4e3629","#ed1c24",""],
+["FCLMB","CLMB","COLUMBIA","LIONS","#6cace4","#ffffff",""],
+["FCOR","COR","CORNELL","BIG RED","#b31b1b","#ffffff",""],
+["FDART","DART","DARTMOUTH","BIG GREEN","#00693e","#ffffff",""],
+["FHARV","HARV","HARVARD","CRIMSON","#a51c30","#ffffff",""],
+["FPENN","PENN","PENN","QUAKERS","#011f5b","#990000",""],
+["FPRIN","PRIN","PRINCETON","TIGERS","#101010","#ff8f00",""],
+["FYALE","YALE","YALE","BULLDOGS","#00356b","#ffffff",""],
+["FSCST","SCST","S CAROLINA ST","BULLDOGS","#841a2b","#1e4692",""],
+["FNHVN","NHVN","NEW HAVEN","CHARGERS","#0c2340","#ffb81c",""],
+["FGTWN","GTWN","GEORGETOWN","HOYAS","#041e42","#8d817b",""],
+["FLEH","LEH","LEHIGH","HAWKS","#653600","#ffffff","MOUNTAIN HAWKS"],
+["FBUT","BUT","BUTLER","BULLDOGS","#13294b","#ffffff",""],
+["FDAV","DAV","DAVIDSON","WILDCATS","#ac1a2f","#ffffff",""],
+["FDAY","DAY","DAYTON","FLYERS","#ce1141","#b1d4e5",""],
+["FDRKE","DRKE","DRAKE","BULLDOGS","#004477","#ffffff",""],
+["FMRST","MRST","MARIST","RED FOXES","#c8102e","#ffffff",""],
+["FMORE","MORE","MOREHEAD ST","EAGLES","#005eb8","#ffcf00",""],
+["FPRES","PRES","PRESBYTERIAN","BLUE HOSE","#0060a9","#ffffff",""],
+["FUSD","USD","SAN DIEGO","TOREROS","#003b70","#75bee9",""],
+["FSTMN","STMN","ST THOMAS","TOMMIES","#510c76","#97999b",""],
+["FSTET","STET","STETSON","HATTERS","#006747","#ffffff",""],
+["FVALP","VALP","VALPARAISO","BEACONS","#613318","#ffcc00",""],
+["FSFA","SFA","S F AUSTIN","JACKS","#3f2a7e","#ffffff","LUMBERJACKS"],
+["FAAMU","AAMU","ALABAMA A&M","BULLDOGS","#660000","#ffffff",""],
+["FJKST","JKST","JACKSON STATE","TIGERS","#002147","#ffffff",""],
+["FUWF","UWF","WEST FLORIDA","ARGONAUTS","#0076c0","#8dc63f","ARGONAUTS"],
+["FCHST","CHST","CHICAGO STATE","COUGARS","#006700","#ffffff",""]];
 </script>
 <script>
 // The 2026 season: schedule, records, rankings, title games, playoff. No drawing in here.
@@ -887,7 +915,7 @@ const SAVE_KEY = 'tcb.season';
 const wkGames = w => (w === WK_TITLE || w >= WK_R1 ? SEA.x[w] : yearSched()[w]) || []; // each game: home, visitor, neutral, conference, name
 const myGame = (w = SEA.w) => wkGames(w).findIndex(g => g[0] === SEA.me || g[1] === SEA.me);
 const wonBy = (w, i) => { const r = SEA.r[w] && SEA.r[w][i], g = wkGames(w)[i]; return r ? (r[0] > r[1] ? g[0] : g[1]) : null; };
-function newSeason(me) { ROST = ''; useRosters('real'); SEA = { v: 1, yr: 2026, me, w: 0, r: [], x: {}, poll: [], prev: [], champs: {}, seeds: null, st: {} }; RECS = null; dynInit(); setRules(); dynRosters(); SEA.poll = rankings(); SEA.prev = SEA.poll.slice(); saveSeason(); dropGame(true); }
+function newSeason(me) { ROST = ''; useRosters('real'); SEA = { v: 1, yr: 2026, me, w: 0, r: [], x: {}, poll: [], prev: [], champs: {}, seeds: null, st: {} }; RECS = null; dynInit(); setRules(); dynRosters(); SEA.poll = rankings(); SEA.prev = SEA.poll.slice(); fcsStart(); saveSeason(); dropGame(true); }
 function saveSeason() { try { localStorage.setItem(SAVE_KEY, JSON.stringify(typeof packSEA === 'function' ? packSEA() : SEA)); return SEA.saved = true; } catch (e) { return SEA.saved = false; } }
 function loadSeason() { try { const s = JSON.parse(localStorage.getItem(SAVE_KEY)); if (s && s.v === 1 && TMAP[s.me] && s.w >= 0 && Array.isArray(s.r)) { SEA = s; SEA.saved = true; RECS = null; } } catch (e) {} return SEA; }
 function records() { // wins, losses, conference wins and losses, points for and against, and every game played
@@ -932,7 +960,7 @@ function playWeek(mine, box) { // mine: your game's score as [home, visitor, ot]
   if (w === WK_TITLE) { titleGames().forEach(([c], i) => { SEA.champs[c] = wonBy(w, i); }); if (big()) POWER4.forEach(c => { SEA.champs[c] = confOrder(confIds(c))[0]; }); }
   if (w <= WK_TITLE || w === WK_NC) SEA.poll = rankings(); // the poll holds still from selection day to the last game
   if (w === WK_NC) { SEA.won = wonBy(w, 0); SEA.poll = [SEA.won].concat(SEA.poll.filter(i => i !== SEA.won)); }
-  if (w === WK_TITLE) SEA.seeds = playoffField(SEA.champs); SEA.w++; setGames(SEA.w); recWeek(w);
+  if (w === WK_TITLE) SEA.seeds = playoffField(SEA.champs); SEA.w++; setGames(SEA.w); fcsWeek(w); recWeek(w);
 }
 function advanceSeason(mine, box) { playWeek(mine, box); while (SEA.w === 15 && myGame() < 0 && !signDue()) playWeek(null); saveSeason(); dropGame(true); }
 const seasonOver = () => SEA.w >= WK_END;
@@ -2464,7 +2492,7 @@ const SCREENS = {
   },
   menu(inp) {
     UI.sea = null; useRosters('real'); menuBack(105); const it = ['EXHIBITION', 'SEASON', 'STANDINGS', 'TEAM DATA', 'CONTROLS', 'BACK UP'], rs = it.map((q, i) => [38, 69 + i * 15, 108, 14]); it.forEach((q, i) => txt(q, 50, 72 + i * 15)); arrow(41, 72 + UI.cur * 15);
-    ctr('A = SELECT   B = BACK', 206); ctr('M = SOUND ' + (SND.on ? 'ON' : 'OFF'), 218); const p = pick(inp, rs); if (p === 0) go2('mode'); if (p === 1) go2(SEA ? 'spick' : 'steam'); if (p === 2) go2('standings', { top: 0, from: 'menu' }); if (p === 3) go2('tdata', { from2: 'menu' }); if (p === 4) go2('pads'); if (p === 5) go2('bkup', { bkf: 'menu' }); if (back(inp)) go2('title');
+    ctr('A = SELECT   B = BACK', 206); ctr('M = SOUND ' + (SND.on ? 'ON' : 'OFF'), 218); const p = pick(inp, rs); if (p === 0) go2('mode'); if (p === 1) go2(SEA ? 'spick' : 'steam'); if (p === 2) go2('standings', { top: 0, from: 'menu', fcf: undefined }); if (p === 3) go2('tdata', { from2: 'menu' }); if (p === 4) go2('pads'); if (p === 5) go2('bkup', { bkf: 'menu' }); if (back(inp)) go2('title');
   },
   mode(inp) { // opens on top of the main menu box, like the original
     menuBack(90); rect(40, 72, 121, 121, MENU_BG); box(42, 75, 116, 116, 'EXHIBITION', COL.white, MENU_BG); if (UI.st < 2) UI.mid = !!savedGame(false); const n = UI.mid ? 1 : 0, L = MODES.map(q => q[0] + ' VS ' + q[1]); if (n) L.unshift('RESUME GAME'); const g = n ? 14 : 16, rs = L.map((q, i) => [46, 87 + i * g, 108, g - 2]); L.forEach((q, i) => txt(q, 56, 90 + i * g)); arrow(47, 90 + UI.cur * g);
@@ -2687,11 +2715,11 @@ Object.assign(SCREENS, {
     else if (pre) { ctr('SCOUT AND OFFER', 46, COL.gold, 1, 1, 166); ctr('HOURS LEFT ' + SEA.rec.hrs, 60, COL.white, 1, 1, 166); ctr('PROGRAM ' + grade(SEA.pz[SEA.me]), 78, SKYC, 1, 1, 166); ctr('COACH ' + grade(SEA.cz[SEA.me]), 92, SKYC, 1, 1, 166); }
     else if (p) { const o = TMAP[p.opp]; C.save(); C.translate(230, 42); C.scale(-1, 1); C.drawImage(bigHelmet(o, true), 0, 0, 58, 50); C.restore(); ctr('VS', 58); ctr(p.n ? 'NEUTRAL' : p.home ? 'HOME' : 'AWAY', 74, SKYC); ctr(rk(p.opp) + o.small + (o.fcs ? ' FCS' : ' ' + recOf(p.opp)), 96, COL.white, 1, 1, 194); }
     else { ctr(sign ? 'EARLY SIGNING DAY' : SEA.w <= 13 ? 'OPEN WEEK' : SEA.w === WK_TITLE ? 'NOT PLAYING' : SEA.w <= WK_R1 && SEA.seeds && SEA.seeds.indexOf(SEA.me) >= 0 && SEA.seeds.indexOf(SEA.me) < byes() ? 'FIRST ROUND BYE' : 'NOT PLAYING', 62, COL.white, 1, 1, 168); ctr(sign ? 'PICK A HELMET' : 'PRESS NEXT WEEK', 78, SKYC, 1, 1, 168); }
-    if (UI.st < 2) UI.mid = !!savedGame(true); const last60 = over && SEA.n >= DYN.years - 1, it = [offs ? last60 ? 'THE END' : 'OFFSEASON' : sign ? 'SIGNING DAY' : pre ? 'START SEASON' : p ? UI.mid ? 'RESUME GAME' : 'PLAY GAME' : 'NEXT WEEK', 'SCHEDULE', 'SCORES', 'STANDINGS', 'TOP 25', 'PLAYOFF', 'RECRUITING', 'ROSTER', 'TEAM DATA', 'STATISTICS', 'DYNASTY', 'NEWS'], ix = i => i < 6 ? 10 : 134, iy = i => 130 + (i % 6) * 17; box(10, 118, 120, 112, 'SEASON'); box(134, 118, 112, 112, 'PROGRAM'); it.forEach((s, i) => txt(s, ix(i) + 20, iy(i), i === 6 && recOpen() && SEA.rec.hrs >= 5 && !full() ? COL.gold : COL.white));
+    if (UI.st < 2) UI.mid = !!savedGame(true); const last60 = over && SEA.n >= DYN.years - 1, it = [offs ? last60 ? 'THE END' : 'OFFSEASON' : sign ? 'SIGNING DAY' : pre ? 'START SEASON' : p ? UI.mid ? 'RESUME GAME' : 'PLAY GAME' : 'NEXT WEEK', 'SCHEDULE', 'SCORES', 'STANDINGS', 'TOP 25', 'PLAYOFF', 'FCS', 'RECRUITING', 'ROSTER', 'TEAM DATA', 'STATISTICS', 'DYNASTY', 'NEWS'], ix = i => i < 7 ? 10 : 134, iy = i => 128 + (i % 7) * 15; box(10, 118, 120, 112, 'SEASON'); box(134, 118, 112, 112, 'PROGRAM'); it.forEach((s, i) => txt(s, ix(i) + 20, iy(i), i === 7 && recOpen() && SEA.rec.hrs >= 5 && !full() ? COL.gold : COL.white));
     if (SEA.saved === false) ctr("THIS BROWSER CAN'T SAVE", 232, COL.gold); else if (SEA.cu) { const jb = !over || !SEA.off || SEA.off.wk > 0; ctr(jb ? 'GOAL ' + goalOf(SEA.me) + ' WINS   JOB: ' + seatOf(SEA.cu.sec) : 'COACHING CAROUSEL', 232, jb ? seatCol(SEA.cu.sec) : COL.gold); }
     if (UI.pop) { const a = UI.pop === 'play' ? [['MAN', 'YOU PLAY'], ['COA', 'YOU CALL THE PLAYS'], ['COM', 'WATCH THE COMPUTER'], ['SKIP', 'JUST SHOW THE SCORE']] : [['INDIVIDUAL LEADERS', 'BEST PLAYERS'], ['TEAM OFFENSE', 'YARDS GAINED'], ['TEAM DEFENSE', 'YARDS ALLOWED'], [nmFit(me, 14) + ' STATS', 'YOUR TEAM AND PLAYERS']], h = a.length * 15 + 26, x0 = 24; rect(0, 114, W, 126, MENU_BG); box(x0, 126, 208, h, UI.pop === 'play' ? 'PLAY GAME' : 'STATISTICS'); a.forEach((s, i) => { txt(s[0], 48, 138 + i * 15); }); arrow(36, 138 + UI.cur * 15); ctr(a[UI.cur][1], 128 + h - 13, COL.gold);
-      const q = pick(inp, a.map((s, i) => [x0 + 4, 135 + i * 15, 200, 14])); if (back(inp)) { UI.cur = UI.pop === 'play' ? 0 : 9; UI.pop = null; UI.st = 0; return; } if (q < 0) return; const w = UI.pop; UI.pop = null; if (w === 'play') { if (q === 3) seaSkip(); else seaStart(a[q][0]); } else if (q === 0) go2('ilead'); else if (q === 3) go2('mystats', { pg: 0 }); else go2('tcho', { side2: q === 1 ? 'o' : 'd' }); return; }
-    const side = [0, 1].some(k => inp[k].lf || inp[k].rt); if (side) { UI.cur = UI.cur < 6 ? UI.cur + 6 : UI.cur - 6; sfx('move'); } arrow(ix(UI.cur) + 8, iy(UI.cur)); const q0 = pick(inp, it.map((s, i) => [ix(i) + 4, iy(i) - 5, i < 6 ? 112 : 104, 17])), q = q0 < 6 ? q0 : [8, 9, 6, 7, 10, 11][q0 - 6]; if (q === 11) go2('pnews'); if (q === 8) go2('recruit'); if (q === 9) go2('roster'); if (q === 10) go2('hist'); if (q === 0) { if (last60) go2('hist'); else if (over) { if (!SEA.off) startOff(); go2('off'); } else if (sign) go2('signing', { si: 0 }); else if (pre) { fx('skip', 'ok'); endPre(); return go2('season'); } else if (p && UI.mid && resumeGame(true)) return; else if (p) { UI.pop = 'play'; UI.cur = 0; UI.st = 0; } else seaSkip(); } if (q === 1) go2('sched', { top: Math.max(0, seaRows().findIndex(r => r.w === SEA.w) - 7) }); if (q === 2) go2('scores', { top: 0, wk: Math.max(0, SEA.w - 1) }); if (q === 3) go2('standings', { top: 0, from: 'season' }); if (q === 4) go2('top25'); if (q === 5) go2('bracket', { bx: SEA.seeds && [2, 5, 10, 6, 9, 1].includes(SEA.seeds.indexOf(SEA.me)) ? 256 : 0 }); if (q === 6) { UI.team = TEAMS.indexOf(me); go2('tdata', { from2: 'season' }); } if (q === 7) { UI.pop = 'stat'; UI.cur = 0; UI.st = 0; } if (back(inp)) go2('menu');
+      const q = pick(inp, a.map((s, i) => [x0 + 4, 135 + i * 15, 200, 14])); if (back(inp)) { UI.cur = UI.pop === 'play' ? 0 : 10; UI.pop = null; UI.st = 0; return; } if (q < 0) return; const w = UI.pop; UI.pop = null; if (w === 'play') { if (q === 3) seaSkip(); else seaStart(a[q][0]); } else if (q === 0) go2('ilead'); else if (q === 3) go2('mystats', { pg: 0 }); else go2('tcho', { side2: q === 1 ? 'o' : 'd' }); return; }
+    const side = [0, 1].some(k => inp[k].lf || inp[k].rt); if (side) { UI.cur = UI.cur < 7 ? Math.min(12, UI.cur + 7) : UI.cur - 7; sfx('move'); } arrow(ix(UI.cur) + 8, iy(UI.cur)); const q0 = pick(inp, it.map((s, i) => [ix(i) + 4, iy(i) - 4, i < 7 ? 112 : 104, 15])), q = q0 < 6 ? q0 : [12, 8, 9, 6, 7, 10, 11][q0 - 6]; if (q === 12) return go2('fcs', { pg: 0 }); if (q === 11) go2('pnews'); if (q === 8) go2('recruit'); if (q === 9) go2('roster'); if (q === 10) go2('hist'); if (q === 0) { if (last60) go2('hist'); else if (over) { if (!SEA.off) startOff(); go2('off'); } else if (sign) go2('signing', { si: 0 }); else if (pre) { fx('skip', 'ok'); endPre(); return go2('season'); } else if (p && UI.mid && resumeGame(true)) return; else if (p) { UI.pop = 'play'; UI.cur = 0; UI.st = 0; } else seaSkip(); } if (q === 1) go2('sched', { top: Math.max(0, seaRows().findIndex(r => r.w === SEA.w) - 7) }); if (q === 2) go2('scores', { top: 0, wk: Math.max(0, SEA.w - 1) }); if (q === 3) go2('standings', { top: 0, from: 'season', fcf: undefined }); if (q === 4) go2('top25'); if (q === 5) go2('bracket', { bx: SEA.seeds && [2, 5, 10, 6, 9, 1].includes(SEA.seeds.indexOf(SEA.me)) ? 256 : 0 }); if (q === 6) { UI.team = TEAMS.indexOf(me); go2('tdata', { from2: 'season' }); } if (q === 7) { UI.pop = 'stat'; UI.cur = 0; UI.st = 0; } if (back(inp)) go2('menu');
   },
   sched(inp) {
     const R = seaRows(), max = Math.max(0, R.length - 13), r = records()[SEA.me], me = meT(); UI.top = clamp(UI.top || 0, 0, max); seaHead((me.city + ' ' + me.nick).length <= 24 ? me.city + ' ' + me.nick : me.city, recOf(SEA.me) + (me.conf === 'IND' ? '' : '   ' + me.conf + ' ' + r.cw + '-' + r.cl) + (rankOf(SEA.me) ? '   RANK ' + rankOf(SEA.me) : '')); rect(8, 32, 240, 1, COL.pink);
@@ -2705,11 +2733,11 @@ Object.assign(SCREENS, {
     ctr('A = CONTINUE', 232, COL.gold); moreMarks(UI.top, max, 232); const m = inp[inp.mouse].m; if (UI.st < 8) return; const f = confFlip(inp[0], m, 118 - tx, 138 + tx, 8, true); if (f) { const n = clamp(w + f, 0, Math.max(0, last0)); if (n !== w) { UI.wk = n; UI.top = 0; sfx('move'); } return; } if (inp[0].aP || inp[0].stP || back(inp) || (m && m.l && m.y > 226 && m.x < 200)) { if (m && m.l) m.l = false; sfx('ok'); return go2(recOpen() && SEA.rec.seen !== SEA.w && w === SEA.w - 1 ? 'recruit' : 'season'); } scrollBy(inp, max, 5);
   },
   standings(inp) { // five rows at a time, like the original division tables; up and down scroll the conference
-    if (UI.st < 2) UI.conf = SEA ? Math.max(0, CONFS.findIndex(c => c.id === meT().conf)) : 0; const c = CONFS[UI.conf], ids = SEA ? standing(c.id) : c.teams.map(t => t.id), n = ids.length, X = [16, 32, 72, 108, 148, 184, 216, 248], y0 = 34, rh = 34, ti = c.id + ' STANDINGS', tx = 128 - ti.length * 4; rect(0, 0, W, H, '#000'); stars(tx - 34, 8, COL.cyan); ctr(ti, 8); stars(tx + ti.length * 8 + 8, 8, COL.red); txt(c.name, 16, 22); rgt(!SEA || !SEA.w ? 'PRESEASON' : SEA.w > WK_NC ? 'FINAL' : wkName(Math.min(SEA.w, WK_NC)).split(' ').slice(0, 2).join(' '), 248, 22, COL.gold);
+    if (UI.st < 2) UI.conf = UI.fcf !== undefined ? CONFS.length + UI.fcf : SEA ? Math.max(0, CONFS.findIndex(c => c.id === meT().conf)) : 0; const CL = SEA && SEA.fcs ? CONFS.concat(FCF) : CONFS, c = CL[UI.conf], ids = c.f ? fStand(c.id) : SEA ? standing(c.id) : c.teams.map(t => t.id), n = ids.length, X = [16, 32, 72, 108, 148, 184, 216, 248], y0 = 34, rh = 34, ti = c.id + ' STANDINGS', tx = 128 - ti.length * 4; rect(0, 0, W, H, '#000'); stars(tx - 34, 8, COL.cyan); ctr(ti, 8); stars(tx + ti.length * 8 + 8, 8, COL.red); txt(c.name, 16, 22); rgt(!SEA || !SEA.w ? 'PRESEASON' : SEA.w > WK_NC ? 'FINAL' : wkName(Math.min(SEA.w, WK_NC)).split(' ').slice(0, 2).join(' '), 248, 22, COL.gold);
     X.forEach(x => rect(x, y0, 1, 12 + rh * 5, COL.white)); for (let i = 0; i <= 6; i++) rect(16, i ? y0 + 12 + (i - 1) * rh : y0, 233, 1, COL.white); ['R', '', 'CONF', 'ALL', 'PCT', 'PTS', 'OP'].forEach((h, i) => { if (h) ctr(h, y0 + 3, COL.white, 1, 1, (X[i] + X[i + 1]) / 2 + 1); });
-    const R = SEA ? records() : null; for (let i = 0; i < Math.min(5, n); i++) { const k = UI.top + i, t = TMAP[ids[k]], y = y0 + 12 + i * rh, col = t.id === (SEA ? SEA.me : 'OU') ? COL.gold : COL.white, r = R && R[t.id], g = r ? r.w + r.l : 0; ctr(k + 1, y + 13, col, 1, 1, 24.5); smallHelmet(t, 45, y + 5); ctr(t.small, y + 22, col, 1, 1, 53); (g ? [c.id === 'IND' ? '-' : r.cw + '-' + r.cl, r.w + '-' + r.l, r.l ? (r.w / g).toFixed(3).slice(1) : '1.00', r.pf, r.pa] : ['-', '-', '-', '-', '-']).forEach((v, q) => ctr(v, y + 13, col, 1, 1, (X[q + 2] + X[q + 3]) / 2 + 1)); if (SEA && SEA.champs[c.id] === t.id) txt('*', 34, y + 8, COL.gold); }
+    const R = c.f ? fRecs() : SEA ? records() : null; for (let i = 0; i < Math.min(5, n); i++) { const k = UI.top + i, t = TMAP[ids[k]], y = y0 + 12 + i * rh, col = t.id === (SEA ? SEA.me : 'OU') ? COL.gold : COL.white, r = R && R[t.id], g = r ? r.w + r.l : 0; ctr(k + 1, y + 13, col, 1, 1, 24.5); smallHelmet(t, 45, y + 5); ctr(t.small, y + 22, col, 1, 1, 53); (g ? [c.id === 'IND' || c.id === 'FCS IND' ? '-' : r.cw + '-' + r.cl, r.w + '-' + r.l, r.l ? (r.w / g).toFixed(3).slice(1) : '1.00', r.pf, r.pa] : ['-', '-', '-', '-', '-']).forEach((v, q) => ctr(v, y + 13, col, 1, 1, (X[q + 2] + X[q + 3]) / 2 + 1)); if (SEA && (c.f ? SEA.fcs.ch : SEA.champs)[c.id] === t.id) txt('*', 34, y + 8, COL.gold); }
     if (UI.top > 0) poly([[232, 233], [240, 233], [236, 228]], COL.gold); if (UI.top < n - 5) poly([[244, 228], [252, 228], [248, 233]], COL.gold); ctr((UI.top + 1) + '-' + Math.min(n, UI.top + 5) + ' OF ' + n + '   B = BACK', 227, COL.cyan); confArrows(tx - 50, tx + ti.length * 8 + 42, 8);
-    const m = inp[inp.mouse].m, mv = d => { const v = clamp(UI.top + d, 0, Math.max(0, n - 5)); if (v !== UI.top) { UI.top = v; sfx('move'); } }, fl = UI.st > 6 ? confFlip(inp[0], m, tx - 50, tx + ti.length * 8 + 42, 8, true) : 0; if (fl) { UI.conf = (UI.conf + CONFS.length + fl) % CONFS.length; UI.top = 0; sfx('move'); return; } if (UI.st > 6) { if (inp[0].dn) mv(1); if (inp[0].up) mv(-1); if (inp[0].aP) mv(5); if (m && m.l) mv(m.y < 120 ? -5 : 5); if (back(inp)) go2(UI.from || 'menu'); }
+    const m = inp[inp.mouse].m, mv = d => { const v = clamp(UI.top + d, 0, Math.max(0, n - 5)); if (v !== UI.top) { UI.top = v; sfx('move'); } }, fl = UI.st > 6 ? confFlip(inp[0], m, tx - 50, tx + ti.length * 8 + 42, 8, true) : 0; if (fl) { UI.conf = (UI.conf + CL.length + fl) % CL.length; UI.top = 0; sfx('move'); return; } if (UI.st > 6) { if (inp[0].dn) mv(1); if (inp[0].up) mv(-1); if (inp[0].aP) mv(5); if (m && m.l) mv(m.y < 120 ? -5 : 5); if (back(inp)) go2(UI.from || 'menu', UI.from === 'fcs' ? { pg: 1, cur: Math.max(0, UI.conf - CONFS.length) } : {}); }
   },
   top25(inp) {
     seaHead('TOP 25', !SEA.w ? 'PRESEASON' : seasonOver() ? 'FINAL' : wkName(SEA.w)); rect(8, 32, 240, 1, COL.pink);
@@ -2852,7 +2880,7 @@ Object.assign(SCREENS, {
 <script>
 // The 60-year dynasty: class years, dev traits, weekly recruiting, Signing Day, and a five-week offseason that rolls into the next season.
 // ---------- numbers to turn if something feels off ----------
-const DYN = { years: 60, max: 35, five: 12, four: 100, three: 335, two: 600, small: 0, hScout: 5, hOffer: 5, hCall: 10, callUp: 8, hVisit: 25, visitWin: 14, visitLoss: 5, bond: 3, rival: 1, maxOffers: 25, sign: 12, fire: 1, teach: 0.03, name: 0.9, raid: 3, pRes: 0.18, pStick: 0.08, talks: 3, offers: [5, 4], grow: [0.22, 0.42, 0.66, 0.95], fresh: -1.0 };
+const DYN = { years: 60, max: 35, five: 12, four: 100, three: 335, two: 600, small: 0, hScout: 5, hOffer: 5, hCall: 10, callUp: 8, hVisit: 25, visitWin: 14, visitLoss: 5, bond: 3, rival: 1, maxOffers: 25, sign: 12, fire: 1, teach: 0.03, name: 0.9, raid: 3, rise: 0.26, riseBig: 0.05, pRes: 0.18, pStick: 0.08, talks: 3, offers: [5, 4], grow: [0.22, 0.42, 0.66, 0.95], fresh: -1.0 };
 const DEVN = ['NORMAL', 'IMPACT', 'STAR', 'ELITE'], DEVC = ['#bcbcbc', '#58d854', '#f8b800', '#f878b0'], YRN = ['FR', 'SO', 'JR', 'SR'];
 const GRP = ['QB', 'RB', 'WR', 'TE', 'OL', 'DE', 'DT', 'LB', 'CB', 'S', 'K', 'P'], NEED = [2, 2, 6, 2, 5, 2, 2, 2, 3, 2, 1, 1]; // 30 men: the starters, and backups only where people can get hurt
 const GSLOT = [['QB', 'b0'], ['RB', 'b1'], ['WRX', 'WRZ', 'WRH', 'b2', 'b3', 'b4'], ['TE', 'b5'], ['LT', 'C', 'RT', 'LG', 'RG'], ['RE', 'LE'], ['DT1', 'DT2'], ['MLB', 'WLB'], ['LCB', 'RCB', 'NB'], ['SS', 'FS'], ['K'], ['PT']];
@@ -2925,7 +2953,7 @@ const titleGames = () => big() ? TITLES.filter(t => !POWER4.includes(t[0])) : TI
 const FIXED = 'FLA FSU UGA GT SC CLEM UK LOU ARMY NAVY ND USC UCLA IOWA ISU WSU WASH ORE ORST MIZ KU PITT WVU'.split(' ');
 const RIVALS = 'OU-TEX ALA-AUB MISS-MSST TENN-VAN ARK-LSU MICH-OSU MSU-RUTG WIS-MINN IU-PUR NU-ILL MD-PSU UNC-NCSU VT-UVA WAKE-DUKE STAN-CAL MIA-BC STAN-SMU ARIZ-ASU HOU-BAY TTU-TCU UTAH-BYU BYU-CIN COLO-UCF KSU-OKST CSU-BOIS USU-TXST FRES-SDSU UTSA-TLSA MEM-TEM USF-TULN UNT-UAB ECU-FAU RICE-CLT WYO-UNM UNLV-NEV NIU-UTEP HAW-SJSU SJSU-NDSU UNM-AFA APP-USA GASO-GAST GASO-LT JMU-CCU ODU-MRSH TROY-ARST UL-ULM GAST-UL TOL-OHIO AKR-BUFF AKR-KENT BALL-CMU BGSU-MASS WMU-CMU WMU-M_OH M_OH-OHIO TOL-BGSU EMU-KENT WKU-MTSU WKU-KENN MOST-LIB FIU-SHSU MTSU-NMSU DEL-JXST'.split(' ').map(s => s.split('-'));
 function newPerm() {
-  const plays = new Set(); SCHED.forEach(w => w.forEach(g => { plays.add(g[0] + '-' + g[1]); plays.add(g[1] + '-' + g[0]); })); const P = {}, F = FCS.map(f => f[0]), sh = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const plays = new Set(); SCHED.forEach(w => w.forEach(g => { plays.add(g[0] + '-' + g[1]); plays.add(g[1] + '-' + g[0]); })); const P = {}, F = FCS.slice(0, 100).map(f => f[0]), sh = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const div = c => c.id === 'SUN' ? [c.teams.filter(t => SUN_EAST.includes(t.id)), c.teams.filter(t => !SUN_EAST.includes(t.id))] : [c.teams]; CONFS.forEach(c => div(c).forEach(D => { const free = D.map(t => t.id).filter(i => c.id !== 'IND' && !FIXED.includes(i)), left = new Set(free), pairs = []; RIVALS.forEach(([a, b]) => { if (left.has(a) && left.has(b) && plays.has(a + '-' + b)) { pairs.push([a, b]); left.delete(a); left.delete(b); } });
     D.forEach(t => { P[t.id] = t.id; }); const q = sh(pairs); pairs.forEach((p, i) => { const r = rnd() < 0.5 ? q[i] : [q[i][1], q[i][0]]; P[p[0]] = r[0]; P[p[1]] = r[1]; }); const one = [...left], r1 = sh(one); one.forEach((t, i) => { P[t] = r1[i]; }); })); const f2 = sh(F); F.forEach((f, i) => { P[f] = f2[i]; }); return P;
 }
@@ -3069,6 +3097,7 @@ function fillJob(j) { // a school makes its hire: a coach on the way up, a fired
   const out = C0.pool.find(p => p[0].u && p[2] !== i && p[1] > z - 0.7 && p[1] < z + 0.8); if (out && rnd() < 0.5) take(out); // the coach whose job you took
   if (!c && rnd() < sit) { const L = FBS.filter(k => k !== i && k !== SEA.me && SEA.co[k] && SEA.co[k].y > 0 && !SEA.co[k].mv && SEA.co[k].a < 68 && (SEA.pz[k] < z - 0.2 || (mid(k) && !mid(i) && SEA.pz[k] < z + 0.1)) && SEA.cz[k] > z - 0.55), v = Object.fromEntries(L.map(k => [k, SEA.cz[k] + 0.6 * (SEA.cz[k] - SEA.pz[k]) - 0.2 * Math.abs(z - SEA.pz[k]) + 0.15 * gauss()])), k = L.sort((a, b) => v[b] - v[a])[0];
     if (k) { c = SEA.co[k]; cz = SEA.cz[k]; j.from = k; SEA.co[k] = null; C0.jobs.push({ id: k, why: 'LEFT', n: c.n, to: i }); if (C0.ev < DYN.raid && !mid(i) && cz > SEA.pz[k] + 0.12 && z > SEA.pz[k] + 0.2) { C0.ev++; [[i, 'hire', k], [k, 'lost', i]].forEach(([id, e, o]) => { if (SEA.ev.some(q => q.id === id)) return; SEA.ev.push({ id, k: e, y: ri(4, 6) }); SEA.pnews.unshift([id, e, o]); SEA.pz[id] = clampN(SEA.pz[id] + EVD[e], -1.2, 1.25); }); } } }
+  if (!c) { const q = fcsRise(i); if (q) { c = q[0]; cz = clampN(0.6 * z - 0.05 + 0.15 * c.t + 0.1 * Math.min(1.5, c.h), -1.1, 0.9); j.from = q[1]; } }
   if (!c && rnd() < 0.3) { const L = C0.pool.filter(p => p[2] !== i && p[1] > z - 0.5 && p[0].a < 72).sort((a, b) => b[1] - a[1]); if (L.length) take(L[0]); }
   if (!c) { c = newCoach(); cz = 0.6 * z - 0.12 + 0.15 * c.t + 0.2 * gauss(); }
   c.y = 0; c.sec = 65; c.mv = 1; SEA.co[i] = c; SEA.cz[i] = clampN(Math.max(cz, (mid(i) ? 0.6 * z - 0.15 : DYN.name * z) + 0.15 * gauss()), -1.1, 1.3); j.by = c.n; j.off = 0; j.rd = C0.rd;
@@ -3098,7 +3127,7 @@ function startOff() { // the week after the title game
   const me = SEA.me, rk = SEA.poll.indexOf(me) + 1, [w, l] = wonAll(me); SEA.hist.push([SEA.yr, w, l, rk, SEA.won, SEA.champs[TMAP[me].conf] === me ? 1 : 0, me]);
   const G0 = { g: Object.fromEntries(FBS.map(i => [i, goalOf(i)])), d: 0 }; FBS.forEach(i => { const c = i === me ? SEA.cu : SEA.co[i], d = c && review(c, i, G0.g[i], elite(i), SEA.seeds && SEA.seeds.includes(i)); if (i === me) G0.d = d; });
   const n = SEA.poll.length, res = {}; FBS.forEach(id => { const i = SEA.poll.indexOf(id), u = 1 - (i + 0.5) / n, q = 1.5 * Math.log(u / (1 - u)) / 2.7; const pf = clampN(q, -1.6, 1.6) * 0.6; SEA.cz[id] = clampN(0.82 * SEA.cz[id] + 0.18 * (2 * pf - SEA.pz[id]) + (SEA.co[id] ? 0.05 * SEA.co[id].t : 0) + (SEA.won === id ? 0.12 : 0) + (SEA.champs[TMAP[id].conf] === id ? 0.05 : 0), -1.1, 1.3); res[id] = pf; }); programs(res); SEA.cu.z = SEA.cz[me];
-  statBonus(); SEA.off = { nw: 1, wk: 0, left: DYN.talks, risk: [], pool: [], grads: [], cut: [], prog: [], got: [], fr: [], base: DYN.sign }; startCarousel(G0); saveSeason();
+  statBonus(); SEA.off = { nw: 1, wk: 0, left: DYN.talks, risk: [], pool: [], grads: [], cut: [], prog: [], got: [], fr: [], base: DYN.sign }; fcsOff(); startCarousel(G0); saveSeason();
 }
 function startLeaving() { // the coaches are set: now the players decide
   const f = SEA.off, me = SEA.me; f.base = Math.max(DYN.sign, SEA.rec.mine.length);
@@ -3136,8 +3165,107 @@ function nextOff() { // on to the next week
 }
 function newYear() {
   FBS.forEach(id => { trim(id, id === SEA.me); setSlots(id); trim(id); }); const s = GRP.map(() => [0, 0]); FBS.forEach(id => SEA.T[id].forEach(p => { if (!isB(p.s)) { s[p.g][0] += zOf(p); s[p.g][1]++; } })); SEA.adj = SEA.adj.map((a, g) => clampN(a - 0.3 * s[g][0] / s[g][1], -1.5, 1.5)); // keeps the whole country about as good as the real 2026, for all 60 years
-  Object.assign(SEA, { yr: SEA.yr + 1, n: SEA.n + 1, w: 0, r: [], x: {}, poll: [], prev: [], champs: {}, seeds: null, st: {}, won: undefined, off: null }); SEA.perm = newPerm(); setRules(); RECS = null; SBOARD = {}; dynRosters(); SEA.poll = rankings(); SEA.prev = SEA.poll.slice(); SEA.pre = 1; newField(); saveSeason(); dropGame(true);
+  Object.assign(SEA, { yr: SEA.yr + 1, n: SEA.n + 1, w: 0, r: [], x: {}, poll: [], prev: [], champs: {}, seeds: null, st: {}, won: undefined, off: null }); SEA.perm = newPerm(); setRules(); RECS = null; SBOARD = {}; dynRosters(); SEA.poll = rankings(); SEA.prev = SEA.poll.slice(); SEA.pre = 1; newField(); fcsOff(); fcsSched(); saveSeason(); dropGame(true);
 }
+const FCD = [
+["BIG SKY","BIG SKY","F13:TIM SKIPPER:48:3,F331:AARON BEST:48:1,F70:THOMAS FORD:44:5,F304:CODY HAWKINS:38:8,F149:BOBBY KENNEDY:59:10,F147:BRENT VIGEN:51:18,F2464:BRIAN WRIGHT:54:12,F2458:ED LAMB:52:1,F2502:CHRIS FISK:48:1,F253:DELANE FITZGERALD:49:7,F302:TIM PLOUGH:41:11,F3101:LANCE ANDERSON:55:-3,F2692:ERIC KJAR:47:10"],
+["CAA","COASTAL ATHLETIC","F399:TOM PERKOVICH:45:5,F2803:CHRIS MERRITT:56:6,F2097:BRAXTON HARRIS:42:6,F2210:TONY TRISCIANI:53:2,F2261:VAN MALONE:56:-8,F311:JORDAN STEVENS:39:-8,F2405:JEFF GALLO:44:7,F160:SEAN GOLDRICH:33:0,F2448:SHAWN GIBBS:51:0,F227:JIM FLEMING:66:0,F2529:MARK NOFRI:55:1,F2619:BILLY COSH:34:2,F119:PETE SHINNICK:61:-2"],
+["IVY","IVY LEAGUE","FBRWN:JAMES PERRY:46:3,FCLMB:JON POPPE:41:1,FCOR:DAN SWANSTROM:43:-1,FDART:SAMMY MCCORKLE:53:1,FHARV:ANDREW AURICH:42:7,FPENN:RICKY SANTOS:42:1,FPRIN:BOB SURACE:58:3,FYALE:KEVIN CAHILL:47:3"],
+["MEAC","MID-EASTERN","F2169:DESEAN JACKSON:39:-4,F47:TED WHITE:50:-6,F2415:DAMON WILSON:48:-8,F2450:MICHAEL VICK:46:-10,F2428:TREI OLIVER:50:-1,FSCST:CHENNIS BERRY:53:2"],
+["MVFC","MISSOURI VALLEY","F2287:BROCK SPACK:64:12,F282:CURT MALLORY:57:3,F93:JODY WRIGHT:45:1,F155:ERIC SCHMIDT:47:12,F2460:TODD STEPSIS:49:7,F233:MATT VITZTHUM:39:15,F2571:DAN JACKSON:40:18,F79:NICK HILL:41:9,F2754:DOUG PHILLIPS:58:14"],
+["NEC","NORTHEAST","F2115:ADAM LECHTENBERG:45:-4,F2184:JERRY SCHMITT:65:-4,F2341:RON COOPER:64:-8,F2385:THOMAS SYDESKI:31:-13,FNHVN:MARK POWELL:34:-11,F2523:BERNARD CLARK:59:-5,F284:ELI GARDNER:40:-9,F2681:TOM MASELLA:67:-9"],
+["OVC","OHIO VALLEY","F2127:GABE GIARDINA:45:-6,F2197:CHRIS WILKERSON:53:-6,F2241:KRIS MCCULLOUGH:30:-8,F2815:JED STUGART:56:-3,F2546:TOM MATUKEWICZ:53:0,F2634:REGGIE BARLOW:54:-6,F2630:JASON SIMPSON:55:-2,F2710:JOE DAVIS:45:1"],
+["PATRIOT","PATRIOT LEAGUE","F2083:JEFF BEHRMAN:52:-9,F2142:CURT FITZPATRICK:44:3,F2230:JOE CONLIN:47:-3,FGTWN:ROB SGARLATA:53:-4,F107:DAN CURRAN:49:3,F322:JOHN TROXELL:53:-2,FLEH:RICH NAGY:61:8,F257:RUSS HUESMAN:66:3,F222:MARK FERRANTE:65:3,F2729:MIKE LONDON:65:-3"],
+["PIONEER","PIONEER LEAGUE","FBUT:KEVIN LYNCH:41:-2,FDAV:SAJ THAKKAR:35:-14,FDAY:TREVOR ANDREWS:50:-2,FDRKE:MATT WALKER:49:-15,FMRST:MIKE WILLIS:34:-10,FMORE:JASON WOODMAN:46:-16,FPRES:MATT RAHL:45:-13,FUSD:BRANDON MOORE:47:-9,FSTMN:GLENN CARUSO:52:-4,FSTET:MICHAEL JASPER:39:-20,FVALP:ANDY WADDLE:46:-11"],
+["SOCON","SOUTHERN","F236:RUSTY WRIGHT:53:5,F2193:WILL HEALY:41:5,F231:CLAY HENDRIX:63:-1,F2382:JOEL TAYLOR:43:10,F2535:JOHN GRASS:58:0,F2635:BOBBY WILDER:62:8,F2643:MAURICE DRAYTON:49:-3,F2678:ASHLEY INGRAM:53:-9,F2717:KERWIN BELL:61:5,F2747:SHAWN WATSON:66:1"],
+["SLC","SOUTHLAND","F2837:CLINT DOLEZEL:56:-3,F2277:JASON BACHTEL:45:1,F2916:CLINT KILLOUGH:33:6,F2320:PETE ROSSOMANDO:54:10,F2377:MATT VIATOR:62:1,F2447:TOMMY RYBACKI:40:-1,F2466:BLAINE MCCORKLE:50:-9,F2545:FRANK SCELFO:67:3,FSFA:COLBY CARTHEL:50:12,F292:TRAVIS BUSH:49:3"],
+["SWAC","SOUTHWESTERN","FAAMU:SAM SHADE:53:2,F2011:EDDIE ROBINSON JR:56:-1,F2016:CEDRIC THOMAS:48:-3,F2029:ALONZO HAMPTON:52:0,F2065:RAYMOND WOODIE JR:52:-5,F50:QUINN GRAY:47:-7,F2755:MICKEY JOSEPH:58:-4,FJKST:TC TAYLOR:47:2,F2400:TERRELL BUCKLEY:55:-9,F2504:TREMAINE JACKSON:42:0,F2582:MARSHALL FAULK:53:-1,F2640:CRIS DISHMAN:61:-8"],
+["UAC","UNITED ATHLETIC","F2000:KEITH PATTERSON:62:6,F2046:JEFF FARIS:36:8,F2110:NATHAN BROWN:40:4,F2198:WALT WELLS:58:2,F2453:BRENT DEARMON:41:0,F2627:TODD WHITTEN:61:14,FUWF:KALEB NOBLES:31:3,F2698:STEVE ENGLEHART:49:4"],
+["FCS IND","FCS INDEPENDENTS","FCHST:BOBBY ROME II:40:-11,F2771:MIKE GENNETTI:44:-8"]];
+// ---------- the FCS ----------
+// 128 schools play their own season next to yours: schedules, standings, a Top 25, the 24-team playoff and the Celebration Bowl.
+// SEA.fcs: z strength in points, b the level a school drifts back to, co coaches, s schedule, r scores, p playoff rounds, up coaches who left for the FBS.
+const FC0 = {}, FCF = FCD.map(([id, name, s]) => ({ f: 1, id, name, all: s.split(',').map(q => { const [i, n, a, z] = q.split(':'); FC0[i] = { n, a: +a, z: +z, c: id }; return i; }) })), FALL = Object.keys(FC0);
+const fConf = id => id === 'FCHST' && SEA.yr > 2026 ? 'NEC' : FC0[id].c, fIds = c => FALL.filter(i => fConf(i) === c); // Chicago State joins the NEC in 2027
+FCF.forEach(c => Object.defineProperty(c, 'teams', { get: () => (SEA ? fIds(c.id) : c.all).map(i => TMAP[i]) }));
+const SWE = FCF.find(c => c.id === 'SWAC').all.filter(i => ['AAMU', 'ALST', 'BCU', 'FAMU', 'JKST', 'MVSU'].includes(TMAP[i].small)), NOPO = ['MEAC', 'SWAC']; // these two send their champions to the Celebration Bowl
+const F_REG = 12, FRND = ['ROUND 1', 'ROUND 2', 'QUARTERFINALS', 'SEMIFINALS', 'CHAMPIONSHIP'], fShuf = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function fcsStart() { // a new dynasty, or a save from before the FCS: catch up to the week you are in
+  const f = SEA.fcs = { z: {}, b: {}, co: {}, up: [] }, yrs = SEA.yr - 2026; FALL.forEach(id => { const q = FC0[id], c = newCoach(0.5 * gauss() + 0.03 * q.z); c.n = q.n; c.a = q.a + yrs; c.y = ri(1, 6) + yrs; c.sec = ri(50, 90); c.h = 0; f.z[id] = f.b[id] = q.z; f.co[id] = c; });
+  fcsSched(); const w = SEA.w; for (let k = 0; k < w; k++) fcsWeek(k); if (SEA.off) fcsOff();
+}
+function fcsSched() { // league games in the last nine weeks, everybody else around them and around the trips to FBS schools
+  const f = SEA.fcs, S = Array.from({ length: F_REG + 1 }, () => []), busy = {}, n = {}, hm = {}, met = new Set(); FALL.forEach(i => { busy[i] = new Set(); n[i] = 0; hm[i] = 0; });
+  yearSched().forEach((G, w) => G.forEach(g => [0, 1].forEach(k => { if (busy[g[k]]) { busy[g[k]].add(w); n[g[k]]++; } })));
+  const free = (w, a, b) => !busy[a].has(w) && !busy[b].has(w), put = (w, a, b, c) => { if (hm[a] > hm[b] || (hm[a] === hm[b] && rnd() < 0.5)) [a, b] = [b, a]; hm[a]++; hm[b]--; S[w].push([a, b, c]); [a, b].forEach(i => { busy[i].add(w); n[i]++; }); met.add(a + b); met.add(b + a); };
+  const robin = L => { L = fShuf(L); if (L.length % 2) L.push(null); const R = [], m = L.length; for (let r = 0; r < m - 1; r++) { const G = []; for (let i = 0; i < m / 2; i++) if (L[i] && L[m - 1 - i]) G.push([L[i], L[m - 1 - i]]); R.push(G); L.splice(1, 0, L.pop()); } return R; };
+  FCF.forEach(c => { if (c.id === 'FCS IND') return; const L = fIds(c.id); let R; if (c.id === 'SWAC') { const E = fShuf(SWE), W = fShuf(L.filter(i => !SWE.includes(i))), a = robin(E), b = robin(W); R = a.map((g, k) => g.concat(b[k])); [0, 1, 2].forEach(k => R.push(E.map((e, i) => [e, W[(i + k) % 6]]))); } else R = fShuf(robin(L)).slice(0, L.length % 2 ? 9 : 8);
+    const wk = fShuf([4, 5, 6, 7, 8, 9, 10, 11, 12]); R.forEach((G, k) => G.forEach(([a, b]) => { let w = wk[k]; if (!free(w, a, b)) w = [12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0].find(x => free(x, a, b)); if (w !== undefined) put(w, a, b, 1); })); });
+  const most = i => fConf(i) === 'IVY' ? 10 : fConf(i) === 'PIONEER' ? 11 : 12;
+  for (let w = 0; w <= F_REG; w++) { const L = fShuf(FALL.filter(i => !busy[i].has(w) && n[i] < most(i) && (w > 2 || fConf(i) !== 'IVY') && (w || rnd() < 0.25))).sort((a, b) => (n[a] - most(a)) - (n[b] - most(b))); while (L.length > 1) { const a = L.shift(), k = L.findIndex(b => fConf(b) !== fConf(a) && !met.has(a + b)); if (k >= 0) put(w, a, L.splice(k, 1)[0], 0); } }
+  Object.assign(f, { s: S, r: [], p: [], ch: {}, sd: null, un: null, sw: null, cb: null, won: null, done: 0 }); FREC = null; f.poll = fRank();
+}
+function fGame(h, a, neutral) { // [home, visitor, home score, visitor score, overtime]
+  const z = SEA.fcs.z, m = z[h] - z[a] + (neutral ? 0 : 2.5) + 14 * gauss(), tot = Math.max(9, 51 + 0.18 * Math.abs(m) + 11 * gauss()), near = v => SCORES.reduce((b, s) => Math.abs(s - v) < Math.abs(b - v) ? s : b, 0); let x = near(Math.max(0, (tot + m) / 2)), y = near(Math.max(0, (tot - m) / 2)), ot = 0; if (x === y) { ot = 1; const w = rnd() < 0.45 ? 3 : 7; if (m > 0) x += w; else y += w; } return [h, a, x, y, ot];
+}
+const fWin = g => g[2] > g[3] ? g[0] : g[1], fPost = () => { const f = SEA.fcs; return f.p.flat().concat(f.sw ? [f.sw] : [], f.cb ? [f.cb] : []); };
+const fWkGames = w => { const f = SEA.fcs; return (f.r[w] || []).map((r, i) => [f.s[w][i][0], f.s[w][i][1], ...r]); };
+let FREC = null, FKEY = '';
+function fRecs() { // wins, losses, league wins and losses, points, games. Games against FBS schools count
+  const f = SEA.fcs, k = [SEA.yr, SEA.w, f.r.length, f.p.length, f.sw ? 1 : 0, f.cb ? 1 : 0].join(); if (FREC && FKEY === k) return FREC; const R = {}; FALL.forEach(i => { R[i] = { w: 0, l: 0, cw: 0, cl: 0, pf: 0, pa: 0, g: [] }; });
+  const add = (h, a, x, y, c) => [[h, a, x, y], [a, h, y, x]].forEach(([i, o, p, q]) => { const s = R[i]; if (!s) return; s.w += p > q; s.l += p < q; if (c) { s.cw += p > q; s.cl += p < q; } s.pf += p; s.pa += q; s.g.push({ o, win: p > q, m: p - q }); });
+  f.r.forEach((L, w) => L.forEach((r, i) => add(f.s[w][i][0], f.s[w][i][1], r[0], r[1], f.s[w][i][2]))); fPost().forEach(g => add(g[0], g[1], g[2], g[3], 0)); SEA.r.forEach((L, w) => (L || []).forEach((r, i) => { const g = wkGames(w)[i]; if (r && (R[g[0]] || R[g[1]])) add(g[0], g[1], r[0], r[1], 0); })); FKEY = k; return FREC = R;
+}
+function fRank() { // the FCS Top 25, all the way down
+  const f = SEA.fcs, R = fRecs(), v = Object.assign({}, f.z); for (let k = 0; k < 14; k++) { const n = {}; FALL.forEach(i => { const G = R[i].g, p = Math.max(1, 6 - 0.4 * G.length); n[i] = (p * f.z[i] + G.reduce((s, g) => s + (v[g.o] === undefined ? 27 : v[g.o]) + clampN(g.m, -24, 24) + (g.win ? 4 : -4), 0)) / (p + G.length); }); Object.assign(v, n); }
+  const sc = {}; FALL.forEach(i => { sc[i] = v[i] + 16 * (R[i].w + 1) / (R[i].w + R[i].l + 2); }); return FALL.slice().sort((a, b) => sc[b] - sc[a]);
+}
+function fOrder(L) { const R = fRecs(), P = SEA.fcs.poll, pc = i => { const r = R[i]; return r.cw + r.cl ? r.cw / (r.cw + r.cl) : 0; }, beat = (a, b) => R[a].g.filter(g => g.o === b).reduce((s, g) => s + (g.win ? 1 : -1), 0); return L.slice().sort((a, b) => pc(b) - pc(a) || beat(b, a) || P.indexOf(a) - P.indexOf(b)); }
+const fStand = c => { const L = fOrder(fIds(c)), t = SEA.fcs.ch[c]; return t ? [t, ...L.filter(i => i !== t)] : L; };
+function fField() { // 11 champions and the 13 best of the rest. The top 16 are seeded
+  const f = SEA.fcs, R = fRecs(), auto = FCF.filter(c => c.id !== 'FCS IND' && !NOPO.includes(c.id)).map(c => fStand(c.id)[0]), rest = f.poll.filter(i => !auto.includes(i) && !NOPO.includes(fConf(i)) && (SEA.w < 12 || R[i].w > 5)).slice(0, 24 - auto.length), all = f.poll.filter(i => auto.includes(i) || rest.includes(i)), sd = all.slice(0, 16), un = all.slice(16), mt = {};
+  [16, 15, 14, 13, 12, 11, 10, 9].reverse().forEach(k => { const j = Math.max(0, un.findIndex(i => fConf(i) !== fConf(sd[k - 1]))); mt[k] = un.splice(j, 1)[0]; }); return [sd, [16, 9, 13, 12, 15, 10, 14, 11].map(k => mt[k]), auto];
+}
+function fcsWeek(w) { // everything the FCS does in one of your weeks
+  const f = SEA.fcs; if (!f) return; if (w <= F_REG) { f.r[w] = f.s[w].map(g => fGame(g[0], g[1]).slice(2)); f.poll = fRank(); }
+  if (w === F_REG) { FCF.forEach(c => { if (c.id !== 'FCS IND' && c.id !== 'SWAC') f.ch[c.id] = fOrder(fIds(c.id))[0]; }); const [sd, un] = fField(); f.sd = sd; f.un = un; }
+  const sn = i => { const k = f.sd.indexOf(i); return k < 0 ? 100 + f.poll.indexOf(i) : k; }, play = (a, b, n) => sn(a) < sn(b) ? fGame(a, b, n) : fGame(b, a, n), W = k => f.p[k].map(fWin), next = (k, n) => { const L = W(k), G = []; for (let i = 0; i < L.length; i += 2) G.push(play(L[i], L[i + 1], n)); return G; }; // the better seed is home until Nashville
+  if (w === 13) f.p[0] = [16, 9, 13, 12, 15, 10, 14, 11].map((k, i) => fGame(f.sd[k - 1], f.un[i]));
+  if (w === 14) { f.p[1] = [1, 8, 4, 5, 2, 7, 3, 6].map((k, i) => fGame(f.sd[k - 1], fWin(f.p[0][i]))); const e = fOrder(SWE)[0], x = fOrder(fIds('SWAC').filter(i => !SWE.includes(i)))[0]; f.sw = fOrder([e, x])[0] === e ? fGame(e, x) : fGame(x, e); f.ch.SWAC = fWin(f.sw); }
+  if (w === 15) { f.p[2] = next(1); f.cb = fGame(f.ch.MEAC, f.ch.SWAC, 1); } if (w === 16) f.p[3] = next(2);
+  if (w === 17) { f.p[4] = next(3, 1); f.won = fWin(f.p[4][0]); FREC = null; f.poll = [f.won, ...fRank().filter(i => i !== f.won)]; } FREC = null;
+}
+function fcsHire(id) { // an FCS school needs a coach: sometimes a man let go by an FBS school, mostly a new name
+  const f = SEA.fcs, C0 = SEA.off && SEA.off.car, p = C0 && rnd() < 0.25 && C0.pool.find(q => !q[0].u && q[0].a < 66 && q[1] < 0.1); let c = newCoach(); if (p) { C0.pool = C0.pool.filter(q => q !== p); c = p[0]; } c.y = 0; c.sec = 65; c.h = 0; f.co[id] = c;
+}
+function fcsOff() { // after the season: coaches are judged, and schools get better or worse
+  const f = SEA.fcs, R = fRecs(); if (f.done) return; f.done = 1; f.up = []; const deep = f.p.map(L => L.flatMap(g => [g[0], g[1]]));
+  FALL.forEach(id => { const c = f.co[id], r = R[id], n = r.w + r.l || 1, pc = r.w / n, L = fIds(fConf(id)), e = clampN(0.5 + (f.z[id] - L.reduce((s, i) => s + f.z[i], 0) / L.length) / 45, 0.25, 0.75), d = (pc - e) * 12; c.w += r.w; c.l += r.l; c.y++; c.a++; c.sec = clampN(c.sec + (d >= 0 ? 8 + 5 * d : 12 * d), 0, 100); if (f.won === id) { c.nt++; c.sec = 100; }
+    c.h = Math.round(100 * (0.55 * (c.h || 0) + 2 * (pc - 0.5) + (f.sd.includes(id) || f.un.includes(id) ? 0.2 : 0) + ((deep[2] || []).includes(id) ? 0.25 : 0) + (f.won === id ? 0.6 : 0))) / 100;
+    f.z[id] += 0.28 * (f.b[id] - f.z[id]) + 2.2 * gauss() + 1.1 * c.t; if (c.sec <= 0 || rnd() < quits(c)) fcsHire(id); });
+  const av = FALL.reduce((s, i) => s + f.z[i], 0) / FALL.length, a0 = FALL.reduce((s, i) => s + FC0[i].z, 0) / FALL.length; FALL.forEach(i => { f.z[i] = Math.round(10 * clampN(f.z[i] - av + a0, -24, 26)) / 10; f.b[i] = Math.round(10 * (f.b[i] + 0.12 * (f.z[i] - f.b[i]))) / 10; });
+}
+function fcsRise(i) { // an FBS school calls an FCS coach who has been winning. Smaller schools do it every year, big ones almost never
+  const f = SEA.fcs, m = mid(i); if (!f || rnd() > (m ? DYN.rise : DYN.riseBig)) return null; const L = FALL.filter(k => f.co[k].y > 1 && f.co[k].a < 63 && f.co[k].h > (m ? 0.55 : 1.5)), v = Object.fromEntries(L.map(k => [k, f.co[k].h + 0.35 * gauss()])), k = L.sort((a, b) => v[b] - v[a])[0]; if (!k) return null;
+  const c = f.co[k]; f.up.push([c.n, k, i, c.w, c.l]); fcsHire(k); return [c, k];
+}
+// ---------- FCS screens ----------
+const fRk = i => { const k = SEA.fcs.poll.indexOf(i) + 1; return k && k < 26 ? k : 0; }, fRecOf = i => { const r = fRecs()[i]; return r.w + '-' + r.l; };
+Object.assign(SCREENS, {
+  fcs(inp) { // left and right turn the pages
+    const f = SEA.fcs, T = ['TOP 25', 'STANDINGS', 'SCORES', 'PLAYOFF', 'MOVING UP'], pg = UI.pg = UI.pg || 0, m = inp[inp.mouse].m, ti = 'FCS ' + T[pg], tx = ti.length * 4, wk = Math.min(SEA.w, 18), fl = UI.st > 6 ? confFlip(inp[0], m, 118 - tx, 138 + tx, 8, true) : 0; if (fl) { UI.pg = (pg + fl + T.length) % T.length; UI.cur = UI.top = 0; UI.rd = undefined; UI.st = 3; sfx('move'); return SCREENS.fcs(Object.assign([{ dx: 0, dy: 0 }, { dx: 0, dy: 0 }], { mouse: 0 })); }
+    const head = s => { seaHead(ti, s); rect(0, 6, 40, 14, '#000'); rect(216, 6, 40, 14, '#000'); confArrows(118 - tx, 138 + tx, 8); rect(8, 32, 240, 1, COL.pink); }, foot = s => ctr(s || 'B = BACK', 232, COL.gold), sd = i => { const k = f.sd ? f.sd.indexOf(i) + 1 : 0; return k || ''; };
+    const grid = (L, num) => L.forEach((g, i) => { const x = 4 + (i % 2) * 126, y = 37 + Math.floor(i / 2) * 32; [1, 0].forEach((k, j) => { const t = TMAP[g[k]], win = g[2 + k] > g[3 - k], Y = y + j * 14, q = num(g[k]); if (q) rgt(q, x + 16, Y + 3, COL.cyan); smallHelmet(t, x + 18, Y); txt(t.small, x + 38, Y + 3, win ? COL.white : COL.ltgray); rgt(g[2 + k], x + 96, Y + 3, win ? COL.gold : COL.ltgray); }); if (g[4]) txt('OT', x + 102, y + 10, COL.gray); });
+    if (pg === 0) { head(!SEA.w ? 'PRESEASON' : f.won ? 'FINAL' : wkName(SEA.w)); f.poll.slice(0, 25).forEach((id, i) => { const c = i < 13 ? 0 : 1, y = 37 + (i - c * 13) * 15, x = c * 124; rgt(i + 1, x + 24, y + 3, COL.cyan); smallHelmet(TMAP[id], x + 28, y); txt(TMAP[id].small, x + 46, y + 3); rgt(fRecOf(id), x + 121, y + 3, COL.ltgray); }); }
+    if (pg === 1) { head('PICK A CONFERENCE'); C.boxBg = '#000'; FCF.forEach((c, i) => { const y = 38 + i * 13.5 | 0, t = fStand(c.id)[0]; if (i === UI.cur) rect(3, y - 2, 250, 13, '#0038a0'); txt(c.name, 10, y); if (f.ch[c.id]) txt('*', 152, y, COL.gold); smallHelmet(TMAP[t], 164, y - 3); txt(TMAP[t].small, 184, y); rgt(fRecOf(t), 250, y, COL.ltgray); }); foot(); const q = pick(inp, FCF.map((c, i) => [3, 36 + i * 13.5, 250, 13])); if (q >= 0) return go2('standings', { top: 0, from: 'fcs', fcf: q }); }
+    if (pg === 2) { const w = Math.min(SEA.w - 1, F_REG), v = i => { const k = f.poll.indexOf(i); return k < 0 ? 200 : k; }, L = w < 0 ? [] : fWkGames(w).sort((a, b) => Math.min(v(a[0]), v(a[1])) - Math.min(v(b[0]), v(b[1]))), max = Math.max(0, Math.ceil(L.length / 2) - 6); UI.top = clamp(UI.top || 0, 0, max); head(L.length ? wkName(w) : 'NO GAMES YET'); grid(L.slice(UI.top * 2, UI.top * 2 + 12), fRk); foot(); moreMarks(UI.top, max, 232); scrollBy(inp, max, 5); }
+    if (pg === 3) { const n = f.p.length; if (!n) { const [S, U, A] = f.sd ? [f.sd, f.un, []] : fField(); head(f.sd ? 'THE FIELD IS SET' : 'IF IT ENDED TODAY'); S.concat(U).forEach((id, i) => { const c = i < 12 ? 0 : 1, y = 38 + (i - c * 12) * 15, x = c * 124; rgt(i < 16 ? i + 1 : '-', x + 24, y + 3, COL.cyan); smallHelmet(TMAP[id], x + 28, y); txt(TMAP[id].small, x + 46, y + 3, i < 8 ? COL.gold : COL.white); rgt(fRecOf(id), x + 121, y + 3, COL.ltgray); }); ctr('TOP 8 GET A BYE', 221, SKYC); foot(); }
+      else { if (UI.rd === undefined) UI.rd = n - 1; if (UI.st > 6) { const o = UI.rd, d = inp[0].dn ? 1 : inp[0].up ? -1 : m && m.l && m.y > 40 ? m.y > 140 ? 1 : -1 : 0; UI.rd = clamp(UI.rd + d, 0, n - 1); if (UI.rd !== o) sfx('move'); } const L = f.p[UI.rd]; head(FRND[UI.rd]); grid(L, sd);
+        if (UI.rd === 4) { const t = TMAP[f.won]; C.drawImage(bigHelmet(t), 80, 84); ctr(t.city, 172, COL.gold); ctr('FCS CHAMPIONS', 184); } const bowl = (s, g, y) => { ctr(s, y, COL.pink); smallHelmet(TMAP[g[1]], 40, y + 10); txt(TMAP[g[1]].small + ' ' + g[3], 60, y + 13, g[3] > g[2] ? COL.white : COL.ltgray); smallHelmet(TMAP[g[0]], 140, y + 10); txt(TMAP[g[0]].small + ' ' + g[2], 160, y + 13, g[2] > g[3] ? COL.white : COL.ltgray); }; if (UI.rd === 1 && f.sw) bowl('SWAC TITLE GAME', f.sw, 176); if (UI.rd === 2 && f.cb) bowl('CELEBRATION BOWL', f.cb, 120); foot(); moreMarks(UI.rd, n - 1, 232); } }
+    if (pg === 4) { head('HIRED BY FBS SCHOOLS'); if (!f.up.length) ctr(SEA.n || SEA.off ? 'NOBODY THIS YEAR' : 'CHECK BACK AFTER THE SEASON', 110, COL.ltgray); f.up.slice(0, 9).forEach(([n, a, b, w, l], i) => { const y = 40 + i * 21; txt(n.slice(0, 20), 8, y); smallHelmet(TMAP[a], 176, y - 3); poly([[200, y], [200, y + 7], [206, y + 3.5]], COL.gold); smallHelmet(TMAP[b], 214, y - 3); txt(TMAP[a].small + ' TO ' + TMAP[b].small, 8, y + 9, COL.ltgray); }); foot(); }
+    if (pg === 0) foot(); if (back(inp)) go2('season', { cur: 6 });
+  },
+});
 // ---------- dynasty screens ----------
 const BOARD_BG = '#101838';
 function men(inp, n, vis, y0, h, extra = 0) { // a scrolling list with a button (extra) after the last row. Returns what was picked, or -1
@@ -3254,7 +3382,7 @@ function bigBracket(inp) { // 24 teams, one round to a page
   g.forEach((q, i) => { const x = wide1 ? 6 + (i % 2) * 124 : 56, y = 34 + (wide1 ? Math.floor(i / 2) : i) * hh, r = live && SEA.r[w] && SEA.r[w][i]; box(x, y, 120, 40, null); [0, 1].forEach(k => { const id = q[k], Y = y + 5 + k * 16, win = r && r[k] > r[1 - k], sd = s.indexOf(id) + 1; if (!id) return txt('-', x + 40, Y + 4, SKYC); rgt(sd, x + 22, Y + 4, SKYC); smallHelmet(TMAP[id], x + 26, Y); txt(TMAP[id].small, x + 45, Y + 4, id === SEA.me ? COL.gold : r && !win ? COL.ltgray : COL.white); if (r) rgt(r[k], x + 114, Y + 4, win ? COL.gold : COL.ltgray); }); });
   ctr('B = BACK', 230, COL.cyan); const m = inp[inp.mouse].m, f = UI.st > 6 ? confFlip(inp[0], m, 118 - tx, 138 + tx, 8, true) : 0; if (f) { UI.brp = (UI.brp + 5 + f) % 5; sfx('move'); return; } if (back(inp) || (UI.st > 8 && inp[0].aP)) go2('season');
 }
-if (SEA) { if (SEA.T) openSEA(); else dynInit(SEA.w > 0); setRules(); if (!SEA.st) { ROST = ''; useRosters('dynasty'); fillStats(); } saveSeason(); useRosters('real'); }
+if (SEA) { if (SEA.T) openSEA(); else dynInit(SEA.w > 0); setRules(); if (!SEA.st) { ROST = ''; useRosters('dynasty'); fillStats(); } FREC = null; if (!SEA.fcs) fcsStart(); saveSeason(); useRosters('real'); }
 // ---------- back up and restore ----------
 // Real buttons, not the game's own menu: phones only allow saving and picking files from a true tap.
 const BK = { note: 'tcb.backup' }, bkWhen = s => s.off ? s.yr + ' OFFSEASON' : s.pre ? s.yr + ' PRESEASON' : s.w >= (s.yr >= 2027 ? 21 : 20) ? s.yr + ' FINAL' : s.yr + (s.w > 13 ? ' POSTSEASON' : ' WEEK ' + s.w);
@@ -3262,7 +3390,7 @@ const bkName = s => TMAP[s.me].city + ', ' + bkWhen(s), bkGet = k => { try { ret
 function bkText() { saveSeason(); return JSON.stringify({ app: 'tecmo-college-bowl', v: 1, season: packSEA(), game: savedGame(true) ? JSON.parse(bkGet(GAME_KEY(true))) : null }); }
 function bkCheck(text) { // gives back the backup if this game can really open it, or null
   let d; try { d = JSON.parse(text); } catch (e) { return null; } const s = d && d.app === 'tecmo-college-bowl' && d.v === 1 && d.season; if (!s || s.v !== 1 || !Object.hasOwn(TMAP, s.me) || !(s.w >= 0 && s.yr >= 2026) || !Array.isArray(s.r) || !s.T || !FBS.every(id => Array.isArray(s.T[id]) && s.T[id].length)) return null;
-  const was = SEA; try { SEA = JSON.parse(JSON.stringify(s)); RECS = null; openSEA(); setRules(); wkGames(Math.min(SEA.w, 13)); records(); FBS.forEach(id => SEA.T[id].forEach(p => { if (!(ovr(p) >= 0) || typeof p.name !== 'string') throw 0; })); } catch (e) { d = null; } SEA = was; RECS = null; if (SEA) setRules(); return d;
+  const was = SEA; try { SEA = JSON.parse(JSON.stringify(s)); RECS = null; openSEA(); setRules(); FREC = null; if (!SEA.fcs) fcsStart(); fRecs(); wkGames(Math.min(SEA.w, 13)); records(); FBS.forEach(id => SEA.T[id].forEach(p => { if (!(ovr(p) >= 0) || typeof p.name !== 'string') throw 0; })); } catch (e) { d = null; } SEA = was; RECS = null; if (SEA) setRules(); return d;
 }
 function bkRestore(d) { // everything or nothing
   const K = GAME_KEY(true), a = bkGet(SAVE_KEY), b = bkGet(K), put = (k, v) => v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v);

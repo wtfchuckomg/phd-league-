@@ -2880,7 +2880,7 @@ Object.assign(SCREENS, {
 <script>
 // The 60-year dynasty: class years, dev traits, weekly recruiting, Signing Day, and a five-week offseason that rolls into the next season.
 // ---------- numbers to turn if something feels off ----------
-const DYN = { years: 60, max: 35, five: 12, four: 100, three: 335, two: 600, small: 0, hScout: 5, hOffer: 5, hCall: 10, callUp: 8, hVisit: 25, visitWin: 14, visitLoss: 5, bond: 3, rival: 1, maxOffers: 25, sign: 12, fire: 1, teach: 0.03, name: 0.9, raid: 3, stars: 10, rise: 0.26, riseBig: 0.05, pRes: 0.18, pStick: 0.08, talks: 3, offers: [5, 4], grow: [0.22, 0.42, 0.66, 0.95], fresh: -1.0 };
+const DYN = { years: 60, max: 35, five: 12, four: 100, three: 335, two: 600, small: 0, hScout: 5, hOffer: 5, hCall: 10, callUp: 8, hVisit: 25, visitWin: 14, visitLoss: 5, bond: 3, rival: 1, maxOffers: 25, sign: 12, fire: 1, teach: 0.03, name: 0.9, raid: 3, stars: 10, rise: 0.15, riseBig: 0.24, pRes: 0.18, pStick: 0.08, talks: 3, offers: [5, 4], grow: [0.22, 0.42, 0.66, 0.95], fresh: -1.0 };
 const DEVN = ['NORMAL', 'IMPACT', 'STAR', 'ELITE'], DEVC = ['#bcbcbc', '#58d854', '#f8b800', '#f878b0'], YRN = ['FR', 'SO', 'JR', 'SR'];
 const GRP = ['QB', 'RB', 'WR', 'TE', 'OL', 'DE', 'DT', 'LB', 'CB', 'S', 'K', 'P'], NEED = [2, 2, 6, 2, 5, 2, 2, 2, 3, 2, 1, 1]; // 30 men: the starters, and backups only where people can get hurt
 const GSLOT = [['QB', 'b0'], ['RB', 'b1'], ['WRX', 'WRZ', 'WRH', 'b2', 'b3', 'b4'], ['TE', 'b5'], ['LT', 'C', 'RT', 'LG', 'RG'], ['RE', 'LE'], ['DT1', 'DT2'], ['MLB', 'WLB'], ['LCB', 'RCB', 'NB'], ['SS', 'FS'], ['K'], ['PT']];
@@ -3275,7 +3275,7 @@ function fcsOff() { // after the season: coaches are judged, and schools get bet
   if (me && f.won) { const L = FALL.map(i => f.z[i]).sort((a, b) => b - a), k = f.poll.indexOf(me); SEA.pz[me] = clampN(0.72 * SEA.pz[me] + 0.28 * fpz(L[k]) + (f.won === me ? 0.05 : 0), -4, -0.4); } // finish high and better players listen
 }
 function fcsRise(i) { // an FBS school calls an FCS coach who has been winning. Smaller schools do it every year, big ones almost never
-  const f = SEA.fcs, m = mid(i); if (!f || rnd() > (m ? DYN.rise : DYN.riseBig)) return null; const L = FALL.filter(k => f.co[k] && f.co[k].y > 1 && f.co[k].a < 63 && f.co[k].h > (m ? 0.55 : 1.5)), v = Object.fromEntries(L.map(k => [k, f.co[k].h + 0.35 * gauss()])), k = L.sort((a, b) => v[b] - v[a])[0]; if (!k) return null;
+  const f = SEA.fcs, m = mid(i); if (!f || (!m && SEA.pz[i] > 0.5) || rnd() > (m ? DYN.rise : DYN.riseBig)) return null; const L = FALL.filter(k => f.co[k] && f.co[k].y > 1 && f.co[k].a < 63 && f.co[k].h > (m ? 0.55 : 1.1)), v = Object.fromEntries(L.map(k => [k, f.co[k].h + 0.55 * gauss()])), k = L.sort((a, b) => v[b] - v[a])[0]; if (!k) return null;
   const c = f.co[k]; f.up.push([c.n, k, i, c.w, c.l]); fcsHire(k); return [c, k];
 }
 // Ratings: every FCS player is rated on the same 99 scale as everybody else, against other FCS players, then docked 20. So 79 is the best there is.

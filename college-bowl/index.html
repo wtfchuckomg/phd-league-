@@ -2678,7 +2678,7 @@ function gameFrame(inp, any) {
   if (UI.queue.length) { const c = UI.queue[0]; c.t++; drawCut(c); if (c.t > c.len || (c.t > 24 && any)) UI.queue.shift(); return; }
   if (UI.subNext != null) { if (G.ph !== 'over') { UI.sub = { t: UI.subNext, slot: null }; UI.cur = 0; UI.st = 0; } UI.subNext = null; } if (UI.sub) return subScreen(inp);
   if (UI.msg && --UI.msg.t <= 0) { const q = UI.msg.next; UI.msg = q && q.length ? Object.assign({ next: q.slice(1) }, q[0]) : null; }
-  if (G.ph === 'half' || G.ph === 'over') { if (UI.ph2 !== G.ph) { UI.ph2 = G.ph; UI.done = 0; if (G.ph === 'over') { if (!UI.sea) dropGame(false); else if (!UI.sea.done) seaResult(); } } UI.done++; if (G.ph === 'over' && UI.done < 120) { rect(0, 0, W, H, '#000'); const w = G.score[0] > G.score[1] ? 0 : 1; C.drawImage(bigHelmet(G.teams[w]), 80, 40); wide('FINAL', 138); wide(G.teams[w].nick, 164, COL.gold); wide('WIN ' + G.score[w] + '-' + G.score[1 - w], 192); if (UI.done === 2 && !hasClip('stats')) sfx('td'); return; }
+  if (G.ph === 'half' || G.ph === 'over') { if (UI.ph2 !== G.ph) { UI.ph2 = G.ph; UI.done = 0; if (G.ph === 'over') { if (!UI.sea) dropGame(false); else if (!UI.sea.done) seaResult(); } } if (G.ph === 'over' && UI.qb) { if (simBoard(G, UI.qb, inp)) UI.qb = null; return; } UI.done++; if (G.ph === 'over' && UI.done < 120) { rect(0, 0, W, H, '#000'); const w = G.score[0] > G.score[1] ? 0 : 1; C.drawImage(bigHelmet(G.teams[w]), 80, 40); wide('FINAL', 138); wide(G.teams[w].nick, 164, COL.gold); wide('WIN ' + G.score[w] + '-' + G.score[1 - w], 192); if (UI.done === 2 && !hasClip('stats')) sfx('td'); return; }
     statsScreen(G.ph === 'half' ? 'HALFTIME' : 'FINAL'); const wait = G.ph === 'half' ? 45 : 170; if (UI.t % 40 < 26) ctr('PRESS A', 232, COL.gold); if (UI.done > wait && any || (!G.calls[0] && !G.calls[1] && UI.done > 600)) { if (G.ph === 'half') { endHalf(); } else { G = null; if (UI.sea) go2(SEA.w === WK_END ? 'champ' : 'scores', { top: 0, wk: UI.sea.w }); else go2('menu'); } } return; }
   [0, 1].forEach(t => { const i = inp[t]; if (i.m) { i.mx = i.m.x + CAM; i.my = i.m.y; } }); if (!G.hum[1] && inp[0].m) inp[0].m = inp[0].m;
   if (G.ph === 'call') callInput(inp); if (G.ph === 'conv') { const m = inp[inp.mouse].m; if (m && m.l) inp[G.poss].kpick = m.y < 122 ? 'fg' : 'punt'; }
@@ -2832,9 +2832,9 @@ function seaStart(mode) { const p = seaPrep(); UI.sea = { flip: !p.home, site: p
 function seaResult() { UI.sea.done = true; const s = G.score, r = UI.sea.flip ? [s[1], s[0]] : [s[0], s[1]]; if (G.ot) r.push(1); advanceSeason(r, gameBox(UI.sea.flip)); }
 const seaEdge = (g, flip) => { const e = edges(g[0], g[1], g[2]); return flip ? [e[1], e[0]] : e; };
 function seaQuit() { // walking out: the computer finishes from this exact spot, then the normal final screens show
-  UI.queue = []; UI.cut = UI.msg = UI.sub = UI.subNext = UI.td = null; UI.ph2 = null; UI.done = 0; const ok = finishGame(seaEdge(wkGames(SEA.w)[myGame()], UI.sea.flip)); G.calls = [true, false]; if (!ok) { if (G.score[0] === G.score[1]) G.score[strength(G.teams[0].id) >= strength(G.teams[1].id) ? 0 : 1] += 3; G.ph = 'over'; }
+  UI.queue = []; UI.cut = UI.msg = UI.sub = UI.subNext = UI.td = null; UI.ph2 = null; UI.done = 0; UI.qb = G.ph === 'over' ? null : simB(Math.min(G.q, 5) - 1); const ok = finishGame(seaEdge(wkGames(SEA.w)[myGame()], UI.sea.flip)); G.calls = [true, false]; if (!ok) { if (G.score[0] === G.score[1]) G.score[strength(G.teams[0].id) >= strength(G.teams[1].id) ? 0 : 1] += 3; G.ph = 'over'; }
 }
-function seaSkip() { fx('skip', 'ok'); const w = SEA.w, k = myGame(); let mine = null, bx = null; if (k >= 0) { const g = wkGames(w)[k]; newGame({ teams: [TMAP[g[0]], TMAP[g[1]]], hum: [false, false], ev: () => {} }); if (finishGame(seaEdge(g, false))) { mine = [G.score[0], G.score[1]]; if (G.ot) mine.push(1); bx = gameBox(false); } G = null; } advanceSeason(mine, bx); go2(seasonOver() ? 'champ' : 'scores', { top: 0, wk: w }); }
+function seaSkip() { fx('skip', 'ok'); const w = SEA.w, k = myGame(); let mine = null, bx = null; if (k >= 0) { const g = wkGames(w)[k]; newGame({ teams: [TMAP[g[0]], TMAP[g[1]]], hum: [false, false], ev: () => {} }); if (finishGame(seaEdge(g, false))) { mine = [G.score[0], G.score[1]]; if (G.ot) mine.push(1); bx = gameBox(false); } } const sg0 = mine ? G : null; if (k >= 0) G = null; advanceSeason(mine, bx); const sn = [seasonOver() ? 'champ' : 'scores', { top: 0, wk: w }]; if (sg0) go2('simq', { sg0, sn, sb: simB(0) }); else go2(...sn); }
 const scrollBy = (inp, n, page) => { const m = inp[inp.mouse].m, mv = d => { const v = clamp(UI.top + d, 0, Math.max(0, n)); if (v !== UI.top) { UI.top = v; sfx('move'); } }; if (UI.st < 7) return; if (inp[0].dn) mv(1); if (inp[0].up) mv(-1); if (m && m.l && m.y > 26) mv(m.y < 130 ? -page : page); };
 const moreMarks = (top, max, y) => { if (top > 0) poly([[232, y + 5], [240, y + 5], [236, y]], COL.gold); if (top < max) poly([[244, y], [252, y], [248, y + 5]], COL.gold); };
 Object.assign(SCREENS, {
@@ -4001,6 +4001,15 @@ Object.assign(SCREENS, {
     moreMarks(UI.top || 0, Math.max(0, M.length - vis), 232); ctr('A = PICK   B = BACK', 220, COL.cyan); const p = men(inp, M.length, vis, 48, 13); if (p >= 0) { UI.sy = M[p]; UI.oc = p; UI.cur = 0; UI.said = null; UI.st = 2; sfx('ok'); return; } if (back(inp)) home();
   },
 });
+// A simmed game on the stadium scoreboard: each quarter's score goes up, then the stats page. The result is already saved when this opens; it only shows it
+const SIMQ = 27, simB = q => ({ q, k: 0 }); // ticks between quarters; the board's state: quarters shown, ticks since the last one
+function simBoard(g, b, inp) { // true when it's over and it's time for the stats
+  const n = g.ot ? 5 : 4, q = b.q = Math.min(n, b.q), k = ++b.k, end = q === n, m = inp[inp.mouse] && inp[inp.mouse].m, a = k > 6 && ([0, 1].some(i => inp[i].aP || inp[i].stP) || (m && m.l)); if (k === 1 && q) sfx('move');
+  scoreboard(g.teams, { q, line: g.line, score: g.line.map(l => l.slice(0, q).reduce((x, y) => x + y, 0)), ot: q > 4 });
+  if (end) return a || k > 150; /* no words on it, so it moves on to the stats by itself */ if (a || k >= (q ? SIMQ : 12)) { b.q++; b.k = 0; } return false;
+}
+SCREENS.simq = function (inp) { if (simBoard(UI.sg0, UI.sb, inp)) go2('simstat'); };
+SCREENS.simstat = function (inp) { const g0 = G; G = UI.sg0; statsScreen('FINAL', true); G = g0; if (UI.t % 40 < 26) ctr('PRESS A', 232, COL.gold); const m = inp[inp.mouse] && inp[inp.mouse].m; if (UI.st > 12 && ([0, 1].some(i => inp[i].aP || inp[i].stP || inp[i].bP) || (m && m.l))) { const [s, o] = UI.sn; UI.sg0 = null; go2(s, o); } };
 function bootSea() { // get the loaded save ready to use
   ROST = ''; SBOARD = {}; RECS = FREC = null; if (SEA) { if (SEA.T) openSEA(); else dynInit(SEA.w > 0); setRules(); if (!SEA.st) { ROST = ''; useRosters('dynasty'); fillStats(); } FREC = null; if (!SEA.fcs) fcsStart(); fcsFix(); honorsFix(); saveSeason(); } useRosters('real');
 }
@@ -4158,7 +4167,7 @@ function clockSounds() { // the two-minute warning, and a tick for each of the l
 }
 function wantSong() {
   const s = UI.s; if (s === 'boot') return null; if (s === 'logo') return 'open1'; if (s === 'title') return 'open2'; if (s === 'match' || s === 'champ' || s === 'party') return null;
-  if (s === 'healed') return 'healed'; if (s !== 'game' || !G) return SEA && SEA.w === WK_TITLE && ['season', 'scores', 'sched', 'standings', 'top25', 'bracket', 'leaders', 'mystats', 'ilead', 'tcho', 'tstats'].includes(s) ? 'regend' : null; // menus are silent, like the original
+  if (s === 'healed') return 'healed'; if (s === 'simstat') return 'stats'; if (s !== 'game' || !G) return SEA && SEA.w === WK_TITLE && ['season', 'scores', 'sched', 'standings', 'top25', 'bracket', 'leaders', 'mystats', 'ilead', 'tcho', 'tstats'].includes(s) ? 'regend' : null; // menus are silent, like the original
   const c = UI.queue[0]; if (c) { if (c.k === 'trainers' || c.k === 'hurt') return 'injured'; if (c.k === 'recovered') return 'healed'; if (['td', 'fg', 'fgblock', 'board', 'safety', 'text'].includes(c.k)) return null; }
   if (G.ph === 'half') return 'half'; if (G.ph === 'over') return 'stats'; if (UI.sub && MU.song === 'injured') return 'injured'; if (G.ph === 'dead' && UI.td) return null;
   if (G.ph !== 'live' && G.ph !== 'kick') return null; if (c) return null;

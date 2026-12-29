@@ -2491,8 +2491,8 @@ const SCREENS = {
     const m = inp[inp.mouse].m; if (q > 8 && (inp[0].aP || inp[0].stP || inp[1].aP || (m && m.l))) { fx('press', 'ok'); go2('menu'); }
   },
   menu(inp) {
-    UI.sea = null; useRosters('real'); menuBack(120); const it = ['EXHIBITION', 'SEASON', 'CAREER', 'STANDINGS', 'TEAM DATA', 'CONTROLS', 'BACK UP'], rs = it.map((q, i) => [38, 69 + i * 15, 108, 14]); it.forEach((q, i) => txt(q, 50, 72 + i * 15)); arrow(41, 72 + UI.cur * 15);
-    ctr('A = SELECT   B = BACK', 206); ctr('M = SOUND ' + (SND.on ? 'ON' : 'OFF'), 218); const p = pick(inp, rs); if (p === 0) go2('mode'); if (p === 1 || p === 2) { setMode(p === 1 ? 'season' : 'career'); go2(SEA ? 'spick' : p === 2 ? 'lvl' : 'steam'); } if (p === 3) go2('standings', { top: 0, from: 'menu', fcf: undefined }); if (p === 4) go2('tdata', { from2: 'menu' }); if (p === 5) go2('pads'); if (p === 6) go2('bkup'); if (back(inp)) go2('title');
+    UI.sea = null; useRosters('real'); menuBack(105); const it = ['EXHIBITION', 'SEASON', 'CAREER', 'TEAM DATA', 'CONTROLS', 'BACK UP'], rs = it.map((q, i) => [38, 69 + i * 15, 108, 14]); it.forEach((q, i) => txt(q, 50, 72 + i * 15)); arrow(41, 72 + UI.cur * 15);
+    ctr('A = SELECT   B = BACK', 206); ctr('M = SOUND ' + (SND.on ? 'ON' : 'OFF'), 218); const p = pick(inp, rs); if (p === 0) go2('mode'); if (p === 1 || p === 2) { setMode(p === 1 ? 'season' : 'career'); go2(SEA ? 'spick' : p === 2 ? 'lvl' : 'steam'); } if (p === 3) go2('tdata', { from2: 'menu' }); if (p === 4) go2('pads'); if (p === 5) go2('bkup'); if (back(inp)) go2('title');
   },
   mode(inp) { // opens on top of the main menu box, like the original
     menuBack(90); rect(40, 72, 121, 121, MENU_BG); box(42, 75, 116, 116, 'EXHIBITION', COL.white, MENU_BG); if (UI.st < 2) UI.mid = !!savedGame(false); const n = UI.mid ? 1 : 0, L = MODES.map(q => q[0] + ' VS ' + q[1]); if (n) L.unshift('RESUME GAME'); const g = n ? 14 : 16, rs = L.map((q, i) => [46, 87 + i * g, 108, g - 2]); L.forEach((q, i) => txt(q, 56, 90 + i * g)); arrow(47, 90 + UI.cur * g);

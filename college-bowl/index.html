@@ -3346,7 +3346,7 @@ function nextOff() { // on to the next week
   else if (f.wk === 3) { autoOffers(); cpuPortal(0.9); f.pool = []; f.wk = 3.5; }
   else if (f.wk === 3.5) { SEA.rec.done = 1; if (!SEA.rec.nat) signingDay(); growUp(); f.wk = 4; } // National Signing Day, then everyone grows up
   else if (f.wk === 4) { f.wk = 5; f.cut = []; }
-  else if (f.wk === 5) { let T = SEA.T[me].filter(p => !f.cut.includes(p.num + p.name)); T.sort((a, b) => ovr(b) - ovr(a)); T.length = Math.min(T.length, DYN.max); SEA.T[me] = T; return newYear(); }
+  else if (f.wk === 5) { let T = SEA.T[me].filter(p => !f.cut.includes(p.num + p.name)); T.sort((a, b) => ovr(b) - ovr(a)); for (let i = T.length - 1; i >= 0 && T.length > DYN.max; i--) if (T.filter(p => p.g === T[i].g).length > NEED[T[i].g]) T.splice(i, 1); /* the lowest rated go, but no position drops below its minimum */ SEA.T[me] = T; return newYear(); }
   saveSeason();
 }
 function newYear() {
@@ -3618,7 +3618,7 @@ Object.assign(SCREENS, {
   off5(inp) { // get to the limit, or the lowest rated men go, whatever they play
     const f = SEA.off, key = p => p.num + p.name, L = SEA.T[SEA.me].slice().sort((a, b) => a.g - b.g || ovr(b) - ovr(a)), left = L.length - f.cut.length, over = left - DYN.max; dynHead('WEEK 5: CUTS', over > 0 ? 'CUT ' + over + ' MORE' : left + ' OF ' + DYN.max + '. READY'); const sp = NEED.map((n, g) => L.filter(p => p.g === g && !f.cut.includes(key(p))).length - n), spC = g => sp[g] > 0 ? WINC : sp[g] < 0 ? LOSC : COL.ltgray; rosterRows(L, 9, p => f.cut.includes(key(p)), p => spC(p.g));
     rect(0, 163, W, 1, COL.pink); GRP.forEach((g, i) => { const x = 4 + (i % 6) * 42, y = 168 + (i / 6 | 0) * 11; txt(g, x, y, spC(i)); txt(sp[i] > 0 ? '+' + sp[i] : sp[i] < 0 ? '' + sp[i] : 'OK', x + 18, y, spC(i)); }); // spare men at each position, or how many short
-    const hp = L[UI.cur], hg = hp && hp.g, hc = hp && f.cut.includes(key(hp)); ctr(!hp ? cutHoles(sp) : hc ? 'PRESS A TO KEEP HIM' : sp[hg] > 0 ? 'YOU CAN CUT ' + sp[hg] + ' ' + GRP[hg] : sp[hg] < 0 ? 'SHORT AT ' + GRP[hg] + '. YOU NEED ' + NEED[hg] : 'CAN\'T CUT ' + GRP[hg] + '. YOU NEED ' + NEED[hg], 192, !hp ? COL.ltgray : hc ? COL.gold : spC(hg)); if (over > 0) ctr('OR WE CUT THE LOWEST RATED', 203, COL.gold); btn('START ' + (SEA.yr + 1) + ' SEASON', UI.cur === L.length); const p = men(inp, L.length, 9, 44, 13, 1); if (p === L.length) { fx('skip', 'ok'); nextOff(); return go2('season'); } if (p >= 0) { const k = key(L[p]), i = f.cut.indexOf(k); if (i < 0 && sp[L[p].g] <= 0) return sfx('no'); if (i < 0) f.cut.push(k); else f.cut.splice(i, 1); saveSeason(); } if (back(inp)) go2('season');
+    const hp = L[UI.cur], hg = hp && hp.g, hc = hp && f.cut.includes(key(hp)); ctr(!hp ? cutHoles(sp) : hc ? 'PRESS A TO KEEP HIM' : sp[hg] > 0 ? 'YOU CAN CUT ' + sp[hg] + ' ' + GRP[hg] : sp[hg] < 0 ? 'SHORT AT ' + GRP[hg] + '. YOU NEED ' + NEED[hg] : 'CAN\'T CUT ' + GRP[hg] + '. YOU NEED ' + NEED[hg], 192, !hp ? COL.ltgray : hc ? COL.gold : spC(hg)); if (over > 0) ctr('OR WE CUT THE LOWEST SPARES', 203, COL.gold); btn('START ' + (SEA.yr + 1) + ' SEASON', UI.cur === L.length); const p = men(inp, L.length, 9, 44, 13, 1); if (p === L.length) { fx('skip', 'ok'); nextOff(); return go2('season'); } if (p >= 0) { const k = key(L[p]), i = f.cut.indexOf(k); if (i < 0 && sp[L[p].g] <= 0) return sfx('no'); if (i < 0) f.cut.push(k); else f.cut.splice(i, 1); saveSeason(); } if (back(inp)) go2('season');
   },
 });
 const cutHoles = sp => sp.some(n => n < 0) ? 'WALK-ONS WILL FILL THE HOLES' : 'EVERY POSITION IS COVERED';

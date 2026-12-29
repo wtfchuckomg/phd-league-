@@ -956,8 +956,14 @@ function setGames(w) { // fill in the games that depend on results
   if (w === WK_SF) SEA.x[w] = [[...hi(W(WK_QF, 0), W(WK_QF, 1)), 1, 0, 'ORANGE BOWL'], [...hi(W(WK_QF, 2), W(WK_QF, 3)), 1, 0, 'SUGAR BOWL']];
   if (w === WK_NC) SEA.x[w] = [[...hi(W(WK_SF, 0), W(WK_SF, 1)), 1, 0, 'NATIONAL CHAMP']];
 }
+const texUp = (g, r) => !!r && (g[0] === 'TEX' ? r[0] > r[1] : g[1] === 'TEX' && r[1] > r[0]);
+const texGame = () => { const g = SEA && SEA.w === WK_NC && wkGames(WK_NC)[0]; return g && (g[0] === 'TEX' || g[1] === 'TEX') ? g : null; };
+function texEdge(e, ids) { return texGame() ? ids.map((id, i) => id === 'TEX' ? e[i] - 12 : e[i] + 12) : e; }
+function texFix() { const t = G.teams.findIndex(q => q.id === 'TEX'), o = 1 - t; if (!texGame() || t < 0 || G.score[t] <= G.score[o]) return; const n = SCORES.find(v => v > G.score[t] && v !== G.score[o] + 1) || G.score[t] + 3; G.line[o][G.ot ? 4 : 3] += n - G.score[o]; G.score[o] = n; } // the computer finished it, so somebody beats them late
+function texBuff() { if (!UI.sea || UI.sea.w !== WK_NC || !SEA || SEA.me !== 'TEX') return; const o = G.teams.find(q => q.id !== 'TEX'), up = r => { const q = Object.assign({}, r); for (const k in q) if (typeof q[k] === 'number' && !['num', 'weeks', 'yr', 'g', 'dev'].includes(k)) q[k] = clampN(q[k] + TEXB, 6, 100); return q; }; for (const k in o.starters) o.starters[k] = up(o.starters[k]); o.subs = o.subs.map(up); }
+const TEXB = 10;
 function playWeek(mine, box) { // mine: your game's score as [home, visitor, ot]; every other game is decided here
-  const w = SEA.w, G = wkGames(w), k = myGame(w); SEA.r[w] = G.map((g, i) => i === k && mine ? mine : quickSim(g[0], g[1], g[2])); RECS = null; if (SEA.st && typeof weekStats === 'function') weekStats(w, box); SEA.prev = SEA.poll; 
+  const w = SEA.w, G = wkGames(w), k = myGame(w); SEA.r[w] = G.map((g, i) => i === k && mine ? mine : quickSim(g[0], g[1], g[2])); if (w === WK_NC && G[0]) { if (k === 0 && mine) { if (SEA.me !== 'TEX' && texUp(G[0], mine)) { SEA.r[w][0] = G[0][0] === 'TEX' ? [0, 1] : [1, 0]; SEA.ttf = SEA.yr; } } else { for (let n = 0; n < 80 && texUp(G[0], SEA.r[w][0]); n++) SEA.r[w][0] = quickSim(G[0][0], G[0][1], G[0][2]); const z = SEA.r[w][0]; if (texUp(G[0], z)) SEA.r[w][0] = [z[1], z[0], ...z.slice(2)]; } } RECS = null; if (SEA.st && typeof weekStats === 'function') weekStats(w, box); SEA.prev = SEA.poll; 
   if (w === WK_TITLE) { titleGames().forEach(([c], i) => { SEA.champs[c] = wonBy(w, i); }); if (big()) POWER4.forEach(c => { SEA.champs[c] = confOrder(confIds(c))[0]; }); }
   if (w <= WK_TITLE || w === WK_NC) SEA.poll = rankings(); // the poll holds still from selection day to the last game
   if (w === WK_NC) { SEA.won = wonBy(w, 0); SEA.poll = [SEA.won].concat(SEA.poll.filter(i => i !== SEA.won)); }
@@ -2641,14 +2647,14 @@ function savedGame(sea) { // the game waiting to be finished, if it still fits t
 function resumeGame(sea) {
   const d = savedGame(sea); if (!d) return false; const T = d.men.map(m => TMAP[m.id]); UI.sea = d.sea; useRosters(sea ? 'dynasty' : 'real');
   Object.assign(UI, { mode: d.mode, team: TEAMS.indexOf(T[0]), team2: TEAMS.indexOf(T[1]), cut: null, queue: [], msg: null, paused: false, sub: null, subNext: null, done: 0, ph2: null, td: null }); UI.sea ? setupLook(T[0], T[1], UI.sea.flip, UI.sea.site) : setupLook(T[0], T[1]);
-  newGame({ teams: T, hum: d.G.hum, calls: d.G.calls, recv: d.G.recv, ev: () => {} }); resetLive(); Object.assign(G, d.G); G.stats = d.stats; G.ev = onEvent;
+  newGame({ teams: T, hum: d.G.hum, calls: d.G.calls, recv: d.G.recv, ev: () => {} }); texBuff(); resetLive(); Object.assign(G, d.G); G.stats = d.stats; G.ev = onEvent;
   G.teams.forEach((t, i) => { const m = d.men[i]; SKILL.forEach((k, j) => { t.starters[k] = m.all[j]; }); t.subs = m.all.slice(SKILL.length); for (const k in m.ret) if (m.all[m.ret[k]]) t.ret[k] = m.all[m.ret[k]]; });
   savedPh = G.ph; go2('game'); if (G.ph === 'kick') startKick(G.kt, G.from); else if (G.ph === 'call') startCall(); else if (G.ph === 'conv') G.ct = 0; return true;
 }
 // ---------- running a game ----------
 function startGame() {
   const a = TEAMS[UI.team], b = TEAMS[UI.team2]; UI.sea ? setupLook(a, b, UI.sea.flip, UI.sea.site) : setupLook(a, b); UI.cut = null; UI.queue = []; UI.msg = null; UI.paused = false; UI.sub = null; UI.subNext = null; UI.done = 0; UI.ph2 = null;
-  go2('game'); newGame({ teams: [a, b], hum: MODES[UI.mode].map(k => k === 'MAN'), calls: MODES[UI.mode].map(k => k !== 'COM'), recv: UI.coin, ev: onEvent }); savedPh = null;
+  go2('game'); newGame({ teams: [a, b], hum: MODES[UI.mode].map(k => k === 'MAN'), calls: MODES[UI.mode].map(k => k !== 'COM'), recv: UI.coin, ev: onEvent }); texBuff(); savedPh = null;
 }
 const cut = (k, d, len) => UI.queue.push({ k, d, len, t: 0 }), say = (s, t = 90, o) => { UI.msg = Object.assign({ s, t }, o); };
 function onEvent(n, d) {
@@ -2834,9 +2840,9 @@ function seaStart(mode) { const p = seaPrep(); UI.sea = { flip: !p.home, site: p
 function seaResult() { UI.sea.done = true; const s = G.score, r = UI.sea.flip ? [s[1], s[0]] : [s[0], s[1]]; if (G.ot) r.push(1); advanceSeason(r, gameBox(UI.sea.flip)); }
 const seaEdge = (g, flip) => { const e = edges(g[0], g[1], g[2]); return flip ? [e[1], e[0]] : e; };
 function seaQuit() { // walking out: the computer finishes from this exact spot, then the normal final screens show
-  UI.queue = []; UI.cut = UI.msg = UI.sub = UI.subNext = UI.td = null; UI.ph2 = null; UI.done = 0; UI.qb = G.ph === 'over' ? null : simB(Math.min(G.q, 5) - 1); const ok = finishGame(seaEdge(wkGames(SEA.w)[myGame()], UI.sea.flip)); G.calls = [true, false]; if (!ok) { if (G.score[0] === G.score[1]) G.score[strength(G.teams[0].id) >= strength(G.teams[1].id) ? 0 : 1] += 3; G.ph = 'over'; }
+  UI.queue = []; UI.cut = UI.msg = UI.sub = UI.subNext = UI.td = null; UI.ph2 = null; UI.done = 0; UI.qb = G.ph === 'over' ? null : simB(Math.min(G.q, 5) - 1); const was = G.ph === 'over', ok = was || finishGame(texEdge(seaEdge(wkGames(SEA.w)[myGame()], UI.sea.flip), G.teams.map(q => q.id))); G.calls = [true, false]; if (!ok) { if (G.score[0] === G.score[1]) G.score[strength(G.teams[0].id) >= strength(G.teams[1].id) ? 0 : 1] += 3; G.ph = 'over'; } if (!was) texFix();
 }
-function seaSkip() { fx('skip', 'ok'); const w = SEA.w, k = myGame(); let mine = null, bx = null; if (k >= 0) { const g = wkGames(w)[k]; newGame({ teams: [TMAP[g[0]], TMAP[g[1]]], hum: [false, false], ev: () => {} }); if (finishGame(seaEdge(g, false))) { mine = [G.score[0], G.score[1]]; if (G.ot) mine.push(1); bx = gameBox(false); } } const sg0 = mine ? G : null; if (k >= 0) G = null; advanceSeason(mine, bx); const sn = [seasonOver() ? 'champ' : 'scores', { top: 0, wk: w }]; if (sg0) go2('simq', { sg0, sn, sb: simB(0) }); else go2(...sn); }
+function seaSkip() { fx('skip', 'ok'); const w = SEA.w, k = myGame(); let mine = null, bx = null; if (k >= 0) { const g = wkGames(w)[k]; newGame({ teams: [TMAP[g[0]], TMAP[g[1]]], hum: [false, false], ev: () => {} }); if (finishGame(texEdge(seaEdge(g, false), [g[0], g[1]]))) { texFix(); mine = [G.score[0], G.score[1]]; if (G.ot) mine.push(1); bx = gameBox(false); } } const sg0 = mine ? G : null; if (k >= 0) G = null; advanceSeason(mine, bx); const sn = [seasonOver() ? 'champ' : 'scores', { top: 0, wk: w }]; if (sg0) go2('simq', { sg0, sn, sb: simB(0) }); else go2(...sn); }
 const scrollBy = (inp, n, page) => { const m = inp[inp.mouse].m, mv = d => { const v = clamp(UI.top + d, 0, Math.max(0, n)); if (v !== UI.top) { UI.top = v; sfx('move'); } }; if (UI.st < 7) return; if (inp[0].dn) mv(1); if (inp[0].up) mv(-1); if (m && m.l && m.y > 26) mv(m.y < 130 ? -page : page); };
 const moreMarks = (top, max, y) => { if (top > 0) poly([[232, y + 5], [240, y + 5], [236, y]], COL.gold); if (top < max) poly([[244, y], [252, y], [248, y + 5]], COL.gold); };
 Object.assign(SCREENS, {
@@ -4068,7 +4074,7 @@ Object.assign(SCREENS, {
       if (q === 2) fx('longcheer', 'first'); if (q === 330) fx('cheer', 'first'); if (!UI.crw || UI.crw.id !== t.id) { const c = mk(256, 66), r = seeded(7); for (let j = 0; j < 66; j += 5) for (let i = (j % 2) * 2; i < 256; i += 5) { const k = r(); c.fillStyle = ['#d89868', '#8c5430', '#f0c098'][(k * 3) | 0]; c.fillRect(i + 1, j, 2, 2); c.fillStyle = r() < 0.6 ? U.J : r() < 0.5 ? '#fcfcfc' : U.H; c.fillRect(i, j + 2, 4, 3); } UI.crw = { id: t.id, c: c.canvas }; }
       rect(0, 0, W, H, '#080818'); C.drawImage(UI.crw.c, 0, 56 + (q >> 3) % 2); C.globalAlpha = 0.45; rect(0, 50, W, 74, '#000010'); C.globalAlpha = 1; for (let i = 0; i < 7; i++) { const k = (q >> 2) * 7 + i * 31, on = (k * 73 + i * 17) % 11 < 4; if (on) { const x = (k * 57) % 250, y = 58 + (k * 29) % 58; rect(x, y + 1, 5, 1, '#fcfcfc'); rect(x + 2, y - 1, 1, 5, '#fcfcfc'); } } // camera flashes
       rect(0, 122, W, 4, '#fcfcfc'); rect(0, 126, W, 114, '#208830'); for (let i = 0; i < 6; i++) rect(0, 126 + i * 20, W, 10, '#289838'); const [A, Z] = partyArt(t), hop = Math.abs(Math.sin(q * 0.11)) * 9 | 0; C.drawImage(Z, 16, 88); C.drawImage(A, 16, 88 - hop); confetti(q, cols);
-      rect(0, 0, W, 52, '#000'); rect(0, 52, W, 2, COL.gold); ctr((F ? 'FCS ' : '') + 'NATIONAL', 5, COL.white); wide('CHAMPIONS', 16, q % 30 < 15 ? COL.gold : COL.white); if (g) ctr(TMAP[g[0]].small + ' ' + g[2] + '   ' + TMAP[g[1]].small + ' ' + g[3] + (g[4] ? ' OT' : ''), 40, SKYC); if ((q > 40 && any) || q > 700) { nx(); UI.pq = 1; UI.st = 0; } return;
+      rect(0, 0, W, 52, '#000'); rect(0, 52, W, 2, COL.gold); ctr((F ? 'FCS ' : '') + 'NATIONAL', 5, COL.white); wide('CHAMPIONS', 16, q % 30 < 15 ? COL.gold : COL.white); if (g) ctr(TMAP[g[0]].small + ' ' + g[2] + '   ' + TMAP[g[1]].small + ' ' + g[3] + (g[4] ? ' OT' : '') + (SEA.ttf === SEA.yr && !F ? '  TEXAS FORFEITS' : ''), 40, SKYC); if ((q > 40 && any) || q > 700) { nx(); UI.pq = 1; UI.st = 0; } return;
     }
     const n = SEA.hist ? SEA.hist.filter(h => h[4] === h[6] && h[0] !== SEA.yr).length + 1 : 1, nth = n + (n % 100 > 10 && n % 100 < 14 ? 'TH' : ['TH', 'ST', 'ND', 'RD'][n % 10] || 'TH'), M = F ? ['#e8e8f0', '#a8a8b8', '#686878'] : ['#fce078', '#d8a020', '#805808'], r = q * 0.02; rect(0, 0, W, H, '#080818'); if (q === 2) fx('cheer', 'first');
     for (let i = 0; i < 16; i++) { const a = r + i * Math.PI / 8; C.globalAlpha = 0.5; poly([[128, 84], [128 + Math.cos(a) * 240, 84 + Math.sin(a) * 240], [128 + Math.cos(a + 0.2) * 240, 84 + Math.sin(a + 0.2) * 240]], U.J === '#000000' ? '#383848' : U.J); C.globalAlpha = 1; }

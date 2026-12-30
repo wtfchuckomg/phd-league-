@@ -3301,7 +3301,7 @@ function startCarousel(goals) { // who is out, the week after the title game
   const me = SEA.me, C0 = SEA.off.car = { jobs: [], pool: [], fired: 0, moved: 0, rd: 1, ev: 0, d: goals.d, goal: goals.g[me], tot: 0, no: 0 }, open = (id, why, n) => C0.jobs.push({ id, why, n });
   (SEA.free || []).forEach(p => { p[0].a++; C0.pool.push(p); }); SEA.free = [];
   FBS.forEach(id => { const c = SEA.co[id]; if (id === me || !c) return; c.a++; if (c.sec <= 0) { C0.pool.push([c, SEA.cz[id], id]); open(id, 'FIRED', c.n); SEA.co[id] = null; } else if (rnd() < quits(c)) { open(id, 'RETIRED', c.n); SEA.co[id] = null; } });
-  if (SEA.cu.sec <= 0 && DYN.fire) { C0.fired = 1; open(me, 'YOU', ''); } if (isF(me)) (SEA.fcs.open || []).forEach(q => open(...q)); offersToYou();
+  if (SEA.cu.sec <= 0 && DYN.fire) { C0.fired = 1; open(me, 'YOU', ''); } (SEA.fcs.open || []).forEach(q => open(...q)); offersToYou();
 }
 function offersToYou() { // open jobs that want you: your prestige, plus how far past expectations you just went. A big year at a small school gets big schools calling
   const C0 = SEA.off.car, me = SEA.me, u = SEA.cu; if (C0.moved) return; const po = inField(me), won = champ(isF(me)) === me, draw = u.z + clampN(0.11 * C0.d, 0, 0.5) + (won ? 0.35 : po ? 0.12 : 0) + (confWon(me) ? 0.06 : 0) - (C0.fired ? 0.2 : 0);
@@ -3309,7 +3309,7 @@ function offersToYou() { // open jobs that want you: your prestige, plus how far
   if (C0.fired && !myOffers().length) { let j = openJobs().filter(j => j.id !== me && (!isF(me) || isF(j.id))).sort((a, b) => SEA.pz[a.id] - SEA.pz[b.id])[0]; if (!j && isF(me)) { const id = any1(FALL.filter(i => i !== me && SEA.fcs.co[i]).sort((a, b) => SEA.pz[a] - SEA.pz[b]).slice(0, 30)); j = { id, why: 'RETIRED', n: SEA.fcs.co[id].n, ask: 1 }; delete SEA.fcs.co[id]; C0.jobs.push(j); } if (!j) { const id = any1(FBS.filter(i => i !== me && mid(i) && SEA.co[i]).sort((a, b) => SEA.pz[a] - SEA.pz[b]).slice(0, 12)); j = { id, why: 'RETIRED', n: SEA.co[id].n, ask: 1 }; SEA.co[id] = null; C0.jobs.push(j); } j.off = 1; } // somebody always gives a fired coach another shot
 }
 function fillJob(j) { // a school makes its hire: a coach on the way up, a fired one getting a second chance, or a brand new name
-  if (isF(j.id)) { fcsHire(j.id); j.by = SEA.fcs.co[j.id].n; j.off = 0; j.rd = SEA.off.car.rd; return; }
+  if (isF(j.id)) { const p = fcsHire(j.id); if (p) { j.from = p[2]; j.re = 1; } j.by = SEA.fcs.co[j.id].n; j.off = 0; j.rd = SEA.off.car.rd; return; }
   const C0 = SEA.off.car, i = j.id, z = SEA.pz[i], sit = !mid(i) || z > 0.1 ? 0.85 : z > -0.5 ? 0.35 : 0.08; let c = null, cz = 0; const take = p => { C0.pool = C0.pool.filter(q => q !== p); c = p[0]; delete c.u; cz = p[1] - 0.05; j.from = p[2]; j.re = 1; };
   const out = C0.pool.find(p => p[0].u && p[2] !== i && p[1] > z - 0.7 && p[1] < z + 0.8); if (out && rnd() < 0.5) take(out); // the coach whose job you took
   if (!c && rnd() < sit) { const L = FBS.filter(k => k !== i && k !== SEA.me && SEA.co[k] && SEA.co[k].y > 0 && !SEA.co[k].mv && SEA.co[k].a < 68 && (SEA.pz[k] < z - 0.2 || (mid(k) && !mid(i) && SEA.pz[k] < z + 0.1)) && SEA.cz[k] > z - 0.55), v = Object.fromEntries(L.map(k => [k, SEA.cz[k] + 0.6 * (SEA.cz[k] - SEA.pz[k]) - 0.2 * Math.abs(z - SEA.pz[k]) + 0.15 * gauss()])), k = L.sort((a, b) => v[b] - v[a])[0];
@@ -3320,7 +3320,7 @@ function fillJob(j) { // a school makes its hire: a coach on the way up, a fired
   bringBook(c, j.from); c.y = 0; c.sec = 65; c.mv = 1; SEA.co[i] = c; SEA.cz[i] = clampN(Math.max(cz, (mid(i) ? 0.6 * z - 0.15 : DYN.name * z) + 0.15 * gauss()), -1.1, 1.3); j.by = c.n; j.off = 0; j.rd = C0.rd;
 }
 function nextRound() { // about half of the open jobs fill, the biggest ones first. A school that offered you the job may not wait
-  const C0 = SEA.off.car, L = openJobs().sort((a, b) => SEA.pz[b.id] - SEA.pz[a.id]), n = Math.ceil(L.length * 0.5) + 1; C0.rd++; let k = 0; L.forEach(j => { if (k >= n) return; if (j.off && !C0.moved && ((stuck() && myOffers().length < 3) || rnd() < 0.5)) return; fillJob(j); k++; }); offersToYou(); saveSeason();
+  const C0 = SEA.off.car, L = openJobs().sort((a, b) => SEA.pz[b.id] - SEA.pz[a.id]), half = f => Math.ceil(L.filter(j => isF(j.id) === f).length * 0.5) + 1, n = [half(false), half(true)], k = [0, 0]; C0.rd++; L.forEach(j => { const v = isF(j.id) ? 1 : 0; if (k[v] >= n[v]) return; if (j.off && !C0.moved && ((stuck() && myOffers().length < 3) || rnd() < 0.5)) return; fillJob(j); k[v]++; }); offersToYou(); saveSeason();
 }
 function takeJob(j) { // you pack up. Your prestige, record and hours of scouting come along; the roster and the class stay, except for a kid or two
   const C0 = SEA.off.car, old = SEA.me, id = j.id, R = SEA.rec, u = SEA.cu; R.mine.forEach(p => { if (!R.F.some(r => r.c === old && r.p.name === p.name)) R.F.push({ p, st: 2, t: 2, rk: R.F.length + 1, hs: 'TX', want: 0, lg: 0, slp: 0, big: 0, of: 0, vis: 0, sc: 1, me: -1, rv: [], k: [0, 0, 0, 0], c: old }); });
@@ -3328,7 +3328,7 @@ function takeJob(j) { // you pack up. Your prestige, record and hours of scoutin
   R.F.forEach(r => { if (r.c) return; const was = r.me, q = r.rv.find(v => v.id === id); r.rv = r.rv.filter(v => v.id !== id); if (was >= 0) r.rv.push({ id: old, v: was }); r.rv.sort((a, b) => b.v - a.v); r.rv.length = Math.min(3, r.rv.length); r.me = q ? Math.round(q.v) : -1; r.of = q ? 1 : 0; r.vis = 0; });
   if (!C0.fired) C0.jobs.push({ id: old, why: 'YOU LEFT', n: '', to: id, ask: 1 }); if (!isF(old)) SEA.co[old] = SEA.co[old] || null; delete SEA.co[id]; if (isF(id)) delete SEA.fcs.co[id]; j.by = 'YOU'; j.off = 0; j.rd = C0.rd; j.from = old; C0.moved = 1; C0.from = old; C0.jobs.forEach(q => { q.off = 0; }); C0.kids = loyal.map(r => r.p.name);
   if (isF(old)) { fKeep(old); delete SEA.T[old]; delete SEA.cz[old]; } if (isF(id)) { fcsRate(); SEA.T[id] = j.T || fRoster(id); delete j.T; }
-  SEA.me = id; SEA.cz[id] = u.z; u.y = 0; u.sec = 65; R.mine = R.F.filter(r => r.c === id).map(r => r.p); if (isF(id)) while (R.mine.length < 7) { const n = needsNow(), g = n.indexOf(Math.max(...n)); R.mine.push(makeMan(g, DYN.fresh + SEA.adj[g] + 1.25 * SEA.pz[id] + 0.4 * gauss(), 0, devStar(1), R.mine)); } R.sd = []; saveSeason();
+  RECS = null; SEA.me = id; SEA.cz[id] = u.z; u.y = 0; u.sec = 65; R.mine = R.F.filter(r => r.c === id).map(r => r.p); if (isF(id)) while (R.mine.length < 7) { const n = needsNow(), g = n.indexOf(Math.max(...n)); R.mine.push(makeMan(g, DYN.fresh + SEA.adj[g] + 1.25 * SEA.pz[id] + 0.4 * gauss(), 0, devStar(1), R.mine)); } R.sd = []; saveSeason();
 }
 function endCarousel() { // every job is filled: on to the players
   const f = SEA.off, C0 = f.car; for (let k = 0; k < 40 && (openJobs().length || stuck()); k++) { if (stuck() && (k > 4 || !openJobs().some(j => !j.off))) takeJob(myOffers().sort((a, b) => SEA.pz[b.id] - SEA.pz[a.id])[0]); else nextRound(); }
@@ -3339,7 +3339,7 @@ function statBonus() { // a big year on the field is worth extra growth
   const cat = { py: 0, ry: 0, cy: 0, tk: 0, sk: 0, di: 0 }, all = Object.fromEntries(Object.keys(cat).map(k => [k, []])); FBS.forEach(id => { const s = SEA.st && SEA.st[id]; if (s) for (const k in s.p) Object.keys(cat).forEach(c => { const v = s.p[k][PIX[c]]; if (v) all[c].push([v, id, k]); }); }); const B = {};
   Object.keys(cat).forEach(c => { all[c].sort((a, b) => b[0] - a[0]).slice(0, 40).forEach((q, i) => { const k = q[1] + q[2]; B[k] = Math.max(B[k] || 0, i < 12 ? 0.25 : 0.12); }); }); SCH().forEach(id => { const rush = SEA.st && SEA.st[id] ? SEA.st[id].o[5] / Math.max(1, SEA.st[id].g) : 0; SEA.T[id].forEach(p => { p.bo = (B[id + p.s] || 0) + (p.g === 4 && rush > 185 ? 0.12 : 0) + (isB(p.s) ? 0 : 0.08); }); });
 }
-function leaveOdds(p, id) { const z = zOf(p), rc = records()[id]; if (p.yr === 2 && z > 1.1 && p.g < 10) return ['PRO', clampN(0.35 + 0.35 * (z - 1.1), 0, 0.85)]; if (p.g > 9) return ['XFER', 0.03]; return ['XFER', (isB(p.s) ? 0.13 + (z > -0.4 ? 0.12 : 0) : 0.05 + (z > 0.7 + SEA.pz[id] ? 0.08 : 0)) + (rc.l > rc.w ? 0.05 : 0)]; }
+function leaveOdds(p, id) { const z = zOf(p), rc = wonAll(id); if (p.yr === 2 && z > 1.1 && p.g < 10) return ['PRO', clampN(0.35 + 0.35 * (z - 1.1), 0, 0.85)]; if (p.g > 9) return ['XFER', 0.03]; return ['XFER', (isB(p.s) ? 0.13 + (z > -0.4 ? 0.12 : 0) : 0.05 + (z > 0.7 + SEA.pz[id] ? 0.08 : 0)) + (rc[1] > rc[0] ? 0.05 : 0)]; }
 const wonAll = id => { const r = (isF(id) && SEA.fcs ? fRecs() : records())[id]; return r ? [r.w, r.l] : [0, 0]; };
 function startOff() { // the week after the title game
   SEA.inj = {}; SEA.heal = ''; dynRosters(); giveAwards(); logChamps(); addCareers();
@@ -3604,20 +3604,20 @@ function fMatch(w) { // who plays in a postseason week: [home, visitor, neutral]
   if (w === 15) { o.p = next(1); o.cb = [f.ch.MEAC, f.ch.SWAC, 1]; } if (w === 16) o.p = next(2); if (w === 17) o.p = next(3, 1); return o;
 }
 function fcsHire(id) { // an FCS school needs a coach: sometimes a man let go by an FBS school, mostly a new name
-  const f = SEA.fcs, C0 = SEA.off && SEA.off.car, p = C0 && rnd() < 0.25 && C0.pool.find(q => !q[0].u && q[0].a < 66 && q[1] < 0.1); let c = newCoach(); if (p) { C0.pool = C0.pool.filter(q => q !== p); c = p[0]; bringBook(c, p[2]); } else c.bk = ''; c.y = 0; c.sec = 65; c.h = 0; f.co[id] = c;
+  const f = SEA.fcs, C0 = SEA.off && SEA.off.car, p = C0 && rnd() < 0.25 && C0.pool.find(q => !q[0].u && q[0].a < 66 && q[1] < 0.1); let c = newCoach(); if (p) { C0.pool = C0.pool.filter(q => q !== p); c = p[0]; bringBook(c, p[2]); } else c.bk = ''; c.y = 0; c.sec = 65; c.h = 0; f.co[id] = c; return p;
 }
 function fcsOff() { // after the season: coaches are judged, and schools get better or worse
   const f = SEA.fcs, R = fRecs(), me = isF(SEA.me) ? SEA.me : null, out = []; if (f.done) return; f.done = 1; f.up = []; f.open = []; const deep = f.p.map(L => L.flatMap(g => [g[0], g[1]]));
   FALL.forEach(id => { const c = f.co[id]; if (!c || id === me) return; const r = R[id], n = r.w + r.l || 1, pc = r.w / n, L = fIds(fConf(id)), e = clampN(0.5 + (f.z[id] - L.reduce((s, i) => s + f.z[i], 0) / L.length) / 45, 0.25, 0.75), d = (pc - e) * 12; c.w += r.w; c.l += r.l; c.y++; c.a++; c.sec = clampN(c.sec + (d >= 0 ? 8 + 5 * d : 12 * d), 0, 100); if (f.won === id) { c.nt++; c.sec = 100; }
     c.h = Math.round(100 * (0.55 * (c.h || 0) + 2 * (pc - 0.5) + (f.sd.includes(id) || f.un.includes(id) ? 0.2 : 0) + ((deep[2] || []).includes(id) ? 0.25 : 0) + (f.won === id ? 0.6 : 0))) / 100;
-    f.z[id] += 0.28 * (f.b[id] - f.z[id]) + 2.2 * gauss() + 1.1 * c.t; if (c.sec <= 0 || rnd() < quits(c)) { if (me) out.push([id, c.sec <= 0 ? 'FIRED' : 'RETIRED', c.n]); else fcsHire(id); } });
-  out.sort((a, b) => f.z[b[0]] - f.z[a[0]]).forEach((q, i) => { if (i < 8) { f.open.push(q); delete f.co[q[0]]; } else fcsHire(q[0]); }); // when you coach in the FCS, its best open jobs are on the carousel too
+    f.z[id] += 0.28 * (f.b[id] - f.z[id]) + 2.2 * gauss() + 1.1 * c.t; if (c.sec <= 0 || rnd() < quits(c)) { out.push([id, c.sec <= 0 ? 'FIRED' : 'RETIRED', c.n]); } });
+  out.sort((a, b) => f.z[b[0]] - f.z[a[0]]).forEach(q => { f.open.push(q); delete f.co[q[0]]; }); // every open job is on the carousel, whoever you coach
   const av = FALL.reduce((s, i) => s + f.z[i], 0) / FALL.length, a0 = FALL.reduce((s, i) => s + FC0[i].z, 0) / FALL.length; FALL.forEach(i => { if (i !== me) f.z[i] = Math.round(10 * clampN(f.z[i] - av + a0, -24, 26)) / 10; f.b[i] = Math.round(10 * (f.b[i] + 0.12 * (f.z[i] - f.b[i]))) / 10; }); fPz();
   if (me && f.won) { const L = FALL.map(i => f.z[i]).sort((a, b) => b - a), k = f.poll.indexOf(me); SEA.pz[me] = clampN(0.72 * SEA.pz[me] + 0.28 * fpz(L[k]) + (f.won === me ? 0.05 : 0), -4, -0.4); } // finish high and better players listen
 }
 function fcsRise(i) { // an FBS school calls an FCS coach who has been winning. Smaller schools do it every year, big ones almost never
   const f = SEA.fcs, m = mid(i); if (!f || (!m && SEA.pz[i] > 0.5) || rnd() > (m ? DYN.rise : DYN.riseBig)) return null; const L = FALL.filter(k => f.co[k] && f.co[k].y > 1 && f.co[k].a < 63 && f.co[k].h > (m ? 0.55 : 1.1)), v = Object.fromEntries(L.map(k => [k, f.co[k].h + 0.55 * gauss()])), k = L.sort((a, b) => v[b] - v[a])[0]; if (!k) return null;
-  const c = f.co[k]; f.up.push([c.n, k, i, c.w, c.l]); fcsHire(k); return [c, k];
+  const c = f.co[k]; f.up.push([c.n, k, i, c.w, c.l]); delete f.co[k]; SEA.off.car.jobs.push({ id: k, why: 'LEFT', n: c.n, to: i }); return [c, k];
 }
 // Ratings: every FCS player is rated on the same 99 scale as everybody else, against other FCS players, then docked 20. So 79 is the best there is.
 // e: how far a school leans to offense (+) or defense (-), from the real 2026 numbers. It fades as rosters turn over.
@@ -3772,7 +3772,7 @@ Object.assign(SCREENS, {
     const flip = O.length && UI.st > 6 ? (inp[0].rt ? 1 : inp[0].lf ? -1 : m && m.l && m.y > 28 && m.y < 46 ? (m.x > 170 ? 1 : m.x < 86 ? -1 : 0) : 0) : 0;
     if (flip) { UI.pg = (pg + flip + O.length + 1) % (O.length + 1); UI.sure = 0; UI.cur = UI.top = 0; UI.st = 3; sfx('move'); return SCREENS.off0(Object.assign([{ dx: 0, dy: 0 }, { dx: 0, dy: 0 }], { mouse: 0 })); }
     const tab = (s, c) => { ctr(s, 35, c); if (O.length) confArrows(24, 232, 35); };
-    if (!pg) { const J = C0.jobs.slice().sort((a, b) => (a.by ? 1 : 0) - (b.by ? 1 : 0) || (b.rd || 0) - (a.rd || 0) || SEA.pz[b.id] - SEA.pz[a.id]), left = openJobs().length, vis = 11; dynHead('COACHING CAROUSEL', left ? left + (left > 1 ? ' JOBS OPEN' : ' JOB OPEN') : 'EVERY JOB IS FILLED');
+    if (!pg) { const J = C0.jobs.slice().sort((a, b) => (a.by ? 1 : 0) - (b.by ? 1 : 0) || (b.rd || 0) - (a.rd || 0) || (b.off || 0) - (a.off || 0) || (isF(b.id) === isF(me)) - (isF(a.id) === isF(me)) || SEA.pz[b.id] - SEA.pz[a.id]), left = openJobs().length, vis = 11; dynHead('COACHING CAROUSEL', left ? 'OPEN: ' + [isF(me), !isF(me)].map(q => openJobs().filter(j => isF(j.id) === q).length + (q ? ' FCS' : ' FBS')).join(', ') : 'EVERY JOB IS FILLED');
       tab(stuck() ? 'YOU WERE FIRED. FIND A JOB' : C0.moved ? 'YOU ARE THE NEW ' + TMAP[me].small + ' COACH' : O.length ? O.length + (O.length > 1 ? ' SCHOOLS WANT YOU' : ' SCHOOL WANTS YOU') : 'NO CALLS FOR YOU', stuck() ? LOSC : O.length || C0.moved ? COL.gold : COL.ltgray);
       J.slice(UI.top || 0, (UI.top || 0) + vis).forEach((j, k) => { const i = (UI.top || 0) + k, y = 52 + k * 14, t = TMAP[j.id]; rowBg(i === UI.cur, y, 14); smallHelmet(t, 4, y - 4); txt(t.small, 23, y, j.id === me ? COL.gold : COL.white); if (j.by === 'YOU') txt('HIRED YOU', 68, y, COL.gold); else if (j.by) txt((short({ name: j.by }) + (j.from ? (j.re ? ', EX-' : ' FROM ') + TMAP[j.from].small : ', NEW COACH')).slice(0, 22), 68, y, j.from && !j.re ? COL.cyan : COL.ltgray); else { txt(j.why === 'YOU' ? 'FIRED YOU' : j.why === 'LEFT' || j.why === 'YOU LEFT' ? (j.why === 'LEFT' ? 'LOST COACH TO ' : 'YOU LEFT FOR ') + TMAP[j.to].small : j.why === 'FIRED' ? 'FIRED ' + short({ name: j.n }) : short({ name: j.n }) + ' RETIRED', 68, y, j.why === 'FIRED' || j.why === 'YOU' ? LOSC : COL.white); } if (j.off) txt('*', 218, y, COL.gold); });
       if (!J.length) ctr('NOBODY MOVED THIS YEAR', 100, COL.ltgray); const last = !left, wait = stuck() && !openJobs().some(j => !j.off); btn(last ? 'ON TO PROGRAM NEWS' : wait ? 'SEE WHO WANTS YOU' : 'NEXT ROUND', UI.cur === J.length); if (UI.st < 2 && !UI.cur) UI.cur = J.length;

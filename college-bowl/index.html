@@ -4215,7 +4215,8 @@ function willing(y, kind) { // chance that y says yes to: 0 hosting you, 1 comin
   const me = SEA.me, d = tier(y) - tier(me), q = prz(me) - prz(y); if (!kind || d < 0) return 1; if (kind === 1) return d ? d > 1 ? 0 : 0.08 : clampN((tier(me) ? 0.3 : 0.45) + 0.5 * q, 0.08, 0.8); return d > 1 ? DYN.p4Trip : d ? 0.25 + 0.3 * prz(me) : clampN(0.6 + 0.5 * q, 0.2, 0.9);
 }
 const oddsTxt = v => v >= 1 ? 'YES' : v <= 0 ? 'NO WAY' : v < 0.05 ? Math.round(v * 100) + ' PCT' : v < 0.3 ? 'UNLIKELY' : v < 0.6 ? 'MAYBE' : 'LIKELY', skQ = () => SEA.skq && SEA.skq[0] === SEA.yr ? SEA.skq : SEA.skq = [SEA.yr, 0, []];
-const theyHost = y => tier(y) >= tier(SEA.me); // the first year of a home and home is at the bigger school, or at theirs if you're equals
+const coin = (a, b) => [...[a, b].sort().join('') + SEA.yr].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 9973, 7) % 2 === 0 === a < b; // the same answer all year, so the screen can say it before you ask
+const theyHost = (y, me = SEA.me) => { if (isF(y) !== isF(me)) return isF(me); const d = strength(y) - strength(me); return Math.abs(d) < 1 ? coin(y, me) : d > 0; }; // year one of a home and home is at the better team's place, a coin flip when they're even. An FBS school always hosts an FCS school first
 const pact = g => g && (SEA.hh || []).find(q => g.includes(q[0]) && g.includes(q[1]) && (q[2] === SEA.yr || q[2] === SEA.yr + 1));
 function askGame(w, y, kind) { // 1: it's on. 0: they said no
   const Q = skQ(), v = willing(y, kind); if (v < 1) { Q[1]++; if (rnd() >= v) { Q[2].push(y + kind); saveSeason(); return 0; } }

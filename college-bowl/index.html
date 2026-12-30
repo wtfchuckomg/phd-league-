@@ -2666,6 +2666,7 @@ const cut = (k, d, len) => UI.queue.push({ k, d, len, t: 0 }), say = (s, t = 90,
 function onEvent(n, d) {
   if (n === 'subs') { UI.sub = { t: d.team, slot: null }; UI.cur = 0; UI.st = 0; return; } if (n === 'hurt') { cut('trainers', d, 170); cut('hurt', d, 170); if (G.calls[d.team]) UI.subNext = d.team; return; }
   const S = { dive: 'dive', ui: 'move', pick: 'ok', no: 'no' }[n], X = { throw: ['pass', 'thr'], toss: ['pass', 'thr'], caught: ['catch', 'cat'], boot: ['kick', 'kick'], hit: ['collision', 'hit'], 'break': ['collision', 'hit'], grab: ['collision', 'snap', 0.45], bounce: ['bounce', null, 0.8] }[n]; if (S) sfx(S); if (X) fx(...X);
+  if (n === 'snap' && G.ph === 'kick') return;
   if (n === 'snap') { const q = G.ps && G.ps.find(p => p.pos === 'QB' && p.team === G.poss); if (G.kick || (q && Math.abs(q.x - G.losX) > 30)) fx('shotgun', 'snap'); else if (!hasClip('hut')) sfx('snap'); } const V = { face: 'face', down: 'down', hutt: 'hut', snap: 'hut' }[n]; if (V) voice(V);
   if (n === 'boot' && d.punt) cut('punt', d, 84); if (n === 'dead') { UI.side = sideChange(); if (UI.side != null) { G.dt = 96; jingle('side'); } UI.td = null; if (d.kind === 'td' && !G.conv) { UI.td = { t: 0, team: d.p.team }; G.dt = 150; jingle('tdcheer', 'td'); } }
   switch (n) {

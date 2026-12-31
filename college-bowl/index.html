@@ -3431,7 +3431,7 @@ function nextOff() { // on to the next week
 }
 function newYear() {
   SCH().forEach(id => { trim(id, id === SEA.me); setSlots(id); trim(id); }); const s = GRP.map(() => [0, 0]); FBS.forEach(id => SEA.T[id].forEach(p => { if (!isB(p.s)) { s[p.g][0] += zOf(p); s[p.g][1]++; } })); SEA.adj = SEA.adj.map((a, g) => clampN(a - 0.3 * s[g][0] / s[g][1], -1.5, 1.5)); // keeps the whole country about as good as the real 2026, for all 60 years
-  Object.assign(SEA, { yr: SEA.yr + 1, n: SEA.n + 1, w: 0, r: [], x: {}, poll: [], prev: [], champs: {}, seeds: null, st: {}, won: undefined, off: null, rnews: [] }); SEA.sx = undefined; SEA.perm = fitPerm(newPerm()); SEA.ys = rivalSched(); setRules(); RECS = null; SBOARD = {}; dynRosters(); SEA.poll = rankings(); SEA.prev = SEA.poll.slice(); SEA.pre = 1; fcsOff(); fSync(); newField(); fcsSched(); returnTrips(); saveSeason(); dropGame(true);
+  closeStreaks(); Object.assign(SEA, { yr: SEA.yr + 1, n: SEA.n + 1, w: 0, r: [], x: {}, poll: [], prev: [], champs: {}, seeds: null, st: {}, won: undefined, off: null, rnews: [] }); SEA.sx = undefined; SEA.perm = fitPerm(newPerm()); SEA.ys = rivalSched(); setRules(); RECS = null; SBOARD = {}; dynRosters(); SEA.poll = rankings(); SEA.prev = SEA.poll.slice(); SEA.pre = 1; fcsOff(); fSync(); newField(); fcsSched(); returnTrips(); saveSeason(); dropGame(true);
 }
 const FCD = [
 ["BIG SKY","BIG SKY","F13:TIM SKIPPER:48:3:0.5:2,F331:AARON BEST:48:3:0.9:6,F70:THOMAS FORD:44:6:0.6:7,F304:CODY HAWKINS:38:8:0.2:4,F149:BOBBY KENNEDY:59:11:0.9:14,F147:BRENT VIGEN:51:17:0.3:18,F2464:BRIAN WRIGHT:54:10:0.4:8,F2458:ED LAMB:52:3:0.1:1,F2502:CHRIS FISK:48:0:0.7:1,F253:DELANE FITZGERALD:49:7:0.6:5,F302:TIM PLOUGH:41:10:0.6:11,F3101:LANCE ANDERSON:55:0:0.2:0,F2692:ERIC KJAR:47:9:0.8:9"],
@@ -4138,6 +4138,31 @@ function honorsFix() {
 }
 const HPG = () => { const a = SEA.aw; if (!a) return ['w']; if (a.fa && isF(SEA.me)) return ['f', 'fa0', 'fa1', ...(a.fc ? ['fc1', 'fc2'] : []), ...(a.yr !== SEA.yr ? ['w'] : []), 'a', 'h']; const C0 = Object.keys(a.ac), c = TMAP[SEA.me].conf, o = C0.includes(c) ? [c, ...C0.filter(i => i !== c)] : C0; return [...(a.yr !== SEA.yr ? ['w'] : []), 'a', 'h', ...(a.fp ? ['f'] : []), 'aa0', 'aa1', ...o.flatMap(i => [i + '|0', i + '|1'])]; };
 // ---------- you won the national championship ----------
+// ---------- winning streaks: every school's, carried from year to year ----------
+// SEA.ws: the streak each school brought into this season [games, first year]. SEA.wsb: the best ever since tracking began, all: FBS and FCS, S: each school [games, first year, last year, school]
+const WS_REAL = { fbs: [47, 1953, 1957, 'OU'], fcs: [39, 2017, 2021, 'NDSU'] };
+function seasonRuns() { // this season's results for every school, in the order they were played
+  const f = SEA.fcs, R = {}, add = (h, a, x, y) => { (R[h] || (R[h] = [])).push(x > y); (R[a] || (R[a] = [])).push(y > x); }, n = Math.max(SEA.r.length, f ? f.r.length : 0, f && f.p.length ? 13 + f.p.length : 0);
+  for (let w = 0; w < n; w++) { (SEA.r[w] || []).forEach((q, i) => { const g = wkGames(w)[i]; if (q && g && !(f && isF(g[0]) && isF(g[1]))) add(g[0], g[1], q[0], q[1]); }); if (!f) continue; (f.r[w] || []).forEach((q, i) => add(f.s[w][i][0], f.s[w][i][1], q[0], q[1])); if (w === 13) [f.sw, f.cb].forEach(g => { if (g) add(g[0], g[1], g[2], g[3]); }); if (w >= 13) (f.p[w - 13] || []).forEach(g => add(g[0], g[1], g[2], g[3])); }
+  return R;
+}
+function streaks() { // now: [games, first year] for each school. best: each school's longest. all: the two national marks
+  if (!SEA.ws) { SEA.ws = {}; SEA.wsy = SEA.yr; if (SEA.yr === 2026 && !(SEA.hist || []).length) Object.assign(SEA.ws, { IU: [16, 2025], F147: [14, 2025] }); const H = (SEA.hist || []).filter(h => h[0] !== SEA.yr).reverse(); let n = 0, y = 0; for (const h of H) { if (h[2] || !h[1] || h[6] !== SEA.me) break; n += h[1]; y = h[0]; } if (n) SEA.ws[SEA.me] = [n, y]; } // an older save only knows records, so only perfect seasons in a row can be counted
+  const B = SEA.wsb || { S: {} }, now = {}, best = Object.assign({}, B.S), all = { fbs: B.fbs || WS_REAL.fbs, fcs: B.fcs || WS_REAL.fcs }, R = seasonRuns(), see = (id, c) => { if (c[0] > (best[id] ? best[id][0] : 0)) best[id] = [c[0], c[1], SEA.yr]; const k = isF(id) ? 'fcs' : 'fbs'; if (c[0] > all[k][0]) all[k] = [c[0], c[1], SEA.yr, id]; };
+  FBS.concat(SEA.fcs ? FALL : []).forEach(id => { let c = (SEA.ws[id] || [0, SEA.yr]).slice(); (R[id] || []).forEach(w => { if (!w) c = [0, SEA.yr]; else { if (!c[0]) c[1] = SEA.yr; c[0]++; see(id, c); } }); now[id] = c; }); return { now, best, all };
+}
+function closeStreaks() { // the year is over: remember them
+  const q = streaks(); SEA.ws = {}; for (const id in q.now) if (q.now[id][0]) SEA.ws[id] = q.now[id]; const S = {}; for (const id in q.best) if (q.best[id][0] > 4) S[id] = q.best[id]; SEA.wsb = { S }; ['fbs', 'fcs'].forEach(k => { if (q.all[k] !== WS_REAL[k]) SEA.wsb[k] = q.all[k]; });
+}
+const spanTxt = (a, b) => a === b ? String(a) : a + '-' + String(b).slice(2);
+function streakPage() {
+  const q = UI.wsq && UI.wsq.k === SEA.yr + ',' + SEA.w ? UI.wsq : (UI.wsq = Object.assign(streaks(), { k: SEA.yr + ',' + SEA.w })), F = isF(SEA.me), me = SEA.me;
+  const top = f => Object.keys(q.now).filter(id => isF(id) === f && q.now[id][0]).sort((a, b) => q.now[b][0] - q.now[a][0] || q.now[a][1] - q.now[b][1] || strength(b) - strength(a)), line = (id, y, n, sub, c) => { smallHelmet(TMAP[id], 8, y - 4); txt(nmFit(TMAP[id], 12), 28, y, c || COL.white); rgt(sub, 212, y, COL.ltgray); rgt(n, 248, y, COL.gold); };
+  txt('ALL TIME', 8, 34, COL.pink); ['fbs', 'fcs'].forEach((k, i) => { const v = q.all[k]; txt(k.toUpperCase(), 8, 47 + i * 13, COL.cyan); smallHelmet(TMAP[v[3]], 36, 43 + i * 13); txt(nmFit(TMAP[v[3]], 12), 56, 47 + i * 13, v[1] >= 2026 || v[2] > 2026 ? COL.gold : COL.white); rgt(spanTxt(v[1], v[2]), 212, 47 + i * 13, COL.ltgray); rgt(v[0], 248, 47 + i * 13, COL.gold); });
+  const a = top(F).slice(0, 5), b = top(!F).slice(0, 3); txt('LONGEST NOW: ' + (F ? 'FCS' : 'FBS'), 8, 78, COL.pink); a.forEach((id, i) => line(id, 91 + i * 13, q.now[id][0], 'SINCE ' + q.now[id][1], id === me ? COL.gold : 0)); if (!a.length) txt('NOBODY YET', 28, 91, COL.gray);
+  txt('LONGEST NOW: ' + (F ? 'FBS' : 'FCS'), 8, 160, COL.pink); b.forEach((id, i) => line(id, 173 + i * 13, q.now[id][0], 'SINCE ' + q.now[id][1])); if (!b.length) txt('NOBODY YET', 28, 173, COL.gray);
+  const h = q.best[me]; ctr(fitTxt(TMAP[me].small + ' NOW ' + q.now[me][0] + (h ? '  BEST ' + h[0] + ' IN ' + spanTxt(h[1], h[2]) : '')), 214, SKYC);
+}
 const newChamp = () => { // a national champion nobody has celebrated yet: yours, or anybody's at either level
   if (!SEA || SEA.off || SEA.pre) return null; const mine = champ(isF(SEA.me)) === SEA.me;
   if (mine && SEA.pty !== SEA.yr) return SEA.me; const seen = SEA.ptf || (SEA.ptf = []);
@@ -4199,10 +4224,10 @@ Object.assign(SCREENS, {
     confArrows(118 - hw, 138 + hw, 5); ctr('B = BACK', 228, COL.cyan); const f = UI.st > 8 ? confFlip(inp[0], inp[inp.mouse].m, 118 - hw, 138 + hw, 5, true) : 0; if (f) { UI.pg = (UI.pg + P.length + f) % P.length; UI.cur = UI.top = 0; sfx('move'); return; } men(inp, L.length, 11, 34, 17); if (back(inp)) go2('season');
   },
   records(inp) { // NCAA and school books, one game, one season, one career. Up and down look at other schools
-    const N = (SEA.rnews || []), P = [...(N.length ? ['new'] : []), 'NCAA|0', 'NCAA|1', 'NCAA|2', 'S|0', 'S|1', 'S|2'], g = P[UI.pg = clamp(UI.pg || 0, 0, P.length - 1)], IDS = isF(SEA.me) ? [SEA.me, ...FBS] : FBS; if (UI.sch === undefined || !IDS.includes(UI.sch)) UI.sch = SEA.me; const [bk, k] = g.split('|'), S = bk === 'S', ti = g === 'new' ? 'BROKEN IN ' + SEA.yr : S ? nmFit(TMAP[UI.sch], 15) : 'NCAA RECORDS';
-    dynHead(ti, g === 'new' ? N.length + (N.length > 1 ? ' RECORDS' : ' RECORD') : 'ONE ' + RSPAN[k]);
+    const N = (SEA.rnews || []), P = [...(N.length ? ['new'] : []), 'NCAA|0', 'NCAA|1', 'NCAA|2', 'S|0', 'S|1', 'S|2', 'W'], g = P[UI.pg = clamp(UI.pg || 0, 0, P.length - 1)], IDS = isF(SEA.me) ? [SEA.me, ...FBS] : FBS; if (UI.sch === undefined || !IDS.includes(UI.sch)) UI.sch = SEA.me; const [bk, k] = g.split('|'), S = bk === 'S', ti = g === 'W' ? 'WIN STREAKS' : g === 'new' ? 'BROKEN IN ' + SEA.yr : S ? nmFit(TMAP[UI.sch], 15) : 'NCAA RECORDS';
+    dynHead(ti, g === 'new' ? N.length + (N.length > 1 ? ' RECORDS' : ' RECORD') : g === 'W' ? 'TRACKED SINCE ' + (SEA.wsy || SEA.yr) : 'ONE ' + RSPAN[k]);
     const row = (y, v, lab, id, mine, sub, z) => { if (z) rect(0, y - 2, W, 17, '#1c2c60'); smallHelmet(TMAP[id] || TMAP[SEA.me], 4, y); txt(lab, 26, y - 1, COL.cyan); rgt(v[0].toLocaleString('en-US'), 250, y - 1, COL.gold); txt(v[1].slice(0, 20), 26, y + 8, mine ? COL.gold : COL.white); rgt(sub, 250, y + 8, COL.ltgray); };
-    if (g === 'new') { const L = N.slice().reverse(); L.slice(UI.top || 0, (UI.top || 0) + 10).forEach((q, i) => row(34 + i * 18, [q[3], q[4]], (q[0] === 'NCAA' ? 'NCAA ' : '') + RSPAN[q[1]] + ' ' + RCAT[q[2]][0], q[5], q[5] === SEA.me, 'WAS ' + q[6][0], i % 2)); }
+    if (g === 'W') streakPage(); else if (g === 'new') { const L = N.slice().reverse(); L.slice(UI.top || 0, (UI.top || 0) + 10).forEach((q, i) => row(34 + i * 18, [q[3], q[4]], (q[0] === 'NCAA' ? 'NCAA ' : '') + RSPAN[q[1]] + ' ' + RCAT[q[2]][0], q[5], q[5] === SEA.me, 'WAS ' + q[6][0], i % 2)); }
     else RCAT.forEach((c, i) => { const v = recAt(S ? UI.sch : 'NCAA', +k, i), y = 33 + i * 17; if (v) row(y, v, c[0], TMAP[v[2]] ? v[2] : UI.sch, v[3] >= 2026 && v[4] !== 1 && !!((SEA.rb || {})[S ? UI.sch : 'NCAA'] || {})[k * RN + i], v[3] || '', i % 2); else { if (i % 2) rect(0, y - 2, W, 17, '#1c2c60'); smallHelmet(TMAP[S ? UI.sch : SEA.me], 4, y); txt(c[0], 26, y - 1, COL.cyan); txt('NOT SET YET', 26, y + 8, COL.gray); } });
     const hw = ti.length * 4, m = inp[inp.mouse].m; confArrows(118 - hw, 138 + hw, 5); ctr(S ? 'UP/DOWN = OTHER SCHOOLS' : 'B = BACK', 228, COL.cyan); const f = UI.st > 8 ? confFlip(inp[0], m, 118 - hw, 138 + hw, 5, true) : 0; if (f) { UI.pg = (UI.pg + P.length + f) % P.length; UI.cur = UI.top = 0; sfx('move'); return; }
     if (S && UI.st > 8) { const d = inp[0].dn ? 1 : inp[0].up ? -1 : 0; if (d) { UI.sch = IDS[(IDS.indexOf(UI.sch) + IDS.length + d) % IDS.length]; sfx('move'); } } if (g === 'new') men(inp, N.length, 10, 34, 18); if (back(inp)) go2('season');

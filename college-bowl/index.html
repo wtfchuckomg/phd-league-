@@ -905,9 +905,10 @@ function finishGame(edge) {
   const none = () => [{ dx: 0, dy: 0 }, { dx: 0, dy: 0 }]; let n = 0; while (G.ph !== 'over' && n++ < 400000) { if (G.ph === 'half') endHalf(); step(none()); } return G.ph === 'over';
 }
 const edges = (h, a, neutral) => [form(h) + (neutral ? 0 : 2.5), form(a)]; // home, visitor
+const easeUp = (x, y) => x - y >= 28 && x > 42 ? SCORES.reduce((b, v) => Math.abs(v - 42 - (x - 42) * 0.5) < Math.abs(b - 42 - (x - 42) * 0.5) ? v : b, 0) : x; // the winner's score once it stops trying to run it up
 function quickSim(h, a, neutral) { // the final score of a game nobody plays: [home, visitor, overtime]
   const e = edges(h, a, neutral), m = strength(h) - strength(a) + e[0] - e[1] + 16 * gauss(), tot = Math.max(9, 50 + 0.18 * Math.abs(m) + 11.5 * gauss()), near = v => SCORES.reduce((b, s) => Math.abs(s - v) < Math.abs(b - v) ? s : b, 0);
-  let x = near(Math.max(0, (tot + m) / 2)), y = near(Math.max(0, (tot - m) / 2)), ot = 0; if (x === y) { ot = 1; const w = Math.random() < 0.45 ? 3 : 7; if (m > 0) x += w; else y += w; } return ot ? [x, y, 1] : [x, y];
+  let x = near(Math.max(0, (tot + m) / 2)), y = near(Math.max(0, (tot - m) / 2)), ot = 0; if (x === y) { ot = 1; const w = Math.random() < 0.45 ? 3 : 7; if (m > 0) x += w; else y += w; } return ot ? [x, y, 1] : [easeUp(x, y), easeUp(y, x)];
 }
 // ---------- the season itself. SEA is everything that gets saved ----------
 let SEA = null, RECS = null;
@@ -1496,8 +1497,10 @@ function startFG() {
 }
 
 // ---------- calling plays ----------
+const upBy = (t, n) => G.q >= 3 && !G.ot && !G.calls[t] && G.score[t] - G.score[other(t)] >= n, chew = () => !G.conv && upBy(G.poss, 28);
 function secsLeftHalf() { return G.clock + (G.q % 2 === 1 ? G.qlen * 60 : 0); }
 function passLean(t) { // chance the offense passes here
+  if (upBy(t, 28) && !G.conv) return 0.08;
   if (G.conv) return 0.5; const lead = G.score[t] - G.score[other(t)], tg = G.fd - G.yl; let p = G.teams[t].passLean; if (G.down === 2) p += (tg - 6) * 0.025; if (G.down >= 3) p += (tg - 3) * 0.08;
   if (G.q >= 4 && G.clock < 150 && !G.ot) p += lead < 0 ? 0.3 : lead > 0 ? -0.35 : 0.1; if (tg <= 2) p -= 0.2; return clamp(p, 0.1, 0.92);
 }
@@ -1528,7 +1531,7 @@ function cpuCall(t) { // the computer opens the same menu and moves down to its 
 const PLAY_TICK = 20, CALL_TICK = 30;
 function stepCall(inp) {
   G.callT++; const o = G.poss, d = other(o);
-  if (G.clockRun && !G.ot && !G.conv && G.pick[o] == null && ++G.frac >= CALL_TICK) { G.frac = 0; if (--G.clock <= 0) { G.clock = 0; G.next = { t: 'down' }; return endQuarter(); } }
+  if (G.clockRun && !G.ot && !G.conv && G.pick[o] == null && ++G.frac >= (chew() ? upBy(o, 42) ? 1 : 2 : CALL_TICK)) { G.frac = 0; if (--G.clock <= 0) { G.clock = 0; G.next = { t: 'down' }; return endQuarter(); } }
   [o, d].forEach(t => { if (G.pick[t] != null) return;
     if (!G.calls[t]) return cpuCall(t);
     const i = inp[t], useTO = () => { if (!G.conv && G.to[t] > 0 && G.clockRun) { G.to[t]--; G.clockRun = false; ev('timeout', { team: t }); } else ev('no'); }; if (i.timeout) useTO();
@@ -3624,7 +3627,7 @@ function fcsSched() { // league games and rivalries first, everybody else around
   Object.assign(f, { s: S, r: [], p: [], ch: {}, sd: null, un: null, sw: null, cb: null, won: null, done: 0 }); FREC = null; f.poll = fRank(); fMine();
 }
 function fGame(h, a, neutral) { // [home, visitor, home score, visitor score, overtime]
-  const z = SEA.fcs.z, m = z[h] - z[a] + (neutral ? 0 : 2.5) + 14 * gauss(), tot = Math.max(9, 51 + 0.18 * Math.abs(m) + 11 * gauss()), near = v => SCORES.reduce((b, s) => Math.abs(s - v) < Math.abs(b - v) ? s : b, 0); let x = near(Math.max(0, (tot + m) / 2)), y = near(Math.max(0, (tot - m) / 2)), ot = 0; if (x === y) { ot = 1; const w = rnd() < 0.45 ? 3 : 7; if (m > 0) x += w; else y += w; } return [h, a, x, y, ot];
+  const z = SEA.fcs.z, m = z[h] - z[a] + (neutral ? 0 : 2.5) + 14 * gauss(), tot = Math.max(9, 51 + 0.18 * Math.abs(m) + 11 * gauss()), near = v => SCORES.reduce((b, s) => Math.abs(s - v) < Math.abs(b - v) ? s : b, 0); let x = near(Math.max(0, (tot + m) / 2)), y = near(Math.max(0, (tot - m) / 2)), ot = 0; if (x === y) { ot = 1; const w = rnd() < 0.45 ? 3 : 7; if (m > 0) x += w; else y += w; } return [h, a, ot ? x : easeUp(x, y), ot ? y : easeUp(y, x), ot];
 }
 const fWin = g => g[2] > g[3] ? g[0] : g[1], fPost = () => { const f = SEA.fcs; return f.p.flat().concat(f.sw ? [f.sw] : [], f.cb ? [f.cb] : []); };
 const fWkGames = w => { const f = SEA.fcs; return (f.r[w] || []).map((r, i) => [f.s[w][i][0], f.s[w][i][1], ...r]); };

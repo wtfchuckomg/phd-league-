@@ -1325,7 +1325,7 @@ function emblem(x, y, s = 1, c = C) { // original shield for the college game
 const SND = { on: true, ctx: null, song: null, timer: null };
 function audioStart() { if (!SND.ctx) { const A = window.AudioContext || window.webkitAudioContext; if (!A) return; SND.ctx = new A(); SND.g = SND.ctx.createGain(); SND.g.gain.value = 0.22; SND.g.connect(SND.ctx.destination);
     const n = SND.ctx.createBuffer(1, SND.ctx.sampleRate, SND.ctx.sampleRate), d = n.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; SND.noise = n; }
-  if (SND.ctx.state !== 'running') SND.ctx.resume(); }
+  if (SND.ctx.state !== 'running') { const p = SND.ctx.resume(); if (p && p.catch) p.catch(() => {}); } }
 function tone(f, t, d, type = 'square', v = 0.3, f2) { const a = SND.ctx; if (!a || !SND.on) return; const o = a.createOscillator(), g = a.createGain(), s = a.currentTime + t; o.type = type; o.frequency.setValueAtTime(f, s); if (f2) o.frequency.linearRampToValueAtTime(f2, s + d); g.gain.setValueAtTime(v, s); g.gain.linearRampToValueAtTime(0.0001, s + d); o.connect(g); g.connect(SND.g); o.start(s); o.stop(s + d); }
 function hiss(t, d, v = 0.3, freq = 3000) { const a = SND.ctx; if (!a || !SND.on) return; const s = a.createBufferSource(), g = a.createGain(), f = a.createBiquadFilter(), T = a.currentTime + t; s.buffer = SND.noise; f.type = 'lowpass'; f.frequency.value = freq; g.gain.setValueAtTime(v, T); g.gain.linearRampToValueAtTime(0.0001, T + d); s.connect(f); f.connect(g); g.connect(SND.g); s.start(T, Math.random() * 0.4, d); }
 const nf = n => 440 * Math.pow(2, (n - 69) / 12);
@@ -4606,8 +4606,26 @@ function wantSong() {
   if (G.ph !== 'live' && G.ph !== 'kick') return null; if (c) return null;
   const w = UI.sea ? UI.sea.w : -1; return (w < 0 ? 'pre' : w === WK_NC ? 'nc' : w === WK_TITLE || w >= WK_R1 ? 'po' : 'sea') + (G.poss + 1);
 }
+// ---------- getting the sound back ----------
+// iPhones cut a page's sound when you leave, and can hand it back frozen, even while claiming to be running. So watch the sound clock itself: if it stops moving while the game is on screen, wake it, and if a tap can't wake it, start over with a new one.
+const HEAR = { t: -1, at: 0, ok: 0, sick: false, poke: 0, tap: 0 };
+function soundPulse() { // once a frame
+  const a = SND.ctx, now = performance.now(); if (!a || document.hidden) { HEAR.at = 0; return; }
+  if (!HEAR.at || a.currentTime !== HEAR.t) { if (HEAR.at) { HEAR.sick = false; HEAR.tap = 0; } HEAR.t = a.currentTime; HEAR.at = now; return; }
+  if (now - HEAR.at < 700) return; HEAR.sick = true; if (now - HEAR.poke > 1500) { HEAR.poke = now; wakeSound(); }
+}
+function wakeSound() { const a = SND.ctx, go = () => { try { const p = a.resume(); if (p && p.catch) p.catch(() => {}); } catch (e) { /* the next tap tries again */ } }; if (!a) return; if (a.state === 'running' && HEAR.sick) { try { const p = a.suspend(); if (p && p.then) p.then(go, go); else go(); } catch (e) { go(); } } else if (a.state !== 'running') go(); }
+function newSound() { // throw the dead one away. Songs pick up where they left off
+  const a = SND.ctx; clearInterval(SND.timer); SND.timer = null; SND.song = null; SND.ctx = null; try { const p = a.close(); if (p && p.catch) p.catch(() => {}); } catch (e) { /* already gone */ }
+  MU.sid = (MU.sid || 0) + 1; MU.jid = (MU.jid || 0) + 1; MU.music = MU.out = MU.jingle = MU.voice = MU.fx = null; MU.src = MU.jing = null; MU.song = null; MU.jEnd = 0; MU.last = {}; MU.bufs.clear(); HEAR.at = 0; HEAR.t = -1; HEAR.sick = false; HEAR.tap = 0; audioStart();
+}
+function tapSound() { // every touch, click or key: the only time a phone promises to listen
+  if (!SND.ctx || !HEAR.sick) return; const now = performance.now(); if (!HEAR.tap) { HEAR.tap = now; wakeSound(); } else if (now - HEAR.tap > 600) newSound(); else wakeSound();
+}
+['touchend', 'pointerup', 'click', 'keydown'].forEach(k => document.addEventListener(k, () => { if (SND.ctx && SND.ctx.state !== 'running') audioStart(); tapSound(); }, { capture: true, passive: true }));
+['pageshow', 'focus'].forEach(k => addEventListener(k, () => { if (!document.hidden && SND.ctx && SND.ctx.state !== 'running') wakeSound(); }));
 function soundTick() { // once a frame: the right song for this moment, plus jingles tied to scenes
-  if (!SND.ctx) return; buses(); song(wantSong()); clockSounds();
+  soundPulse(); if (!SND.ctx) return; buses(); song(wantSong()); clockSounds();
   const c = UI.s === 'game' && UI.queue[0] || (UI.s === 'match' ? 'match' : UI.s === 'champ' || UI.s === 'party' ? 'champ' : null);
   if (c !== MU.cut) { MU.cut = c; const n = c && c.k === 'td' && !c.d.by && hasClip('tdcheer') ? null : c === 'match' ? 'start' : c === 'champ' ? 'champ' : c && { td: 'fanfare', safety: 'safety', board: 'quarter' }[c.k]; if (n) jingle(n, c === 'champ' || c.k === 'safety' ? 'td' : null); }
   if (UI.s === 'party' && (UI.pid || SEA.me) === SEA.me && SND.ctx.currentTime > MU.jEnd + 0.7) jingle('champ', null);
@@ -4615,7 +4633,7 @@ function soundTick() { // once a frame: the right song for this moment, plus jin
   const t = SND.ctx.currentTime, set = (g, v) => { if (g.want !== v) { g.want = v; g.gain.setTargetAtTime(v, t, v ? 0.05 : 0.02); } };
   set(MU.out, !SND.on ? 0 : UI.paused ? 0.25 : 1); set(MU.music, t < MU.jEnd + 0.6 ? 0 : UI.s === 'game' && G && G.ph === 'live' ? 0.32 : 0.42);
 }
-document.addEventListener('visibilitychange', () => { if (SND.ctx) document.hidden ? SND.ctx.suspend() : SND.ctx.resume(); });
+document.addEventListener('visibilitychange', () => { if (!SND.ctx) return; if (document.hidden) { const p = SND.ctx.suspend(); if (p && p.catch) p.catch(() => {}); } else wakeSound(); });
 </script>
 <script>
 // Boot, canvas scaling, mouse, and the fixed 60 Hz loop.
